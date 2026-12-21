@@ -21,7 +21,7 @@ MCC PRO players
 
 24/7 Support
 
-[Buy boost Place order](https://boostmlbb.ru/en/order.html?type=standard) [View reviews Customer reviews](https://boostmlbb.ru/en/reviews.html)
+[Buy boost Place order](https://boostmlbb.ru/en/order.html) [View reviews Customer reviews](https://boostmlbb.ru/en/reviews.html)
 
 Scroll down
 

@@ -18,8 +18,7 @@ function field(id, value = '') {
   return fields[id];
 }
 for (const id of ['rank-from', 'rank-to', 'stars-from', 'stars-to', 'calibration-card',
-                 'calibration-progress', 'calibration-matches', 'calibration-wins-wrap',
-                 'calibration-wins', 'placement-target-note']) field(id);
+                 'calibration-progress', 'calibration-matches', 'placement-target-note']) field(id);
 const status = { value: 'active', checked: true };
 const context = vm.createContext({
   window: { location: { hostname: 'boostmlbb.ru', search: '' } },
@@ -48,6 +47,22 @@ for (const from of ['warrior', 'elite', 'master', 'grandmaster', 'epic', 'legend
   assert.equal(vm.runInContext('needsCalibrationQuestion()', context), true);
 }
 fields['rank-from'].selectedOptions[0].dataset.rankKey = 'mythic';
+status.checked = true;
+fields['stars-to'].value = '24';
+for (let stars=0; stars<=10; stars++) {
+  fields['stars-from'].value = String(stars);
+  for (const value of ['',...Array.from({length:11},(_,n)=>String(n))]) {
+    fields['calibration-matches'].value = value;
+    const read = () => vm.runInContext('readCalibration()',context);
+    if (stars === 10) assert.equal(read(),null);
+    else if (stars % 2) assert.throws(read,{fieldId:'calibration-status-passed'});
+    else if (!value || Number(value)<stars/2 || value==='10') assert.throws(read,{fieldId:'calibration-matches'});
+    else assert.deepEqual({...read()},{status:'active',matches_played:Number(value),wins_played:stars/2});
+  }
+  status.value = 'passed';
+  assert.equal(vm.runInContext('readCalibration()?.status',context),stars===10 ? undefined : 'passed');
+  status.value = 'active';
+}
 for (const [start, goal, matches, actual] of [[6, 9, 7, 10], [6, 9, 9, 9], [6, 10, 7, 10], [8, 13, 9, 13]]) {
   vm.runInContext('requestedCalibrationTargetStars = null', context);
   fields['stars-from'].value = String(start);

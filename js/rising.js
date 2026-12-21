@@ -16,13 +16,38 @@
     }
     const amount=current.querySelector('b').textContent;
     const desc=t(`Этап ${stage} · ${wins} ${wins===1?'победа':'победы'}`,`Stage ${stage} · ${wins} ${wins===1?'win':'wins'}`);
-    box.querySelector('output').textContent=`${desc} · ${mode.textContent.toLowerCase()} — ${amount}`;
-    const text=t('Здравствуйте! Хочу заказать Rising. ','Hello! I would like to order Rising. ')+box.querySelector('output').textContent;
-    box.querySelector('[data-rs-order]').href='https://t.me/Cla1ve?text='+encodeURIComponent(text);
+    const price=document.createElement('b');
+    price.textContent=amount;
+    box.querySelector('output').replaceChildren(desc+' · '+mode.textContent.toLowerCase()+' ',price);
+    const text=t('Здравствуйте! Хочу заказать Rising. ','Hello! I would like to order Rising. ')+desc+' · '+mode.textContent+' — '+amount;
+    const bot='https://t.me/cla1ve_boost_bot?start=siteq1_z_'+stage+'_'+wins+'_'+mode.dataset.rsMode;
+    box.querySelector('[data-rs-order]').href=!en
+      ? (window.mlbbSiteBotLink?.(bot)||bot) : 'https://t.me/Cla1ve?text='+encodeURIComponent(text);
+  }
+  function showView(view){
+    for(const button of box.querySelectorAll('[data-rs-view]'))
+      button.setAttribute('aria-pressed',String(button.dataset.rsView===view));
+    box.querySelector('#rs-regular').hidden=view==='final';
+    box.querySelector('#rs-championship').hidden=view!=='final';
+    box.dataset.view=view;
+  }
+  if(selected('view')){
+    // Keep the full breakdown next to the deposit on larger screens.
+    box.querySelector('.rs-final details').open=window.matchMedia('(min-width:800px)').matches;
+    const params=new URLSearchParams(location.search);
+    showView(params.get('view')==='final'?'final':'stages');
+    for(const key of ['stage','mode','wins']){
+      const option=[...box.querySelectorAll('[data-rs-'+key+']')].find(el=>el.getAttribute('data-rs-'+key)===params.get(key));
+      if(option){
+        selected(key).setAttribute('aria-pressed','false');
+        option.setAttribute('aria-pressed','true');
+      }
+    }
   }
   box.addEventListener('click',ev=>{
     const button=ev.target.closest('button');
     if(!button) return;
+    if(button.dataset.rsView) return showView(button.dataset.rsView);
     for(const key of ['stage','mode','wins']){
       if(!button.hasAttribute('data-rs-'+key))continue;
       selected(key).setAttribute('aria-pressed','false');

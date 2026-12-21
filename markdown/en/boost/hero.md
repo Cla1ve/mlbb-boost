@@ -219,6 +219,8 @@ HeroКлинт
 
 Time3ч 52м после оплаты
 
+[Calculate · Clint](https://boostmlbb.ru/en/order.html?type=hero&hero=clint&hn=Clint)
+
 21 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2448)
@@ -247,6 +249,8 @@ HeroХарли
 
 Time2д 2ч 8м после оплаты
 
+[Calculate · Harley](https://boostmlbb.ru/en/order.html?type=hero&hero=harley&hn=Harley)
+
 20 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2437)
@@ -274,6 +278,8 @@ Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40�
 HeroСан
 
 Time14ч 21м после оплаты
+
+[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
 
 19 December 2026
 

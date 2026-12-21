@@ -31,7 +31,7 @@ Reset filters
 
 The calculator shows the price. Ordering, payment and a review after the job happen in the Telegram bot.
 
-[Check the price](https://boostmlbb.ru/en/order.html?type=standard) [Open the bot](https://t.me/cla1ve_boost_bot?start=site)
+[Check the price](https://boostmlbb.ru/en/order.html) [Open the bot](https://t.me/cla1ve_boost_bot?start=site)
 
 ## Latest customer reviews
 
@@ -60,6 +60,8 @@ Target![](/images/ranks/Legend.webp)Легенда III, 1⭐
 HeroКлинт
 
 Time3ч 52м после оплаты
+
+[Calculate · Clint](https://boostmlbb.ru/en/order.html?type=hero&hero=clint&hn=Clint)
 
 21 December 2026
 
@@ -115,6 +117,8 @@ HeroКалеа
 
 Time12ч 4м после оплаты
 
+[Calculate · Kalea](https://boostmlbb.ru/en/order.html?type=hero&hero=kalea&hn=Kalea)
+
 21 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2446)
@@ -168,6 +172,8 @@ Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
 HeroХарли
 
 Time2д 2ч 8м после оплаты
+
+[Calculate · Harley](https://boostmlbb.ru/en/order.html?type=hero&hero=harley&hn=Harley)
 
 20 December 2026
 
@@ -223,6 +229,8 @@ HeroСан
 
 Time14ч 21м после оплаты
 
+[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
+
 19 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2435)
@@ -277,6 +285,8 @@ HeroБенечка
 
 Time12ч 6м после оплаты
 
+[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
+
 19 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2430)
@@ -304,6 +314,8 @@ Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
 Heroкерри
 
 Time11ч 5м после оплаты
+
+[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
 
 19 December 2026
 
@@ -358,6 +370,8 @@ Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25�
 HeroСан
 
 Time11ч 6м после оплаты
+
+[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
 
 18 December 2026
 
@@ -543,6 +557,8 @@ HeroОбсидия ,калеа
 
 Time3ч 1м после оплаты
 
+[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
+
 17 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2418)
@@ -701,6 +717,8 @@ HeroСан
 
 Time15ч 42м после оплаты
 
+[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
+
 15 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2405)
@@ -781,6 +799,8 @@ Heroнана
 
 Time4ч 24м после оплаты
 
+[Calculate · Nana](https://boostmlbb.ru/en/order.html?type=hero&hero=nana&hn=Nana)
+
 14 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2398)
@@ -808,6 +828,8 @@ Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессме
 HeroСан
 
 Time1д 10ч 14м после оплаты
+
+[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
 
 14 December 2026
 
@@ -940,6 +962,8 @@ Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
 HeroНана
 
 Time2ч 9м после оплаты
+
+[Calculate · Nana](https://boostmlbb.ru/en/order.html?type=hero&hero=nana&hn=Nana)
 
 12 December 2026
 
@@ -1333,6 +1357,8 @@ HeroСесилион
 
 Time2ч 59м после оплаты
 
+[Calculate · Cecilion](https://boostmlbb.ru/en/order.html?type=hero&hero=cecilion&hn=Cecilion)
+
 2 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2340)
@@ -1386,6 +1412,8 @@ Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессме
 HeroЛсс
 
 Time2ч 18м после оплаты
+
+[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
 
 2 December 2026
 
@@ -1467,6 +1495,8 @@ HeroЛсс харли нолан
 
 Time2ч 7м после оплаты
 
+[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
+
 2 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2330)
@@ -1547,6 +1577,8 @@ HeroЛюнокс
 
 Time16ч 26м после оплаты
 
+[Calculate · Lunox](https://boostmlbb.ru/en/order.html?type=hero&hero=lunox&hn=Lunox)
+
 1 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2324)
@@ -1600,6 +1632,8 @@ Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 72�
 HeroКагура
 
 Time4ч 51м после оплаты
+
+[Calculate · Kagura](https://boostmlbb.ru/en/order.html?type=hero&hero=kagura&hn=Kagura)
 
 30 November 2026
 

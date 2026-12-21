@@ -145,7 +145,9 @@ In party 400 ₽/⭐
 
 ![](/images/ranks/rising.webp)
 
-## Rising boost
+## Rising
+
+Stages 1–6 Final
 
 Mode
 
@@ -155,17 +157,35 @@ Wins needed
 
 123
 
-Stage 1**800 ₽**Stage 2**900 ₽**Stage 3**1 000 ₽**Stage 4**1 500 ₽**Stage 5**1 400 ₽**Stage 6**1 600 ₽**
+Stage 1**800 ₽**Stage 2**900 ₽**Stage 3**1,000 ₽**Stage 4**1,500 ₽**Stage 5**1,400 ₽**Stage 6**1,600 ₽**
 
 [Order on Telegram ↗](https://t.me/Cla1ve)
 
-**Final · Division Championship**
+**Division Championship**
 
-The 6,600 ₽ deposit covers the first 6 stages over two match days. Each following match day is billed separately.
+Deposit **6,600 ₽**
+
+Covers the first 6 stages over two match days. Each following match day is billed separately.
 
 Final pricing
 
-Before the top 4, each stage costs 1,100 ₽. Top 4 and semifinal stages cost 2,200 ₽ each. The final costs 2,200 ₽ plus 4,000 ₽ for a win. First place is not guaranteed.
+Before top 4, per stage
+
+1,100 ₽
+
+Top 4 and semifinal, per stage
+
+2,200 ₽
+
+Final
+
+2,200 ₽
+
+Extra for a win
+
+4,000 ₽
+
+First place is not guaranteed.
 
 [Ask about the final ↗](<https://t.me/Cla1ve?text=Hello! I would like to discuss the Rising final and deposit.>)
 

@@ -190,6 +190,8 @@ HeroХарли
 
 Time2д 2ч 8м после оплаты
 
+[Calculate · Harley](https://boostmlbb.ru/en/order.html?type=hero&hero=harley&hn=Harley)
+
 20 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2437)

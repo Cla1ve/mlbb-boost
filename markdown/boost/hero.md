@@ -219,6 +219,8 @@ VlapTzy
 
 Срок3ч 52м после оплаты
 
+[Рассчитать · Клинт](https://boostmlbb.ru/order.html?type=hero&hero=clint&hn=Клинт)
+
 21 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2448)
@@ -247,6 +249,8 @@ tomioka
 
 Срок2д 2ч 8м после оплаты
 
+[Рассчитать · Харли](https://boostmlbb.ru/order.html?type=hero&hero=harley&hn=Харли)
+
 20 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2437)
@@ -274,6 +278,8 @@ Whoopty
 ГеройСан
 
 Срок14ч 21м после оплаты
+
+[Рассчитать · Сан](https://boostmlbb.ru/order.html?type=hero&hero=sun&hn=Сан)
 
 19 декабря 2026
 

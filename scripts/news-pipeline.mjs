@@ -1427,7 +1427,7 @@ function renderNavigation(active = 'news', locale = 'ru', languageTargets = null
             <li><a href="${siteHref(href, locale)}" class="nav-link${key === active ? ' active' : ''}"${key === active ? ' aria-current="page"' : ''}>
               <i class="${icon}" aria-hidden="true"></i>${escapeHtml(label)}
             </a></li>`).join('')}
-            <li><a href="${siteHref('/order.html?type=standard', locale)}" class="nav-link cta">
+            <li><a href="${siteHref('/order.html', locale)}" class="nav-link cta">
               <i class="fas fa-shopping-cart" aria-hidden="true"></i>${escapeHtml(copy.nav.buy)}
             </a></li>
           </ul>
@@ -1467,7 +1467,7 @@ function renderFooter(locale = 'ru') {
           <ul>
             <li><a href="${siteHref('/services.html', locale)}">${escapeHtml(copy.allServices)}</a></li>
             <li><a href="${siteHref('/prices.html', locale)}">${escapeHtml(copy.prices)}</a></li>
-            <li><a href="${siteHref('/order.html?type=standard', locale)}">${escapeHtml(copy.calculate)}</a></li>
+            <li><a href="${siteHref('/order.html', locale)}">${escapeHtml(copy.calculate)}</a></li>
             <li><a href="${siteHref('/reviews.html', locale)}">${escapeHtml(copy.reviews)}</a></li>
           </ul>
         </div>

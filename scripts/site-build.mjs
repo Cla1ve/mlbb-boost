@@ -1,5 +1,6 @@
 import { toUsd } from './en-usd.mjs';
 import { mountRising } from './rising-widget.mjs';
+import { mountOrder } from './order-widget.mjs';
 import { renderNickTool } from './nickname-page.mjs';
 import { glossaryGuide } from './glossary-page.mjs';
 import { gameMenu } from './game-menu.mjs';
@@ -52,6 +53,7 @@ async function save(file, text) {
 const escape = text => String(text).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const config = JSON.parse(await read('content/seo-pages.json'));
 const heroesData = JSON.parse(await read('content/heroes.json'));
+const orderHeroes = heroesData.heroes.map(({slug, ru, en}) => ({slug, ru, en}));
 // Professional draft statistics (scripts/pro-meta.mjs) feed the tier calculation; the pages still build without them.
 const proMeta = await read('content/pro-meta.json').then(JSON.parse).catch(() => null);
 if (proMeta) { for (const hero of heroesData.heroes) hero.pro = proMeta.heroes[hero.slug]; heroesData.heroes.proGames = proMeta.games; heroesData.proUpdated = proMeta.updated; }
@@ -380,6 +382,16 @@ function reviewCard(r, lang) {
   const en = lang === 'en';
   const rating = Math.max(0, Math.min(5, r.rating));
   const meta = boostMeta[r.boostType];
+  let calculate = '';
+  if (r.boostType === 'hero' && r.orderMode !== 'training') {
+    const name = String(r.hero || '').trim().toLowerCase();
+    const hero = orderHeroes.find(h => h.slug === r.heroSlug)
+      || orderHeroes.find(h => h.ru.toLowerCase() === name || h.en.toLowerCase() === name);
+    const query = new URLSearchParams(hero ? { type: 'hero', hero: hero.slug, hn: hero[lang] } : { type: 'hero' });
+    const label = hero ? (en ? 'Calculate · ' : 'Рассчитать · ') + hero[lang]
+      : (en ? 'Calculate hero boost' : 'Рассчитать буст на герое');
+    calculate = `<a class="rc-tg-btn" href="${localized('/order.html', lang)}?${escape(query.toString())}">${escape(label)}</a>`;
+  }
   const name = String(r.booster || '').trim();
   const param = (icon, label, value) => `<div class="rc-param"><i class="fas ${icon}" aria-hidden="true"></i><div class="rc-param-body"><span class="rc-param-label">${label}</span><span class="rc-param-value" lang="ru">${escape(value)}</span></div></div>`;
   const params = [r.hero ? param('fa-user-ninja', en ? 'Hero' : 'Герой', r.hero) : '', r.duration ? param('fa-clock', en ? 'Time' : 'Срок', r.duration) : ''].join('');
@@ -392,6 +404,7 @@ function reviewCard(r, lang) {
     + route
     + `<div class="rc-content"><i class="fas fa-quote-left rc-quote" aria-hidden="true"></i><p class="rc-text" lang="ru">${escape(reviewText.clean(r.text))}</p></div>`
     + (params ? `<div class="rc-params">${params}</div>` : '')
+    + calculate
     + `<div class="rc-foot"><div class="rc-foot-info">${r.published ? `<span class="rc-date"><i class="far fa-calendar" aria-hidden="true"></i> <time datetime="${r.published}">${formatDate(r.published, lang)}</time></span>` : ''}</div><a class="rc-tg-btn" href="${escape(r.messageLink)}" target="_blank" rel="noopener noreferrer"><i class="fab fa-telegram" aria-hidden="true"></i><span>${en ? 'Open review' : 'Открыть отзыв'}</span></a></div>`
     + `</article>`;
 }
@@ -606,6 +619,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
         const text = card.querySelector('.home-news-card__content p'); if (text) { text.textContent = post.excerpt; text.setAttribute('data-i18n-skip', ''); }
       }
     }
+    if (file === 'order.html') mountOrder(document,lang,orderHeroes);
     if (file === 'prices.html' || file === 'order.html') mountRising(document, file, lang, data.rising);
     if (file === 'services.html') {
       const info=document.querySelector('[data-boost-type="rising"] .service-features');
@@ -754,7 +768,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       const attribute = node.tagName === 'SCRIPT' ? 'src' : 'href';
       const asset = new URL(node.getAttribute(attribute), origin);
       if (['/js/main.js', '/js/prices.js', '/js/reviews.js', '/js/consent.js', '/js/calculator.js', '/js/i18n.js', '/js/i18n-seo.js', '/styles/seo.css'].includes(asset.pathname)) {
-        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '39' : asset.pathname === '/styles/seo.css' ? '47' : asset.pathname === '/js/reviews.js' ? '34' : asset.pathname === '/js/consent.js' ? '37' : asset.pathname === '/js/prices.js' ? '31' : '30');
+        asset.searchParams.set('v', asset.pathname === '/js/calculator.js' ? '45' : asset.pathname === '/styles/seo.css' ? '47' : asset.pathname === '/js/reviews.js' ? '35' : asset.pathname === '/js/consent.js' ? '37' : asset.pathname === '/js/prices.js' ? '31' : '30');
         node.setAttribute(attribute, asset.pathname + asset.search);
       }
     }
@@ -771,6 +785,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       const controller = document.createElement('script'); controller.src = '/js/hero-effects.js?v=32'; controller.setAttribute('defer', ''); document.head.append(controller);
     }
     if (file === 'reviews.html') {
+      document.getElementById('reviews-container').setAttribute('data-roster', JSON.stringify(orderHeroes));
       document.querySelector('script[src*="/js/review-text.js"]')?.remove();
       const cleaner = document.createElement('script'); cleaner.src = '/js/review-text.js?v=30';
       document.querySelector('script[src*="/js/reviews.js"]').before(cleaner);
@@ -795,6 +810,13 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
       const bar = document.createElement('div'); bar.className = 'price-format-bar'; bar.hidden = true; bar.setAttribute('data-i18n-skip', '');
       const formats = lang === 'en' ? [['all','All formats'],['standard','Account'],['party','Party'],['role','Role'],['hero','Hero']] : [['all','Все форматы'],['standard','Обычный'],['party','В пати'],['role','На роли'],['hero','На герое']];
       bar.innerHTML = `<span class="price-format-label">${lang === 'en' ? 'Compare rates by format' : 'Сравните тарифы по формату'}</span><div class="price-format-options" role="group" aria-label="${lang === 'en' ? 'Boost format' : 'Формат буста'}">${formats.map(([value,label]) => `<button type="button" data-price-format="${value}" aria-pressed="${value === 'all'}">${label}</button>`).join('')}</div>`;
+      const rising = document.querySelector('.rising-section');
+      rising.id = 'rising';
+      const jump = document.createElement('a');
+      jump.href = '#rising';
+      jump.className = 'rs-jump';
+      jump.textContent = 'Rising ↓';
+      bar.querySelector('.price-format-options').append(jump);
       const grid = document.querySelector('#prices-grid'); grid.before(bar);
       grid.querySelectorAll('.price-card-link').forEach(node => node.remove());
       // A card opens the calculator with its rank as the starting point; the reader picks the goal.

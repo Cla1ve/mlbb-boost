@@ -2,6 +2,50 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const { parseHTML } = require('linkedom');
+
+// Check the generated amounts before the runtime price refresh can conceal a bad conversion.
+async function checkRising() {
+  const { usd } = await import('./en-usd.mjs');
+  for (const prefix of ['', 'en/']) for (const page of ['order.html','prices.html']) {
+    const { document } = parseHTML(fs.readFileSync(path.join(__dirname,'..',prefix+page),'utf8'));
+    const root = document.querySelector('[data-rs]');
+    const read = el => el.textContent.replace(/\s/g,'');
+    const format = rub => prefix ? usd(rub) : rub+'₽';
+    assert.equal(read(root.querySelector('.rs-deposit b')),format(6600));
+    const stages = [...root.querySelectorAll('[data-rs-stage]')];
+    assert.equal(stages.length,6);
+    for (const stage of stages) assert.equal(read(stage.querySelector('b')),format(Number(stage.dataset.login)));
+    assert.equal(root.querySelectorAll('[data-rs-view]').length,2);
+    assert.equal(root.querySelector('.rs-head img').getAttribute('src'),'/images/ranks/rising.webp');
+    assert.deepEqual([...root.querySelectorAll('.rs-final dd')].map(read),[1100,2200,2200,4000].map(format));
+    assert.match(root.querySelector('.rs-final a').href,/^https:\/\/t\.me\/Cla1ve\?text=/);
+    if (page==='order.html') {
+      // A general purchase button must not quietly preselect the standard service.
+      for (const [file, selector] of [['index.html','.cta-button.primary'],['reviews.html','.leave-review__btn:not(.leave-review__btn--bot)'],['news/index.html','.nav-link.cta']]) {
+        const pageDoc = parseHTML(fs.readFileSync(path.join(__dirname,'..',prefix+file),'utf8')).document;
+        for (const css of ['.nav-link.cta',selector]) {
+          assert.equal(pageDoc.querySelector(css)?.getAttribute('href'), '/'+prefix+'order.html', prefix+file+' '+css);
+        }
+      }
+      assert.equal(document.querySelectorAll('#rc-saved[hidden] #rc-resume').length,1);
+      assert.equal(document.querySelectorAll('#rc-saved > #rc-discard[aria-controls="rc-reset-check"]').length,1);
+      assert.equal(document.querySelectorAll('#rc-reset-check[hidden] button').length,2);
+      assert.equal(document.querySelectorAll('.rc-estimates strong').length,3);
+      assert.equal(document.querySelectorAll('.rc-rank-change').length,2);
+      assert.equal(document.querySelectorAll('.boost-type-btn').length, 5);
+      assert.equal(document.querySelectorAll('[id="calculation-result"]').length, 1);
+      const ids = [...document.querySelectorAll('#calculator-container [id]')].map(el=>el.id);
+      assert.equal(new Set(ids).size, ids.length, 'Unique order controls');
+      assert.equal(document.querySelectorAll('#rc-switch [data-side]').length, 3);
+      assert.equal(document.querySelectorAll('.rank-selector-card[hidden]').length, 2);
+      assert.equal(document.querySelector('#rc-qr-toggle').getAttribute('aria-expanded'), 'false');
+      const roster = JSON.parse(document.getElementById('rc-hero').dataset.roster);
+      assert.deepEqual(roster,require('../content/heroes.json').heroes.map(({slug,ru,en})=>({slug,ru,en})));
+    }
+  }
+}
+checkRising().catch(error => { console.error(error); process.exitCode = 1; });
 
 const fields = {};
 for (const id of ['rank-from', 'rank-to', 'stars-from', 'stars-to', 'weak-account',
@@ -37,28 +81,78 @@ function route(from, to, fromStars = 0, toStars = 0) {
 }
 // The bot rounds the discount itself (not 90% of the total).
 assert.equal(vm.runInContext("orderAmounts(475, '').payable", context), 427);
+// Every possible correction must round-trip without suggesting a pre-Mythic zero.
+vm.runInContext(`
+  for (let position = MIN_STARS_ORDER; position <= rankPosition('immortal',0,2000); position++) {
+    const goal = targetAt(position);
+    if (!goal || (goal.division && !goal.stars) ||
+        rankPosition(goal.key,goal.division,goal.stars) !== position) {
+      throw new Error('Unreachable suggested target at '+position);
+    }
+  }
+`,context);
+for (const [from,to,start,goal,expected] of [
+  ['mythic','honor',24,25,29],
+  ['mythic','honor',24,29,null],
+  ['immortal','mythic',1995,0,2000],
+  ['immortal','immortal',100,1101,1100],
+  ['immortal','immortal',100,1100,null],
+  ['mythic','mythic',8,8,13],
+]) {
+  route(from,to,start,goal);
+  assert.equal(vm.runInContext('routeConflict()?.target.stars ?? null',context),expected);
+}
+route('legend','mythic',5,4);
+fields['rank-from'].selectedOptions[0].dataset.division = 1;
+assert.equal(vm.runInContext('routeConflict()',context),null);
+vm.runInContext('requestedCalibrationTargetStars = 3',context);
+assert.equal(vm.runInContext('routeConflict().target.stars',context),4,'use requested stars before placement bonus');
+vm.runInContext('requestedCalibrationTargetStars = null',context);
+route('legend','epic',0,1);
+assert.equal(vm.runInContext('routeConflict().canSwap',context),false,'a zero star division cannot become a goal');
+fields['stars-from'].value='2';
+assert.equal(vm.runInContext('routeConflict().canSwap',context),true,'swapping preserves both legal endpoints');
+for (const lane of ['exp','mid','roam','gold','jungle']) {
+  assert.ok(fs.existsSync(path.join(__dirname,'../images/mlbb/filters',lane+'.webp')));
+}
 for (const [role, total, payable] of [
   ['fighter',1850,1665], ['mage',1850,1665], ['roamer',1850,1665],
   ['marksman',2220,1998], ['jungler',2405,2164],
 ]) {
   route('legend', 'mythic');
   fields['party-role'] = {value:role};
+  fields['execution-role'] = { value: role === 'mage' ? 'fighter' : 'mage' };
   assert.deepEqual({...vm.runInContext(`orderAmounts(1850, '${role}')`,context)}, {total,payable});
   const link = type => new URL(vm.runInContext(`buildBotOrderUrl('${type}',true,null)`,context)).searchParams.get('start');
   assert.ok(link('party').endsWith('_0_n_0_0_'+role));
   assert.ok(!link('standard').endsWith(role));
   assert.ok(link('party').length <= 64);
+  assert.ok(link('role').endsWith('_1_n_0_0_'+fields['execution-role'].value));
+  assert.equal(vm.runInContext("partyRole('role')",context),'');
+  assert.equal(vm.runInContext("executionRole('party')",context),'');
 }
 delete fields['party-role'];
+delete fields['execution-role'];
+route('epic','legend',0,0);
+assert.equal(vm.runInContext("validateSelectedStars('from')", context),true);
+assert.equal(vm.runInContext("validateSelectedStars('to')", context),false);
+route('legend','mythic',5,0);
+assert.equal(vm.runInContext("validateSelectedStars('to')",context),true);
+for (const [key,start,want] of [['mythic',113,[5,24]], ['immortal',213,[105,1100]], ['immortal',1113,[1005,2000]]]) {
+  const values = vm.runInContext(`numericBounds('to','${key}',${start})`, context);
+  assert.deepEqual([...values],want);
+}
+route('immortal','immortal','1e2',110);
+assert.equal(vm.runInContext("validateSelectedStars('from')",context),false);
 const payloads = [];
 for (const lang of ['ru', 'en']) {
   context.document.documentElement.lang = lang;
   vm.runInContext('requestedCalibrationTargetStars = null', context);
-  route('epic', 'legend');
+  route('epic', 'legend', 0, 1);
   for (const type of ['standard', 'role', 'party', 'hero']) {
     const url = vm.runInContext(`buildBotOrderUrl('${type}', true, null)`, context);
     const payload = new URL(url).searchParams.get('start');
-    assert.equal(payload, `siteq1_${{standard:'s',role:'r',party:'p',hero:'h'}[type]}_4-4-0_5-1-0_${type === 'party' ? 0 : 1}_n_0_0`);
+    assert.equal(payload, `siteq1_${{standard:'s',role:'r',party:'p',hero:'h'}[type]}_4-4-0_5-1-1_${type === 'party' ? 0 : 1}_n_0_0`);
     assert.match(payload, /^[A-Za-z0-9_-]{1,64}$/);
     payloads.push(payload);
   }
@@ -71,19 +165,28 @@ for (const lang of ['ru', 'en']) {
 
 // A hero chosen on its profile page goes to the bot after the route (only for the hero type; the bot checks the slug).
 context.document.documentElement.lang = 'ru';
-route('epic', 'legend');
+route('epic', 'legend', 0, 1);
 vm.runInContext('requestedCalibrationTargetStars = null', context);
+context.catalogue = require('../content/heroes.json').heroes;
+vm.runInContext('orderHeroes = catalogue', context);
 const readHero = query => {
   vm.runInContext(`readHeroParam(new URLSearchParams(${JSON.stringify(query)}))`, context);
   return vm.runInContext('selectedHero', context);
 };
 assert.deepEqual({ ...readHero('type=hero&hero=fanny&hn=%D0%A4%D0%B0%D0%BD%D0%BD%D0%B8') }, { slug: 'fanny', name: 'Фанни' });
-assert.deepEqual({ ...readHero('type=hero&hero=x-borg&hn=%3Cb%3E') }, { slug: 'x-borg', name: '' }, 'a name with markup is not shown');
+assert.deepEqual({ ...readHero('type=hero&hero=x-borg&hn=%3Cb%3E') }, { slug: 'x-borg', name: 'Икс.Борг' }, 'a name with markup is not shown');
+assert.equal(readHero('type=hero&hero=unknown-hero'), null);
+for (const lang of ['en','ru']) {
+  context.document.documentElement.lang = lang;
+  for (const hero of context.catalogue) {
+    assert.equal(readHero('type=hero&hero='+hero.slug+'&hn=Wrong').name,hero[lang]);
+  }
+}
 assert.equal(readHero('type=hero&hero=Fanny'), null, 'an upper-case slug is refused');
 assert.equal(readHero('type=hero&hero=a'), null, 'a one-letter slug is refused');
 assert.equal(readHero('type=hero&hero=' + 'a'.repeat(17)), null, 'a long slug is refused');
 readHero('type=hero&hero=fanny&hn=%D0%A4%D0%B0%D0%BD%D0%BD%D0%B8');
-assert.equal(new URL(vm.runInContext("buildBotOrderUrl('hero', true, null)", context)).searchParams.get('start'), 'siteq1_h_4-4-0_5-1-0_1_n_0_0_fanny');
+assert.equal(new URL(vm.runInContext("buildBotOrderUrl('hero', true, null)", context)).searchParams.get('start'), 'siteq1_h_4-4-0_5-1-1_1_n_0_0_fanny');
 for (const type of ['standard', 'role', 'party']) {
   assert.doesNotMatch(new URL(vm.runInContext(`buildBotOrderUrl('${type}', true, null)`, context)).searchParams.get('start'), /fanny/);
 }
@@ -93,15 +196,22 @@ assert.equal(new URL(vm.runInContext("buildBotOrderUrl('hero', true, null)", con
 
 (async () => {
   context.document.documentElement.lang = 'ru';
-  route('epic', 'legend');
+  route('epic', 'legend', 0, 1);
   vm.runInContext('requestedCalibrationTargetStars = null', context);
   fields['weak-account'].checked = true;
   let resolve;
   context.fetch = () => new Promise(r => { resolve = r; });
   const pending = vm.runInContext('calculatePrice()', context);
   vm.runInContext('hideResult()', context);
-  resolve({ ok: true, json: async () => ({ success: true, total: 1000 }) });
+  assert.equal(fields['calculate-btn'].disabled, false, 'editing releases the button before the old response arrives');
+  const firstResolve = resolve;
+  const retry = vm.runInContext('calculatePrice()', context);
+  firstResolve({ ok: true, json: async () => ({ success: true, total: 999 }) });
   await pending;
+  assert.equal(fields['calculate-btn'].disabled, true, 'old response must not release a newer request');
+  vm.runInContext('hideResult()', context);
+  resolve({ ok: true, json: async () => ({ success: true, total: 1000 }) });
+  await retry;
   assert.equal(fields['calculation-result'].classList.contains('hidden'), true);
   assert.equal(fields['order-btn'].href, 'https://t.me/cla1ve_boost_bot?start=site');
   const switching = vm.runInContext('calculatePrice()', context);

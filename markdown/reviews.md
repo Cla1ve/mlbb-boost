@@ -31,7 +31,7 @@ language: ru
 
 Цену покажет калькулятор. Заказ, оплата и отзыв после выполнения — в Telegram-боте.
 
-[Рассчитать цену](https://boostmlbb.ru/order.html?type=standard) [Открыть бота](https://t.me/cla1ve_boost_bot?start=site)
+[Рассчитать цену](https://boostmlbb.ru/order.html) [Открыть бота](https://t.me/cla1ve_boost_bot?start=site)
 
 ## Последние отзывы клиентов
 
@@ -60,6 +60,8 @@ VlapTzy
 ГеройКлинт
 
 Срок3ч 52м после оплаты
+
+[Рассчитать · Клинт](https://boostmlbb.ru/order.html?type=hero&hero=clint&hn=Клинт)
 
 21 декабря 2026
 
@@ -115,6 +117,8 @@ Izy
 
 Срок12ч 4м после оплаты
 
+[Рассчитать · Калеа](https://boostmlbb.ru/order.html?type=hero&hero=kalea&hn=Калеа)
+
 21 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2446)
@@ -168,6 +172,8 @@ tomioka
 ГеройХарли
 
 Срок2д 2ч 8м после оплаты
+
+[Рассчитать · Харли](https://boostmlbb.ru/order.html?type=hero&hero=harley&hn=Харли)
 
 20 декабря 2026
 
@@ -223,6 +229,8 @@ Whoopty
 
 Срок14ч 21м после оплаты
 
+[Рассчитать · Сан](https://boostmlbb.ru/order.html?type=hero&hero=sun&hn=Сан)
+
 19 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2435)
@@ -277,6 +285,8 @@ RRebySSSA
 
 Срок12ч 6м после оплаты
 
+[Рассчитать буст на герое](https://boostmlbb.ru/order.html?type=hero)
+
 19 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2430)
@@ -304,6 +314,8 @@ Koldunishkawkwk
 Геройкерри
 
 Срок11ч 5м после оплаты
+
+[Рассчитать буст на герое](https://boostmlbb.ru/order.html?type=hero)
 
 19 декабря 2026
 
@@ -358,6 +370,8 @@ Whoopty
 ГеройСан
 
 Срок11ч 6м после оплаты
+
+[Рассчитать · Сан](https://boostmlbb.ru/order.html?type=hero&hero=sun&hn=Сан)
 
 18 декабря 2026
 
@@ -543,6 +557,8 @@ Izy
 
 Срок3ч 1м после оплаты
 
+[Рассчитать буст на герое](https://boostmlbb.ru/order.html?type=hero)
+
 17 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2418)
@@ -701,6 +717,8 @@ boonis
 
 Срок15ч 42м после оплаты
 
+[Рассчитать · Сан](https://boostmlbb.ru/order.html?type=hero&hero=sun&hn=Сан)
+
 15 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2405)
@@ -781,6 +799,8 @@ VlapTzy
 
 Срок4ч 24м после оплаты
 
+[Рассчитать · Нана](https://boostmlbb.ru/order.html?type=hero&hero=nana&hn=Нана)
+
 14 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2398)
@@ -808,6 +828,8 @@ boonis
 ГеройСан
 
 Срок1д 10ч 14м после оплаты
+
+[Рассчитать · Сан](https://boostmlbb.ru/order.html?type=hero&hero=sun&hn=Сан)
 
 14 декабря 2026
 
@@ -940,6 +962,8 @@ VenomSkie.
 ГеройНана
 
 Срок2ч 9м после оплаты
+
+[Рассчитать · Нана](https://boostmlbb.ru/order.html?type=hero&hero=nana&hn=Нана)
 
 12 декабря 2026
 
@@ -1333,6 +1357,8 @@ VenomSkie.
 
 Срок2ч 59м после оплаты
 
+[Рассчитать · Сесилион](https://boostmlbb.ru/order.html?type=hero&hero=cecilion&hn=Сесилион)
+
 2 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2340)
@@ -1386,6 +1412,8 @@ VenomSkie.
 ГеройЛсс
 
 Срок2ч 18м после оплаты
+
+[Рассчитать буст на герое](https://boostmlbb.ru/order.html?type=hero)
 
 2 декабря 2026
 
@@ -1467,6 +1495,8 @@ lavkkyu
 
 Срок2ч 7м после оплаты
 
+[Рассчитать буст на герое](https://boostmlbb.ru/order.html?type=hero)
+
 2 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2330)
@@ -1547,6 +1577,8 @@ VlapTzy
 
 Срок16ч 26м после оплаты
 
+[Рассчитать · Люнокс](https://boostmlbb.ru/order.html?type=hero&hero=lunox&hn=Люнокс)
+
 1 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2324)
@@ -1600,6 +1632,8 @@ Dere
 ГеройКагура
 
 Срок4ч 51м после оплаты
+
+[Рассчитать · Кагура](https://boostmlbb.ru/order.html?type=hero&hero=kagura&hn=Кагура)
 
 30 ноября 2026
 

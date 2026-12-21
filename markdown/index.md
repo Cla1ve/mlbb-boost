@@ -21,7 +21,7 @@ MCC PRO игроки
 
 24/7 Поддержка
 
-[Купить буст Оформить заказ](https://boostmlbb.ru/order.html?type=standard) [Смотреть отзывы Отзывы клиентов](https://boostmlbb.ru/reviews.html)
+[Купить буст Оформить заказ](https://boostmlbb.ru/order.html) [Смотреть отзывы Отзывы клиентов](https://boostmlbb.ru/reviews.html)
 
 Листай вниз
 

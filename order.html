@@ -72,7 +72,7 @@
 
   <link crossorigin="" type="font/woff2" as="font" href="/fonts/golos-cyrillic.woff2" rel="preload"><link rel="stylesheet" href="/styles/main.css?v=placement-form-2">
   <link rel="stylesheet" href="/styles/animations.css">
-  <link rel="stylesheet" href="/styles/contact.css?v=party-role-4">
+  <link rel="stylesheet" href="/styles/contact.css?v=flow-3">
   <link rel="stylesheet" href="/styles/legal.css?v=2">
   <link rel="stylesheet" href="/styles/icons.css?v=30">
   <!-- i18n: RU/EN language switcher -->
@@ -86,7 +86,7 @@
   <link rel="service-desc" href="/.well-known/agent-skills/index.json">
   <link rel="service-doc" href="/faq.html">
   <link rel="describedby" href="/about.html">
-<noscript><style>.reveal,.reveal-left,.reveal-right,.reveal-scale,.animate-on-scroll{opacity:1!important;transform:none!important}.loader{display:none!important}@media(max-width:1024px){.site-header{position:relative!important}.nav-menu{position:static!important;transform:none!important;visibility:visible!important;opacity:1!important;width:100%!important;height:auto!important;display:block!important}.nav-container{flex-wrap:wrap}.nav-list{display:flex!important;flex-wrap:wrap;gap:.5rem!important}.nav-list li{margin:0}.menu-toggle{display:none!important}}</style></noscript><meta content="MLBB Boost — услуги буста и калькулятор" property="og:image:alt"><meta content="#0A1A2F" name="theme-color"><link href="/styles/seo.css?v=47" rel="stylesheet"><link href="/styles/rising.css?v=1" rel="stylesheet"><script defer src="/js/rising.js?v=1"></script><link href="https://boostmlbb.ru/order.html" rel="canonical"><link hreflang="ru" href="https://boostmlbb.ru/order.html" rel="alternate"><link hreflang="en" href="https://boostmlbb.ru/en/order.html" rel="alternate"><link hreflang="x-default" href="https://boostmlbb.ru/order.html" rel="alternate"><link href="/markdown/order.md" type="text/markdown" rel="alternate"><link href="/styles/ui.css?v=40" rel="stylesheet"><script type="application/ld+json">
+<noscript><style>.reveal,.reveal-left,.reveal-right,.reveal-scale,.animate-on-scroll{opacity:1!important;transform:none!important}.loader{display:none!important}@media(max-width:1024px){.site-header{position:relative!important}.nav-menu{position:static!important;transform:none!important;visibility:visible!important;opacity:1!important;width:100%!important;height:auto!important;display:block!important}.nav-container{flex-wrap:wrap}.nav-list{display:flex!important;flex-wrap:wrap;gap:.5rem!important}.nav-list li{margin:0}.menu-toggle{display:none!important}}</style></noscript><meta content="MLBB Boost — услуги буста и калькулятор" property="og:image:alt"><meta content="#0A1A2F" name="theme-color"><link href="/styles/seo.css?v=47" rel="stylesheet"><link href="/styles/rising.css?v=3" rel="stylesheet"><script defer src="/js/rising.js?v=5"></script><link href="https://boostmlbb.ru/order.html" rel="canonical"><link hreflang="ru" href="https://boostmlbb.ru/order.html" rel="alternate"><link hreflang="en" href="https://boostmlbb.ru/en/order.html" rel="alternate"><link hreflang="x-default" href="https://boostmlbb.ru/order.html" rel="alternate"><link href="/markdown/order.md" type="text/markdown" rel="alternate"><link href="/styles/ui.css?v=40" rel="stylesheet"><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -165,7 +165,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Рассчитать стоимость буста",
+          "name": "Расчёт стоимости буста",
           "item": "https://boostmlbb.ru/order.html"
         }
       ]
@@ -226,436 +226,210 @@
   </header>
 
   <main id="main-content" class="contact-page"><noscript><p class="seo-note">Для автоматического расчёта нужен JavaScript. <a href="/prices.html">Посмотреть тарифы</a> или <a href="https://t.me/Cla1ve">запросить расчёт у поддержки</a>.</p></noscript>
-    <!-- Animated Background Particles -->
-    <div class="particles-container" id="particles-bg">
-      <div class="particle"></div>
-      <div class="particle"></div>
-      <div class="particle"></div>
-      <div class="particle"></div>
-      <div class="particle"></div>
-    </div>
 
     <section class="contact-section">
       <div class="container">
         <!-- Hero Header -->
-        <div class="calculator-hero">
-          <h1 class="page-title">
-            <span class="title-line">Рассчитать</span>
-            <span class="title-line accent">стоимость буста</span>
-          </h1>
-        </div>
+
 
         <!-- Boost Type Selector - Premium Tabs -->
-        <div class="boost-type-wrapper">
-          <div class="boost-type-selector">
-            <button aria-pressed="true" class="boost-type-btn active" data-type="standard">
-              <div class="btn-icon-wrap">
-                <i aria-hidden="true" class="fas fa-user-shield"></i>
-              </div>
-              <span class="btn-label">Обычный</span>
-            </button>
-            <button aria-pressed="false" class="boost-type-btn" data-type="role">
-              <div class="btn-icon-wrap">
-                <i aria-hidden="true" class="fas fa-mask"></i>
-              </div>
-              <span class="btn-label">На роли</span>
-            </button>
-            <button aria-pressed="false" class="boost-type-btn" data-type="party">
-              <div class="btn-icon-wrap">
-                <i aria-hidden="true" class="fas fa-users"></i>
-              </div>
-              <span class="btn-label">В пати</span>
-            </button>
-            <button aria-pressed="false" class="boost-type-btn" data-type="hero">
-              <div class="btn-icon-wrap">
-                <i aria-hidden="true" class="fas fa-user-ninja"></i>
-              </div>
-              <span class="btn-label">MMR</span>
-            </button>
-            <button aria-pressed="false" class="boost-type-btn rising" data-type="rising">
-              <div class="btn-icon-wrap">
-                <i aria-hidden="true" class="fas fa-bolt"></i>
-              </div>
-              <span class="btn-label">Rising</span>
-            </button>
-          </div>
-        </div>
+
 
         <!-- Boost Type Description - Cards Style -->
-        <div class="boost-type-description" id="boost-description">
-          <div class="description-content" data-type="standard">
-            <div class="desc-icon">
-              <i aria-hidden="true" class="fas fa-user-shield"></i>
-            </div>
-            <div class="desc-text">
-              <h3>Обычный буст</h3>
-              <p>Бустер играет со входом в ваш аккаунт. Самый быстрый и эффективный способ поднять ранг.</p>
-            </div>
-          </div>
-          <div class="description-content hidden" data-type="role">
-            <div class="desc-icon role">
-              <i aria-hidden="true" class="fas fa-mask"></i>
-            </div>
-            <div class="desc-text">
-              <h3>Буст на роли</h3>
-              <p>Бустер играет только на выбранной вами роли (танк, маг, стрелок и т.д.).</p>
-            </div>
-          </div>
-          <div class="description-content hidden" data-type="party">
-            <div class="desc-icon party">
-              <i aria-hidden="true" class="fas fa-users"></i>
-            </div>
-            <div class="desc-text">
-              <h3>Совместный буст</h3>
-              <p>Играете вместе с бустером в одной команде. Вы учитесь и поднимаете ранг одновременно!</p>
-            </div>
-          </div>
-          <div class="description-content hidden" data-type="hero">
-            <div class="desc-icon hero">
-              <i aria-hidden="true" class="fas fa-user-ninja"></i>
-            </div>
-            <div class="desc-text">
-              <h3>Прокачка на герое</h3>
-              <p>Прокачка рейтинга на конкретном герое для топа сервера или страны.</p>
-              <p class="hero-chosen hidden" id="hero-chosen" data-i18n-skip=""></p>
-            </div>
-          </div>
-          <div class="description-content hidden" data-type="rising">
-            <div class="desc-icon rising">
-              <i aria-hidden="true" class="fas fa-bolt"></i>
-            </div>
-            <div class="desc-text">
-              <h3>Rising буст</h3>
-              <p data-i18n-skip="">Выберите режим, число побед и этап. Для финала действуют отдельные условия.</p>
-            </div>
-          </div>
-        </div>
+
 
         <!-- Calculator Container - Premium Glass -->
-        <div class="calculator-container" id="calculator-container">
-          <!-- Calculator Form -->
-          <div class="calculator-form" id="calculator-form">
-
-            <!-- Progress Steps Indicator -->
-            <div class="calc-progress">
-              <div class="progress-step active" data-step="1">
-                <div class="step-num">1</div>
-                <span>Текущий</span>
-              </div>
-              <div class="progress-line"></div>
-              <div class="progress-step" data-step="2">
-                <div class="step-num">2</div>
-                <span>Желаемый</span>
-              </div>
-              <div class="progress-line"></div>
-              <div class="progress-step" data-step="3">
-                <div class="step-num">3</div>
-                <span>Расчёт</span>
-              </div>
-            </div>
-
-            <!-- Rank Selection Block - Premium Cards -->
-            <div class="rank-selection-block">
-              <!-- Current Rank Card -->
-              <div class="rank-selector-card" id="rank-card-from">
-                <div class="card-header">
-                  <span class="card-label">
-                    <i aria-hidden="true" class="fas fa-location-dot"></i>
-                    Сейчас
-                  </span>
-                </div>
-                <div class="rank-image-preview" id="rank-image-from">
-                  <div class="rank-placeholder">
-                    <div class="placeholder-icon">
-                      <i aria-hidden="true" class="fas fa-question"></i>
-                    </div>
-                    <span>Выберите ранг</span>
-                  </div>
-                </div>
-                <div class="rank-selector-content">
-                  <div class="form-group">
-                    <label for="rank-from">
-                      <i aria-hidden="true" class="fas fa-chevron-up"></i> Текущий ранг
-                    </label>
-                    <div class="select-wrapper">
-                      <select id="rank-from" class="rank-select">
-                        <option value="" disabled selected>Выберите ранг</option>
-                      </select>
-                      <i aria-hidden="true" class="fas fa-caret-down select-arrow"></i>
-                    </div>
-                  </div>
-                  <div class="form-group stars-group" id="stars-container-from">
-                    <label for="stars-from">
-                      <i aria-hidden="true" class="fas fa-star"></i> Звёзды
-                    </label>
-                    <div class="select-wrapper">
-                      <select id="stars-from" class="stars-select">
-                        <option value="1">1 звезда</option>
-                        <option value="2">2 звезды</option>
-                        <option value="3">3 звезды</option>
-                        <option value="4">4 звезды</option>
-                        <option value="5">5 звёзд</option>
-                      </select>
-                      <i aria-hidden="true" class="fas fa-caret-down select-arrow"></i>
-                    </div>
-                  </div>
-                </div>
-                <p class="field-error hidden" id="stars-from-error" data-i18n-skip="" aria-live="polite"></p>
-              </div>
-
-              <!-- Arrow with animation -->
-              <div class="rank-arrow">
-                <div class="arrow-circle">
-                  <i aria-hidden="true" class="fas fa-arrow-right"></i>
-                </div>
-                <div class="arrow-line"></div>
-              </div>
-
-              <!-- Target Rank Card -->
-              <div class="rank-selector-card target" id="rank-card-to">
-                <div class="card-header">
-                  <span class="card-label target">
-                    <i aria-hidden="true" class="fas fa-flag-checkered"></i>
-                    Цель
-                  </span>
-                </div>
-                <div class="rank-image-preview" id="rank-image-to">
-                  <div class="rank-placeholder">
-                    <div class="placeholder-icon target">
-                      <i aria-hidden="true" class="fas fa-trophy"></i>
-                    </div>
-                    <span>Выберите цель</span>
-                  </div>
-                </div>
-                <div class="rank-selector-content">
-                  <div class="form-group">
-                    <label for="rank-to">
-                      <i aria-hidden="true" class="fas fa-trophy"></i> Желаемый ранг
-                    </label>
-                    <div class="select-wrapper">
-                      <select id="rank-to" class="rank-select">
-                        <option value="" disabled selected>Выберите ранг</option>
-                      </select>
-                      <i aria-hidden="true" class="fas fa-caret-down select-arrow"></i>
-                    </div>
-                  </div>
-                  <div class="form-group stars-group" id="stars-container-to">
-                    <label for="stars-to">
-                      <i aria-hidden="true" class="fas fa-star"></i> Звёзды
-                    </label>
-                    <div class="select-wrapper">
-                      <select id="stars-to" class="stars-select">
-                        <option value="1">1 звезда</option>
-                        <option value="2">2 звезды</option>
-                        <option value="3">3 звезды</option>
-                        <option value="4">4 звезды</option>
-                        <option value="5" selected>5 звёзд</option>
-                      </select>
-                      <i aria-hidden="true" class="fas fa-caret-down select-arrow"></i>
-                    </div>
-                  </div>
-                </div>
-                <p class="placement-target-note hidden" id="placement-target-note" data-i18n-skip="" aria-live="polite"></p>
-              </div>
-            </div>
-
-            <!-- Options Section -->
-            <div class="options-section">
-              <div class="calibration-card hidden" id="calibration-card">
-                <div class="calibration-heading">
-                  <img decoding="async" src="/images/ranks/Mythic.webp" alt="" width="160" height="160">
-                  <div>
-                    <strong>Мифическая калибровка</strong>
-                  </div>
-                </div>
-                <p class="calibration-question" id="calibration-status-label">Проходили ли вы калибровку в этом сезоне?</p>
-                <div class="calibration-choices" role="radiogroup" aria-labelledby="calibration-status-label">
-                  <label><input id="calibration-status-passed" type="radio" name="calibration-status" value="passed"><span>Да</span></label>
-                  <label><input id="calibration-status-active" type="radio" name="calibration-status" value="active"><span>Нет</span></label>
-                </div>
-                <p class="field-error hidden" id="calibration-status-passed-error" data-i18n-skip="" aria-live="polite"></p>
-                <div class="calibration-progress hidden" id="calibration-progress">
-                  <div class="calibration-progress-field">
-                    <label for="calibration-matches">Сколько матчей калибровки уже сыграли?</label>
-                    <select id="calibration-matches" class="rank-select">
-                      <option value="" selected>Выберите точное число</option>
-                    </select>
-                    <p class="field-error hidden" id="calibration-matches-error" data-i18n-skip="" aria-live="polite"></p>
-                  </div>
-                  <div id="calibration-wins-wrap" class="hidden">
-                    <label for="calibration-wins">Сколько побед одержали в этих матчах?</label>
-                    <select id="calibration-wins" class="rank-select">
-                      <option value="" selected>Выберите точное число</option>
-                    </select>
-                    <p class="field-error hidden" id="calibration-wins-error" data-i18n-skip="" aria-live="polite"></p>
-                  </div>
-                </div>
-              </div>
-              <div id="party-options" class="party-options hidden">
-                <label for="party-role">Ваша роль в пати</label>
-                <select id="party-role" class="rank-select" aria-describedby="party-hint">
-                  <option value="">Пока не выбрал</option>
-                  <option value="fighter">Боец</option>
-                  <option value="mage">Мидер</option>
-                  <option value="roamer">Роумер</option>
-                  <option value="marksman">Стрелок (+20%)</option>
-                  <option value="jungler">Лесник (+30%)</option>
-                </select>
-                <p id="party-hint">Стрелок +20%, лесник +30%. Остальные роли без доплаты.</p>
-              </div>
-              <!-- Weak Account Checkbox - Premium Toggle -->
-              <div class="weak-account-option" id="weak-option">
-                <label class="toggle-container">
-                  <input type="checkbox" id="weak-account">
-                  <span class="toggle-slider"></span>
-                  <div class="toggle-content">
-                    <div class="toggle-header">
-                      <i aria-hidden="true" class="fas fa-exclamation-triangle"></i>
-                      <span class="toggle-title">Слабый аккаунт</span>
-                      <span class="toggle-badge">+10%</span>
-                    </div>
-                    <p class="toggle-desc">Мало героев или слабые эмблемы</p>
-                  </div>
-                </label>
-              </div>
-
-              <!-- Min Stars Notice - Pill Style -->
-              <div class="min-stars-notice">
-                <div class="notice-icon">
-                  <i aria-hidden="true" class="fas fa-info"></i>
-                </div>
-                <span>Минимальный заказ — <strong>5 звёзд</strong></span>
-              </div>
-            </div>
-
-            <p class="form-error hidden" id="form-error" role="alert"></p>
-
-            <!-- Calculate Button - Premium Style -->
-            <button type="button" class="calculate-btn" id="calculate-btn">
-              <span class="btn-content">
-                <i aria-hidden="true" class="fas fa-calculator"></i>
-                <span>Рассчитать стоимость</span>
-              </span>
-              <span class="btn-loading hidden">
-                <i aria-hidden="true" class="fas fa-spinner fa-spin"></i>
-                <span>Расчёт...</span>
-              </span>
-              <div class="btn-shine"></div>
-            </button>
-          </div>
-
-          <!-- Rising Calculator - Premium Style -->
-          <div data-rs="" data-i18n-skip="" class="rising-calculator hidden" id="rising-calculator"><div class="rs-head"><img decoding="async" width="96" height="41" alt="" src="/images/ranks/rising.webp"><h3>Rising буст</h3></div>
-    <div class="rs-options">
-      <fieldset><legend>Режим</legend><div><button type="button" data-rs-mode="login" aria-pressed="true">Со входом</button><button type="button" data-rs-mode="party" aria-pressed="false">В пати</button></div></fieldset>
-      <fieldset><legend>Сколько побед нужно</legend><div><button type="button" data-rs-wins="1" aria-pressed="false">1</button><button type="button" data-rs-wins="2" aria-pressed="false">2</button><button type="button" data-rs-wins="3" aria-pressed="true">3</button></div></fieldset>
-    </div>
-    <div class="rs-stages" role="group" aria-label="Этап"><button type="button" data-rs-stage="1" aria-pressed="true" data-login="800" data-party="1100"><span>Этап 1</span><b>800&#160;₽</b></button><button type="button" data-rs-stage="2" aria-pressed="false" data-login="900" data-party="1400"><span>Этап 2</span><b>900&#160;₽</b></button><button type="button" data-rs-stage="3" aria-pressed="false" data-login="1000" data-party="1600"><span>Этап 3</span><b>1&#160;000&#160;₽</b></button><button type="button" data-rs-stage="4" aria-pressed="false" data-login="1500" data-party="1800"><span>Этап 4</span><b>1&#160;500&#160;₽</b></button><button type="button" data-rs-stage="5" aria-pressed="false" data-login="1400" data-party="2100"><span>Этап 5</span><b>1&#160;400&#160;₽</b></button><button type="button" data-rs-stage="6" aria-pressed="false" data-login="1600" data-party="2400"><span>Этап 6</span><b>1&#160;600&#160;₽</b></button></div>
-    <div class="rs-total"><output aria-live="polite"></output><a data-rs-order="" href="https://t.me/Cla1ve" target="_blank" rel="noopener noreferrer">Заказать в Telegram <span aria-hidden="true">↗</span></a></div>
-    <div class="rs-final"><strong>Финал · Чемпионат дивизиона</strong>
-      <p>Предоплата 6 600 ₽ покрывает первые 6 этапов за два игровых дня. Дальше каждый игровой день оплачивается отдельно.</p>
-      <details><summary>Как оплачивается финал</summary>
-        <p>До топ-4 — 1 100 ₽ за этап. В топ-4 и полуфинале — 2 200 ₽ за этап. Финал — 2 200 ₽ и ещё 4 000 ₽ при победе. Первое место не гарантируется.</p></details>
-      <a href="https://t.me/Cla1ve?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BB%20Rising%20%D0%B8%20%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D1%8B." target="_blank" rel="noopener noreferrer">Обсудить финал ↗</a></div></div>
+        <div data-screen="formats" data-i18n-skip="" class="calculator-container" id="calculator-container">
+    <section id="rc-formats" aria-labelledby="rc-title">
+      <h1 id="rc-title" tabindex="-1">Расчёт стоимости буста</h1>
+      <div id="rc-saved" hidden>
+        <button type="button" id="rc-resume"><strong></strong><span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16 M14 6l6 6-6 6" /></svg></button>
+        <button type="button" id="rc-discard" aria-controls="rc-reset-check" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6 M3 10a9 9 0 1 1 2 8" /></svg>Сбросить все параметры
+        </button>
+        <div id="rc-reset-check" role="group" aria-labelledby="rc-reset-label" hidden>
+          <span id="rc-reset-label">Очистить расчёт и начать заново?</span>
+          <button type="button" id="rc-cancel">Отмена</button>
+          <button type="button" id="rc-reset">Сбросить всё</button>
         </div>
+      </div>
+      <p class="rc-lead">Выберите формат</p>
+      <div class="boost-type-selector">
+    <button type="button" class="boost-type-btn" data-type="standard">
+      <span class="rc-art" aria-hidden="true"><img decoding="async" alt="" src="/images/ranks/Mythic.webp"></span>
+      <span class="rc-format-copy"><strong class="btn-label">Обычный буст</strong><span>Бустер играет на вашем аккаунте</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+    <button type="button" class="boost-type-btn" data-type="role">
+      <span class="rc-art" aria-hidden="true"><img decoding="async" alt="" src="/images/mlbb/filters/exp.webp"><img decoding="async" alt="" src="/images/mlbb/filters/mid.webp"><img decoding="async" alt="" src="/images/mlbb/filters/gold.webp"></span>
+      <span class="rc-format-copy"><strong class="btn-label">На роли</strong><span>Вы выбираете роль бустера</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+    <button type="button" class="boost-type-btn" data-type="party">
+      <span class="rc-art" aria-hidden="true"><img decoding="async" alt="" src="/images/heroes/ling.webp"><img decoding="async" alt="" src="/images/heroes/angela.webp"></span>
+      <span class="rc-format-copy"><strong class="btn-label">В пати</strong><span>Играете в одной команде с бустером</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+    <button type="button" class="boost-type-btn" data-type="hero">
+      <span class="rc-art" aria-hidden="true"><img decoding="async" alt="" src="/images/heroes/fanny.webp"></span>
+      <span class="rc-format-copy"><strong class="btn-label">На герое</strong><span>Бустер поднимает ранг и MMR героя</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+    <button type="button" class="boost-type-btn" data-type="rising">
+      <span class="rc-art" aria-hidden="true"><img decoding="async" alt="" src="/images/ranks/rising.webp"></span>
+      <span class="rc-format-copy"><strong class="btn-label">Rising</strong><span>Этапы и финал чемпионата дивизиона</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button></div>
+    </section>
+    <div id="rc-bar" hidden>
+      <button id="rc-mode" type="button" aria-controls="rc-formats"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg><span></span></button>
+      <nav id="rc-switch" aria-label="Шаги расчёта">
+        <button type="button" data-side="from" aria-controls="rank-card-from"><span>1</span>Сейчас</button><i aria-hidden="true"></i><button type="button" data-side="to" aria-controls="rank-card-to"><span>2</span>Цель</button><i aria-hidden="true"></i><button type="button" data-side="options" aria-controls="rc-options"><span>3</span>Расчёт</button>
+      </nav>
+      <button id="rc-edit" type="button" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16L16 4a2.8 2.8 0 0 1 4 4L8 20l-5 1 1-5z M14 6l4 4" /></svg>Изменить расчёт</button>
+    </div>
+    <div class="calculator-form rc-panel" id="calculator-form" hidden>
+      <div data-roster="[{&quot;slug&quot;:&quot;masha&quot;,&quot;ru&quot;:&quot;Маша&quot;,&quot;en&quot;:&quot;Masha&quot;},{&quot;slug&quot;:&quot;marcel&quot;,&quot;ru&quot;:&quot;Марсель&quot;,&quot;en&quot;:&quot;Marcel&quot;},{&quot;slug&quot;:&quot;argus&quot;,&quot;ru&quot;:&quot;Аргус&quot;,&quot;en&quot;:&quot;Argus&quot;},{&quot;slug&quot;:&quot;khufra&quot;,&quot;ru&quot;:&quot;Хуфра&quot;,&quot;en&quot;:&quot;Khufra&quot;},{&quot;slug&quot;:&quot;diggie&quot;,&quot;ru&quot;:&quot;Дигги&quot;,&quot;en&quot;:&quot;Diggie&quot;},{&quot;slug&quot;:&quot;bruno&quot;,&quot;ru&quot;:&quot;Бруно&quot;,&quot;en&quot;:&quot;Bruno&quot;},{&quot;slug&quot;:&quot;floryn&quot;,&quot;ru&quot;:&quot;Флорин&quot;,&quot;en&quot;:&quot;Floryn&quot;},{&quot;slug&quot;:&quot;minotaur&quot;,&quot;ru&quot;:&quot;Минотавр&quot;,&quot;en&quot;:&quot;Minotaur&quot;},{&quot;slug&quot;:&quot;lolita&quot;,&quot;ru&quot;:&quot;Лолита&quot;,&quot;en&quot;:&quot;Lolita&quot;},{&quot;slug&quot;:&quot;rafaela&quot;,&quot;ru&quot;:&quot;Рафаэль&quot;,&quot;en&quot;:&quot;Rafaela&quot;},{&quot;slug&quot;:&quot;valir&quot;,&quot;ru&quot;:&quot;Валир&quot;,&quot;en&quot;:&quot;Valir&quot;},{&quot;slug&quot;:&quot;sun&quot;,&quot;ru&quot;:&quot;Сан&quot;,&quot;en&quot;:&quot;Sun&quot;},{&quot;slug&quot;:&quot;aldous&quot;,&quot;ru&quot;:&quot;Алдос&quot;,&quot;en&quot;:&quot;Aldous&quot;},{&quot;slug&quot;:&quot;edith&quot;,&quot;ru&quot;:&quot;Эдит&quot;,&quot;en&quot;:&quot;Edith&quot;},{&quot;slug&quot;:&quot;irithel&quot;,&quot;ru&quot;:&quot;Иритель&quot;,&quot;en&quot;:&quot;Irithel&quot;},{&quot;slug&quot;:&quot;aulus&quot;,&quot;ru&quot;:&quot;Аулус&quot;,&quot;en&quot;:&quot;Aulus&quot;},{&quot;slug&quot;:&quot;carmilla&quot;,&quot;ru&quot;:&quot;Кармилла&quot;,&quot;en&quot;:&quot;Carmilla&quot;},{&quot;slug&quot;:&quot;minsitthar&quot;,&quot;ru&quot;:&quot;Минситтар&quot;,&quot;en&quot;:&quot;Minsitthar&quot;},{&quot;slug&quot;:&quot;hanabi&quot;,&quot;ru&quot;:&quot;Ханаби&quot;,&quot;en&quot;:&quot;Hanabi&quot;},{&quot;slug&quot;:&quot;obsidia&quot;,&quot;ru&quot;:&quot;Обсидия&quot;,&quot;en&quot;:&quot;Obsidia&quot;},{&quot;slug&quot;:&quot;estes&quot;,&quot;ru&quot;:&quot;Эстес&quot;,&quot;en&quot;:&quot;Estes&quot;},{&quot;slug&quot;:&quot;xavier&quot;,&quot;ru&quot;:&quot;Ксавьер&quot;,&quot;en&quot;:&quot;Xavier&quot;},{&quot;slug&quot;:&quot;zhask&quot;,&quot;ru&quot;:&quot;Заск&quot;,&quot;en&quot;:&quot;Zhask&quot;},{&quot;slug&quot;:&quot;ling&quot;,&quot;ru&quot;:&quot;Линг&quot;,&quot;en&quot;:&quot;Ling&quot;},{&quot;slug&quot;:&quot;natan&quot;,&quot;ru&quot;:&quot;Натан&quot;,&quot;en&quot;:&quot;Natan&quot;},{&quot;slug&quot;:&quot;lunox&quot;,&quot;ru&quot;:&quot;Люнокс&quot;,&quot;en&quot;:&quot;Lunox&quot;},{&quot;slug&quot;:&quot;belerick&quot;,&quot;ru&quot;:&quot;Белерик&quot;,&quot;en&quot;:&quot;Belerick&quot;},{&quot;slug&quot;:&quot;gord&quot;,&quot;ru&quot;:&quot;Горд&quot;,&quot;en&quot;:&quot;Gord&quot;},{&quot;slug&quot;:&quot;benedetta&quot;,&quot;ru&quot;:&quot;Бенедетта&quot;,&quot;en&quot;:&quot;Benedetta&quot;},{&quot;slug&quot;:&quot;bane&quot;,&quot;ru&quot;:&quot;Бэйн&quot;,&quot;en&quot;:&quot;Bane&quot;},{&quot;slug&quot;:&quot;fredrinn&quot;,&quot;ru&quot;:&quot;Фредрин&quot;,&quot;en&quot;:&quot;Fredrinn&quot;},{&quot;slug&quot;:&quot;gloo&quot;,&quot;ru&quot;:&quot;Глу&quot;,&quot;en&quot;:&quot;Gloo&quot;},{&quot;slug&quot;:&quot;guinevere&quot;,&quot;ru&quot;:&quot;Гвиневра&quot;,&quot;en&quot;:&quot;Guinevere&quot;},{&quot;slug&quot;:&quot;cyclops&quot;,&quot;ru&quot;:&quot;Циклоп&quot;,&quot;en&quot;:&quot;Cyclops&quot;},{&quot;slug&quot;:&quot;melissa&quot;,&quot;ru&quot;:&quot;Мелисса&quot;,&quot;en&quot;:&quot;Melissa&quot;},{&quot;slug&quot;:&quot;silvanna&quot;,&quot;ru&quot;:&quot;Сильвана&quot;,&quot;en&quot;:&quot;Silvanna&quot;},{&quot;slug&quot;:&quot;barats&quot;,&quot;ru&quot;:&quot;Бартс&quot;,&quot;en&quot;:&quot;Barats&quot;},{&quot;slug&quot;:&quot;popol-and-kupa&quot;,&quot;ru&quot;:&quot;Пополь и Купа&quot;,&quot;en&quot;:&quot;Popol and Kupa&quot;},{&quot;slug&quot;:&quot;kalea&quot;,&quot;ru&quot;:&quot;Калеа&quot;,&quot;en&quot;:&quot;Kalea&quot;},{&quot;slug&quot;:&quot;yve&quot;,&quot;ru&quot;:&quot;Ив&quot;,&quot;en&quot;:&quot;Yve&quot;},{&quot;slug&quot;:&quot;lukas&quot;,&quot;ru&quot;:&quot;Лукас&quot;,&quot;en&quot;:&quot;Lukas&quot;},{&quot;slug&quot;:&quot;saber&quot;,&quot;ru&quot;:&quot;Сабер&quot;,&quot;en&quot;:&quot;Saber&quot;},{&quot;slug&quot;:&quot;kagura&quot;,&quot;ru&quot;:&quot;Кагура&quot;,&quot;en&quot;:&quot;Kagura&quot;},{&quot;slug&quot;:&quot;freya&quot;,&quot;ru&quot;:&quot;Фрейя&quot;,&quot;en&quot;:&quot;Freya&quot;},{&quot;slug&quot;:&quot;natalia&quot;,&quot;ru&quot;:&quot;Наталья&quot;,&quot;en&quot;:&quot;Natalia&quot;},{&quot;slug&quot;:&quot;kadita&quot;,&quot;ru&quot;:&quot;Кадита&quot;,&quot;en&quot;:&quot;Kadita&quot;},{&quot;slug&quot;:&quot;zetian&quot;,&quot;ru&quot;:&quot;Цзэтянь&quot;,&quot;en&quot;:&quot;Zetian&quot;},{&quot;slug&quot;:&quot;hilda&quot;,&quot;ru&quot;:&quot;Хильда&quot;,&quot;en&quot;:&quot;Hilda&quot;},{&quot;slug&quot;:&quot;terizla&quot;,&quot;ru&quot;:&quot;Тэризла&quot;,&quot;en&quot;:&quot;Terizla&quot;},{&quot;slug&quot;:&quot;hirara&quot;,&quot;ru&quot;:&quot;Хирара&quot;,&quot;en&quot;:&quot;Hirara&quot;},{&quot;slug&quot;:&quot;khaleed&quot;,&quot;ru&quot;:&quot;Халид&quot;,&quot;en&quot;:&quot;Khaleed&quot;},{&quot;slug&quot;:&quot;cecilion&quot;,&quot;ru&quot;:&quot;Сесилион&quot;,&quot;en&quot;:&quot;Cecilion&quot;},{&quot;slug&quot;:&quot;atlas&quot;,&quot;ru&quot;:&quot;Атлас&quot;,&quot;en&quot;:&quot;Atlas&quot;},{&quot;slug&quot;:&quot;eudora&quot;,&quot;ru&quot;:&quot;Эйдора&quot;,&quot;en&quot;:&quot;Eudora&quot;},{&quot;slug&quot;:&quot;akai&quot;,&quot;ru&quot;:&quot;Акай&quot;,&quot;en&quot;:&quot;Akai&quot;},{&quot;slug&quot;:&quot;moskov&quot;,&quot;ru&quot;:&quot;Москов&quot;,&quot;en&quot;:&quot;Moskov&quot;},{&quot;slug&quot;:&quot;beatrix&quot;,&quot;ru&quot;:&quot;Беатрис&quot;,&quot;en&quot;:&quot;Beatrix&quot;},{&quot;slug&quot;:&quot;brody&quot;,&quot;ru&quot;:&quot;Броуди&quot;,&quot;en&quot;:&quot;Brody&quot;},{&quot;slug&quot;:&quot;alice&quot;,&quot;ru&quot;:&quot;Алиса&quot;,&quot;en&quot;:&quot;Alice&quot;},{&quot;slug&quot;:&quot;faramis&quot;,&quot;ru&quot;:&quot;Фарамис&quot;,&quot;en&quot;:&quot;Faramis&quot;},{&quot;slug&quot;:&quot;leomord&quot;,&quot;ru&quot;:&quot;Леоморд&quot;,&quot;en&quot;:&quot;Leomord&quot;},{&quot;slug&quot;:&quot;vale&quot;,&quot;ru&quot;:&quot;Вэйл&quot;,&quot;en&quot;:&quot;Vale&quot;},{&quot;slug&quot;:&quot;uranus&quot;,&quot;ru&quot;:&quot;Уранус&quot;,&quot;en&quot;:&quot;Uranus&quot;},{&quot;slug&quot;:&quot;joy&quot;,&quot;ru&quot;:&quot;Джой&quot;,&quot;en&quot;:&quot;Joy&quot;},{&quot;slug&quot;:&quot;badang&quot;,&quot;ru&quot;:&quot;Баданг&quot;,&quot;en&quot;:&quot;Badang&quot;},{&quot;slug&quot;:&quot;paquito&quot;,&quot;ru&quot;:&quot;Пакито&quot;,&quot;en&quot;:&quot;Paquito&quot;},{&quot;slug&quot;:&quot;ixia&quot;,&quot;ru&quot;:&quot;Иксия&quot;,&quot;en&quot;:&quot;Ixia&quot;},{&quot;slug&quot;:&quot;clint&quot;,&quot;ru&quot;:&quot;Клинт&quot;,&quot;en&quot;:&quot;Clint&quot;},{&quot;slug&quot;:&quot;angela&quot;,&quot;ru&quot;:&quot;Ангела&quot;,&quot;en&quot;:&quot;Angela&quot;},{&quot;slug&quot;:&quot;x-borg&quot;,&quot;ru&quot;:&quot;Икс.Борг&quot;,&quot;en&quot;:&quot;X.Borg&quot;},{&quot;slug&quot;:&quot;kaja&quot;,&quot;ru&quot;:&quot;Кайя&quot;,&quot;en&quot;:&quot;Kaja&quot;},{&quot;slug&quot;:&quot;zhuxin&quot;,&quot;ru&quot;:&quot;Чжусинь&quot;,&quot;en&quot;:&quot;Zhuxin&quot;},{&quot;slug&quot;:&quot;odette&quot;,&quot;ru&quot;:&quot;Одетта&quot;,&quot;en&quot;:&quot;Odette&quot;},{&quot;slug&quot;:&quot;hanzo&quot;,&quot;ru&quot;:&quot;Ханзо&quot;,&quot;en&quot;:&quot;Hanzo&quot;},{&quot;slug&quot;:&quot;johnson&quot;,&quot;ru&quot;:&quot;Джонсон&quot;,&quot;en&quot;:&quot;Johnson&quot;},{&quot;slug&quot;:&quot;suyou&quot;,&quot;ru&quot;:&quot;Су Ё&quot;,&quot;en&quot;:&quot;Suyou&quot;},{&quot;slug&quot;:&quot;ruby&quot;,&quot;ru&quot;:&quot;Руби&quot;,&quot;en&quot;:&quot;Ruby&quot;},{&quot;slug&quot;:&quot;nolan&quot;,&quot;ru&quot;:&quot;Нолан&quot;,&quot;en&quot;:&quot;Nolan&quot;},{&quot;slug&quot;:&quot;sora&quot;,&quot;ru&quot;:&quot;Сора&quot;,&quot;en&quot;:&quot;Sora&quot;},{&quot;slug&quot;:&quot;julian&quot;,&quot;ru&quot;:&quot;Джулиан&quot;,&quot;en&quot;:&quot;Julian&quot;},{&quot;slug&quot;:&quot;alucard&quot;,&quot;ru&quot;:&quot;Алукард&quot;,&quot;en&quot;:&quot;Alucard&quot;},{&quot;slug&quot;:&quot;yin&quot;,&quot;ru&quot;:&quot;Инь&quot;,&quot;en&quot;:&quot;Yin&quot;},{&quot;slug&quot;:&quot;karrie&quot;,&quot;ru&quot;:&quot;Кэрри&quot;,&quot;en&quot;:&quot;Karrie&quot;},{&quot;slug&quot;:&quot;karina&quot;,&quot;ru&quot;:&quot;Карина&quot;,&quot;en&quot;:&quot;Karina&quot;},{&quot;slug&quot;:&quot;miya&quot;,&quot;ru&quot;:&quot;Мия&quot;,&quot;en&quot;:&quot;Miya&quot;},{&quot;slug&quot;:&quot;vexana&quot;,&quot;ru&quot;:&quot;Вексана&quot;,&quot;en&quot;:&quot;Vexana&quot;},{&quot;slug&quot;:&quot;layla&quot;,&quot;ru&quot;:&quot;Лейла&quot;,&quot;en&quot;:&quot;Layla&quot;},{&quot;slug&quot;:&quot;yu-zhong&quot;,&quot;ru&quot;:&quot;Чонг&quot;,&quot;en&quot;:&quot;Yu Zhong&quot;},{&quot;slug&quot;:&quot;yi-sun-shin&quot;,&quot;ru&quot;:&quot;Ли Сун-Син&quot;,&quot;en&quot;:&quot;Yi Sun-shin&quot;},{&quot;slug&quot;:&quot;dyrroth&quot;,&quot;ru&quot;:&quot;Дариус&quot;,&quot;en&quot;:&quot;Dyrroth&quot;},{&quot;slug&quot;:&quot;phoveus&quot;,&quot;ru&quot;:&quot;Фовиус&quot;,&quot;en&quot;:&quot;Phoveus&quot;},{&quot;slug&quot;:&quot;aamon&quot;,&quot;ru&quot;:&quot;Эймон&quot;,&quot;en&quot;:&quot;Aamon&quot;},{&quot;slug&quot;:&quot;selena&quot;,&quot;ru&quot;:&quot;Селена&quot;,&quot;en&quot;:&quot;Selena&quot;},{&quot;slug&quot;:&quot;hylos&quot;,&quot;ru&quot;:&quot;Хилос&quot;,&quot;en&quot;:&quot;Hylos&quot;},{&quot;slug&quot;:&quot;novaria&quot;,&quot;ru&quot;:&quot;Новария&quot;,&quot;en&quot;:&quot;Novaria&quot;},{&quot;slug&quot;:&quot;lylia&quot;,&quot;ru&quot;:&quot;Лилия&quot;,&quot;en&quot;:&quot;Lylia&quot;},{&quot;slug&quot;:&quot;cici&quot;,&quot;ru&quot;:&quot;Чичи&quot;,&quot;en&quot;:&quot;Cici&quot;},{&quot;slug&quot;:&quot;thamuz&quot;,&quot;ru&quot;:&quot;Тамуз&quot;,&quot;en&quot;:&quot;Thamuz&quot;},{&quot;slug&quot;:&quot;gusion&quot;,&quot;ru&quot;:&quot;Госсен&quot;,&quot;en&quot;:&quot;Gusion&quot;},{&quot;slug&quot;:&quot;lapu-lapu&quot;,&quot;ru&quot;:&quot;Лапу-Лапу&quot;,&quot;en&quot;:&quot;Lapu-Lapu&quot;},{&quot;slug&quot;:&quot;aurora&quot;,&quot;ru&quot;:&quot;Аврора&quot;,&quot;en&quot;:&quot;Aurora&quot;},{&quot;slug&quot;:&quot;claude&quot;,&quot;ru&quot;:&quot;Клауд&quot;,&quot;en&quot;:&quot;Claude&quot;},{&quot;slug&quot;:&quot;roger&quot;,&quot;ru&quot;:&quot;Роджер&quot;,&quot;en&quot;:&quot;Roger&quot;},{&quot;slug&quot;:&quot;alpha&quot;,&quot;ru&quot;:&quot;Альфа&quot;,&quot;en&quot;:&quot;Alpha&quot;},{&quot;slug&quot;:&quot;lesley&quot;,&quot;ru&quot;:&quot;Лесли&quot;,&quot;en&quot;:&quot;Lesley&quot;},{&quot;slug&quot;:&quot;wanwan&quot;,&quot;ru&quot;:&quot;Ванван&quot;,&quot;en&quot;:&quot;Wanwan&quot;},{&quot;slug&quot;:&quot;harith&quot;,&quot;ru&quot;:&quot;Харит&quot;,&quot;en&quot;:&quot;Harith&quot;},{&quot;slug&quot;:&quot;jawhead&quot;,&quot;ru&quot;:&quot;Кусака&quot;,&quot;en&quot;:&quot;Jawhead&quot;},{&quot;slug&quot;:&quot;hayabusa&quot;,&quot;ru&quot;:&quot;Хаябуса&quot;,&quot;en&quot;:&quot;Hayabusa&quot;},{&quot;slug&quot;:&quot;change&quot;,&quot;ru&quot;:&quot;Чан'Э&quot;,&quot;en&quot;:&quot;Chang'e&quot;},{&quot;slug&quot;:&quot;harley&quot;,&quot;ru&quot;:&quot;Харли&quot;,&quot;en&quot;:&quot;Harley&quot;},{&quot;slug&quot;:&quot;chip&quot;,&quot;ru&quot;:&quot;Чип&quot;,&quot;en&quot;:&quot;Chip&quot;},{&quot;slug&quot;:&quot;kimmy&quot;,&quot;ru&quot;:&quot;Кимми&quot;,&quot;en&quot;:&quot;Kimmy&quot;},{&quot;slug&quot;:&quot;arlott&quot;,&quot;ru&quot;:&quot;Арлотт&quot;,&quot;en&quot;:&quot;Arlott&quot;},{&quot;slug&quot;:&quot;helcurt&quot;,&quot;ru&quot;:&quot;Хелкарт&quot;,&quot;en&quot;:&quot;Helcurt&quot;},{&quot;slug&quot;:&quot;esmeralda&quot;,&quot;ru&quot;:&quot;Эсмеральда&quot;,&quot;en&quot;:&quot;Esmeralda&quot;},{&quot;slug&quot;:&quot;martis&quot;,&quot;ru&quot;:&quot;Мартис&quot;,&quot;en&quot;:&quot;Martis&quot;},{&quot;slug&quot;:&quot;pharsa&quot;,&quot;ru&quot;:&quot;Фаша&quot;,&quot;en&quot;:&quot;Pharsa&quot;},{&quot;slug&quot;:&quot;nana&quot;,&quot;ru&quot;:&quot;Нана&quot;,&quot;en&quot;:&quot;Nana&quot;},{&quot;slug&quot;:&quot;luo-yi&quot;,&quot;ru&quot;:&quot;Ло Йи&quot;,&quot;en&quot;:&quot;Luo Yi&quot;},{&quot;slug&quot;:&quot;grock&quot;,&quot;ru&quot;:&quot;Грок&quot;,&quot;en&quot;:&quot;Grock&quot;},{&quot;slug&quot;:&quot;zilong&quot;,&quot;ru&quot;:&quot;Зилонг&quot;,&quot;en&quot;:&quot;Zilong&quot;},{&quot;slug&quot;:&quot;balmond&quot;,&quot;ru&quot;:&quot;Бальмонд&quot;,&quot;en&quot;:&quot;Balmond&quot;},{&quot;slug&quot;:&quot;baxia&quot;,&quot;ru&quot;:&quot;Баксий&quot;,&quot;en&quot;:&quot;Baxia&quot;},{&quot;slug&quot;:&quot;dori&quot;,&quot;ru&quot;:&quot;Дори&quot;,&quot;en&quot;:&quot;Dori&quot;},{&quot;slug&quot;:&quot;mathilda&quot;,&quot;ru&quot;:&quot;Матильда&quot;,&quot;en&quot;:&quot;Mathilda&quot;},{&quot;slug&quot;:&quot;tigreal&quot;,&quot;ru&quot;:&quot;Тигрил&quot;,&quot;en&quot;:&quot;Tigreal&quot;},{&quot;slug&quot;:&quot;gatotkaca&quot;,&quot;ru&quot;:&quot;Гатоткача&quot;,&quot;en&quot;:&quot;Gatotkaca&quot;},{&quot;slug&quot;:&quot;chou&quot;,&quot;ru&quot;:&quot;Чу&quot;,&quot;en&quot;:&quot;Chou&quot;},{&quot;slug&quot;:&quot;lancelot&quot;,&quot;ru&quot;:&quot;Ланселот&quot;,&quot;en&quot;:&quot;Lancelot&quot;},{&quot;slug&quot;:&quot;valentina&quot;,&quot;ru&quot;:&quot;Валентина&quot;,&quot;en&quot;:&quot;Valentina&quot;},{&quot;slug&quot;:&quot;granger&quot;,&quot;ru&quot;:&quot;Грейнджер&quot;,&quot;en&quot;:&quot;Granger&quot;},{&quot;slug&quot;:&quot;fanny&quot;,&quot;ru&quot;:&quot;Фанни&quot;,&quot;en&quot;:&quot;Fanny&quot;},{&quot;slug&quot;:&quot;franco&quot;,&quot;ru&quot;:&quot;Франко&quot;,&quot;en&quot;:&quot;Franco&quot;}]" id="rc-hero" hidden></div>
+      <div class="rank-selection-block">
+    <section class="rank-selector-card" id="rank-card-from" aria-labelledby="heading-from" hidden>
+      <div class="rc-heading">
+        <h2 tabindex="-1" id="heading-from">Текущий ранг</h2>
+        <button type="button" class="rc-reference" hidden></button>
+      </div>
+      <select id="rank-from" hidden aria-label="Текущий ранг"></select>
+      <div id="rank-grid-from" class="rc-ranks" role="group" aria-labelledby="heading-from"></div>
+      <div class="rc-adjust" hidden>
+        <button type="button" class="rc-rank-change" aria-controls="rank-grid-from">
+          <img decoding="async" alt="" width="80" height="80"><strong></strong><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16L16 4a2.8 2.8 0 0 1 4 4L8 20l-5 1 1-5z M14 6l4 4" /></svg>Сменить ранг</span>
+        </button>
+        <div class="rc-divisions" hidden></div>
+        <div id="stars-container-from" hidden></div>
+      </div>
+      <button type="button" class="rc-keep" hidden>Оставить как есть</button>
+      <p class="field-error hidden" id="rank-from-error" aria-live="polite"></p><p class="field-error hidden" id="stars-from-error" aria-live="polite"></p>
+    </section>
+    <section class="rank-selector-card" id="rank-card-to" aria-labelledby="heading-to" hidden>
+      <div class="rc-heading">
+        <h2 tabindex="-1" id="heading-to">Желаемый ранг</h2>
+        <button type="button" class="rc-reference" hidden></button>
+      </div>
+      <select id="rank-to" hidden aria-label="Желаемый ранг"></select>
+      <div id="rank-grid-to" class="rc-ranks" role="group" aria-labelledby="heading-to"></div>
+      <div class="rc-adjust" hidden>
+        <button type="button" class="rc-rank-change" aria-controls="rank-grid-to">
+          <img decoding="async" alt="" width="80" height="80"><strong></strong><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16L16 4a2.8 2.8 0 0 1 4 4L8 20l-5 1 1-5z M14 6l4 4" /></svg>Сменить ранг</span>
+        </button>
+        <div class="rc-divisions" hidden></div>
+        <div id="stars-container-to" hidden></div>
+      </div>
+      <button type="button" class="rc-keep" hidden>Оставить как есть</button>
+      <p class="field-error hidden" id="rank-to-error" aria-live="polite"></p><p class="field-error hidden" id="stars-to-error" aria-live="polite"></p>
+    </section></div>
+      <div id="rc-fix" hidden>
+        <p role="status"></p>
+        <button type="button" id="rc-correct"></button>
+        <button type="button" id="rc-manual">Выбрать другую цель</button>
+      </div>
+      <button type="button" class="rc-primary" id="rc-next" hidden><span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16 M14 6l6 6-6 6" /></svg></button>
+      <section id="rc-options" aria-labelledby="rc-options-title" hidden>
+        <h2 id="rc-options-title" tabindex="-1">Параметры буста</h2>
+        <div id="rc-overview" class="rc-pair"></div>
+        <p class="placement-target-note hidden" id="placement-target-note" aria-live="polite"></p>
+        <div class="options-section">
+          <div class="calibration-card hidden" id="calibration-card">
+            <div class="calibration-heading">
+              <img decoding="async" src="/images/ranks/Mythic.webp" alt="" width="36" height="36">
+              <strong id="calibration-status-label">Вы уже прошли калибровку в этом сезоне?</strong>
+            </div>
+            <div class="calibration-choices" role="radiogroup" aria-labelledby="calibration-status-label">
+              <label><input id="calibration-status-passed" type="radio" name="calibration-status" value="passed"><span>Да, все 10 матчей</span></label>
+              <label><input id="calibration-status-active" type="radio" name="calibration-status" value="active"><span>Ещё нет</span></label>
+            </div>
+            <p class="field-error hidden" id="calibration-status-passed-error" aria-live="polite"></p>
+            <div id="rc-even" hidden role="group" aria-labelledby="calibration-status-passed-error">
+              <button type="button"></button><button type="button"></button>
+            </div>
+            <div class="calibration-progress hidden" id="calibration-progress">
+              <div class="calibration-progress-field">
+                <label for="calibration-matches">Сколько матчей уже сыграли?</label>
+                <select id="calibration-matches"><option value="" selected>Выберите число</option></select>
+                <p class="field-error hidden" id="calibration-matches-error" aria-live="polite"></p>
+              </div>
+            </div>
+          </div>
+          <div id="party-options" class="party-options hidden">
+            <label for="party-role">Ваша роль в пати</label>
+            <select id="party-role" aria-describedby="party-hint"><option value="">Решу позже</option><option value="fighter">Боец</option><option value="mage">Мидер</option><option value="roamer">Роумер</option><option value="marksman">Стрелок (+20%)</option><option value="jungler">Лесник (+30%)</option></select>
+            <p id="party-hint">Стрелок +20%, лесник +30%. Остальные роли без доплаты.</p>
+          </div>
+          <div id="weak-option">
+            <label class="toggle-container">
+              <input type="checkbox" id="weak-account">
+              <span class="toggle-content"><strong>Слабый аккаунт</strong> <b>+10%</b>
+                <small>Мало героев или слабые эмблемы</small>
+              </span>
+              <span class="toggle-slider" aria-hidden="true"></span>
+            </label>
+          </div>
+        </div>
+        <p class="form-error hidden" id="form-error" role="alert"></p>
+        <button type="button" class="rc-primary" id="calculate-btn">
+          <span class="btn-content">Рассчитать стоимость</span>
+          <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin" aria-hidden="true"></i> Считаем…</span>
+        </button>
+      </section>
+    </div>
+    <div data-rs="" data-i18n-skip="" class="rising-calculator hidden" id="rising-calculator"><div class="rs-head">
+    <img decoding="async" width="768" height="328" alt="" src="/images/ranks/rising.webp">
+    <h3>Rising</h3>
+    <div class="rs-switch" role="group" aria-label="Rising">
+      <button type="button" data-rs-view="stages" aria-pressed="true" data-initial="" aria-controls="rs-regular">Этапы 1–6</button>
+      <button type="button" data-rs-view="final" aria-pressed="false" aria-controls="rs-championship">Финал</button>
+    </div>
+    </div>
+    <div id="rs-regular">
+    <div class="rs-options">
+      <fieldset><legend>Режим</legend><div><button type="button" data-rs-mode="login" aria-pressed="true" data-initial="">Со входом</button><button type="button" data-rs-mode="party" aria-pressed="false">В пати</button></div></fieldset>
+      <fieldset><legend>Сколько побед нужно</legend><div><button type="button" data-rs-wins="1" aria-pressed="false">1</button><button type="button" data-rs-wins="2" aria-pressed="false">2</button><button type="button" data-rs-wins="3" aria-pressed="true" data-initial="">3</button></div></fieldset>
+    </div>
+    <div class="rs-stages" role="group" aria-label="Этап"><button type="button" data-rs-stage="1" aria-pressed="true" data-initial="" data-login="800" data-party="1100"><span>Этап 1</span><b>800&#160;₽</b></button><button type="button" data-rs-stage="2" aria-pressed="false" data-login="900" data-party="1400"><span>Этап 2</span><b>900&#160;₽</b></button><button type="button" data-rs-stage="3" aria-pressed="false" data-login="1000" data-party="1600"><span>Этап 3</span><b>1&#160;000&#160;₽</b></button><button type="button" data-rs-stage="4" aria-pressed="false" data-login="1500" data-party="1800"><span>Этап 4</span><b>1&#160;500&#160;₽</b></button><button type="button" data-rs-stage="5" aria-pressed="false" data-login="1400" data-party="2100"><span>Этап 5</span><b>1&#160;400&#160;₽</b></button><button type="button" data-rs-stage="6" aria-pressed="false" data-login="1600" data-party="2400"><span>Этап 6</span><b>1&#160;600&#160;₽</b></button></div>
+    <div class="rs-total"><output aria-live="polite"></output><a data-rs-order="" href="https://t.me/cla1ve_boost_bot?start=siteq1_z_1_3_login" target="_blank" rel="noopener noreferrer">Заказать в Telegram <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="rs-final" id="rs-championship"><strong>Чемпионат дивизиона</strong>
+      <div class="rs-deposit">Предоплата <b>6&#160;600&#160;₽</b></div>
+      <p>Включает первые 6 этапов за два игровых дня. Дальше каждый игровой день оплачивается отдельно.</p>
+      <details><summary>Как оплачивается финал</summary>
+        <dl><div><dt>До топ-4, за этап</dt><dd>1&#160;100&#160;₽</dd></div><div><dt>Топ-4 и полуфинал, за этап</dt><dd>2&#160;200&#160;₽</dd></div><div><dt>Финал</dt><dd>2&#160;200&#160;₽</dd></div><div><dt>Доплата за победу</dt><dd>4&#160;000&#160;₽</dd></div></dl>
+        <p>Первое место не гарантируется.</p></details>
+      <a href="https://t.me/Cla1ve?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BB%20Rising%20%D0%B8%20%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D1%8B." target="_blank" rel="noopener noreferrer">Обсудить финал ↗</a></div></div>
+    <section tabindex="-1" id="calculation-result" class="rc-panel calculation-result hidden" aria-labelledby="result-type">
+      <h2 id="result-type" class="rc-sr"></h2>
+      <div id="result-route" class="rc-pair"></div>
+      <p class="result-target-note hidden" id="result-target-note"></p>
+      <div class="rc-estimates">
+        <p><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 7v5l3 2" /></svg>Длительность</span><strong id="result-time"></strong></p>
+        <p><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v6a4 4 0 0 1-8 0z M8 6H3q0 6 5 6 M16 6h5q0 6-5 6 M12 14v6 M8 20h8" /></svg>Оценка винрейта</span><strong id="result-winrate"></strong></p>
+        <p><span>Начало</span><strong id="result-start"></strong></p>
+      </div>
+      <div class="rc-total" role="status" aria-atomic="true">
+        <div class="price-final">
+          <span class="price-new-label">Первый заказ со скидкой 10%</span>
+          <strong class="rc-price"><span class="party-from hidden">от</span><span id="discounted-price"></span></strong>
+        </div>
+        <div class="price-original">Обычная цена <span><span class="party-from hidden">от</span><span id="original-price"></span></span></div>
+      </div>
+      <a rel="noopener noreferrer" href="https://t.me/cla1ve_boost_bot?start=site" target="_blank" class="rc-primary" id="order-btn">
+        <i aria-hidden="true" class="fab fa-telegram"></i>Оформить в Telegram
+      </a>
+      <button type="button" id="rc-qr-toggle" aria-controls="result-qr" aria-expanded="false" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h2v3h-2v4 M21 14v4 M18 21h3 M6 6h1v1H6z M17 6h1v1h-1z M6 17h1v1H6z" /></svg>
+        <span>Показать QR-код</span>
+      </button>
+      <div class="result-qr" id="result-qr" hidden></div>
+      <div class="rc-facts">
+        <p id="rc-extras" hidden></p>
+        <p id="party-note" class="party-note hidden"></p>
+        <p id="rc-placement" hidden></p>
+      </div>
+    </section></div>
 
         <!-- Calculation Result - Premium Card -->
-        <div aria-live="polite" role="status" class="calculation-result hidden" id="calculation-result">
-          <div class="result-card">
-            <!-- Success Icon Animation -->
-            <div class="result-icon-wrapper">
-              <div class="result-icon">
-                <i aria-hidden="true" class="fas fa-check"></i>
-              </div>
-              <div class="icon-rings">
-                <div class="ring ring-1"></div>
-                <div class="ring ring-2"></div>
-              </div>
-            </div>
 
-            <h3 class="result-title">Расчёт готов!</h3>
-
-            <!-- Route Visual -->
-            <div class="result-route-visual">
-              <div class="route-point from">
-                <span class="route-label">Старт</span>
-              </div>
-              <div class="route-line">
-                <div class="route-progress"></div>
-                <i aria-hidden="true" class="fas fa-chevron-right route-arrow"></i>
-              </div>
-              <div class="route-point to">
-                <span class="route-label">Цель</span>
-              </div>
-            </div>
-
-            <div class="result-details">
-              <div class="detail-item">
-                <div class="detail-icon"><i aria-hidden="true" class="fas fa-gamepad"></i></div>
-                <div class="detail-info">
-                  <span class="detail-label">Тип буста</span>
-                  <span class="detail-value" id="result-type">Обычный</span>
-                </div>
-              </div>
-              <div class="detail-item">
-                <div class="detail-icon"><i aria-hidden="true" class="fas fa-route"></i></div>
-                <div class="detail-info">
-                  <span class="detail-label">Маршрут</span>
-                  <span class="detail-value" id="result-route">-</span>
-                  <small class="result-target-note hidden" id="result-target-note" data-i18n-skip=""></small>
-                </div>
-              </div>
-              <div class="detail-item">
-                <div class="detail-icon"><i aria-hidden="true" class="fas fa-clock"></i></div>
-                <div class="detail-info">
-                  <span data-i18n-skip="" class="detail-label">Время после старта</span>
-                  <span class="detail-value" id="result-time">уточняется</span><small data-i18n-skip="" id="result-start"></small>
-                </div>
-              </div>
-              <div class="detail-item highlight">
-                <div class="detail-icon"><i aria-hidden="true" class="fas fa-trophy"></i></div>
-                <div class="detail-info">
-                  <span class="detail-label">Оценка винрейта</span>
-                  <span class="detail-value green" id="result-winrate">уточняется</span>
-                </div>
-              </div>
-            </div>
-
-            <p class="party-note hidden" id="party-note" data-i18n-skip="" aria-live="polite"></p>
-            <!-- Price Block - Premium -->
-            <div class="price-block">
-              <div class="price-original">
-                <span class="price-old-label">Без скидки:</span>
-                <span class="party-from hidden">от</span> <span class="price-old-value" id="original-price" data-i18n-skip="">0 ₽</span>
-              </div>
-              <div class="price-final">
-                <span class="price-new-label">Ваша цена:</span>
-                <span class="party-from hidden">от</span> <span class="price-new-value" id="discounted-price" data-i18n-skip="">
-                  <span class="price-number">0</span>
-                  <span class="price-currency">₽</span>
-                </span>
-              </div>
-            </div>
-            <!-- Discount Badge - Animated -->
-            <div class="discount-ribbon">
-              <div class="ribbon-content">
-                <i aria-hidden="true" class="fas fa-gift"></i>
-                <span>Скидка <strong>10%</strong> на первый заказ!</span>
-              </div>
-              <div class="ribbon-shine"></div>
-            </div>
-
-            <!-- Order Button - Premium -->
-            <a rel="noopener noreferrer" href="https://t.me/cla1ve_boost_bot?start=site" target="_blank" class="order-btn-premium" id="order-btn">
-              <span class="btn-main">
-                <i aria-hidden="true" class="fab fa-telegram"></i>
-                <span>Оформить заказ</span>
-              </span>
-              <span class="btn-sub">Перейти в Telegram-бот</span>
-            </a>
-            <div class="result-qr" id="result-qr" hidden></div>
-          </div>
-        </div>
 
 
         <!-- Reviews stay on the site: a new tab keeps the calculated price -->
@@ -778,7 +552,7 @@
 
   <script src="/js/animations.js"></script>
   <script src="/js/main.js?v=30"></script>
-  <script src="/js/calculator.js?v=39"></script>
+  <script src="/js/calculator.js?v=45"></script>
   <script src="/js/consent.js?v=37"></script>
 </body>
 </html>

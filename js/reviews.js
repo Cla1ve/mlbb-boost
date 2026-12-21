@@ -40,7 +40,7 @@
   var REQUEST_TIMEOUT = 12000;
   var PAGE_DELAY = 140;
   var SEARCH_DEBOUNCE = 220;
-  var CACHE_KEY = 'mlbb_reviews_cache_v3';
+  var CACHE_KEY = 'mlbb_reviews_cache_v4';
   var CACHE_TTL = 5 * 60 * 1000;
   var TG_CHANNEL = 'https://t.me/Cla1ve_boost';
 
@@ -214,6 +214,7 @@
   /* ============================================================
    * DOM
    * ============================================================ */
+  var reviewHeroes = [];
   var container, ratingFilters, boostFilters, boosterSelect, sortSelect,
       searchInput, searchClear, metaLine, loadMoreWrap, loadMoreBtn,
       newPill, statCount, statRating, statHappy, bannerCount;
@@ -596,6 +597,23 @@
     /* --- Параметры заказа --- */
     var params = buildParams(r);
     if (params) card.appendChild(params);
+    if (r.boost_type === 'hero' && !isTraining(r)) {
+      var en = state.lang === 'en';
+      var name = norm(r.hero);
+      var hero = reviewHeroes.find(h => h.slug === r.hero_slug)
+        || reviewHeroes.find(h => norm(h.ru) === name || norm(h.en) === name);
+      var query = new URLSearchParams({ type: 'hero' });
+      var label = en ? 'Calculate hero boost' : 'Рассчитать буст на герое';
+      if (hero) {
+        var heroName = en ? hero.en : hero.ru;
+        query.set('hero', hero.slug);
+        query.set('hn', heroName);
+        label = (en ? 'Calculate · ' : 'Рассчитать · ') + heroName;
+      }
+      var calculate = el('a', 'rc-tg-btn', label);
+      calculate.href = (en ? '/en/' : '/') + 'order.html?' + query;
+      card.appendChild(calculate);
+    }
 
     /* --- Футер: дата/№заказа + кнопка в Telegram --- */
     var foot = el('div', 'rc-foot');
@@ -1161,6 +1179,7 @@
   function init() {
     container = document.getElementById('reviews-container');
     if (!container) return;
+    reviewHeroes = JSON.parse(container.dataset.roster || '[]');
     document.getElementById('reviews-reset')?.addEventListener('click', resetFilters);
 
     ratingFilters = document.getElementById('rating-filters');
