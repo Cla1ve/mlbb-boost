@@ -46,12 +46,12 @@ Athena's Shield
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/carmilla.webp)Кармилла58,2%](https://boostmlbb.ru/heroes/carmilla.html#build)
--   [![](/images/heroes/minotaur.webp)Минотавр60,4%](https://boostmlbb.ru/heroes/minotaur.html#build)
--   [![](/images/heroes/khufra.webp)Хуфра58,6%](https://boostmlbb.ru/heroes/khufra.html#build)
--   [![](/images/heroes/hylos.webp)Хилос55,3%](https://boostmlbb.ru/heroes/hylos.html#build)
--   [![](/images/heroes/tigreal.webp)Тигрил48,4%](https://boostmlbb.ru/heroes/tigreal.html#build)
--   [![](/images/heroes/johnson.webp)Джонсон52,3%](https://boostmlbb.ru/heroes/johnson.html#build)
+-   [![](/images/heroes/carmilla.webp)Кармилла58,3%](https://boostmlbb.ru/heroes/carmilla.html#build)
+-   [![](/images/heroes/minotaur.webp)Минотавр60,3%](https://boostmlbb.ru/heroes/minotaur.html#build)
+-   [![](/images/heroes/khufra.webp)Хуфра58,8%](https://boostmlbb.ru/heroes/khufra.html#build)
+-   [![](/images/heroes/hylos.webp)Хилос55,2%](https://boostmlbb.ru/heroes/hylos.html#build)
+-   [![](/images/heroes/tigreal.webp)Тигрил47,9%](https://boostmlbb.ru/heroes/tigreal.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон51,9%](https://boostmlbb.ru/heroes/johnson.html#build)
 -   [![](/images/heroes/franco.webp)Франко49,1%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## История

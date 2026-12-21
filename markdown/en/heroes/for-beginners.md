@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB heroes for beginners
 
-33 heroes · Updated 19 December
+32 heroes · Updated 20 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-A beginner has an easier start with heroes rated 10 to 30 out of 100 in difficulty in the game. There are 43 of them, and 33 win at least 49% in Epic and Legend. Marcel, Floryn and Minotaur win the most.
+A beginner has an easier start with heroes rated 10 to 30 out of 100 in difficulty in the game. There are 43 of them, and 32 win at least 49% in Epic and Legend. Marcel, Floryn and Minotaur win the most.
 
 ## Three heroes to start with
 
@@ -31,7 +31,7 @@ Win, Epic
 
 Win, Legend
 
-58.1%
+58.6%
 
 Difficulty
 
@@ -85,7 +85,7 @@ Win, Epic
 
 Win, Legend
 
-55.9%
+56.1%
 
 Difficulty
 
@@ -135,11 +135,11 @@ B
 
 Win, Epic
 
-55.6%
+55.7%
 
 Win, Legend
 
-54.9%
+55.0%
 
 Difficulty
 
@@ -186,42 +186,42 @@ Win rate in Epic and Legend over 30 days.
 ### ![](/images/mlbb/filters/tank.webp)Easy tanks
 
 1.  [![](/images/heroes/minotaur.webp)Minotaur55.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
-2.  [![](/images/heroes/masha.webp)Masha54.7%](https://boostmlbb.ru/en/heroes/masha.html)
-3.  [![](/images/heroes/belerick.webp)Belerick53.8%](https://boostmlbb.ru/en/heroes/belerick.html)
-4.  [![](/images/heroes/carmilla.webp)Carmilla53.7%](https://boostmlbb.ru/en/heroes/carmilla.html)
+2.  [![](/images/heroes/masha.webp)Masha54.8%](https://boostmlbb.ru/en/heroes/masha.html)
+3.  [![](/images/heroes/carmilla.webp)Carmilla53.7%](https://boostmlbb.ru/en/heroes/carmilla.html)
+4.  [![](/images/heroes/belerick.webp)Belerick53.5%](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Easy fighters
 
-1.  [![](/images/heroes/masha.webp)Masha54.7%](https://boostmlbb.ru/en/heroes/masha.html)
+1.  [![](/images/heroes/masha.webp)Masha54.8%](https://boostmlbb.ru/en/heroes/masha.html)
 2.  [![](/images/heroes/minsitthar.webp)Minsitthar53.6%](https://boostmlbb.ru/en/heroes/minsitthar.html)
-3.  [![](/images/heroes/aulus.webp)Aulus52.3%](https://boostmlbb.ru/en/heroes/aulus.html)
-4.  [![](/images/heroes/lukas.webp)Lukas52.2%](https://boostmlbb.ru/en/heroes/lukas.html)
+3.  [![](/images/heroes/aulus.webp)Aulus52.5%](https://boostmlbb.ru/en/heroes/aulus.html)
+4.  [![](/images/heroes/lukas.webp)Lukas52.3%](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Easy assassins
 
 1.  [![](/images/heroes/alucard.webp)Alucard49.5%](https://boostmlbb.ru/en/heroes/alucard.html)
-2.  [![](/images/heroes/saber.webp)Saber49.2%](https://boostmlbb.ru/en/heroes/saber.html)
+2.  [![](/images/heroes/saber.webp)Saber49.3%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### ![](/images/mlbb/filters/mage.webp)Easy mages
 
-1.  [![](/images/heroes/valir.webp)Valir53.7%](https://boostmlbb.ru/en/heroes/valir.html)
+1.  [![](/images/heroes/valir.webp)Valir53.6%](https://boostmlbb.ru/en/heroes/valir.html)
 2.  [![](/images/heroes/gord.webp)Gord52.1%](https://boostmlbb.ru/en/heroes/gord.html)
 3.  [![](/images/heroes/zetian.webp)Zetian51.6%](https://boostmlbb.ru/en/heroes/zetian.html)
-4.  [![](/images/heroes/vale.webp)Vale50.6%](https://boostmlbb.ru/en/heroes/vale.html)
+4.  [![](/images/heroes/vale.webp)Vale50.5%](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### ![](/images/mlbb/filters/marksman.webp)Easy marksmen
 
-1.  [![](/images/heroes/natan.webp)Natan53.6%](https://boostmlbb.ru/en/heroes/natan.html)
-2.  [![](/images/heroes/hanabi.webp)Hanabi53.3%](https://boostmlbb.ru/en/heroes/hanabi.html)
-3.  [![](/images/heroes/irithel.webp)Irithel52.1%](https://boostmlbb.ru/en/heroes/irithel.html)
+1.  [![](/images/heroes/natan.webp)Natan53.8%](https://boostmlbb.ru/en/heroes/natan.html)
+2.  [![](/images/heroes/hanabi.webp)Hanabi53.1%](https://boostmlbb.ru/en/heroes/hanabi.html)
+3.  [![](/images/heroes/irithel.webp)Irithel52.3%](https://boostmlbb.ru/en/heroes/irithel.html)
 4.  [![](/images/heroes/obsidia.webp)Obsidia51.7%](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ### ![](/images/mlbb/filters/support.webp)Easy supports
 
-1.  [![](/images/heroes/marcel.webp)Marcel58.6%](https://boostmlbb.ru/en/heroes/marcel.html)
-2.  [![](/images/heroes/floryn.webp)Floryn56.2%](https://boostmlbb.ru/en/heroes/floryn.html)
+1.  [![](/images/heroes/marcel.webp)Marcel58.8%](https://boostmlbb.ru/en/heroes/marcel.html)
+2.  [![](/images/heroes/floryn.webp)Floryn56.3%](https://boostmlbb.ru/en/heroes/floryn.html)
 3.  [![](/images/heroes/minotaur.webp)Minotaur55.3%](https://boostmlbb.ru/en/heroes/minotaur.html)
-4.  [![](/images/heroes/diggie.webp)Diggie54.8%](https://boostmlbb.ru/en/heroes/diggie.html)
+4.  [![](/images/heroes/diggie.webp)Diggie55.0%](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Easy and strong heroes
 
@@ -247,7 +247,7 @@ support
 
 59.0%
 
-58.1%
+58.6%
 
 0.3%
 
@@ -259,7 +259,7 @@ support
 
 56.6%
 
-55.9%
+56.1%
 
 1.0%
 
@@ -269,9 +269,9 @@ tank, support
 
 30
 
-55.6%
+55.7%
 
-54.9%
+55.0%
 
 0.9%
 
@@ -281,9 +281,9 @@ support
 
 30
 
-53.8%
+53.7%
 
-55.9%
+56.3%
 
 0.2%
 
@@ -293,59 +293,11 @@ tank, fighter
 
 30
 
-54.8%
+54.9%
 
 54.6%
 
 0.4%
-
-[![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
-
-tank
-
-10
-
-53.9%
-
-53.7%
-
-1.6%
-
-[![](/images/heroes/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)
-
-tank, support
-
-10
-
-54.5%
-
-53.0%
-
-1.3%
-
-[![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
-
-mage
-
-20
-
-53.8%
-
-53.7%
-
-1.3%
-
-[![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
-
-fighter
-
-30
-
-54.0%
-
-53.1%
-
-0.6%
 
 [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 
@@ -355,9 +307,57 @@ marksman
 
 55.0%
 
-52.1%
+52.5%
 
 0.4%
+
+[![](/images/heroes/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)
+
+tank, support
+
+10
+
+54.6%
+
+52.9%
+
+1.3%
+
+[![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+
+mage
+
+20
+
+53.7%
+
+53.6%
+
+1.3%
+
+[![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
+
+fighter
+
+30
+
+54.1%
+
+53.1%
+
+0.6%
+
+[![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+
+tank
+
+10
+
+53.9%
+
+53.2%
+
+1.6%
 
 [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
@@ -365,23 +365,11 @@ marksman
 
 10
 
-52.8%
+52.7%
 
-53.8%
+53.5%
 
 2.4%
-
-[![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
-
-support
-
-30
-
-52.1%
-
-52.8%
-
-0.6%
 
 [![](/images/heroes/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)
 
@@ -391,9 +379,21 @@ fighter
 
 52.4%
 
-52.2%
+52.5%
 
 0.5%
+
+[![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+
+support
+
+30
+
+52.1%
+
+52.5%
+
+0.6%
 
 [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 
@@ -401,11 +401,35 @@ fighter
 
 30
 
-52.8%
+52.7%
 
-51.6%
+51.9%
 
 0.7%
+
+[![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
+
+marksman
+
+30
+
+52.3%
+
+52.3%
+
+0.5%
+
+[![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+
+fighter
+
+30
+
+52.2%
+
+52.0%
+
+1.0%
 
 [![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
@@ -415,33 +439,33 @@ mage
 
 51.9%
 
-52.4%
+52.3%
 
 0.6%
 
-[![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+[![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
-fighter
+tank
 
-30
+20
 
-52.1%
+52.2%
 
-52.1%
+51.2%
 
-1.0%
+0.3%
 
-[![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
+[![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 marksman
 
 30
 
-52.1%
+52.6%
 
-52.0%
+50.7%
 
-0.5%
+2.0%
 
 [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
@@ -451,33 +475,9 @@ tank, fighter
 
 51.2%
 
-52.8%
-
-0.6%
-
-[![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
-
-marksman
-
-30
-
-52.5%
-
-50.9%
-
-2.0%
-
-[![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
-
-tank
-
-20
-
 52.1%
 
-51.2%
-
-0.3%
+0.6%
 
 [![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
@@ -485,9 +485,9 @@ mage
 
 10
 
-52.3%
+52.4%
 
-50.9%
+50.8%
 
 1.5%
 
@@ -497,7 +497,7 @@ tank, fighter
 
 20
 
-51.8%
+51.9%
 
 51.2%
 
@@ -515,18 +515,6 @@ fighter
 
 0.2%
 
-[![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
-
-mage
-
-10
-
-50.4%
-
-50.8%
-
-0.5%
-
 [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 tank
@@ -535,21 +523,21 @@ tank
 
 50.3%
 
-50.8%
+50.6%
 
 0.3%
 
-[![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 mage
 
-20
+10
 
-50.0%
+50.3%
 
-49.9%
+50.6%
 
-1.7%
+0.5%
 
 [![](/images/heroes/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
@@ -561,19 +549,19 @@ fighter
 
 49.9%
 
-1.4%
+1.3%
 
-[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
+[![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 mage
 
-10
+20
 
-49.5%
+50.0%
 
-49.5%
+49.8%
 
-1.4%
+1.7%
 
 [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
@@ -587,17 +575,17 @@ fighter, assassin
 
 0.4%
 
-[![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
+[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
 
-marksman
+mage
 
-20
+10
 
-49.1%
+49.5%
 
-49.8%
+49.3%
 
-1.5%
+1.4%
 
 [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 
@@ -605,11 +593,23 @@ marksman
 
 30
 
-48.9%
+48.8%
 
 49.9%
 
 0.8%
+
+[![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
+
+marksman
+
+20
+
+49.0%
+
+49.6%
+
+1.5%
 
 [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
@@ -619,21 +619,9 @@ assassin
 
 48.4%
 
-50.0%
+50.2%
 
 1.1%
-
-[![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
-
-fighter
-
-20
-
-48.8%
-
-49.3%
-
-0.6%
 
 ## Which roles are easier
 

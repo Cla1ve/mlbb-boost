@@ -1,6 +1,6 @@
 ---
 title: "Аврора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 49,12% побед, тир D."
+description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 49,11% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aurora.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№99**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№23**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№22**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№98**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№22**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№21**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Аврору
 
@@ -356,15 +356,15 @@ D
 
 ### Кто контрит Аврору
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### С кем Аврора выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kaja.webp)Кайя+2,6%](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/kaja.webp)Кайя+2,8%](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп+1,7%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Харли+1,4%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/harley.webp)Харли+1,5%](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/roger.webp)Роджер+0,9%](https://boostmlbb.ru/heroes/roger.html)
 
 ## Скины Авроры
@@ -511,7 +511,7 @@ D
 
 Кто контрит Аврору в MLBB?
 
-За последние 30 дней Аврору чаще всего обыгрывают Лолита, Одетта, Сабер, Фредрин и Чип.
+За последние 30 дней Аврору чаще всего обыгрывают Лолита, Одетта, Сабер, Чип и Фредрин.
 
 Как играть за Аврору?
 
@@ -519,7 +519,7 @@ D
 
 Какой процент побед у Авроры сейчас?
 
-49,12% в Мифической славе за последние 7 дней и 48,64% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,11% в Мифической славе за последние 7 дней и 48,62% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Авроры?
 
@@ -527,11 +527,11 @@ D
 
 Стоит ли брать Аврору в текущей мете?
 
-Тир D, 99-е место из 134 героев и 23-е среди магов. В турнирах за последний месяц Аврору берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,8% матчей (бан 0,2%) и выигрывает 49,1%.
+Тир D, 98-е место из 134 героев и 22-е среди магов. В турнирах за последний месяц Аврору берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,8% матчей (бан 0,2%) и выигрывает 49,1%.
 
 Какая сборка на Аврору лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл молний», «Кровавые крылья», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Фонарь желаний» выигрывают 53,68% матчей.
+Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл молний», «Кровавые крылья», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Кровавые крылья» и «Божественный меч» выигрывают 55,14% матчей.
 
 Когда последний раз меняли Аврору?
 

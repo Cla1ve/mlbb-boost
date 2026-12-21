@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.12% win rate, tier C."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.18% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.1%
+50.2%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#62**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#13**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#19**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#63**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#20**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **50.9%**![](/images/ranks/Epic.webp)Epic
 2.  **50.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Leomord[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Leomord build
 
@@ -365,16 +365,16 @@ To balance this, we've removed the shield granted in skill 1.
 
 ### Who Leomord counters
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ### Best teammates for Leomord
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+3.6%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+3.3%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.3%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/angela.webp)Angela+1.1%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.0%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+0.9%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## Leomord skins
 
@@ -474,7 +474,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Stronger 
 
 What is Leomord’s win rate right now?
 
-50.12% at Mythical Glory over the last 7 days and 50.16% across all ranks over 30 days, as of 19 December 2026.
+50.18% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Leomord play?
 
@@ -482,11 +482,11 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier C, #62 of 134 heroes and #19 among fighters. In professional games over the last month Leomord is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.2%) and wins 50.1%.
+Tier C, #63 of 134 heroes and #20 among fighters. In professional games over the last month Leomord is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.2%) and wins 50.2%.
 
 What is the best build for Leomord?
 
-A full build: Tough Boots, War Axe, Brute Force Breastplate, Endless Battle, Queen's Wings and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.33% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Endless Battle, Queen's Wings and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.19% of matches.
 
 When was Leomord last changed?
 

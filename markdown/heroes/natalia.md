@@ -1,6 +1,6 @@
 ---
 title: "Наталья MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 49,62% побед, тир D."
+description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 49,51% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natalia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,6%
+49,5%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№111**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№29**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№112**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№30**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№26**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№28**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№29**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -81,7 +81,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Наталью
 
@@ -349,10 +349,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+3,8%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/khufra.webp)Хуфра+3,6%](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/hylos.webp)Хилос+3,6%](https://boostmlbb.ru/heroes/hylos.html)
--   [![](/images/heroes/akai.webp)Акай+3,3%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+3,9%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/floryn.webp)Флорин+3,7%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/akai.webp)Акай+3,7%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/hylos.webp)Хилос+3,5%](https://boostmlbb.ru/heroes/hylos.html)
 
 ## Скины Натальи
 
@@ -384,7 +384,7 @@ D
 
 Какой процент побед у Натальи сейчас?
 
-49,62% в Мифической славе за последние 7 дней и 50,99% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,51% в Мифической славе за последние 7 дней и 50,93% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Натальи?
 
@@ -392,11 +392,11 @@ D
 
 Стоит ли брать Наталью в текущей мете?
 
-Тир D, 111-е место из 134 героев и 26-е среди убийц. В турнирах за последний месяц Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 1,5%) и выигрывает 49,6%.
+Тир D, 112-е место из 134 героев и 26-е среди убийц. В турнирах за последний месяц Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 1,5%) и выигрывает 49,5%.
 
 Какая сборка на Наталью лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Ярость берсерка», «Злобный рык», «Копье Великого дракона» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Ярость берсерка» и «Трезубец» выигрывают 56,28% матчей.
+Полная сборка: «Сапоги-скороходы», «Клинок семи морей», «Ярость берсерка», «Злобный рык», «Копье Великого дракона» и «Клинок отчаяния»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Ярость берсерка» и «Трезубец» выигрывают 55,97% матчей.
 
 Когда последний раз меняли Наталью?
 

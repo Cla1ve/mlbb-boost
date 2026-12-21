@@ -1,6 +1,6 @@
 ---
 title: "Арлотт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 47,54% побед, тир C."
+description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 47,53% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/arlott.html
 language: ru
 ---
@@ -25,7 +25,7 @@ C
 
 Баны
 
-1,2%
+1,1%
 
 Мифическая слава, 7 дней
 
@@ -61,8 +61,8 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,5%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **46,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
 ## Сборка на Арлотта
 
@@ -348,9 +348,9 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+3,9%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/bane.webp)Бэйн+2,8%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/dori.webp)Дори+2,1%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/chip.webp)Чип+4,1%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,7%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,2%](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/aulus.webp)Аулус+2,1%](https://boostmlbb.ru/heroes/aulus.html)
 
 ## Скины Арлотта
@@ -451,7 +451,7 @@ C
 
 Какой процент побед у Арлотта сейчас?
 
-47,54% в Мифической славе за последние 7 дней и 47,71% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,53% в Мифической славе за последние 7 дней и 47,78% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 
@@ -459,11 +459,11 @@ C
 
 Стоит ли брать Арлотта в текущей мете?
 
-Тир C, 59-е место из 134 героев и 18-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,2%) и выигрывает 47,5%.
+Тир C, 59-е место из 134 героев и 18-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 6,6% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,1%) и выигрывает 47,5%.
 
 Какая сборка на Арлотта лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Господство льда», «Оракул», «Наплечник наказания» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Злобный рык» выигрывают 53,20% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Господство льда», «Оракул», «Наплечник наказания» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Злобный рык» выигрывают 53,28% матчей.
 
 Когда последний раз меняли Арлотта?
 

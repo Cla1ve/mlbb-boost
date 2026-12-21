@@ -45,21 +45,22 @@ Parts cost 1,140, assembly adds 680 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/masha.webp)Masha64.3%](https://boostmlbb.ru/en/heroes/masha.html#build)
--   [![](/images/heroes/marcel.webp)Marcel57.7%](https://boostmlbb.ru/en/heroes/marcel.html#build)
--   [![](/images/heroes/belerick.webp)Belerick58.1%](https://boostmlbb.ru/en/heroes/belerick.html#build)
--   [![](/images/heroes/uranus.webp)Uranus59.1%](https://boostmlbb.ru/en/heroes/uranus.html#build)
--   [![](/images/heroes/sun.webp)Sun59.2%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca57.5%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
--   [![](/images/heroes/phoveus.webp)Phoveus56.0%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
--   [![](/images/heroes/badang.webp)Badang57.1%](https://boostmlbb.ru/en/heroes/badang.html#build)
--   [![](/images/heroes/kaja.webp)Kaja56.1%](https://boostmlbb.ru/en/heroes/kaja.html#build)
--   [![](/images/heroes/khufra.webp)Khufra61.9%](https://boostmlbb.ru/en/heroes/khufra.html#build)
--   [![](/images/heroes/hilda.webp)Hilda58.9%](https://boostmlbb.ru/en/heroes/hilda.html#build)
--   [![](/images/heroes/hylos.webp)Hylos55.2%](https://boostmlbb.ru/en/heroes/hylos.html#build)
+-   [![](/images/heroes/marcel.webp)Marcel58.1%](https://boostmlbb.ru/en/heroes/marcel.html#build)
+-   [![](/images/heroes/masha.webp)Masha60.7%](https://boostmlbb.ru/en/heroes/masha.html#build)
+-   [![](/images/heroes/belerick.webp)Belerick57.5%](https://boostmlbb.ru/en/heroes/belerick.html#build)
+-   [![](/images/heroes/uranus.webp)Uranus59.2%](https://boostmlbb.ru/en/heroes/uranus.html#build)
+-   [![](/images/heroes/sun.webp)Sun59.4%](https://boostmlbb.ru/en/heroes/sun.html#build)
+-   [![](/images/heroes/phoveus.webp)Phoveus56.2%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca57.3%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/kaja.webp)Kaja56.3%](https://boostmlbb.ru/en/heroes/kaja.html#build)
+-   [![](/images/heroes/badang.webp)Badang56.2%](https://boostmlbb.ru/en/heroes/badang.html#build)
+-   [![](/images/heroes/khufra.webp)Khufra61.6%](https://boostmlbb.ru/en/heroes/khufra.html#build)
+-   [![](/images/heroes/hilda.webp)Hilda58.0%](https://boostmlbb.ru/en/heroes/hilda.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos54.8%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/grock.webp)Grock51.0%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/hanzo.webp)Hanzo50.6%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
--   [![](/images/heroes/khaleed.webp)Khaleed56.3%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
+-   [![](/images/heroes/hanzo.webp)Hanzo50.4%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
+-   [![](/images/heroes/khaleed.webp)Khaleed55.9%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
+-   [![](/images/heroes/aldous.webp)Aldous61.4%](https://boostmlbb.ru/en/heroes/aldous.html#build)
 
 ## Story
 
@@ -85,4 +86,4 @@ What does Thunder Belt give?
 
 Which heroes build Thunder Belt?
 
-It is in the popular ranked builds of 15 heroes, among them Masha, Marcel, Belerick, Uranus, Sun and Gatotkaca.
+It is in the popular ranked builds of 16 heroes, among them Marcel, Masha, Belerick, Uranus, Sun and Phoveus.

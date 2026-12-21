@@ -1,6 +1,6 @@
 ---
 title: "Баданг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 50,10% побед, тир C."
+description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 50,18% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/badang.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,1%
+50,2%
 
 Выбор
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№53**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№54**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№16**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№16**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№17**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ## Сборка на Баданга
 
@@ -333,8 +333,8 @@ C
 
 -   [![](/images/heroes/saber.webp)Сабер+1,7%](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/natalia.webp)Наталья+1,4%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/silvanna.webp)Сильвана+1,2%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/aldous.webp)Алдос+1,1%](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/aldous.webp)Алдос+1,2%](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/argus.webp)Аргус+1,2%](https://boostmlbb.ru/heroes/argus.html)
 
 ## Скины Баданга
 
@@ -398,7 +398,7 @@ C
 
 Какой процент побед у Баданга сейчас?
 
-50,10% в Мифической славе за последние 7 дней и 50,06% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,18% в Мифической славе за последние 7 дней и 50,06% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Баданга?
 
@@ -406,11 +406,11 @@ C
 
 Стоит ли брать Баданга в текущей мете?
 
-Тир C, 53-е место из 134 героев и 16-е среди бойцов. В турнирах за последний месяц Баданга берут или банят в 5,4% игр; в Мифической славе за 7 дней герой попадает в драфт 19,8% матчей (бан 5,6%) и выигрывает 50,1%.
+Тир C, 54-е место из 134 героев и 16-е среди бойцов. В турнирах за последний месяц Баданга берут или банят в 4,8% игр; в Мифической славе за 7 дней герой попадает в драфт 19,7% матчей (бан 5,6%) и выигрывает 50,2%.
 
 Какая сборка на Баданга лучшая?
 
-Полная сборка: «Прочные сапоги», «Меч охотника на демонов», «Золотой посох», «Коса коррозии», «Злобный рык» и «Золотой метеор»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Древняя кираса» выигрывают 57,13% матчей.
+Полная сборка: «Прочные сапоги», «Меч охотника на демонов», «Золотой посох», «Коса коррозии», «Злобный рык» и «Золотой метеор»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Древняя кираса» выигрывают 56,24% матчей.
 
 Когда последний раз меняли Баданга?
 

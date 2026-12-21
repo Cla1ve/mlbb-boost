@@ -1,6 +1,6 @@
 ---
 title: "Хильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 49,23% побед, тир C."
+description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 49,22% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hilda.html
 language: ru
 ---
@@ -42,7 +42,7 @@ C
 
 1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
 4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
@@ -62,7 +62,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -81,19 +81,17 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ## Сборка на Хильду
 
-Сборка 1Острый ударСборка 2Маскировка, ловляСборка 3живучестьСборка 4стандарт
+### Роум · вампиризм, урон
 
-### Роум · Острый удар
-
-11 010 золота · из прошлого патча
+10 950 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+3.  [_3_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
 4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
@@ -108,115 +106,13 @@ C
 
     Трепет
 
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)
-
-Исцеление
-
-### Роум · Маскировка, ловля
-
-10 460 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Опыт · живучесть
-
-10 870 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Прочность
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-### Роум · стандарт
-
-10 470 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
-6.  [_6_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
 -   ![](/images/mlbb/talents/321.webp)
 
     Стойкость
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Квантовый заряд
+    Ударная волна
 
 
 #### Заклинание
@@ -367,9 +263,9 @@ C
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/silvanna.webp)Сильвана+2,4%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/yin.webp)Инь+2,0%](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг+1,9%](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/zilong.webp)Зилонг+1,9%](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,0%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/yin.webp)Инь+1,9%](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,8%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Скины Хильды
 
@@ -429,7 +325,7 @@ C
 
 Какой процент побед у Хильды сейчас?
 
-49,23% в Мифической славе за последние 7 дней и 50,95% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,22% в Мифической славе за последние 7 дней и 50,87% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Хильды?
 
@@ -437,11 +333,11 @@ C
 
 Стоит ли брать Хильду в текущей мете?
 
-Тир C, 68-е место из 134 героев и 13-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 11,1% матчей (бан 6,5%) и выигрывает 49,2%.
+Тир C, 68-е место из 134 героев и 13-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,4% игр; в Мифической славе за 7 дней герой попадает в драфт 11,1% матчей (бан 6,5%) и выигрывает 49,2%.
 
 Какая сборка на Хильду лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Трепет», «Благословение природы» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Оракул» выигрывают 58,86% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Клинок семи морей», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Трепет», «Стойкость» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Оракул» выигрывают 58,01% матчей.
 
 Когда последний раз меняли Хильду?
 

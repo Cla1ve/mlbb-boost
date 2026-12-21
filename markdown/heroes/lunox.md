@@ -13,7 +13,7 @@ language: ru
 
 B
 
-![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия
+![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия![](/images/mlbb/filters/jungle.webp)Лесв турнирах
 
 Победы
 
@@ -29,7 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№33**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№30**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№8**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№11**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№9**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -60,10 +61,10 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **53,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Люнокс[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +81,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Сборка на Люнокс
 
@@ -373,10 +374,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+5,4%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+4,6%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Валентина+2,4%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/dori.webp)Дори+2,4%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/chip.webp)Чип+5,7%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+4,0%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,2%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/dori.webp)Дори+2,1%](https://boostmlbb.ru/heroes/dori.html)
 
 ## Скины Люнокс
 
@@ -412,19 +413,19 @@ B
 
 Какой процент побед у Люнокс сейчас?
 
-51,97% в Мифической славе за последние 7 дней и 52,13% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+51,97% в Мифической славе за последние 7 дней и 52,14% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Люнокс?
 
-Маг, играет на средней линии.
+Маг, играет на средней линии. В турнирах героя ставят ещё и в лесу (46%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Люнокс в текущей мете?
 
-Тир B, 33-е место из 134 героев и 11-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 21,6% игр; в Мифической славе за 7 дней герой попадает в драфт 11,2% матчей (бан 2,3%) и выигрывает 52,0%.
+Тир B, 30-е место из 134 героев и 11-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 25,4% игр; в Мифической славе за 7 дней герой попадает в драфт 11,1% матчей (бан 2,3%) и выигрывает 52,0%.
 
 Какая сборка на Люнокс лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Пронзающий небеса», «Палочка гения», «Священный кристалл», «Божественный меч» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Божественный меч» выигрывают 56,10% матчей.
+Полная сборка: «Сапоги заклинателя», «Пронзающий небеса», «Палочка гения», «Священный кристалл», «Божественный меч» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Божественный меч» выигрывают 56,49% матчей.
 
 Когда последний раз меняли Люнокс?
 

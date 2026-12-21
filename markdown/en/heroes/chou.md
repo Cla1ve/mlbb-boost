@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.20% win rate, tier B."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.16% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#44**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#11**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#41**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#10**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **45.2%**![](/images/ranks/Epic.webp)Epic
 2.  **45.2%**![](/images/ranks/Legend.webp)Legend
-3.  **44.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **44.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Chou build
 
@@ -357,9 +357,9 @@ We've optimized the responsiveness of weaving Basic Attacks between skills, enha
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/minotaur.webp)Minotaur+1.9%](https://boostmlbb.ru/en/heroes/minotaur.html)
--   [![](/images/heroes/lolita.webp)Lolita+1.6%](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/estes.webp)Estes+1.6%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/lolita.webp)Lolita+1.7%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/estes.webp)Estes+1.5%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Chou skins
 
@@ -393,19 +393,19 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-44.20% at Mythical Glory over the last 7 days and 44.81% across all ranks over 30 days, as of 19 December 2026.
+44.16% at Mythical Glory over the last 7 days and 44.83% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Chou play?
 
-Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (67%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (66%) of the hero's picks over 60 days.
 
 Is Chou strong in the current meta?
 
-Tier B, #44 of 134 heroes and #15 among fighters. In professional games over the last month Chou is picked or banned in 16.2% of them; at Mythical Glory over 7 days the hero is in the draft of 12.6% of matches (banned in 2.1%) and wins 44.2%.
+Tier B, #41 of 134 heroes and #12 among fighters. In professional games over the last month Chou is picked or banned in 18.2% of them; at Mythical Glory over 7 days the hero is in the draft of 12.7% of matches (banned in 2.1%) and wins 44.2%.
 
 What is the best build for Chou?
 
-A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Malefic Roar and Hunter Strike first win 48.56% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Endless Battle first win 51.01% of matches.
 
 When was Chou last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Freya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 53.24% win rate, tier S."
+description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 53.22% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/freya.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-19.7%
+19.8%
 
 Mythical Glory, 7 days
 
@@ -59,18 +59,18 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
+1.  **47.9%**![](/images/ranks/Epic.webp)Epic
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Freya[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## Freya build
 
@@ -407,7 +407,7 @@ A female warrior who infuses weapons with the Power of Einherjar for sustained c
 
 ### Who counters Freya
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Who Freya counters
 
@@ -417,10 +417,10 @@ A female warrior who infuses weapons with the Power of Einherjar for sustained c
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/yve.webp)Yve+3.8%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/harith.webp)Harith+2.4%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/chip.webp)Chip+2.3%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/yve.webp)Yve+3.7%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.2%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Chip+2.4%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/harith.webp)Harith+2.3%](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## Freya skins
 
@@ -464,7 +464,7 @@ There, she would find all the answers she sought, and she would protect her home
 
 Who counters Freya in MLBB?
 
-Over the last 30 days the toughest opponents are Masha, Yve, Ling, Lolita and Harith.
+Over the last 30 days the toughest opponents are Masha, Yve, Lolita, Ling and Harith.
 
 How do you play Freya?
 
@@ -472,7 +472,7 @@ Level "Valkyrie Slash" first and take the ultimate whenever it is available. Str
 
 What is Freya’s win rate right now?
 
-53.24% at Mythical Glory over the last 7 days and 51.03% across all ranks over 30 days, as of 19 December 2026.
+53.22% at Mythical Glory over the last 7 days and 50.99% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Freya play?
 
@@ -480,11 +480,11 @@ Fighter, played in the EXP Lane or in the jungle. In professional games the hero
 
 Is Freya strong in the current meta?
 
-Tier S, #4 of 134 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 90.7% of them; at Mythical Glory over 7 days the hero is in the draft of 33.4% of matches (banned in 19.7%) and wins 53.2%.
+Tier S, #4 of 134 heroes and #2 among fighters. In professional games over the last month Freya is picked or banned in 91.8% of them; at Mythical Glory over 7 days the hero is in the draft of 33.4% of matches (banned in 19.8%) and wins 53.2%.
 
 What is the best build for Freya?
 
-A full build: Tough Boots, Golden Staff, War Axe, Endless Battle, Rose Gold Meteor and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and War Cry and Vengeance. Ranked players who build Golden Staff, War Axe and Endless Battle first win 60.16% of matches.
+A full build: Tough Boots, Golden Staff, War Axe, Endless Battle, Rose Gold Meteor and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and War Cry and Vengeance. Ranked players who build Golden Staff, War Axe and Endless Battle first win 59.99% of matches.
 
 When was Freya last changed?
 

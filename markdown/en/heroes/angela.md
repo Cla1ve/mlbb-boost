@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.55% win rate, tier C."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 49.57% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-49.5%
+49.6%
 
 Pick rate
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **51.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.3%**![](/images/ranks/Legend.webp)Legend
-3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Angela[All counters](https://boostmlbb.ru/#draft)
@@ -367,10 +367,10 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/uranus.webp)Uranus+3.6%](https://boostmlbb.ru/en/heroes/uranus.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+3.6%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.6%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/uranus.webp)Uranus+3.7%](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/akai.webp)Akai+3.5%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/kaja.webp)Kaja+3.4%](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Angela skins
 
@@ -406,7 +406,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-49.55% at Mythical Glory over the last 7 days and 49.92% across all ranks over 30 days, as of 19 December 2026.
+49.57% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Angela play?
 
@@ -414,11 +414,11 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier C, #49 of 134 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 2.8% of them; at Mythical Glory over 7 days the hero is in the draft of 31.0% of matches (banned in 11.6%) and wins 49.5%.
+Tier C, #49 of 134 heroes and #7 among supports. In professional games over the last month Angela is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 31.0% of matches (banned in 11.6%) and wins 49.6%.
 
 What is the best build for Angela?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.72% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.55% of matches.
 
 When was Angela last changed?
 

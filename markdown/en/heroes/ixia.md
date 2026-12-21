@@ -1,6 +1,6 @@
 ---
 title: "Ixia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.55% win rate, tier D."
+description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 50.54% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ixia.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#83**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#85**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+1.  **48.8%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -365,15 +365,15 @@ Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 
 
 ### Who Ixia counters
 
-[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
+[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ### Best teammates for Ixia
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+7.8%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/harith.webp)Harith+4.6%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/baxia.webp)Baxia+4.3%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/diggie.webp)Diggie+7.7%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/baxia.webp)Baxia+4.7%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/harith.webp)Harith+4.4%](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/estes.webp)Estes+2.8%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Ixia skins
@@ -456,7 +456,7 @@ Level "Dual Beam" first and take the ultimate whenever it is available. Stronger
 
 What is Ixia’s win rate right now?
 
-50.55% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 19 December 2026.
+50.54% at Mythical Glory over the last 7 days and 49.97% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Ixia play?
 
@@ -464,11 +464,11 @@ Marksman, played in the Gold Lane.
 
 Is Ixia strong in the current meta?
 
-Tier D, #83 of 134 heroes and #16 among marksmen. In professional games over the last month Ixia is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.6%) and wins 50.5%.
+Tier D, #85 of 134 heroes and #16 among marksmen. In professional games over the last month Ixia is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.6%) and wins 50.5%.
 
 What is the best build for Ixia?
 
-A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Malefic Gun and Sky Piercer, the Marksman emblem with Thrill, Weapons Master and War Cry and Flicker. Ranked players who build Sea Halberd, Sky Piercer and Corrosion Scythe first win 53.43% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Sea Halberd, Malefic Gun and Sky Piercer, the Marksman emblem with Thrill, Weapons Master and War Cry and Flicker. Ranked players who build Sea Halberd, Sky Piercer and Corrosion Scythe first win 53.12% of matches.
 
 When was Ixia last changed?
 

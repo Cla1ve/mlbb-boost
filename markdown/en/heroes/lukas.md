@@ -1,6 +1,6 @@
 ---
 title: "Lukas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 51.52% win rate, tier B."
+description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 51.56% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/lukas.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-51.5%
+51.6%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-13.1%
+12.9%
 
 Mythical Glory, 7 days
 
--   [**#38**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#10**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#11**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#35**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#10**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.8%**![](/images/ranks/Epic.webp)Epic
-2.  **51.6%**![](/images/ranks/Legend.webp)Legend
-3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
+1.  **52.7%**![](/images/ranks/Epic.webp)Epic
+2.  **51.9%**![](/images/ranks/Legend.webp)Legend
+3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -70,9 +70,9 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## Lukas build
 
@@ -392,7 +392,7 @@ To improve Sacred Beast's viability in the current meta, we've increased his sus
 
 ### Who counters Lukas
 
-[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
+[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ### Who Lukas counters
 
@@ -402,10 +402,10 @@ To improve Sacred Beast's viability in the current meta, we've increased his sus
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+4.0%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/chip.webp)Chip+3.6%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/floryn.webp)Floryn+2.1%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/dori.webp)Dori+1.9%](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/phoveus.webp)Phoveus+1.9%](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus+1.6%](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere+1.6%](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ## Lukas skins
 
@@ -477,7 +477,7 @@ In front of the emblem of the sun and sword was a golden-horned beast with its h
 
 Who counters Lukas in MLBB?
 
-Over the last 30 days the toughest opponents are Ling, Natalia, Dori, Helcurt and Zilong.
+Over the last 30 days the toughest opponents are Ling, Natalia, Zilong, Helcurt and Dori.
 
 How do you play Lukas?
 
@@ -485,7 +485,7 @@ Level "Flash Combo" first and take the ultimate whenever it is available. Strong
 
 What is Lukas’s win rate right now?
 
-51.52% at Mythical Glory over the last 7 days and 51.23% across all ranks over 30 days, as of 19 December 2026.
+51.56% at Mythical Glory over the last 7 days and 51.33% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Lukas play?
 
@@ -493,11 +493,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Lukas strong in the current meta?
 
-Tier B, #38 of 134 heroes and #11 among fighters. In professional games over the last month Lukas is picked or banned in 16.7% of them; at Mythical Glory over 7 days the hero is in the draft of 20.1% of matches (banned in 13.1%) and wins 51.5%.
+Tier B, #35 of 134 heroes and #10 among fighters. In professional games over the last month Lukas is picked or banned in 22.9% of them; at Mythical Glory over 7 days the hero is in the draft of 19.8% of matches (banned in 12.9%) and wins 51.6%.
 
 What is the best build for Lukas?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Chastise Pauldron and Immortality, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 55.00% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Chastise Pauldron and Immortality, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 55.33% of matches.
 
 When was Lukas last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Сесилион MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 50,67% побед, тир C."
+description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 50,70% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/cecilion.html
 language: ru
 ---
@@ -70,9 +70,9 @@ C
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
--   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Сесилиона
 
@@ -360,16 +360,16 @@ C
 
 ### Кто контрит Сесилиона
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### С кем Сесилион выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+1,7%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/harley.webp)Харли+1,7%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/harith.webp)Харит+1,1%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/gusion.webp)Госсен+1,1%](https://boostmlbb.ru/heroes/gusion.html)
+-   [![](/images/heroes/harley.webp)Харли+1,8%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,6%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,1%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/harith.webp)Харит+1,0%](https://boostmlbb.ru/heroes/harith.html)
 
 ## Скины Сесилиона
 
@@ -415,7 +415,7 @@ C
 
 Кто контрит Сесилиона в MLBB?
 
-За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Фовиус, Заск и Грок.
+За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Баксий, Заск и Фовиус.
 
 Как играть за Сесилиона?
 
@@ -423,7 +423,7 @@ C
 
 Какой процент побед у Сесилиона сейчас?
 
-50,67% в Мифической славе за последние 7 дней и 50,45% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,70% в Мифической славе за последние 7 дней и 50,42% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Сесилиона?
 
@@ -431,11 +431,11 @@ C
 
 Стоит ли брать Сесилиона в текущей мете?
 
-Тир C, 61-е место из 134 героев и 17-е среди магов. В турнирах за последний месяц Сесилиона берут или банят в 5,8% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,2%) и выигрывает 50,7%.
+Тир C, 61-е место из 134 героев и 17-е среди магов. В турнирах за последний месяц Сесилиона берут или банят в 5,5% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,2%) и выигрывает 50,7%.
 
 Какая сборка на Сесилиона лучшая?
 
-Полная сборка: «Ботинки демона», «Часы судьбы», «Зачарованный талисман», «Фонарь желаний», «Божественный меч» и «Концентрированная энергия»; обычная эмблема с талантами «Вдохновение», «Охотник за скидками» и «Временное правление»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Зачарованный талисман» и «Фонарь желаний» выигрывают 54,43% матчей.
+Полная сборка: «Ботинки демона», «Часы судьбы», «Зачарованный талисман», «Фонарь желаний», «Божественный меч» и «Концентрированная энергия»; обычная эмблема с талантами «Вдохновение», «Охотник за скидками» и «Временное правление»; заклинание «Очищение». В рейтинге с ключевыми предметами «Часы судьбы», «Зачарованный талисман» и «Фонарь желаний» выигрывают 54,07% матчей.
 
 Когда последний раз меняли Сесилиона?
 

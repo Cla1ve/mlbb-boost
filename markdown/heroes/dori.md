@@ -1,6 +1,6 @@
 ---
 title: "Дори MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дори, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дори. Маг, 58,82% побед, тир D."
+description: "Дори, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дори. Маг, 52,12% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/dori.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-58,8%
+52,1%
 
 Выбор
 
@@ -49,18 +49,18 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **44,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **58,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **44,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дори[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -69,19 +69,19 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Дори
 
-Сборка 1Сборка 2
+Сборка 1Сборка 2Сборка 3
 
 Победы
 
-48,7%
+50,4%
 
 Выбор
 
-7,3%
+5,4%
 
 #### Основные предметы
 
@@ -138,11 +138,11 @@ D
 
 Победы
 
-50,1%
+51,4%
 
 Выбор
 
-6,3%
+5,0%
 
 #### Основные предметы
 
@@ -195,6 +195,67 @@ D
 -   ![](/images/mlbb/talents/631.webp)
 
     Смертельное воспламенение
+
+
+Победы
+
+51,8%
+
+Выбор
+
+2,6%
+
+#### Основные предметы
+
+-   [
+
+    ![](/images/mlbb/items/3105.webp)
+
+    Пылающий жезл
+
+
+
+    ](https://boostmlbb.ru/items/glowing-wand.html)
+-   [
+
+    ![](/images/mlbb/items/3110.webp)
+
+    Жезл молний
+
+
+
+    ](https://boostmlbb.ru/items/lightning-truncheon.html)
+-   [
+
+    ![](/images/mlbb/items/3101.webp)
+
+    Божественный меч
+
+
+
+    ](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)Вспышка
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
 
 
 ## Как играть за Дори
@@ -299,7 +360,7 @@ D
 
 ### Кто контрит Дори
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
 ### Кого контрит Дори
 
@@ -309,10 +370,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/phoveus.webp)Фовиус+4,5%](https://boostmlbb.ru/heroes/phoveus.html)
--   [![](/images/heroes/lancelot.webp)Ланселот+4,4%](https://boostmlbb.ru/heroes/lancelot.html)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+4,4%](https://boostmlbb.ru/heroes/lapu-lapu.html)
--   [![](/images/heroes/floryn.webp)Флорин+3,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/floryn.webp)Флорин+3,3%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+2,7%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/harith.webp)Харит+2,7%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,6%](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ## История Дори
 
@@ -324,7 +385,7 @@ D
 
 Кто контрит Дори в MLBB?
 
-За последние 30 дней Дори чаще всего обыгрывают Маша, Наталья, Лолита, Сан и Обсидия.
+За последние 30 дней Дори чаще всего обыгрывают Маша, Наталья, Сан, Лолита и Обсидия.
 
 Как играть за Дори?
 
@@ -332,7 +393,7 @@ D
 
 Какой процент побед у Дори сейчас?
 
-58,82% в Мифической славе за последние 7 дней и 45,24% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+52,12% в Мифической славе за последние 7 дней и 45,76% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Дори?
 
@@ -340,11 +401,11 @@ D
 
 Стоит ли брать Дори в текущей мете?
 
-Тир D, 134-е место из 134 героев и 33-е среди магов. В турнирах за последний месяц Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,0% матчей (бан 0,0%) и выигрывает 58,8%.
+Тир D, 134-е место из 134 героев и 33-е среди магов. В турнирах за последний месяц Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,0% матчей (бан 0,0%) и выигрывает 52,1%.
 
 Какая сборка на Дори лучшая?
 
-Самая популярная сборка в рейтинге: ключевые предметы «Жезл молний», «Палочка гения» и «Священный кристалл», эмблема мага с талантами «Трепет», «Охотник за скидками» и «Смертельное воспламенение» и заклинание «Вспышка». С ней выигрывают 48,74% матчей.
+Самая популярная сборка в рейтинге: ключевые предметы «Жезл молний», «Палочка гения» и «Священный кристалл», эмблема мага с талантами «Трепет», «Охотник за скидками» и «Смертельное воспламенение» и заклинание «Вспышка». С ней выигрывают 50,39% матчей.
 
 Когда последний раз меняли Дори?
 

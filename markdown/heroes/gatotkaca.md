@@ -1,6 +1,6 @@
 ---
 title: "Гатоткача MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 44,00% побед, тир B."
+description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 43,93% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-44,0%
+43,9%
 
 Выбор
 
@@ -29,10 +29,10 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№40**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№43**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№11**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№10**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№11**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **46,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **44,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -81,7 +81,7 @@ B
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ## Сборка на Гатоткачу
 
@@ -313,10 +313,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/angela.webp)Ангела+3,6%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/angela.webp)Ангела+3,8%](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/floryn.webp)Флорин+2,8%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/natalia.webp)Наталья+2,3%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,9%](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Скины Гатоткачи
 
@@ -348,7 +348,7 @@ B
 
 Какой процент побед у Гатоткачи сейчас?
 
-44,00% в Мифической славе за последние 7 дней и 45,34% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+43,93% в Мифической славе за последние 7 дней и 45,28% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Гатоткачи?
 
@@ -356,11 +356,11 @@ B
 
 Стоит ли брать Гатоткачу в текущей мете?
 
-Тир B, 40-е место из 134 героев и 11-е среди танков. В турнирах за последний месяц Гатоткачу берут или банят в 22,6% игр; в Мифической славе за 7 дней герой попадает в драфт 3,4% матчей (бан 0,1%) и выигрывает 44,0%.
+Тир B, 43-е место из 134 героев и 11-е среди танков. В турнирах за последний месяц Гатоткачу берут или банят в 22,9% игр; в Мифической славе за 7 дней герой попадает в драфт 3,4% матчей (бан 0,1%) и выигрывает 43,9%.
 
 Какая сборка на Гатоткачу лучшая?
 
-Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Оракул», «Древняя кираса» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Концентрированная энергия», «Крылья королевы» и «Пронзающий небеса» выигрывают 54,36% матчей.
+Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Оракул», «Древняя кираса» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Концентрированная энергия», «Крылья королевы» и «Пронзающий небеса» выигрывают 53,92% матчей.
 
 Когда последний раз меняли Гатоткачу?
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "source": "https://mlbbhub.com/builds",
  "heroes": {
   "aamon": {
@@ -404,6 +404,36 @@
   },
   "aldous": {
    "builds": [
+    {
+     "id": "ccdc8cff-6a0b-4e06-b521-964a83c84481",
+     "title": "Tanking",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 10670,
+     "items": [
+      "tough-boots",
+      "thunder-belt",
+      "brute-force-breastplate",
+      "dominance-ice",
+      "antique-cuirass",
+      "radiant-armor"
+     ],
+     "core": [
+      "thunder-belt",
+      "brute-force-breastplate"
+     ],
+     "emblem": "support",
+     "talents": [
+      "agility",
+      "pull-yourself-together",
+      "quantum-charge"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38",
+     "stale": false,
+     "published": "2026-12-20"
+    },
     {
      "id": "64743315-73fa-4b7b-859e-24d08475f110",
      "title": "EXP Lane Default",
@@ -9349,6 +9379,38 @@
   "hilda": {
    "builds": [
     {
+     "id": "58a19502-e99f-4144-ae11-86a9941a49c3",
+     "title": "Sustained DPS, Carry",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 10950,
+     "items": [
+      "rapid-boots",
+      "thunder-belt",
+      "blade-of-the-heptaseas",
+      "oracle",
+      "chastise-pauldron",
+      "guardian-helmet"
+     ],
+     "core": [
+      "thunder-belt",
+      "guardian-helmet",
+      "chastise-pauldron",
+      "oracle"
+     ],
+     "emblem": "tank",
+     "talents": [
+      "thrill",
+      "tenacity",
+      "concussive-blast"
+     ],
+     "spell": "revitalize",
+     "patch": "2.2.38",
+     "stale": false,
+     "published": "2026-12-19"
+    },
+    {
      "id": "277ed6f7-ac97-479a-873f-c79e95ecb653",
      "title": "Roam Invade Dire Hit",
      "lane": "Roam",
@@ -9473,6 +9535,33 @@
   },
   "hirara": {
    "builds": [
+    {
+     "id": "0a224234-38c9-400a-a8b8-b7ac7f386374",
+     "title": "damage",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 11950,
+     "items": [
+      "tough-boots",
+      "blade-of-despair",
+      "malefic-roar",
+      "hunter-strike",
+      "war-axe",
+      "sea-halberd"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "thrill",
+      "seasoned-hunter",
+      "killing-spree"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38",
+     "stale": false,
+     "published": "2026-12-20"
+    },
     {
      "id": "194213f3-2524-465e-96cb-1d434fe57f91",
      "title": "Raf's Build",
@@ -16554,6 +16643,37 @@
   },
   "roger": {
    "builds": [
+    {
+     "id": "d7bdcc4a-0b02-42d2-91e7-53b4b7094818",
+     "title": "Attack Speed, Laning",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 10550,
+     "items": [
+      "tough-boots",
+      "demon-hunter-sword",
+      "golden-staff",
+      "sky-piercer",
+      "rose-gold-meteor",
+      "malefic-gun"
+     ],
+     "core": [
+      "demon-hunter-sword",
+      "golden-staff",
+      "malefic-gun"
+     ],
+     "emblem": "marksman",
+     "talents": [
+      "swift",
+      "seasoned-hunter",
+      "killing-spree"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38",
+     "stale": false,
+     "published": "2026-12-19"
+    },
     {
      "id": "e6344980-bbb5-4ceb-a0e3-ab80498a1489",
      "title": "Gold Lane Crit Inspire",

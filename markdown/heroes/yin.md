@@ -1,6 +1,6 @@
 ---
 title: "Инь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 49,71% побед, тир D."
+description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 49,68% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/yin.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№110**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№28**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№111**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№29**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№25**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -62,7 +62,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -81,7 +81,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ## Сборка на Иня
 
@@ -349,8 +349,8 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/hilda.webp)Хильда+2,0%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,9%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/sun.webp)Сан+1,7%](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/gloo.webp)Глу+1,6%](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/change.webp)Чан'Э+1,4%](https://boostmlbb.ru/heroes/change.html)
 
@@ -454,7 +454,7 @@ D
 
 Какой процент побед у Иня сейчас?
 
-49,71% в Мифической славе за последние 7 дней и 49,50% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,68% в Мифической славе за последние 7 дней и 49,42% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Иня?
 
@@ -462,11 +462,11 @@ D
 
 Стоит ли брать Иня в текущей мете?
 
-Тир D, 110-е место из 134 героев и 38-е среди бойцов. В турнирах за последний месяц Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,7% матчей (бан 0,7%) и выигрывает 49,7%.
+Тир D, 111-е место из 134 героев и 38-е среди бойцов. В турнирах за последний месяц Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,8% матчей (бан 0,7%) и выигрывает 49,7%.
 
 Какая сборка на Иня лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Топор войны», «Удар охотника», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Трезубец» и «Топор войны» выигрывают 53,21% матчей.
+Полная сборка: «Сапоги-скороходы», «Топор войны», «Удар охотника», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Трезубец» и «Топор войны» выигрывают 52,59% матчей.
 
 Когда последний раз меняли Иня?
 

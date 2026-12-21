@@ -44,16 +44,16 @@ Blood Wings
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/eudora.webp)Эйдора56,5%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/selena.webp)Селена55,8%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/eudora.webp)Эйдора56,2%](https://boostmlbb.ru/heroes/eudora.html#build)
+-   [![](/images/heroes/selena.webp)Селена55,9%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина52,3%](https://boostmlbb.ru/heroes/valentina.html#build)
--   [![](/images/heroes/yve.webp)Ив52,9%](https://boostmlbb.ru/heroes/yve.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда53,3%](https://boostmlbb.ru/heroes/mathilda.html#build)
--   [![](/images/heroes/aurora.webp)Аврора55,4%](https://boostmlbb.ru/heroes/aurora.html#build)
--   [![](/images/heroes/pharsa.webp)Фаша53,2%](https://boostmlbb.ru/heroes/pharsa.html#build)
--   [![](/images/heroes/faramis.webp)Фарамис57,3%](https://boostmlbb.ru/heroes/faramis.html#build)
--   [![](/images/heroes/vale.webp)Вэйл54,0%](https://boostmlbb.ru/heroes/vale.html#build)
--   [![](/images/heroes/nana.webp)Нана52,3%](https://boostmlbb.ru/heroes/nana.html#build)
+-   [![](/images/heroes/yve.webp)Ив53,2%](https://boostmlbb.ru/heroes/yve.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда53,7%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/aurora.webp)Аврора55,1%](https://boostmlbb.ru/heroes/aurora.html#build)
+-   [![](/images/heroes/pharsa.webp)Фаша52,8%](https://boostmlbb.ru/heroes/pharsa.html#build)
+-   [![](/images/heroes/faramis.webp)Фарамис57,0%](https://boostmlbb.ru/heroes/faramis.html#build)
+-   [![](/images/heroes/vale.webp)Вэйл53,9%](https://boostmlbb.ru/heroes/vale.html#build)
+-   [![](/images/heroes/nana.webp)Нана51,8%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История
 

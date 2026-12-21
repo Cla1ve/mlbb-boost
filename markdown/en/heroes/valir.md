@@ -1,6 +1,6 @@
 ---
 title: "Valir MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.23% win rate, tier B."
+description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 53.25% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/valir.html
 language: en
 ---
@@ -11,13 +11,13 @@ language: en
 
 # Valir
 
-B
+A
 
 ![](/images/mlbb/filters/mage.webp)Mage![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Win rate
 
-53.2%
+53.3%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#26**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#9**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#7**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#24**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#7**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#5**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.8%**![](/images/ranks/Epic.webp)Epic
-2.  **53.7%**![](/images/ranks/Legend.webp)Legend
+1.  **53.7%**![](/images/ranks/Epic.webp)Epic
+2.  **53.6%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+-   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 -   [![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## Valir build
 
@@ -233,7 +233,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who counters Valir
 
-[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
+[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
 
 ### Who Valir counters
 
@@ -243,10 +243,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/hanzo.webp)Hanzo+1.5%](https://boostmlbb.ru/en/heroes/hanzo.html)
 -   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.5%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/hanzo.webp)Hanzo+1.4%](https://boostmlbb.ru/en/heroes/hanzo.html)
--   [![](/images/heroes/aldous.webp)Aldous+1.2%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/baxia.webp)Baxia+1.4%](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Valir skins
 
@@ -286,7 +286,7 @@ Valir's flame, Vale's wind, and Gord's arcane power aggravated the volcano, whic
 
 Who counters Valir in MLBB?
 
-Over the last 30 days the toughest opponents are Fredrinn, Alice, Balmond, Leomord and Thamuz.
+Over the last 30 days the toughest opponents are Fredrinn, Alice, Leomord, Balmond and Thamuz.
 
 How do you play Valir?
 
@@ -294,7 +294,7 @@ Level "Burst Fireball" first and take the ultimate whenever it is available. Str
 
 What is Valir’s win rate right now?
 
-53.23% at Mythical Glory over the last 7 days and 53.64% across all ranks over 30 days, as of 19 December 2026.
+53.25% at Mythical Glory over the last 7 days and 53.62% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Valir play?
 
@@ -302,11 +302,11 @@ Mage, played in the Mid Lane.
 
 Is Valir strong in the current meta?
 
-Tier B, #26 of 134 heroes and #9 among mages. In professional games over the last month Valir is picked or banned in 29.2% of them; at Mythical Glory over 7 days the hero is in the draft of 19.5% of matches (banned in 6.3%) and wins 53.2%.
+Tier A, #24 of 134 heroes and #7 among mages. In professional games over the last month Valir is picked or banned in 31.9% of them; at Mythical Glory over 7 days the hero is in the draft of 19.5% of matches (banned in 6.3%) and wins 53.3%.
 
 What is the best build for Valir?
 
-A full build: Magic Boots, Thunder Belt, Ice Queen Wand, Dominance Ice, Oracle and Immortality, the Common emblem with Agility, Tenacity and Brave Smite and Flicker. Ranked players who build Glowing Wand, Ice Queen Wand and Wishing Lantern first win 59.17% of matches.
+A full build: Magic Boots, Thunder Belt, Ice Queen Wand, Dominance Ice, Oracle and Immortality, the Common emblem with Agility, Tenacity and Brave Smite and Flicker. Ranked players who build Glowing Wand, Ice Queen Wand and Wishing Lantern first win 59.00% of matches.
 
 When was Valir last changed?
 

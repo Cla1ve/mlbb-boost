@@ -1,6 +1,6 @@
 ---
 title: "Kalea MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.71% win rate, tier S."
+description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.76% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/kalea.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-52.7%
+52.8%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-14.7%
+14.8%
 
 Mythical Glory, 7 days
 
--   [**#6**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#5**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#3**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
+2.  **51.1%**![](/images/ranks/Legend.webp)Legend
+3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -388,10 +388,10 @@ Slightly reduced the cast frequency of her control and mobility skills, and adju
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+9.8%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/floryn.webp)Floryn+7.1%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/marcel.webp)Marcel+5.5%](https://boostmlbb.ru/en/heroes/marcel.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+5.1%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/diggie.webp)Diggie+9.6%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/floryn.webp)Floryn+7.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/marcel.webp)Marcel+5.2%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/estes.webp)Estes+5.1%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Kalea skins
 
@@ -467,7 +467,7 @@ Level "Tidal Strike" first and take the ultimate whenever it is available. Stron
 
 What is Kalea’s win rate right now?
 
-52.71% at Mythical Glory over the last 7 days and 51.46% across all ranks over 30 days, as of 19 December 2026.
+52.76% at Mythical Glory over the last 7 days and 51.48% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Kalea play?
 
@@ -475,11 +475,11 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #6 of 134 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 81.0% of them; at Mythical Glory over 7 days the hero is in the draft of 23.0% of matches (banned in 14.7%) and wins 52.7%.
+Tier S, #5 of 134 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 81.3% of them; at Mythical Glory over 7 days the hero is in the draft of 23.1% of matches (banned in 14.8%) and wins 52.8%.
 
 What is the best build for Kalea?
 
-A full build: Rapid Boots, Dominance Ice, Fleeting Time, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Vitality, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Oracle, Flask of the Oasis and Guardian Helmet first win 55.27% of matches.
+A full build: Rapid Boots, Dominance Ice, Fleeting Time, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Vitality, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Oracle, Flask of the Oasis and Guardian Helmet first win 54.91% of matches.
 
 When was Kalea last changed?
 

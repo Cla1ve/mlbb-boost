@@ -1,6 +1,6 @@
 ---
 title: "Леоморд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,12% побед, тир C."
+description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,18% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/leomord.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,1%
+50,2%
 
 Выбор
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№62**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№13**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№19**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№63**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№14**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№20**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -63,7 +63,7 @@ C
 1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Леоморда[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Сборка на Леоморда
 
@@ -365,16 +365,16 @@ C
 
 ### Кого контрит Леоморд
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### С кем Леоморд выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/joy.webp)Джой+3,6%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Джой+3,3%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/floryn.webp)Флорин+1,3%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/angela.webp)Ангела+1,1%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/dyrroth.webp)Дариус+1,0%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+0,9%](https://boostmlbb.ru/heroes/dyrroth.html)
 
 ## Скины Леоморда
 
@@ -474,7 +474,7 @@ C
 
 Какой процент побед у Леоморда сейчас?
 
-50,12% в Мифической славе за последние 7 дней и 50,16% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,18% в Мифической славе за последние 7 дней и 50,18% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 
@@ -482,11 +482,11 @@ C
 
 Стоит ли брать Леоморда в текущей мете?
 
-Тир C, 62-е место из 134 героев и 19-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 3,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,2%) и выигрывает 50,1%.
+Тир C, 63-е место из 134 героев и 20-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,2%) и выигрывает 50,2%.
 
 Какая сборка на Леоморда лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Бесконечная битва», «Крылья королевы» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Бесконечная битва» выигрывают 56,33% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Бесконечная битва», «Крылья королевы» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Бесконечная битва» выигрывают 56,19% матчей.
 
 Когда последний раз меняли Леоморда?
 

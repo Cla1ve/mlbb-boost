@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.52% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 55.55% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **56.8%**![](/images/ranks/Epic.webp)Epic
-2.  **56.3%**![](/images/ranks/Legend.webp)Legend
-3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
+1.  **56.5%**![](/images/ranks/Epic.webp)Epic
+2.  **56.5%**![](/images/ranks/Legend.webp)Legend
+3.  **54.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -343,10 +343,10 @@ Improved Khufra's poke capability in the early to mid game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+3.6%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.9%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/saber.webp)Saber+2.9%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/kalea.webp)Kalea+2.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## Khufra skins
 
@@ -386,7 +386,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Stro
 
 What is Khufra’s win rate right now?
 
-55.52% at Mythical Glory over the last 7 days and 55.44% across all ranks over 30 days, as of 19 December 2026.
+55.55% at Mythical Glory over the last 7 days and 55.51% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Khufra play?
 
@@ -394,11 +394,11 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #67 of 134 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 5.2%) and wins 55.5%.
+Tier C, #67 of 134 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.3% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 5.2%) and wins 55.5%.
 
 What is the best build for Khufra?
 
-A full build: Tough Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.92% of matches.
+A full build: Tough Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.57% of matches.
 
 When was Khufra last changed?
 

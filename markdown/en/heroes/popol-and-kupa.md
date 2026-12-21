@@ -1,6 +1,6 @@
 ---
 title: "Popol and Kupa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 51.40% win rate, tier D."
+description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 51.50% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/popol-and-kupa.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.4%
+51.5%
 
 Pick rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#116**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#32**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#32**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#20**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.0%**![](/images/ranks/Epic.webp)Epic
-2.  **52.2%**![](/images/ranks/Legend.webp)Legend
-3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
+1.  **53.2%**![](/images/ranks/Epic.webp)Epic
+2.  **52.3%**![](/images/ranks/Legend.webp)Legend
+3.  **52.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -375,10 +375,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.5%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/lesley.webp)Lesley+2.5%](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/granger.webp)Granger+2.2%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/clint.webp)Clint+2.0%](https://boostmlbb.ru/en/heroes/clint.html)
+-   [![](/images/heroes/lesley.webp)Lesley+2.8%](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/harith.webp)Harith+2.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/granger.webp)Granger+2.6%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/clint.webp)Clint+2.3%](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## Popol and Kupa skins
 
@@ -440,7 +440,7 @@ Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. St
 
 What is Popol and Kupa’s win rate right now?
 
-51.40% at Mythical Glory over the last 7 days and 51.38% across all ranks over 30 days, as of 19 December 2026.
+51.50% at Mythical Glory over the last 7 days and 51.55% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Popol and Kupa play?
 
@@ -448,11 +448,11 @@ Marksman, played in the Gold Lane or in the jungle.
 
 Is Popol and Kupa strong in the current meta?
 
-Tier D, #116 of 134 heroes and #20 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.4%) and wins 51.4%.
+Tier D, #116 of 134 heroes and #20 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.4%) and wins 51.5%.
 
 What is the best build for Popol and Kupa?
 
-A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Golden Staff, Corrosion Scythe and Demon Hunter Sword first win 54.15% of matches.
+A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Windtalker, Blade of Despair and Berserker's Fury first win 55.87% of matches.
 
 When was Popol and Kupa last changed?
 

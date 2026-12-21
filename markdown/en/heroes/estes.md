@@ -1,6 +1,6 @@
 ---
 title: "Estes MLBB guide: build, combos and counters | MLBB Boost"
-description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.68% win rate, tier B."
+description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.71% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/estes.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#35**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#40**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
--   [**#10**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#11**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.1%**![](/images/ranks/Epic.webp)Epic
-2.  **52.8%**![](/images/ranks/Legend.webp)Legend
-3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **52.5%**![](/images/ranks/Legend.webp)Legend
+3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Estes[All counters](https://boostmlbb.ru/#draft)
@@ -364,9 +364,9 @@ Enhanced Estes's sustained healing and the ability to protect fragile heroes.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+5.0%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/atlas.webp)Atlas+4.9%](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+4.3%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/kalea.webp)Kalea+5.1%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/atlas.webp)Atlas+4.7%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+4.0%](https://boostmlbb.ru/en/heroes/carmilla.html)
 -   [![](/images/heroes/saber.webp)Saber+3.9%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Estes skins
@@ -403,7 +403,7 @@ Level "Moonlight Immersion" first and take the ultimate whenever it is available
 
 What is Estes’s win rate right now?
 
-52.68% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 19 December 2026.
+52.71% at Mythical Glory over the last 7 days and 52.54% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Estes play?
 
@@ -411,11 +411,11 @@ Support, played on roam. In professional games the hero also goes in the Mid Lan
 
 Is Estes strong in the current meta?
 
-Tier B, #35 of 134 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 8.9% of them; at Mythical Glory over 7 days the hero is in the draft of 42.3% of matches (banned in 36.4%) and wins 52.7%.
+Tier B, #40 of 134 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 8.0% of them; at Mythical Glory over 7 days the hero is in the draft of 42.3% of matches (banned in 36.4%) and wins 52.7%.
 
 What is the best build for Estes?
 
-A full build: Rapid Boots, Flask of the Oasis, Enchanted Talisman, Fleeting Time, Winter Crown and Chastise Pauldron, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 58.30% of matches.
+A full build: Rapid Boots, Flask of the Oasis, Enchanted Talisman, Fleeting Time, Winter Crown and Chastise Pauldron, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 57.77% of matches.
 
 When was Estes last changed?
 

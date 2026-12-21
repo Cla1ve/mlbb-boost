@@ -1,6 +1,6 @@
 ---
 title: "Бальмонд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,58% побед, тир D."
+description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 45,59% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/balmond.html
 language: ru
 ---
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№127**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№35**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№36**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№43**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **45,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **45,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 -   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ## Сборка на Бальмонда
 
@@ -345,11 +345,11 @@ D
 
 ### Кто контрит Бальмонда
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
 
 ### Кого контрит Бальмонд
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Бальмонд выигрывает чаще
 
@@ -357,8 +357,8 @@ D
 
 -   [![](/images/heroes/sun.webp)Сан+2,4%](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/angela.webp)Ангела+2,2%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/hanabi.webp)Ханаби+1,6%](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,5%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби+1,9%](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,7%](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Скины Бальмонда
 
@@ -424,7 +424,7 @@ D
 
 Кто контрит Бальмонда в MLBB?
 
-За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Бартс, Лукас, Чип и Фредрин.
+За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Бартс, Лукас, Чип и Мартис.
 
 Как играть за Бальмонда?
 
@@ -432,7 +432,7 @@ D
 
 Какой процент побед у Бальмонда сейчас?
 
-45,58% в Мифической славе за последние 7 дней и 46,11% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+45,59% в Мифической славе за последние 7 дней и 46,00% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Бальмонда?
 
@@ -444,7 +444,7 @@ D
 
 Какая сборка на Бальмонда лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Господство льда», «Кираса грубой силы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Оракул» выигрывают 52,16% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Господство льда», «Кираса грубой силы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Оракул» выигрывают 51,33% матчей.
 
 Когда последний раз меняли Бальмонда?
 

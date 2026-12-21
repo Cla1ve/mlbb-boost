@@ -1,6 +1,6 @@
 ---
 title: "Хаябуса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 47,92% побед, тир C."
+description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 47,85% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hayabusa.html
 language: ru
 ---
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№65**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№66**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№13**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -382,10 +382,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/joy.webp)Джой+1,2%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/edith.webp)Эдит+1,0%](https://boostmlbb.ru/heroes/edith.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,0%](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/dyrroth.webp)Дариус+0,8%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/joy.webp)Джой+1,4%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+0,9%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/edith.webp)Эдит+0,8%](https://boostmlbb.ru/heroes/edith.html)
+-   [![](/images/heroes/belerick.webp)Белерик+0,8%](https://boostmlbb.ru/heroes/belerick.html)
 
 ## Скины Хаябусы
 
@@ -455,7 +455,7 @@ C
 
 Какой процент побед у Хаябусы сейчас?
 
-47,92% в Мифической славе за последние 7 дней и 48,08% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,85% в Мифической славе за последние 7 дней и 48,09% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Хаябусы?
 
@@ -463,11 +463,11 @@ C
 
 Стоит ли брать Хаябусу в текущей мете?
 
-Тир C, 65-е место из 134 героев и 12-е среди убийц. В турнирах за последний месяц Хаябусу берут или банят в 3,7% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 0,7%) и выигрывает 47,9%.
+Тир C, 66-е место из 134 героев и 13-е среди убийц. В турнирах за последний месяц Хаябусу берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 8,7% матчей (бан 0,7%) и выигрывает 47,9%.
 
 Какая сборка на Хаябусу лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Злобный рык» выигрывают 51,23% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Злобный рык» выигрывают 51,37% матчей.
 
 Когда последний раз меняли Хаябусу?
 

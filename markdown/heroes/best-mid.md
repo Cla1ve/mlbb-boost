@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие мидеры MLBB
 
-31 герой · Обновлено 19 декабря
+31 герой · Обновлено 20 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди мидеров сейчас лидируют Чжусинь, Кимми и Эйдора. Чжусинь: 49,8% побед и бан в 0,4% матчей Мифической славы за 7 дней. В списке 31 герой, из них 6 в тире S или A.
+Среди мидеров сейчас лидируют Чжусинь, Кимми и Эйдора. Чжусинь: 49,8% побед и бан в 0,4% матчей Мифической славы за 7 дней. В списке 31 герой, из них 7 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -143,7 +143,7 @@ A
 
 Баны
 
-30,4%
+30,3%
 
 [
 
@@ -209,7 +209,7 @@ A
 
 0,4%
 
-68,9%
+65,5%
 
 2
 
@@ -223,7 +223,7 @@ A
 
 0,5%
 
-56,0%
+50,3%
 
 3
 
@@ -235,9 +235,9 @@ A
 
 1,6%
 
-30,4%
+30,3%
 
-33,1%
+31,6%
 
 4
 
@@ -251,21 +251,21 @@ A
 
 2,6%
 
-35,7%
+35,8%
 
 5
 
-[![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
 A
 
-50,4%
+53,3%
 
-1,7%
+1,3%
 
-3,6%
+6,3%
 
-29,7%
+31,9%
 
 6
 
@@ -279,21 +279,21 @@ A
 
 0,3%
 
-35,6%
+35,9%
 
 7
 
-[![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+[![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
-B
+A
 
-53,2%
+50,5%
 
-1,3%
+1,7%
 
-6,3%
+3,6%
 
-29,2%
+26,6%
 
 8
 
@@ -301,13 +301,13 @@ B
 
 B
 
-43,6%
+43,5%
 
 0,2%
 
 0,1%
 
-31,2%
+32,5%
 
 9
 
@@ -321,23 +321,9 @@ B
 
 2,3%
 
-21,6%
+25,4%
 
 10
-
-[![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
-
-B
-
-52,7%
-
-0,6%
-
-36,4%
-
-8,9%
-
-11
 
 [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
@@ -349,35 +335,49 @@ B
 
 3,5%
 
-10,6%
+15,1%
 
-12
+11
 
-[![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
 B
 
-50,5%
+52,7%
 
-0,1%
+0,6%
 
-0,0%
+36,4%
 
-13,0%
+8,0%
 
-13
+12
 
 [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 B
 
-53,5%
+53,6%
 
 0,7%
 
-7,2%
+7,1%
 
-13,0%
+14,4%
+
+13
+
+[![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+
+B
+
+50,4%
+
+0,1%
+
+0,0%
+
+13,1%
 
 14
 
@@ -385,13 +385,13 @@ B
 
 C
 
-47,7%
+47,6%
 
-1,2%
+1,3%
 
 2,5%
 
-5,5%
+6,8%
 
 15
 
@@ -405,7 +405,7 @@ C
 
 0,2%
 
-5,8%
+5,5%
 
 16
 
@@ -433,7 +433,7 @@ D
 
 2,1%
 
-0,7%
+0,6%
 
 18
 
@@ -479,20 +479,6 @@ D
 
 21
 
-[![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
-
-D
-
-51,9%
-
-0,4%
-
-0,2%
-
-0,5%
-
-22
-
 [![](/images/heroes/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)
 
 D
@@ -504,6 +490,20 @@ D
 0,2%
 
 0,2%
+
+22
+
+[![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
+
+D
+
+51,9%
+
+0,4%
+
+0,2%
+
+0,5%
 
 23
 
@@ -517,7 +517,7 @@ D
 
 0,1%
 
-1,2%
+1,1%
 
 24
 
@@ -525,7 +525,7 @@ D
 
 D
 
-50,8%
+50,6%
 
 0,5%
 
@@ -539,13 +539,13 @@ D
 
 D
 
-50,0%
+49,8%
 
 0,1%
 
-0,4%
+0,3%
 
-0,7%
+0,6%
 
 26
 
@@ -595,7 +595,7 @@ D
 
 D
 
-45,7%
+45,6%
 
 0,1%
 
@@ -623,7 +623,7 @@ D
 
 D
 
-58,8%
+52,1%
 
 0,0%
 
@@ -634,8 +634,8 @@ D
 ## Что собирают чаще всего
 
 -   [![](/images/mlbb/items/3105.webp)Пылающий жезлу 20 из 31](https://boostmlbb.ru/items/glowing-wand.html)
--   [![](/images/mlbb/items/3101.webp)Божественный мечу 11 из 31](https://boostmlbb.ru/items/divine-glaive.html)
--   [![](/images/mlbb/items/3110.webp)Жезл молнийу 11 из 31](https://boostmlbb.ru/items/lightning-truncheon.html)
+-   [![](/images/mlbb/items/3101.webp)Божественный мечу 13 из 31](https://boostmlbb.ru/items/divine-glaive.html)
+-   [![](/images/mlbb/items/3110.webp)Жезл молнийу 10 из 31](https://boostmlbb.ru/items/lightning-truncheon.html)
 -   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 8 из 31](https://boostmlbb.ru/items/sky-piercer.html)
 -   [![](/images/mlbb/items/3111.webp)Палочка генияу 8 из 31](https://boostmlbb.ru/items/genius-wand.html)
 -   [![](/images/mlbb/items/2106.webp)Зачарованный талисману 7 из 31](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -648,9 +648,9 @@ D
 
 1.  [![](/images/heroes/rafaela.webp)Рафаэль54,3%](https://boostmlbb.ru/heroes/rafaela.html)
 2.  [![](/images/heroes/valir.webp)Валир53,9%](https://boostmlbb.ru/heroes/valir.html)
-3.  [![](/images/heroes/zhask.webp)Заск53,3%](https://boostmlbb.ru/heroes/zhask.html)
+3.  [![](/images/heroes/zhask.webp)Заск53,2%](https://boostmlbb.ru/heroes/zhask.html)
 4.  [![](/images/heroes/gord.webp)Горд52,5%](https://boostmlbb.ru/heroes/gord.html)
-5.  [![](/images/heroes/cyclops.webp)Циклоп52,2%](https://boostmlbb.ru/heroes/cyclops.html)
+5.  [![](/images/heroes/cyclops.webp)Циклоп52,1%](https://boostmlbb.ru/heroes/cyclops.html)
 6.  [![](/images/heroes/lunox.webp)Люнокс52,1%](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Кто обыгрывает мидеров
@@ -668,7 +668,7 @@ D
 
 Кто лучший мидер в MLBB сейчас?
 
-Чжусинь: тир A, 49,8% побед, бан в 0,4% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 19 декабря 2026 года.
+Чжусинь: тир A, 49,8% побед, бан в 0,4% матчей Мифической славы за 7 дней. Следом идут Кимми и Эйдора. Данные на 20 декабря 2026 года.
 
 Что выбрать новичку среди мидеров?
 
@@ -676,12 +676,12 @@ D
 
 Каких мидеров чаще всего банят?
 
-Эстес (36,4%), Эйдора (30,4%) и Рафаэль (7,2%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эстес (36,4%), Эйдора (30,3%) и Рафаэль (7,1%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько мидеров в Mobile Legends?
 
-31 из 134 героев на 19 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
+31 из 134 героев на 20 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
 
 Какие предметы чаще всего собирают на мидерах?
 
-В самой частой сборке героя чаще всего встречаются «Пылающий жезл» (у 20 из 31), «Божественный меч» (у 11 из 31) и «Жезл молний» (у 11 из 31). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Пылающий жезл» (у 20 из 31), «Божественный меч» (у 13 из 31) и «Жезл молний» (у 10 из 31). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».

@@ -45,8 +45,9 @@ Parts cost 1,680, assembly adds 460 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/argus.webp)Argus65.5%](https://boostmlbb.ru/en/heroes/argus.html#build)
--   [![](/images/heroes/natalia.webp)Natalia60.4%](https://boostmlbb.ru/en/heroes/natalia.html#build)
+-   [![](/images/heroes/sun.webp)Sun56.0%](https://boostmlbb.ru/en/heroes/sun.html#build)
+-   [![](/images/heroes/argus.webp)Argus65.8%](https://boostmlbb.ru/en/heroes/argus.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia60.0%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 
 ## Story
 
@@ -72,4 +73,4 @@ What does Great Dragon Spear give?
 
 Which heroes build Great Dragon Spear?
 
-It is in the popular ranked builds of 2 heroes, among them Argus and Natalia.
+It is in the popular ranked builds of 3 heroes, among them Sun, Argus and Natalia.

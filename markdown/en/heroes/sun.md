@@ -1,6 +1,6 @@
 ---
 title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.36% win rate, tier B."
+description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 52.37% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
 ---
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-61.3%
+61.2%
 
 Mythical Glory, 7 days
 
--   [**#32**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#8**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#9**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#36**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#11**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.5%**![](/images/ranks/Epic.webp)Epic
-2.  **54.4%**![](/images/ranks/Legend.webp)Legend
-3.  **55.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **53.7%**![](/images/ranks/Legend.webp)Legend
+3.  **55.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **54.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Sun[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## Sun build
 
@@ -391,7 +391,7 @@ We've noticed that roaming Sun takes too many resources away from his teammates,
 
 ### Who Sun counters
 
-[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
+[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ### Best teammates for Sun
 
@@ -399,8 +399,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/x-borg.webp)X.Borg+2.6%](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/balmond.webp)Balmond+2.4%](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/terizla.webp)Terizla+2.4%](https://boostmlbb.ru/en/heroes/terizla.html)
--   [![](/images/heroes/cici.webp)Cici+2.3%](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/cici.webp)Cici+2.4%](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/terizla.webp)Terizla+2.2%](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ## Sun skins
 
@@ -500,7 +500,7 @@ Level "Endless Variety" first and take the ultimate whenever it is available. St
 
 What is Sun’s win rate right now?
 
-52.36% at Mythical Glory over the last 7 days and 53.60% across all ranks over 30 days, as of 19 December 2026.
+52.37% at Mythical Glory over the last 7 days and 53.51% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Sun play?
 
@@ -508,11 +508,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Sun strong in the current meta?
 
-Tier B, #32 of 134 heroes and #9 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.3% of matches (banned in 61.3%) and wins 52.4%.
+Tier B, #36 of 134 heroes and #11 among fighters. In professional games over the last month Sun is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 76.2% of matches (banned in 61.2%) and wins 52.4%.
 
 What is the best build for Sun?
 
-A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Windtalker, the Assassin emblem with Rupture, Master Assassin and Killing Spree and Flicker. Ranked players who build Corrosion Scythe, Windtalker and Sea Halberd first win 60.00% of matches.
+A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Sea Halberd and Windtalker, the Assassin emblem with Rupture, Master Assassin and Killing Spree and Flicker. Ranked players who build Corrosion Scythe, Windtalker and Great Dragon Spear first win 55.99% of matches.
 
 When was Sun last changed?
 

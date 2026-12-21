@@ -1,6 +1,6 @@
 ---
 title: "Заск MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Заск, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Заска. Маг, 51,85% побед, тир D."
+description: "Заск, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Заска. Маг, 51,89% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/zhask.html
 language: ru
 ---
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Заска
 
@@ -331,10 +331,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harley.webp)Харли+2,6%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/harley.webp)Харли+2,7%](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп+2,1%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/natalia.webp)Наталья+2,0%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+1,6%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,9%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,8%](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Скины Заска
 
@@ -396,7 +396,7 @@ D
 
 Какой процент побед у Заска сейчас?
 
-51,85% в Мифической славе за последние 7 дней и 52,52% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+51,89% в Мифической славе за последние 7 дней и 52,49% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Заска?
 
@@ -408,7 +408,7 @@ D
 
 Какая сборка на Заска лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Палочка гения», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Священный кристалл» выигрывают 57,56% матчей.
+Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Палочка гения», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Священный кристалл» выигрывают 57,06% матчей.
 
 Когда последний раз меняли Заска?
 

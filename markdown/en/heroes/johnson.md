@@ -1,6 +1,6 @@
 ---
 title: "Johnson MLBB guide: build, combos and counters | MLBB Boost"
-description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 47.86% win rate, tier D."
+description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 47.83% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/johnson.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.9%
+47.8%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.3%**![](/images/ranks/Epic.webp)Epic
-2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+1.  **50.2%**![](/images/ranks/Epic.webp)Epic
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -341,16 +341,16 @@ The Sustained Damage dealt by the electrified zones left behind by Skill 2 and t
 
 ### Who Johnson counters
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 
 ### Best teammates for Johnson
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/silvanna.webp)Silvanna+1.8%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/change.webp)Chang'e+1.6%](https://boostmlbb.ru/en/heroes/change.html)
--   [![](/images/heroes/julian.webp)Julian+1.6%](https://boostmlbb.ru/en/heroes/julian.html)
--   [![](/images/heroes/alpha.webp)Alpha+1.6%](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.8%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/zhask.webp)Zhask+1.8%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/julian.webp)Julian+1.7%](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.7%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## Johnson skins
 
@@ -430,7 +430,7 @@ Level "Electromagnetic Waves" first and take the ultimate whenever it is availab
 
 What is Johnson’s win rate right now?
 
-47.86% at Mythical Glory over the last 7 days and 49.77% across all ranks over 30 days, as of 19 December 2026.
+47.83% at Mythical Glory over the last 7 days and 49.70% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Johnson play?
 
@@ -438,11 +438,11 @@ Tank and support, played on roam.
 
 Is Johnson strong in the current meta?
 
-Tier D, #96 of 134 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 1.0%) and wins 47.9%.
+Tier D, #96 of 134 heroes and #18 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 1.0%) and wins 47.8%.
 
 What is the best build for Johnson?
 
-A full build: Magic Boots, Fleeting Time, Dominance Ice, Blade Armor, Athena's Shield and Immortality, the Tank emblem with Firmness, Tenacity and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 56.64% of matches.
+A full build: Magic Boots, Fleeting Time, Dominance Ice, Blade Armor, Athena's Shield and Immortality, the Tank emblem with Firmness, Tenacity and Concussive Blast and Petrify. Ranked players who build Dominance Ice, Antique Cuirass and Blade Armor first win 55.83% of matches.
 
 When was Johnson last changed?
 

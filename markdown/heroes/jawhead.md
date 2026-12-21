@@ -1,6 +1,6 @@
 ---
 title: "Кусака MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,18% побед, тир D."
+description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,19% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/jawhead.html
 language: ru
 ---
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -69,10 +69,10 @@ D
 ### Кто контрит Кусаку[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 -   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
--   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ## Сборка на Кусаку
 
@@ -295,7 +295,7 @@ D
 
 ### Кто контрит Кусаку
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 
 ### Кого контрит Кусака
 
@@ -305,10 +305,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/rafaela.webp)Рафаэль+2,3%](https://boostmlbb.ru/heroes/rafaela.html)
--   [![](/images/heroes/sun.webp)Сан+1,9%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/estes.webp)Эстес+1,9%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/lolita.webp)Лолита+1,8%](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+2,5%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/estes.webp)Эстес+2,3%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/belerick.webp)Белерик+2,0%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/sun.webp)Сан+1,7%](https://boostmlbb.ru/heroes/sun.html)
 
 ## Скины Кусаки
 
@@ -336,7 +336,7 @@ D
 
 Кто контрит Кусаку в MLBB?
 
-За последние 30 дней Кусаку чаще всего обыгрывают Сабер, Арлотт, Нолан, Грейнджер и Зилонг.
+За последние 30 дней Кусаку чаще всего обыгрывают Сабер, Нолан, Зилонг, Арлотт и Грейнджер.
 
 Как играть за Кусаку?
 
@@ -344,7 +344,7 @@ D
 
 Какой процент побед у Кусаки сейчас?
 
-47,18% в Мифической славе за последние 7 дней и 48,14% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,19% в Мифической славе за последние 7 дней и 48,23% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Кусаки?
 
@@ -356,7 +356,7 @@ D
 
 Какая сборка на Кусаку лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Древняя кираса», «Наплечник наказания», «Защитный шлем» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Удар охотника» и «Злобный рык» выигрывают 57,31% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Древняя кираса», «Наплечник наказания», «Защитный шлем» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Удар охотника» и «Злобный рык» выигрывают 57,75% матчей.
 
 Когда последний раз меняли Кусаку?
 

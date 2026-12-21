@@ -52,14 +52,12 @@ Rose Gold Meteor
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/freya.webp)Фрейя62,6%](https://boostmlbb.ru/heroes/freya.html#build)
--   [![](/images/heroes/aulus.webp)Аулус57,4%](https://boostmlbb.ru/heroes/aulus.html#build)
--   [![](/images/heroes/dyrroth.webp)Дариус54,3%](https://boostmlbb.ru/heroes/dyrroth.html#build)
--   [![](/images/heroes/aldous.webp)Алдос62,4%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/bane.webp)Бэйн58,4%](https://boostmlbb.ru/heroes/bane.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван61,0%](https://boostmlbb.ru/heroes/wanwan.html#build)
--   [![](/images/heroes/roger.webp)Роджер55,2%](https://boostmlbb.ru/heroes/roger.html#build)
--   [![](/images/heroes/zilong.webp)Зилонг52,9%](https://boostmlbb.ru/heroes/zilong.html#build)
+-   [![](/images/heroes/freya.webp)Фрейя62,7%](https://boostmlbb.ru/heroes/freya.html#build)
+-   [![](/images/heroes/aulus.webp)Аулус57,2%](https://boostmlbb.ru/heroes/aulus.html#build)
+-   [![](/images/heroes/dyrroth.webp)Дариус54,1%](https://boostmlbb.ru/heroes/dyrroth.html#build)
+-   [![](/images/heroes/bane.webp)Бэйн58,1%](https://boostmlbb.ru/heroes/bane.html#build)
+-   [![](/images/heroes/roger.webp)Роджер55,4%](https://boostmlbb.ru/heroes/roger.html#build)
+-   [![](/images/heroes/zilong.webp)Зилонг50,0%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## Изменения в патчах
 
@@ -103,4 +101,4 @@ Rose Gold Meteor
 
 Каким героям собирать предмет «Золотой метеор»?
 
-Предмет есть в популярных сборках 8 героев в рейтинге, среди них Фрейя, Аулус, Дариус, Алдос, Бэйн и Ванван.
+Предмет есть в популярных сборках 6 героев в рейтинге, среди них Фрейя, Аулус, Дариус, Бэйн, Роджер и Зилонг.

@@ -1,6 +1,6 @@
 ---
 title: "Зилонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 44,82% побед, тир D."
+description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 44,69% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/zilong.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,8%
+44,7%
 
 Выбор
 
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **45,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **44,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Зилонга[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
 ## Сборка на Зилонга
 
@@ -377,16 +377,16 @@ D
 
 ### Кого контрит Зилонг
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### С кем Зилонг выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/gloo.webp)Глу+2,9%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/belerick.webp)Белерик+2,4%](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/baxia.webp)Баксий+2,0%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/hilda.webp)Хильда+1,9%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/gloo.webp)Глу+2,4%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/belerick.webp)Белерик+2,2%](https://boostmlbb.ru/heroes/belerick.html)
+-   [![](/images/heroes/lolita.webp)Лолита+1,8%](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/alice.webp)Алиса+1,8%](https://boostmlbb.ru/heroes/alice.html)
 
 ## Скины Зилонга
 
@@ -436,7 +436,7 @@ D
 
 Какой процент побед у Зилонга сейчас?
 
-44,82% в Мифической славе за последние 7 дней и 46,09% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+44,69% в Мифической славе за последние 7 дней и 46,09% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Зилонга?
 
@@ -444,11 +444,11 @@ D
 
 Стоит ли брать Зилонга в текущей мете?
 
-Тир D, 133-е место из 134 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,6% матчей (бан 0,3%) и выигрывает 44,8%.
+Тир D, 133-е место из 134 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,7% матчей (бан 0,3%) и выигрывает 44,7%.
 
 Какая сборка на Зилонга лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Ярость берсерка», «Копье Великого дракона» и «Пронзающий небеса»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 52,18% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Ярость берсерка», «Копье Великого дракона» и «Пронзающий небеса»; эмблема убийцы с талантами «Фатальность», «Мастер-убийца» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 52,23% матчей.
 
 Когда последний раз меняли Зилонга?
 

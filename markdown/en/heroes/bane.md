@@ -1,6 +1,6 @@
 ---
 title: "Bane MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.95% win rate, tier D."
+description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 51.93% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/bane.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-52.0%
+51.9%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#109**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#27**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#110**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#28**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#26**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#37**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.8%**![](/images/ranks/Epic.webp)Epic
-2.  **52.1%**![](/images/ranks/Legend.webp)Legend
+2.  **52.3%**![](/images/ranks/Legend.webp)Legend
 3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Bane build
 
@@ -347,10 +347,10 @@ We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/arlott.webp)Arlott+2.8%](https://boostmlbb.ru/en/heroes/arlott.html)
--   [![](/images/heroes/sora.webp)Sora+2.8%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong+2.1%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+-   [![](/images/heroes/arlott.webp)Arlott+2.7%](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/sora.webp)Sora+2.7%](https://boostmlbb.ru/en/heroes/sora.html)
 -   [![](/images/heroes/kaja.webp)Kaja+2.1%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/masha.webp)Masha+2.0%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## Bane skins
 
@@ -406,7 +406,7 @@ Level "Crab Claw Cannon" first and take the ultimate whenever it is available. E
 
 What is Bane’s win rate right now?
 
-51.95% at Mythical Glory over the last 7 days and 51.88% across all ranks over 30 days, as of 19 December 2026.
+51.93% at Mythical Glory over the last 7 days and 51.94% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Bane play?
 
@@ -414,11 +414,11 @@ Fighter and mage, played in the EXP Lane or in the jungle.
 
 Is Bane strong in the current meta?
 
-Tier D, #109 of 134 heroes and #37 among fighters. In professional games over the last month Bane is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 52.0%.
+Tier D, #110 of 134 heroes and #37 among fighters. In professional games over the last month Bane is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 51.9%.
 
 What is the best build for Bane?
 
-A full build: Tough Boots, Endless Battle, War Axe, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build War Axe, Sky Piercer and Blade of Despair first win 55.13% of matches.
+A full build: Tough Boots, Endless Battle, War Axe, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build War Axe, Sky Piercer and Blade of Despair first win 54.74% of matches.
 
 When was Bane last changed?
 

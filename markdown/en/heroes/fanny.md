@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 41.94% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 41.84% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-41.9%
+41.8%
 
 Pick rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#20**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#6**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#6**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#4**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **44.0%**![](/images/ranks/Epic.webp)Epic
+1.  **43.9%**![](/images/ranks/Epic.webp)Epic
 2.  **44.6%**![](/images/ranks/Legend.webp)Legend
-3.  **42.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **42.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **42.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -76,14 +76,14 @@ Mythical Glory, 7 days
 
 ### Best teammates for Fanny
 
--   [![](/images/heroes/dori.webp)Dori+2.4%](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/bruno.webp)Bruno+2.1%](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/dori.webp)Dori+2.0%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/natan.webp)Natan+2.0%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.8%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 ## Fanny build
 
@@ -328,10 +328,10 @@ Fanny has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/dori.webp)Dori+2.4%](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/bruno.webp)Bruno+2.1%](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/natan.webp)Natan+1.9%](https://boostmlbb.ru/en/heroes/natan.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.6%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/dori.webp)Dori+2.0%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/natan.webp)Natan+2.0%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.8%](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ## Fanny skins
 
@@ -377,7 +377,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-41.94% at Mythical Glory over the last 7 days and 42.95% across all ranks over 30 days, as of 19 December 2026.
+41.84% at Mythical Glory over the last 7 days and 43.01% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Fanny play?
 
@@ -385,8 +385,8 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier A, #20 of 134 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 45.9% of them; at Mythical Glory over 7 days the hero is in the draft of 9.9% of matches (banned in 1.8%) and wins 41.9%.
+Tier A, #20 of 134 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 47.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.0% of matches (banned in 1.8%) and wins 41.8%.
 
 What is the best build for Fanny?
 
-A full build: Tough Boots, Blade of the Heptaseas, Malefic Roar, Rose Gold Meteor, Sea Halberd and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, War Axe and Malefic Roar first win 45.67% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Malefic Roar, Rose Gold Meteor, Sea Halberd and Blade of Despair, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Roar first win 51.44% of matches.

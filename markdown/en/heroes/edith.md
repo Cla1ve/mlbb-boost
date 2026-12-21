@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.4%**![](/images/ranks/Epic.webp)Epic
-2.  **54.0%**![](/images/ranks/Legend.webp)Legend
+2.  **53.9%**![](/images/ranks/Legend.webp)Legend
 3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Edith[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Edith build
 
@@ -367,8 +367,8 @@ Slightly increased the hero's mid-to-late game mobility.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/estes.webp)Estes+1.7%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/sun.webp)Sun+1.6%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt+1.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## Edith skins
@@ -469,7 +469,7 @@ Level "Earth Shatter" first and take the ultimate whenever it is available. Stro
 
 What is Edith’s win rate right now?
 
-52.24% at Mythical Glory over the last 7 days and 53.12% across all ranks over 30 days, as of 19 December 2026.
+52.24% at Mythical Glory over the last 7 days and 53.15% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Edith play?
 
@@ -481,7 +481,7 @@ Tier D, #124 of 134 heroes and #23 among tanks. In professional games over the l
 
 What is the best build for Edith?
 
-A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Golden Staff, the Tank emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Radiant Armor and Feather of Heaven first win 59.28% of matches.
+A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Golden Staff, the Tank emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Feather of Heaven and Radiant Armor first win 59.89% of matches.
 
 When was Edith last changed?
 

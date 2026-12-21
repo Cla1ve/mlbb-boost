@@ -1,6 +1,6 @@
 ---
 title: "Маша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 59,46% побед, тир S."
+description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 59,51% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/masha.html
 language: ru
 ---
@@ -25,14 +25,14 @@ S
 
 Баны
 
-58,1%
+57,9%
 
 Мифическая слава, 7 дней
 
--   [**№1**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№3**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№1**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№1**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№1**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№2**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **54,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **54,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **57,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **57,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **58,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **59,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -81,7 +81,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ## Сборка на Машу
 
@@ -385,10 +385,10 @@ S
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/xavier.webp)Ксавьер+2,0%](https://boostmlbb.ru/heroes/xavier.html)
 -   [![](/images/heroes/bane.webp)Бэйн+2,0%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/saber.webp)Сабер+1,8%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг+1,7%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,0%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/xavier.webp)Ксавьер+1,7%](https://boostmlbb.ru/heroes/xavier.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,7%](https://boostmlbb.ru/heroes/freya.html)
 
 ## Скины Маши
 
@@ -424,7 +424,7 @@ S
 
 Какой процент побед у Маши сейчас?
 
-59,46% в Мифической славе за последние 7 дней и 58,42% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+59,51% в Мифической славе за последние 7 дней и 58,32% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Маши?
 
@@ -432,11 +432,11 @@ S
 
 Стоит ли брать Машу в текущей мете?
 
-Тир S, 1-е место из 134 героев и 1-е среди танков. В турнирах за последний месяц Машу берут или банят в 91,9% игр; в Мифической славе за 7 дней герой попадает в драфт 64,0% матчей (бан 58,1%) и выигрывает 59,5%.
+Тир S, 3-е место из 134 героев и 1-е среди танков. В турнирах за последний месяц Машу берут или банят в 79,3% игр; в Мифической славе за 7 дней герой попадает в драфт 63,8% матчей (бан 57,9%) и выигрывает 59,5%.
 
 Какая сборка на Машу лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Штормовой пояс», «Защитный шлем», «Меч охотника на демонов» и «Золотой посох»; эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Штормовой пояс», «Коса коррозии» и «Защитный шлем» выигрывают 64,29% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Штормовой пояс», «Защитный шлем», «Меч охотника на демонов» и «Золотой посох»; эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Штормовой пояс», «Коса коррозии» и «Защитный шлем» выигрывают 60,73% матчей.
 
 Когда последний раз меняли Машу?
 

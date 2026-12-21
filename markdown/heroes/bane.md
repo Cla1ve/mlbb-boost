@@ -1,6 +1,6 @@
 ---
 title: "Бэйн MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 51,95% побед, тир D."
+description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 51,93% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/bane.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-52,0%
+51,9%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№109**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№27**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№110**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№28**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№26**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -62,7 +62,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -81,7 +81,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ## Сборка на Бэйна
 
@@ -347,10 +347,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/arlott.webp)Арлотт+2,8%](https://boostmlbb.ru/heroes/arlott.html)
--   [![](/images/heroes/sora.webp)Сора+2,8%](https://boostmlbb.ru/heroes/sora.html)
--   [![](/images/heroes/yu-zhong.webp)Чонг+2,1%](https://boostmlbb.ru/heroes/yu-zhong.html)
+-   [![](/images/heroes/arlott.webp)Арлотт+2,7%](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/sora.webp)Сора+2,7%](https://boostmlbb.ru/heroes/sora.html)
 -   [![](/images/heroes/kaja.webp)Кайя+2,1%](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/masha.webp)Маша+2,0%](https://boostmlbb.ru/heroes/masha.html)
 
 ## Скины Бэйна
 
@@ -406,7 +406,7 @@ D
 
 Какой процент побед у Бэйна сейчас?
 
-51,95% в Мифической славе за последние 7 дней и 51,88% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+51,93% в Мифической славе за последние 7 дней и 51,94% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Бэйна?
 
@@ -414,11 +414,11 @@ D
 
 Стоит ли брать Бэйна в текущей мете?
 
-Тир D, 109-е место из 134 героев и 37-е среди бойцов. В турнирах за последний месяц Бэйна берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,2%) и выигрывает 52,0%.
+Тир D, 110-е место из 134 героев и 37-е среди бойцов. В турнирах за последний месяц Бэйна берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,2%) и выигрывает 51,9%.
 
 Какая сборка на Бэйна лучшая?
 
-Полная сборка: «Прочные сапоги», «Бесконечная битва», «Топор войны», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Клинок отчаяния» выигрывают 55,13% матчей.
+Полная сборка: «Прочные сапоги», «Бесконечная битва», «Топор войны», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Клинок отчаяния» выигрывают 54,74% матчей.
 
 Когда последний раз меняли Бэйна?
 

@@ -1,6 +1,6 @@
 ---
 title: "Paquito MLBB guide: build, combos and counters | MLBB Boost"
-description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.11% win rate, tier S."
+description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 50.14% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/paquito.html
 language: en
 ---
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#13**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#4**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#4**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#5**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#3**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **50.1%**![](/images/ranks/Legend.webp)Legend
+3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Paquito[All counters](https://boostmlbb.ru/#draft)
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## Paquito build
 
@@ -396,10 +396,10 @@ To let this skill‑based Fighter unleash combos more frequently, we've made adj
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+1.6%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/masha.webp)Masha+1.0%](https://boostmlbb.ru/en/heroes/masha.html)
--   [![](/images/heroes/bane.webp)Bane+0.9%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/guinevere.webp)Guinevere+0.9%](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/alice.webp)Alice+1.5%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/bane.webp)Bane+1.0%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/guinevere.webp)Guinevere+1.0%](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/masha.webp)Masha+0.9%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## Paquito skins
 
@@ -457,7 +457,7 @@ Level "Jab" first and take the ultimate whenever it is available. Even through t
 
 What is Paquito’s win rate right now?
 
-50.11% at Mythical Glory over the last 7 days and 49.99% across all ranks over 30 days, as of 19 December 2026.
+50.14% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Paquito play?
 
@@ -465,11 +465,11 @@ Fighter and assassin, played in the EXP Lane or in the jungle. In professional g
 
 Is Paquito strong in the current meta?
 
-Tier S, #13 of 134 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 62.6% of them; at Mythical Glory over 7 days the hero is in the draft of 20.6% of matches (banned in 8.0%) and wins 50.1%.
+Tier S, #13 of 134 heroes and #5 among fighters. In professional games over the last month Paquito is picked or banned in 60.7% of them; at Mythical Glory over 7 days the hero is in the draft of 20.6% of matches (banned in 8.0%) and wins 50.1%.
 
 What is the best build for Paquito?
 
-A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Wings and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 55.73% of matches.
+A full build: Rapid Boots, Hunter Strike, Malefic Roar, Sky Piercer, Queen's Wings and Sea Halberd, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 55.83% of matches.
 
 When was Paquito last changed?
 

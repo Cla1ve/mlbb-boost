@@ -1,6 +1,6 @@
 ---
 title: "Dori MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dori in Mobile Legends: ranked build, skill combos, how to play and who counters Dori. Mage, 58.82% win rate, tier D."
+description: "Dori in Mobile Legends: ranked build, skill combos, how to play and who counters Dori. Mage, 52.12% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/dori.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-58.8%
+52.1%
 
 Pick rate
 
@@ -49,18 +49,18 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **44.0%**![](/images/ranks/Epic.webp)Epic
-2.  **47.4%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **58.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **44.3%**![](/images/ranks/Epic.webp)Epic
+2.  **47.8%**![](/images/ranks/Legend.webp)Legend
+3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Dori[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -69,19 +69,19 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Dori build
 
-Build 1Build 2
+Build 1Build 2Build 3
 
 Win rate
 
-48.7%
+50.4%
 
 Pick rate
 
-7.3%
+5.4%
 
 #### Core items
 
@@ -138,11 +138,11 @@ Mage
 
 Win rate
 
-50.1%
+51.4%
 
 Pick rate
 
-6.3%
+5.0%
 
 #### Core items
 
@@ -195,6 +195,67 @@ Mage
 -   ![](/images/mlbb/talents/631.webp)
 
     Lethal Ignition
+
+
+Win rate
+
+51.8%
+
+Pick rate
+
+2.6%
+
+#### Core items
+
+-   [
+
+    ![](/images/mlbb/items/3105.webp)
+
+    Glowing Wand
+
+
+
+    ](https://boostmlbb.ru/en/items/glowing-wand.html)
+-   [
+
+    ![](/images/mlbb/items/3110.webp)
+
+    Lightning Truncheon
+
+
+
+    ](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+-   [
+
+    ![](/images/mlbb/items/3101.webp)
+
+    Divine Glaive
+
+
+
+    ](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Spell
+
+![](/images/mlbb/spells/20100.webp)Flicker
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
 
 
 ## How to play Dori
@@ -303,7 +364,7 @@ Dori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captai
 
 ### Who counters Dori
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ### Who Dori counters
 
@@ -313,10 +374,10 @@ Dori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captai
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/phoveus.webp)Phoveus+4.5%](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/lancelot.webp)Lancelot+4.4%](https://boostmlbb.ru/en/heroes/lancelot.html)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+4.4%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
--   [![](/images/heroes/floryn.webp)Floryn+3.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/harith.webp)Harith+2.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.6%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ## Dori story
 
@@ -328,7 +389,7 @@ The stage manager who waves her banner to protect her troupe and the smiles on e
 
 Who counters Dori in MLBB?
 
-Over the last 30 days the toughest opponents are Masha, Natalia, Lolita, Sun and Obsidia.
+Over the last 30 days the toughest opponents are Masha, Natalia, Sun, Lolita and Obsidia.
 
 How do you play Dori?
 
@@ -336,7 +397,7 @@ Level "Banner Twirl" first and take the ultimate whenever it is available. Stron
 
 What is Dori’s win rate right now?
 
-58.82% at Mythical Glory over the last 7 days and 45.24% across all ranks over 30 days, as of 19 December 2026.
+52.12% at Mythical Glory over the last 7 days and 45.76% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Dori play?
 
@@ -344,11 +405,11 @@ Mage, played in the Mid Lane.
 
 Is Dori strong in the current meta?
 
-Tier D, #134 of 134 heroes and #33 among mages. In professional games over the last month Dori is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.0% of matches (banned in 0.0%) and wins 58.8%.
+Tier D, #134 of 134 heroes and #33 among mages. In professional games over the last month Dori is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.0% of matches (banned in 0.0%) and wins 52.1%.
 
 What is the best build for Dori?
 
-The most popular ranked build: Lightning Truncheon, Genius Wand and Holy Crystal as core items, the Mage emblem with Thrill, Bargain Hunter and Lethal Ignition, and Flicker. It wins 48.74% of matches.
+The most popular ranked build: Lightning Truncheon, Genius Wand and Holy Crystal as core items, the Mage emblem with Thrill, Bargain Hunter and Lethal Ignition, and Flicker. It wins 50.39% of matches.
 
 When was Dori last changed?
 

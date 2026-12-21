@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-1.1%
+1.2%
 
 Mythical Glory, 7 days
 
--   [**#81**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#24**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#84**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#25**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **50.7%**![](/images/ranks/Legend.webp)Legend
-3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.5%**![](/images/ranks/Legend.webp)Legend
+3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## X.Borg build
 
@@ -348,9 +348,9 @@ New: Damage Dealt +4%
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/sun.webp)Sun+2.6%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/aldous.webp)Aldous+2.4%](https://boostmlbb.ru/en/heroes/aldous.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.9%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/aldous.webp)Aldous+2.2%](https://boostmlbb.ru/en/heroes/aldous.html)
 -   [![](/images/heroes/cici.webp)Cici+1.9%](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## X.Borg skins
 
@@ -424,7 +424,7 @@ Level "Fire Missiles" first and take the ultimate whenever it is available. Stro
 
 What is X.Borg’s win rate right now?
 
-48.95% at Mythical Glory over the last 7 days and 49.87% across all ranks over 30 days, as of 19 December 2026.
+48.95% at Mythical Glory over the last 7 days and 49.89% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does X.Borg play?
 
@@ -432,11 +432,11 @@ Fighter, played in the EXP Lane.
 
 Is X.Borg strong in the current meta?
 
-Tier D, #81 of 134 heroes and #24 among fighters. In professional games over the last month X.Borg is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 6.0% of matches (banned in 1.1%) and wins 49.0%.
+Tier D, #84 of 134 heroes and #25 among fighters. In professional games over the last month X.Borg is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 1.2%) and wins 49.0%.
 
 What is the best build for X.Borg?
 
-A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Fighter emblem with Thrill, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.47% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Fighter emblem with Thrill, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.57% of matches.
 
 When was X.Borg last changed?
 

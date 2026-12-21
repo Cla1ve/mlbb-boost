@@ -1,6 +1,6 @@
 ---
 title: "Benedetta MLBB guide: build, combos and counters | MLBB Boost"
-description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 50.86% win rate, tier D."
+description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 50.72% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/benedetta.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.9%
+50.7%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.4%**![](/images/ranks/Epic.webp)Epic
-2.  **52.8%**![](/images/ranks/Legend.webp)Legend
+2.  **52.5%**![](/images/ranks/Legend.webp)Legend
 3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## Benedetta build
 
@@ -341,7 +341,7 @@ When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly 
 
 ### Who counters Benedetta
 
-[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ### Who Benedetta counters
 
@@ -351,10 +351,10 @@ When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.5%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/thamuz.webp)Thamuz+2.2%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/alice.webp)Alice+2.6%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+2.3%](https://boostmlbb.ru/en/heroes/thamuz.html)
 -   [![](/images/heroes/julian.webp)Julian+1.8%](https://boostmlbb.ru/en/heroes/julian.html)
--   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/sun.webp)Sun+1.6%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Benedetta skins
 
@@ -408,7 +408,7 @@ This is not just a battle between her and the Abyss, it is also a war between he
 
 Who counters Benedetta in MLBB?
 
-Over the last 30 days the toughest opponents are Alpha, X.Borg, Silvanna, Atlas and Ixia.
+Over the last 30 days the toughest opponents are Alpha, X.Borg, Silvanna, Atlas and Hanabi.
 
 How do you play Benedetta?
 
@@ -416,7 +416,7 @@ Level "Phantom Slash" first and take the ultimate whenever it is available. Stro
 
 What is Benedetta’s win rate right now?
 
-50.86% at Mythical Glory over the last 7 days and 52.02% across all ranks over 30 days, as of 19 December 2026.
+50.72% at Mythical Glory over the last 7 days and 52.04% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Benedetta play?
 
@@ -424,11 +424,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Benedetta strong in the current meta?
 
-Tier D, #94 of 134 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 0.4%) and wins 50.9%.
+Tier D, #94 of 134 heroes and #32 among fighters. In professional games over the last month Benedetta is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 0.4%) and wins 50.7%.
 
 What is the best build for Benedetta?
 
-A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Malefic Roar, Blade of Despair and Sea Halberd, the Fighter emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Blade of the Heptaseas, Malefic Roar and Hunter Strike first win 55.04% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Malefic Roar, Blade of Despair and Sea Halberd, the Fighter emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Blade of the Heptaseas, Malefic Roar and Hunter Strike first win 55.34% of matches.
 
 When was Benedetta last changed?
 

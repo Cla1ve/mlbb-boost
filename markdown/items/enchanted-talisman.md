@@ -1,6 +1,6 @@
 ---
 title: "Зачарованный талисман в MLBB: цена 2070, сборка и эффект | MLBB Boost"
-description: "Зачарованный талисман (Enchanted Talisman) в Mobile Legends: 2 070 золота, +75 магическая сила, +300 ОЗ, +15% сокращение перезарядки. Собирают Эсмеральда, Селена и Лилия."
+description: "Зачарованный талисман (Enchanted Talisman) в Mobile Legends: 2 070 золота, +75 магическая сила, +300 ОЗ, +15% сокращение перезарядки. Собирают Эсмеральда, Селена и Валир."
 canonical: https://boostmlbb.ru/items/enchanted-talisman.html
 language: ru
 ---
@@ -54,20 +54,19 @@ Enchanted Talisman
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/esmeralda.webp)Эсмеральда55,2%](https://boostmlbb.ru/heroes/esmeralda.html#build)
--   [![](/images/heroes/selena.webp)Селена53,2%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда55,1%](https://boostmlbb.ru/heroes/esmeralda.html#build)
+-   [![](/images/heroes/selena.webp)Селена53,4%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/valir.webp)Валир56,3%](https://boostmlbb.ru/heroes/valir.html#build)
 -   [![](/images/heroes/lylia.webp)Лилия52,0%](https://boostmlbb.ru/heroes/lylia.html#build)
--   [![](/images/heroes/valir.webp)Валир56,5%](https://boostmlbb.ru/heroes/valir.html#build)
--   [![](/images/heroes/estes.webp)Эстес58,3%](https://boostmlbb.ru/heroes/estes.html#build)
--   [![](/images/heroes/xavier.webp)Ксавьер60,7%](https://boostmlbb.ru/heroes/xavier.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль61,3%](https://boostmlbb.ru/heroes/rafaela.html#build)
--   [![](/images/heroes/angela.webp)Ангела56,7%](https://boostmlbb.ru/heroes/angela.html#build)
--   [![](/images/heroes/cecilion.webp)Сесилион54,4%](https://boostmlbb.ru/heroes/cecilion.html#build)
--   [![](/images/heroes/cyclops.webp)Циклоп57,6%](https://boostmlbb.ru/heroes/cyclops.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда53,3%](https://boostmlbb.ru/heroes/mathilda.html#build)
--   [![](/images/heroes/faramis.webp)Фарамис56,8%](https://boostmlbb.ru/heroes/faramis.html#build)
--   [![](/images/heroes/luo-yi.webp)Ло Йи48,9%](https://boostmlbb.ru/heroes/luo-yi.html#build)
--   [![](/images/heroes/dori.webp)Дори50,1%](https://boostmlbb.ru/heroes/dori.html#build)
+-   [![](/images/heroes/xavier.webp)Ксавьер61,2%](https://boostmlbb.ru/heroes/xavier.html#build)
+-   [![](/images/heroes/estes.webp)Эстес57,8%](https://boostmlbb.ru/heroes/estes.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль61,0%](https://boostmlbb.ru/heroes/rafaela.html#build)
+-   [![](/images/heroes/angela.webp)Ангела56,5%](https://boostmlbb.ru/heroes/angela.html#build)
+-   [![](/images/heroes/cecilion.webp)Сесилион54,1%](https://boostmlbb.ru/heroes/cecilion.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда53,7%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/cyclops.webp)Циклоп57,7%](https://boostmlbb.ru/heroes/cyclops.html#build)
+-   [![](/images/heroes/luo-yi.webp)Ло Йи49,0%](https://boostmlbb.ru/heroes/luo-yi.html#build)
+-   [![](/images/heroes/dori.webp)Дори51,4%](https://boostmlbb.ru/heroes/dori.html#build)
 
 ## Изменения в патчах
 
@@ -113,4 +112,4 @@ Enchanted Talisman
 
 Каким героям собирать предмет «Зачарованный талисман»?
 
-Предмет есть в популярных сборках 14 героев в рейтинге, среди них Эсмеральда, Селена, Лилия, Валир, Эстес и Ксавьер.
+Предмет есть в популярных сборках 13 героев в рейтинге, среди них Эсмеральда, Селена, Валир, Лилия, Ксавьер и Эстес.

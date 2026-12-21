@@ -51,12 +51,12 @@ Parts cost 1,150, assembly adds 880 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin56.3%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
--   [![](/images/heroes/alice.webp)Alice56.8%](https://boostmlbb.ru/en/heroes/alice.html#build)
--   [![](/images/heroes/cecilion.webp)Cecilion54.4%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
--   [![](/images/heroes/karina.webp)Karina62.4%](https://boostmlbb.ru/en/heroes/karina.html#build)
--   [![](/images/heroes/hylos.webp)Hylos55.2%](https://boostmlbb.ru/en/heroes/hylos.html#build)
--   [![](/images/heroes/cyclops.webp)Cyclops60.0%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin56.7%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
+-   [![](/images/heroes/alice.webp)Alice56.7%](https://boostmlbb.ru/en/heroes/alice.html#build)
+-   [![](/images/heroes/cecilion.webp)Cecilion54.1%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
+-   [![](/images/heroes/karina.webp)Karina62.5%](https://boostmlbb.ru/en/heroes/karina.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos54.8%](https://boostmlbb.ru/en/heroes/hylos.html#build)
+-   [![](/images/heroes/cyclops.webp)Cyclops59.9%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
 
 ## Story
 

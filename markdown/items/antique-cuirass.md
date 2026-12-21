@@ -47,15 +47,15 @@ Antique Cuirass
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/carmilla.webp)Кармилла56,9%](https://boostmlbb.ru/heroes/carmilla.html#build)
--   [![](/images/heroes/atlas.webp)Атлас55,8%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/phoveus.webp)Фовиус56,0%](https://boostmlbb.ru/heroes/phoveus.html#build)
--   [![](/images/heroes/badang.webp)Баданг57,1%](https://boostmlbb.ru/heroes/badang.html#build)
--   [![](/images/heroes/diggie.webp)Дигги58,5%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/grock.webp)Грок53,8%](https://boostmlbb.ru/heroes/grock.html#build)
--   [![](/images/heroes/johnson.webp)Джонсон56,6%](https://boostmlbb.ru/heroes/johnson.html#build)
--   [![](/images/heroes/baxia.webp)Баксий51,8%](https://boostmlbb.ru/heroes/baxia.html#build)
--   [![](/images/heroes/chip.webp)Чип54,5%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/carmilla.webp)Кармилла56,8%](https://boostmlbb.ru/heroes/carmilla.html#build)
+-   [![](/images/heroes/atlas.webp)Атлас55,6%](https://boostmlbb.ru/heroes/atlas.html#build)
+-   [![](/images/heroes/phoveus.webp)Фовиус56,2%](https://boostmlbb.ru/heroes/phoveus.html#build)
+-   [![](/images/heroes/badang.webp)Баданг56,2%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/diggie.webp)Дигги59,1%](https://boostmlbb.ru/heroes/diggie.html#build)
+-   [![](/images/heroes/grock.webp)Грок53,9%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон55,8%](https://boostmlbb.ru/heroes/johnson.html#build)
+-   [![](/images/heroes/chip.webp)Чип54,8%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/baxia.webp)Баксий49,8%](https://boostmlbb.ru/heroes/baxia.html#build)
 -   [![](/images/heroes/franco.webp)Франко49,1%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## Изменения в патчах

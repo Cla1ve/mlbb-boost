@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#90**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#89**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#21**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#20**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.1%**![](/images/ranks/Epic.webp)Epic
-2.  **51.8%**![](/images/ranks/Legend.webp)Legend
+1.  **52.2%**![](/images/ranks/Epic.webp)Epic
+2.  **51.7%**![](/images/ranks/Legend.webp)Legend
 3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Cyclops build
 
@@ -340,9 +340,9 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/novaria.webp)Novaria+2.5%](https://boostmlbb.ru/en/heroes/novaria.html)
 -   [![](/images/heroes/vale.webp)Vale+2.4%](https://boostmlbb.ru/en/heroes/vale.html)
--   [![](/images/heroes/kagura.webp)Kagura+2.1%](https://boostmlbb.ru/en/heroes/kagura.html)
+-   [![](/images/heroes/novaria.webp)Novaria+2.2%](https://boostmlbb.ru/en/heroes/novaria.html)
+-   [![](/images/heroes/gord.webp)Gord+2.2%](https://boostmlbb.ru/en/heroes/gord.html)
 -   [![](/images/heroes/zhask.webp)Zhask+2.1%](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ## Cyclops skins
@@ -375,7 +375,7 @@ Level "Planets Attack" first and take the ultimate whenever it is available. Str
 
 What is Cyclops’s win rate right now?
 
-51.42% at Mythical Glory over the last 7 days and 51.77% across all ranks over 30 days, as of 19 December 2026.
+51.42% at Mythical Glory over the last 7 days and 51.76% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Cyclops play?
 
@@ -383,11 +383,11 @@ Mage, played in the Mid Lane.
 
 Is Cyclops strong in the current meta?
 
-Tier D, #90 of 134 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 0.5%) and wins 51.4%.
+Tier D, #89 of 134 heroes and #21 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 0.5%) and wins 51.4%.
 
 What is the best build for Cyclops?
 
-A full build: Magic Boots, Enchanted Talisman, Concentrated Energy, Wishing Lantern, Divine Glaive and Glowing Wand, the Mage emblem with Inspire, Seasoned Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Concentrated Energy and Glowing Wand first win 57.59% of matches.
+A full build: Magic Boots, Enchanted Talisman, Concentrated Energy, Wishing Lantern, Divine Glaive and Glowing Wand, the Mage emblem with Inspire, Seasoned Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Concentrated Energy and Glowing Wand first win 57.73% of matches.
 
 When was Cyclops last changed?
 

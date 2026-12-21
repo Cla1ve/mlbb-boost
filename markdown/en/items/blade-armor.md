@@ -43,9 +43,8 @@ Parts cost 1,070, assembly adds 840 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/grock.webp)Grock54.1%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/johnson.webp)Johnson56.6%](https://boostmlbb.ru/en/heroes/johnson.html#build)
--   [![](/images/heroes/terizla.webp)Terizla57.0%](https://boostmlbb.ru/en/heroes/terizla.html#build)
+-   [![](/images/heroes/grock.webp)Grock53.8%](https://boostmlbb.ru/en/heroes/grock.html#build)
+-   [![](/images/heroes/johnson.webp)Johnson55.8%](https://boostmlbb.ru/en/heroes/johnson.html#build)
 
 ## Story
 
@@ -71,4 +70,4 @@ What does Blade Armor give?
 
 Which heroes build Blade Armor?
 
-It is in the popular ranked builds of 3 heroes, among them Grock, Johnson and Terizla.
+It is in the popular ranked builds of 2 heroes, among them Grock and Johnson.

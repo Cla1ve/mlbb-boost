@@ -25,12 +25,12 @@ D
 
 Баны
 
-1,1%
+1,2%
 
 Мифическая слава, 7 дней
 
--   [**№81**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№24**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№84**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№25**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
 ## Сборка на Икс.Борга
 
@@ -348,9 +348,9 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/sun.webp)Сан+2,6%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/aldous.webp)Алдос+2,4%](https://boostmlbb.ru/heroes/aldous.html)
--   [![](/images/heroes/hilda.webp)Хильда+1,9%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/aldous.webp)Алдос+2,2%](https://boostmlbb.ru/heroes/aldous.html)
 -   [![](/images/heroes/cici.webp)Чичи+1,9%](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,8%](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Скины Икс.Борга
 
@@ -424,7 +424,7 @@ D
 
 Какой процент побед у Икс.Борга сейчас?
 
-48,95% в Мифической славе за последние 7 дней и 49,87% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,95% в Мифической славе за последние 7 дней и 49,89% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Икс.Борга?
 
@@ -432,11 +432,11 @@ D
 
 Стоит ли брать Икс.Борга в текущей мете?
 
-Тир D, 81-е место из 134 героев и 24-е среди бойцов. В турнирах за последний месяц Икс.Борга берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 6,0% матчей (бан 1,1%) и выигрывает 49,0%.
+Тир D, 84-е место из 134 героев и 25-е среди бойцов. В турнирах за последний месяц Икс.Борга берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,1% матчей (бан 1,2%) и выигрывает 49,0%.
 
 Какая сборка на Икс.Борга лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Жезл снежной королевы», «Оракул» и «Господство льда»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Господство льда» и «Кираса грубой силы» выигрывают 54,47% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Жезл снежной королевы», «Оракул» и «Господство льда»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Господство льда» и «Кираса грубой силы» выигрывают 54,57% матчей.
 
 Когда последний раз меняли Икс.Борга?
 

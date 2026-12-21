@@ -1,6 +1,6 @@
 ---
 title: "Fredrinn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.16% win rate, tier D."
+description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 52.18% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/fredrinn.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.7%
+0.6%
 
 Ban rate
 
@@ -30,9 +30,9 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#88**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#21**among junglersof 36](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#17**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#22**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#16**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.4%**![](/images/ranks/Epic.webp)Epic
-2.  **51.9%**![](/images/ranks/Legend.webp)Legend
-3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **51.3%**![](/images/ranks/Epic.webp)Epic
+2.  **52.2%**![](/images/ranks/Legend.webp)Legend
+3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Fredrinn[All counters](https://boostmlbb.ru/#draft)
@@ -355,15 +355,15 @@ Slightly reduced Fredrinn's jungle clear speed and early-game durability.
 
 ### Who Fredrinn counters
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Fredrinn
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+3.1%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/diggie.webp)Diggie+3.0%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/granger.webp)Granger+3.0%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/diggie.webp)Diggie+3.4%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/granger.webp)Granger+3.1%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/angela.webp)Angela+3.0%](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/joy.webp)Joy+2.8%](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Fredrinn skins
@@ -486,7 +486,7 @@ Level "Piercing Strike" first and take the ultimate whenever it is available. St
 
 What is Fredrinn’s win rate right now?
 
-52.16% at Mythical Glory over the last 7 days and 51.80% across all ranks over 30 days, as of 19 December 2026.
+52.18% at Mythical Glory over the last 7 days and 51.83% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Fredrinn play?
 
@@ -494,11 +494,11 @@ Tank and fighter, played in the jungle.
 
 Is Fredrinn strong in the current meta?
 
-Tier D, #88 of 134 heroes and #17 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 1.4%) and wins 52.2%.
+Tier D, #88 of 134 heroes and #16 among tanks. In professional games over the last month Fredrinn is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.8% of matches (banned in 1.4%) and wins 52.2%.
 
 What is the best build for Fredrinn?
 
-A full build: Tough Boots, Brute Force Breastplate, Oracle, Queen's Wings, Chastise Pauldron and Guardian Helmet, the Support emblem with Vitality, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Brute Force Breastplate, Oracle and Queen's Wings first win 61.15% of matches.
+A full build: Tough Boots, Brute Force Breastplate, Oracle, Queen's Wings, Chastise Pauldron and Guardian Helmet, the Support emblem with Vitality, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Brute Force Breastplate, Oracle and Queen's Wings first win 60.93% of matches.
 
 When was Fredrinn last changed?
 

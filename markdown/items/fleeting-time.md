@@ -45,19 +45,19 @@ Fleeting Time
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/kalea.webp)Калеа52,9%](https://boostmlbb.ru/heroes/kalea.html#build)
--   [![](/images/heroes/atlas.webp)Атлас52,4%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/zetian.webp)Цзэтянь56,4%](https://boostmlbb.ru/heroes/zetian.html#build)
--   [![](/images/heroes/estes.webp)Эстес58,3%](https://boostmlbb.ru/heroes/estes.html#build)
--   [![](/images/heroes/angela.webp)Ангела55,6%](https://boostmlbb.ru/heroes/angela.html#build)
--   [![](/images/heroes/floryn.webp)Флорин54,1%](https://boostmlbb.ru/heroes/floryn.html#build)
--   [![](/images/heroes/kaja.webp)Кайя56,1%](https://boostmlbb.ru/heroes/kaja.html#build)
+-   [![](/images/heroes/kalea.webp)Калеа53,0%](https://boostmlbb.ru/heroes/kalea.html#build)
+-   [![](/images/heroes/atlas.webp)Атлас52,6%](https://boostmlbb.ru/heroes/atlas.html#build)
+-   [![](/images/heroes/zetian.webp)Цзэтянь57,0%](https://boostmlbb.ru/heroes/zetian.html#build)
+-   [![](/images/heroes/estes.webp)Эстес57,8%](https://boostmlbb.ru/heroes/estes.html#build)
+-   [![](/images/heroes/angela.webp)Ангела55,8%](https://boostmlbb.ru/heroes/angela.html#build)
+-   [![](/images/heroes/floryn.webp)Флорин54,9%](https://boostmlbb.ru/heroes/floryn.html#build)
+-   [![](/images/heroes/kaja.webp)Кайя56,3%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги63,1%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/tigreal.webp)Тигрил48,4%](https://boostmlbb.ru/heroes/tigreal.html#build)
--   [![](/images/heroes/johnson.webp)Джонсон52,3%](https://boostmlbb.ru/heroes/johnson.html#build)
--   [![](/images/heroes/akai.webp)Акай55,3%](https://boostmlbb.ru/heroes/akai.html#build)
--   [![](/images/heroes/chip.webp)Чип54,5%](https://boostmlbb.ru/heroes/chip.html#build)
--   [![](/images/heroes/franco.webp)Франко47,8%](https://boostmlbb.ru/heroes/franco.html#build)
+-   [![](/images/heroes/tigreal.webp)Тигрил47,9%](https://boostmlbb.ru/heroes/tigreal.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон51,9%](https://boostmlbb.ru/heroes/johnson.html#build)
+-   [![](/images/heroes/chip.webp)Чип54,8%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/akai.webp)Акай54,5%](https://boostmlbb.ru/heroes/akai.html#build)
+-   [![](/images/heroes/franco.webp)Франко47,6%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## История
 

@@ -47,12 +47,12 @@ Radiant Armor
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/atlas.webp)Атлас52,4%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/tigreal.webp)Тигрил49,4%](https://boostmlbb.ru/heroes/tigreal.html#build)
+-   [![](/images/heroes/atlas.webp)Атлас52,6%](https://boostmlbb.ru/heroes/atlas.html#build)
+-   [![](/images/heroes/tigreal.webp)Тигрил48,9%](https://boostmlbb.ru/heroes/tigreal.html#build)
 -   [![](/images/heroes/grock.webp)Грок51,0%](https://boostmlbb.ru/heroes/grock.html#build)
--   [![](/images/heroes/baxia.webp)Баксий54,8%](https://boostmlbb.ru/heroes/baxia.html#build)
--   [![](/images/heroes/edith.webp)Эдит59,3%](https://boostmlbb.ru/heroes/edith.html#build)
--   [![](/images/heroes/lolita.webp)Лолита61,0%](https://boostmlbb.ru/heroes/lolita.html#build)
+-   [![](/images/heroes/baxia.webp)Баксий55,2%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/edith.webp)Эдит59,9%](https://boostmlbb.ru/heroes/edith.html#build)
+-   [![](/images/heroes/lolita.webp)Лолита60,9%](https://boostmlbb.ru/heroes/lolita.html#build)
 
 ## История
 

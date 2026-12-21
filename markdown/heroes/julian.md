@@ -1,6 +1,6 @@
 ---
 title: "Джулиан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,17% побед, тир D."
+description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,14% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/julian.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,2%
+49,1%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№100**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№25**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№99**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№26**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -61,8 +61,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -78,13 +78,13 @@ D
 ### С кем Джулиан выигрывает чаще
 
 -   [![](/images/heroes/benedetta.webp)Бенедетта+1,8%](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/tigreal.webp)Тигрил+1,6%](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/khaleed.webp)Халид+1,6%](https://boostmlbb.ru/heroes/khaleed.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,6%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил+1,8%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,7%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/atlas.webp)Атлас+1,5%](https://boostmlbb.ru/heroes/atlas.html)
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ## Сборка на Джулиана
 
@@ -327,9 +327,9 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/benedetta.webp)Бенедетта+1,8%](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/tigreal.webp)Тигрил+1,6%](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/khaleed.webp)Халид+1,6%](https://boostmlbb.ru/heroes/khaleed.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,6%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил+1,8%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,7%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/atlas.webp)Атлас+1,5%](https://boostmlbb.ru/heroes/atlas.html)
 
 ## Скины Джулиана
 
@@ -449,7 +449,7 @@ D
 
 Какой процент побед у Джулиана сейчас?
 
-49,17% в Мифической славе за последние 7 дней и 49,60% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,14% в Мифической славе за последние 7 дней и 49,55% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Джулиана?
 
@@ -457,8 +457,8 @@ D
 
 Стоит ли брать Джулиана в текущей мете?
 
-Тир D, 100-е место из 134 героев и 33-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,4% матчей (бан 0,4%) и выигрывает 49,2%.
+Тир D, 99-е место из 134 героев и 33-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,4% матчей (бан 0,4%) и выигрывает 49,1%.
 
 Какая сборка на Джулиана лучшая?
 
-Полная сборка: «Прочные сапоги», «Палочка гения», «Райское перо», «Старлиумовая коса», «Священный кристалл» и «Зимняя корона»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 51,92% матчей.
+Полная сборка: «Прочные сапоги», «Палочка гения», «Райское перо», «Старлиумовая коса», «Священный кристалл» и «Зимняя корона»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 51,73% матчей.

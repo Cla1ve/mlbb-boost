@@ -1,6 +1,6 @@
 ---
 title: "Пакито MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 50,11% побед, тир S."
+description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 50,14% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/paquito.html
 language: ru
 ---
@@ -30,7 +30,7 @@ S
 Мифическая слава, 7 дней
 
 -   [**№13**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№4**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№4**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№5**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№3**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -62,9 +62,9 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Пакито[Все контрпики](https://boostmlbb.ru/#draft)
@@ -81,7 +81,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
 ## Сборка на Пакито
 
@@ -396,10 +396,10 @@ S
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/alice.webp)Алиса+1,6%](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/masha.webp)Маша+1,0%](https://boostmlbb.ru/heroes/masha.html)
--   [![](/images/heroes/bane.webp)Бэйн+0,9%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/guinevere.webp)Гвиневра+0,9%](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/alice.webp)Алиса+1,5%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,0%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/guinevere.webp)Гвиневра+1,0%](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/masha.webp)Маша+0,9%](https://boostmlbb.ru/heroes/masha.html)
 
 ## Скины Пакито
 
@@ -457,7 +457,7 @@ S
 
 Какой процент побед у Пакито сейчас?
 
-50,11% в Мифической славе за последние 7 дней и 49,99% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,14% в Мифической славе за последние 7 дней и 50,01% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Пакито?
 
@@ -465,11 +465,11 @@ S
 
 Стоит ли брать Пакито в текущей мете?
 
-Тир S, 13-е место из 134 героев и 5-е среди бойцов. В турнирах за последний месяц Пакито берут или банят в 62,6% игр; в Мифической славе за 7 дней герой попадает в драфт 20,6% матчей (бан 8,0%) и выигрывает 50,1%.
+Тир S, 13-е место из 134 героев и 5-е среди бойцов. В турнирах за последний месяц Пакито берут или банят в 60,7% игр; в Мифической славе за 7 дней герой попадает в драфт 20,6% матчей (бан 8,0%) и выигрывает 50,1%.
 
 Какая сборка на Пакито лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Удар охотника», «Злобный рык», «Пронзающий небеса», «Крылья королевы» и «Трезубец»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 55,73% матчей.
+Полная сборка: «Сапоги-скороходы», «Удар охотника», «Злобный рык», «Пронзающий небеса», «Крылья королевы» и «Трезубец»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 55,83% матчей.
 
 Когда последний раз меняли Пакито?
 

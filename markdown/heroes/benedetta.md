@@ -1,6 +1,6 @@
 ---
 title: "Бенедетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 50,86% побед, тир D."
+description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 50,72% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-50,9%
+50,7%
 
 Выбор
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **53,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
 ## Сборка на Бенедетту
 
@@ -341,7 +341,7 @@ D
 
 ### Кто контрит Бенедетту
 
-[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 ### Кого контрит Бенедетта
 
@@ -351,10 +351,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/alice.webp)Алиса+2,5%](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/thamuz.webp)Тамуз+2,2%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,6%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+2,3%](https://boostmlbb.ru/heroes/thamuz.html)
 -   [![](/images/heroes/julian.webp)Джулиан+1,8%](https://boostmlbb.ru/heroes/julian.html)
--   [![](/images/heroes/sun.webp)Сан+1,8%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/sun.webp)Сан+1,6%](https://boostmlbb.ru/heroes/sun.html)
 
 ## Скины Бенедетты
 
@@ -408,7 +408,7 @@ D
 
 Кто контрит Бенедетту в MLBB?
 
-За последние 30 дней Бенедетту чаще всего обыгрывают Альфа, Икс.Борг, Сильвана, Атлас и Иксия.
+За последние 30 дней Бенедетту чаще всего обыгрывают Альфа, Икс.Борг, Сильвана, Атлас и Ханаби.
 
 Как играть за Бенедетту?
 
@@ -416,7 +416,7 @@ D
 
 Какой процент побед у Бенедетты сейчас?
 
-50,86% в Мифической славе за последние 7 дней и 52,02% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+50,72% в Мифической славе за последние 7 дней и 52,04% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Бенедетты?
 
@@ -424,11 +424,11 @@ D
 
 Стоит ли брать Бенедетту в текущей мете?
 
-Тир D, 94-е место из 134 героев и 32-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,4%) и выигрывает 50,9%.
+Тир D, 94-е место из 134 героев и 32-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,4%) и выигрывает 50,7%.
 
 Какая сборка на Бенедетту лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема бойца с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 55,04% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема бойца с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 55,34% матчей.
 
 Когда последний раз меняли Бенедетту?
 

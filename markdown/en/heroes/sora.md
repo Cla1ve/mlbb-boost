@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.80% win rate, tier B."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 49.82% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#34**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#10**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#32**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#7**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
-2.  **49.7%**![](/images/ranks/Legend.webp)Legend
+2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Sora build
 
@@ -399,10 +399,10 @@ Hero Feature: Adaptable cloud warrior with multiple combat styles.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+2.8%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/floryn.webp)Floryn+2.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/bane.webp)Bane+2.7%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.1%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/alice.webp)Alice+1.7%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/dori.webp)Dori+1.7%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/diggie.webp)Diggie+1.7%](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Sora skins
 
@@ -484,7 +484,7 @@ Level "Sundering Strike" first and take the ultimate whenever it is available. S
 
 What is Sora’s win rate right now?
 
-49.80% at Mythical Glory over the last 7 days and 49.58% across all ranks over 30 days, as of 19 December 2026.
+49.82% at Mythical Glory over the last 7 days and 49.62% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Sora play?
 
@@ -492,11 +492,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Sora strong in the current meta?
 
-Tier B, #34 of 134 heroes and #10 among fighters. In professional games over the last month Sora is picked or banned in 21.9% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 3.7%) and wins 49.8%.
+Tier B, #32 of 134 heroes and #9 among fighters. In professional games over the last month Sora is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 12.0% of matches (banned in 3.7%) and wins 49.8%.
 
 What is the best build for Sora?
 
-A full build: Tough Boots, Queen's Wings, Oracle, Dominance Ice, Brute Force Breastplate and Rose Gold Meteor, the Fighter emblem with Vitality, Festival of Blood and Concussive Blast and Flicker. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.33% of matches.
+A full build: Tough Boots, Queen's Wings, Oracle, Dominance Ice, Brute Force Breastplate and Rose Gold Meteor, the Fighter emblem with Vitality, Festival of Blood and Concussive Blast and Flicker. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.27% of matches.
 
 When was Sora last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Carmilla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 52.27% win rate, tier S."
+description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 52.32% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/carmilla.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-34.5%
+34.3%
 
 Mythical Glory, 7 days
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.5%**![](/images/ranks/Epic.webp)Epic
-2.  **53.0%**![](/images/ranks/Legend.webp)Legend
-3.  **53.9%**![](/images/ranks/Mythic.webp)Mythic
+1.  **54.6%**![](/images/ranks/Epic.webp)Epic
+2.  **52.9%**![](/images/ranks/Legend.webp)Legend
+3.  **53.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Carmilla[All counters](https://boostmlbb.ru/#draft)
 
@@ -336,10 +336,10 @@ Greatly increased Carmilla's threat when closing in on enemies in the early game
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+6.8%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/diggie.webp)Diggie+5.9%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/kalea.webp)Kalea+4.3%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/estes.webp)Estes+4.3%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/floryn.webp)Floryn+6.6%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/diggie.webp)Diggie+5.4%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/kalea.webp)Kalea+4.2%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/estes.webp)Estes+4.0%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Carmilla skins
 
@@ -389,19 +389,19 @@ Level "Crimson Flower" first and take the ultimate whenever it is available. Str
 
 What is Carmilla’s win rate right now?
 
-52.27% at Mythical Glory over the last 7 days and 52.86% across all ranks over 30 days, as of 19 December 2026.
+52.32% at Mythical Glory over the last 7 days and 52.89% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Carmilla play?
 
-Tank and support, played on roam. In professional games the hero also goes in the EXP Lane (31%) of the hero's picks over 60 days.
+Tank and support, played on roam. In professional games the hero also goes in the EXP Lane (29%) of the hero's picks over 60 days.
 
 Is Carmilla strong in the current meta?
 
-Tier S, #7 of 134 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 65.6% of them; at Mythical Glory over 7 days the hero is in the draft of 49.7% of matches (banned in 34.5%) and wins 52.3%.
+Tier S, #7 of 134 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 69.8% of them; at Mythical Glory over 7 days the hero is in the draft of 49.5% of matches (banned in 34.3%) and wins 52.3%.
 
 What is the best build for Carmilla?
 
-A full build: Rapid Boots, Chastise Pauldron, Dominance Ice, Antique Cuirass, Radiant Armor and Cursed Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Petrify. Ranked players who build Cursed Helmet, Dominance Ice and Antique Cuirass first win 56.91% of matches.
+A full build: Rapid Boots, Chastise Pauldron, Dominance Ice, Antique Cuirass, Radiant Armor and Cursed Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Petrify. Ranked players who build Cursed Helmet, Dominance Ice and Antique Cuirass first win 56.77% of matches.
 
 When was Carmilla last changed?
 

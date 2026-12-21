@@ -45,9 +45,8 @@ Blade Armor
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/grock.webp)Грок54,1%](https://boostmlbb.ru/heroes/grock.html#build)
--   [![](/images/heroes/johnson.webp)Джонсон56,6%](https://boostmlbb.ru/heroes/johnson.html#build)
--   [![](/images/heroes/terizla.webp)Тэризла57,0%](https://boostmlbb.ru/heroes/terizla.html#build)
+-   [![](/images/heroes/grock.webp)Грок53,8%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон55,8%](https://boostmlbb.ru/heroes/johnson.html#build)
 
 ## История
 
@@ -73,4 +72,4 @@ Blade Armor
 
 Каким героям собирать предмет «Шипованная броня»?
 
-Предмет есть в популярных сборках 3 героев в рейтинге, среди них Грок, Джонсон и Тэризла.
+Предмет есть в популярных сборках 2 героев в рейтинге, среди них Грок и Джонсон.

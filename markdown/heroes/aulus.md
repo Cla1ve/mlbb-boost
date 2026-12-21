@@ -1,6 +1,6 @@
 ---
 title: "Аулус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 54,07% побед, тир S."
+description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 54,09% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/aulus.html
 language: ru
 ---
@@ -25,12 +25,12 @@ S
 
 Баны
 
-6,0%
+5,9%
 
 Мифическая слава, 7 дней
 
 -   [**№9**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№3**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№3**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№4**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,8 +61,8 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
+2.  **52,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,7 +71,7 @@ S
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 -   [![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
--   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
 ## Сборка на Аулуса
 
@@ -437,16 +437,16 @@ S
 
 ### Кто контрит Аулуса
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
 
 ### С кем Аулус выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/arlott.webp)Арлотт+2,1%](https://boostmlbb.ru/heroes/arlott.html)
--   [![](/images/heroes/freya.webp)Фрейя+1,8%](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,9%](https://boostmlbb.ru/heroes/freya.html)
 -   [![](/images/heroes/sora.webp)Сора+1,6%](https://boostmlbb.ru/heroes/sora.html)
--   [![](/images/heroes/guinevere.webp)Гвиневра+1,5%](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/valentina.webp)Валентина+1,3%](https://boostmlbb.ru/heroes/valentina.html)
 
 ## Скины Аулуса
 
@@ -500,7 +500,7 @@ S
 
 Кто контрит Аулуса в MLBB?
 
-За последние 30 дней Аулуса чаще всего обыгрывают Глу, Минситтар, Руби, Наталья и Тигрил.
+За последние 30 дней Аулуса чаще всего обыгрывают Глу, Минситтар, Руби, Эйдора и Тигрил.
 
 Как играть за Аулуса?
 
@@ -508,7 +508,7 @@ S
 
 Какой процент побед у Аулуса сейчас?
 
-54,07% в Мифической славе за последние 7 дней и 53,11% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+54,09% в Мифической славе за последние 7 дней и 53,13% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Аулуса?
 
@@ -516,11 +516,11 @@ S
 
 Стоит ли брать Аулуса в текущей мете?
 
-Тир S, 9-е место из 134 героев и 4-е среди бойцов. В турнирах за последний месяц Аулуса берут или банят в 75,3% игр; в Мифической славе за 7 дней герой попадает в драфт 11,2% матчей (бан 6,0%) и выигрывает 54,1%.
+Тир S, 9-е место из 134 героев и 4-е среди бойцов. В турнирах за последний месяц Аулуса берут или банят в 78,2% игр; в Мифической славе за 7 дней герой попадает в драфт 11,2% матчей (бан 5,9%) и выигрывает 54,1%.
 
 Какая сборка на Аулуса лучшая?
 
-Полная сборка: «Магические ботинки», «Топор войны», «Кираса грубой силы», «Золотой метеор», «Крылья королевы» и «Злобный рык»; эмблема бойца с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Злобный рык» выигрывают 52,64% матчей.
+Полная сборка: «Магические ботинки», «Топор войны», «Кираса грубой силы», «Золотой метеор», «Крылья королевы» и «Злобный рык»; эмблема бойца с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Злобный рык» выигрывают 52,09% матчей.
 
 Когда последний раз меняли Аулуса?
 

@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№42**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№13**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№11**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№37**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№12**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№10**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,11 +60,11 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
+1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ксавьера[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Ксавьера
 
@@ -354,10 +354,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+4,5%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Валентина+2,7%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/masha.webp)Маша+2,0%](https://boostmlbb.ru/heroes/masha.html)
--   [![](/images/heroes/kalea.webp)Калеа+1,9%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+4,7%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+2,4%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/baxia.webp)Баксий+1,8%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/kalea.webp)Калеа+1,8%](https://boostmlbb.ru/heroes/kalea.html)
 
 ## Скины Ксавьера
 
@@ -431,7 +431,7 @@ B
 
 Какой процент побед у Ксавьера сейчас?
 
-52,59% в Мифической славе за последние 7 дней и 52,46% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+52,59% в Мифической славе за последние 7 дней и 52,50% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Ксавьера?
 
@@ -439,11 +439,11 @@ B
 
 Стоит ли брать Ксавьера в текущей мете?
 
-Тир B, 42-е место из 134 героев и 13-е среди магов. В турнирах за последний месяц Ксавьера берут или банят в 10,6% игр; в Мифической славе за 7 дней герой попадает в драфт 27,8% матчей (бан 3,5%) и выигрывает 52,6%.
+Тир B, 37-е место из 134 героев и 12-е среди магов. В турнирах за последний месяц Ксавьера берут или банят в 15,1% игр; в Мифической славе за 7 дней герой попадает в драфт 27,9% матчей (бан 3,5%) и выигрывает 52,6%.
 
 Какая сборка на Ксавьера лучшая?
 
-Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Пронзающий небеса» и «Жезл молний» выигрывают 53,26% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Пронзающий небеса» и «Жезл молний» выигрывают 53,37% матчей.
 
 Когда последний раз меняли Ксавьера?
 

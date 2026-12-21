@@ -61,10 +61,10 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **54,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **53,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эдит[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Эдит
 
@@ -367,8 +367,8 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/estes.webp)Эстес+1,7%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/sun.webp)Сан+1,7%](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/natalia.webp)Наталья+1,6%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/sun.webp)Сан+1,6%](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт+1,5%](https://boostmlbb.ru/heroes/helcurt.html)
 
 ## Скины Эдит
@@ -469,7 +469,7 @@ D
 
 Какой процент побед у Эдит сейчас?
 
-52,24% в Мифической славе за последние 7 дней и 53,12% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+52,24% в Мифической славе за последние 7 дней и 53,15% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Эдит?
 
@@ -481,7 +481,7 @@ D
 
 Какая сборка на Эдит лучшая?
 
-Полная сборка: «Прочные сапоги», «Господство льда», «Сияющая броня», «Райское перо», «Концентрированная энергия» и «Золотой посох»; эмблема танка с талантами «Проворность», «Кровавое пиршество» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Господство льда», «Сияющая броня» и «Райское перо» выигрывают 59,28% матчей.
+Полная сборка: «Прочные сапоги», «Господство льда», «Сияющая броня», «Райское перо», «Концентрированная энергия» и «Золотой посох»; эмблема танка с талантами «Проворность», «Кровавое пиршество» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Господство льда», «Райское перо» и «Сияющая броня» выигрывают 59,89% матчей.
 
 Когда последний раз меняли Эдит?
 

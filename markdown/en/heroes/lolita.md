@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.90% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-53.9%
+54.0%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.4%**![](/images/ranks/Epic.webp)Epic
-2.  **55.2%**![](/images/ranks/Legend.webp)Legend
+1.  **55.6%**![](/images/ranks/Epic.webp)Epic
+2.  **55.3%**![](/images/ranks/Legend.webp)Legend
 3.  **55.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -316,10 +316,10 @@ To balance this, we've reduced the shield effect granted to allies.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+3.1%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/saber.webp)Saber+3.0%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+2.1%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.2%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna+2.1%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/zilong.webp)Zilong+1.8%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Lolita skins
 
@@ -421,7 +421,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Stron
 
 What is Lolita’s win rate right now?
 
-53.90% at Mythical Glory over the last 7 days and 54.09% across all ranks over 30 days, as of 19 December 2026.
+53.96% at Mythical Glory over the last 7 days and 54.19% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Lolita play?
 
@@ -429,11 +429,11 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #128 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 53.9%.
+Tier D, #128 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 54.0%.
 
 What is the best build for Lolita?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Dominance Ice, Flask of the Oasis and Chastise Pauldron first win 65.26% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Dominance Ice, Flask of the Oasis and Chastise Pauldron first win 65.21% of matches.
 
 When was Lolita last changed?
 

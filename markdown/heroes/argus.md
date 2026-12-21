@@ -1,6 +1,6 @@
 ---
 title: "Аргус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,34% побед, тир C."
+description: "Аргус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аргуса. Боец, 57,31% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/argus.html
 language: ru
 ---
@@ -25,7 +25,7 @@ C
 
 Баны
 
-0,9%
+1,0%
 
 Мифическая слава, 7 дней
 
@@ -59,9 +59,9 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **56,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **57,9%**![](/images/ranks/Mythic.webp)Мифик
+1.  **56,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **56,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **57,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **57,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **57,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
 ## Сборка на Аргуса
 
@@ -428,10 +428,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/alice.webp)Алиса+2,5%](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/chip.webp)Чип+2,1%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,6%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/chip.webp)Чип+2,3%](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/gloo.webp)Глу+1,6%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг+1,4%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+1,3%](https://boostmlbb.ru/heroes/x-borg.html)
 
 ## Скины Аргуса
 
@@ -511,7 +511,7 @@ C
 
 Какой процент побед у Аргуса сейчас?
 
-57,34% в Мифической славе за последние 7 дней и 57,16% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+57,31% в Мифической славе за последние 7 дней и 57,16% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Аргуса?
 
@@ -519,11 +519,11 @@ C
 
 Стоит ли брать Аргуса в текущей мете?
 
-Тир C, 64-е место из 134 героев и 21-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,9%) и выигрывает 57,3%.
+Тир C, 64-е место из 134 героев и 21-е среди бойцов. В турнирах за последний месяц Аргуса берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 1,0%) и выигрывает 57,3%.
 
 Какая сборка на Аргуса лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Когти Хааса», «Ярость берсерка» и «Злобный рык»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Коса коррозии», «Трезубец» и «Меч охотника на демонов» выигрывают 63,21% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Когти Хааса», «Ярость берсерка» и «Злобный рык»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Коса коррозии», «Трезубец» и «Меч охотника на демонов» выигрывают 63,05% матчей.
 
 Когда последний раз меняли Аргуса?
 

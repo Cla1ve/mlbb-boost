@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.02% win rate, tier B."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 51.99% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#36**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#33**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#5**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.5%**![](/images/ranks/Epic.webp)Epic
-2.  **50.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
+1.  **52.6%**![](/images/ranks/Epic.webp)Epic
+2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+-   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 -   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
--   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -365,7 +365,7 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 ### Who counters Melissa
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 
 ### Who Melissa counters
 
@@ -375,10 +375,10 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/dori.webp)Dori+3.2%](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/harith.webp)Harith+2.5%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/chip.webp)Chip+1.8%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/lancelot.webp)Lancelot+1.5%](https://boostmlbb.ru/en/heroes/lancelot.html)
+-   [![](/images/heroes/dori.webp)Dori+2.2%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/harith.webp)Harith+2.0%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/lancelot.webp)Lancelot+1.8%](https://boostmlbb.ru/en/heroes/lancelot.html)
+-   [![](/images/heroes/fanny.webp)Fanny+1.4%](https://boostmlbb.ru/en/heroes/fanny.html)
 
 ## Melissa skins
 
@@ -454,7 +454,7 @@ If you also find yourself in trouble in the Lumina City, just go to Melissa's Ta
 
 Who counters Melissa in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Joy, Leomord, Ling and Mathilda.
+Over the last 30 days the toughest opponents are Lolita, Joy, Leomord, Alucard and Ling.
 
 How do you play Melissa?
 
@@ -462,7 +462,7 @@ Level "Falling!" first and take the ultimate whenever it is available. Stronger 
 
 What is Melissa’s win rate right now?
 
-52.02% at Mythical Glory over the last 7 days and 51.57% across all ranks over 30 days, as of 19 December 2026.
+51.99% at Mythical Glory over the last 7 days and 51.72% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Melissa play?
 
@@ -470,11 +470,11 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier B, #36 of 134 heroes and #5 among marksmen. In professional games over the last month Melissa is picked or banned in 21.8% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.4%) and wins 52.0%.
+Tier B, #33 of 134 heroes and #5 among marksmen. In professional games over the last month Melissa is picked or banned in 28.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.4%) and wins 52.0%.
 
 What is the best build for Melissa?
 
-A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 54.52% of matches.
+A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 63.05% of matches.
 
 When was Melissa last changed?
 

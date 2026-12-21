@@ -1,6 +1,6 @@
 ---
 title: "Granger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.22% win rate, tier D."
+description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.20% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/granger.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#130**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#131**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#23**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **43.2%**![](/images/ranks/Epic.webp)Epic
-2.  **43.6%**![](/images/ranks/Legend.webp)Legend
-3.  **41.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **41.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **43.0%**![](/images/ranks/Epic.webp)Epic
+2.  **43.9%**![](/images/ranks/Legend.webp)Legend
+3.  **41.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **41.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Granger[All counters](https://boostmlbb.ru/#draft)
@@ -342,9 +342,9 @@ Granger has been crowding out other Marksmen in the Gold Lane. To address this, 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/baxia.webp)Baxia+7.6%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/floryn.webp)Floryn+6.2%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/harith.webp)Harith+4.2%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.1%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/floryn.webp)Floryn+6.1%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Harith+4.3%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn+3.1%](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## Granger skins
 
@@ -424,7 +424,7 @@ Level "Rhapsody" first and take the ultimate whenever it is available. Stronger 
 
 What is Granger’s win rate right now?
 
-44.22% at Mythical Glory over the last 7 days and 43.23% across all ranks over 30 days, as of 19 December 2026.
+44.20% at Mythical Glory over the last 7 days and 43.27% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Granger play?
 
@@ -432,11 +432,11 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier D, #130 of 134 heroes and #23 among marksmen. In professional games over the last month Granger is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 16.5% of matches (banned in 1.4%) and wins 44.2%.
+Tier D, #131 of 134 heroes and #23 among marksmen. In professional games over the last month Granger is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 16.5% of matches (banned in 1.4%) and wins 44.2%.
 
 What is the best build for Granger?
 
-A full build: Magic Boots, Hunter Strike, Sky Piercer, Malefic Roar, Blade of Despair and Blade of the Heptaseas, the Assassin emblem with Rupture, Festival of Blood and Impure Rage and Flicker. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 47.32% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, Malefic Roar, Blade of Despair and Blade of the Heptaseas, the Assassin emblem with Rupture, Festival of Blood and Impure Rage and Flicker. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 47.76% of matches.
 
 When was Granger last changed?
 

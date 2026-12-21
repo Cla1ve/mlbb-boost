@@ -1,6 +1,6 @@
 ---
 title: "Marcel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.82% win rate, tier S."
+description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 56.92% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/marcel.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-56.8%
+56.9%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#2**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#2**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#1**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#1**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **59.0%**![](/images/ranks/Epic.webp)Epic
-2.  **58.1%**![](/images/ranks/Legend.webp)Legend
+2.  **58.6%**![](/images/ranks/Legend.webp)Legend
 3.  **57.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **57.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -369,7 +369,7 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 ### Who counters Marcel
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Who Marcel counters
 
@@ -379,10 +379,10 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+5.5%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+4.1%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+2.7%](https://boostmlbb.ru/en/heroes/carmilla.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.4%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+5.2%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+4.0%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.9%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/carmilla.webp)Carmilla+1.8%](https://boostmlbb.ru/en/heroes/carmilla.html)
 
 ## Marcel skins
 
@@ -478,7 +478,7 @@ Now, he stands with Clemar, Looking through the view finder, ready to step forwa
 
 Who counters Marcel in MLBB?
 
-Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Belerick and Chip.
+Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Belerick and Johnson.
 
 How do you play Marcel?
 
@@ -486,7 +486,7 @@ Level "Framed Moment" first and take the ultimate whenever it is available. Stro
 
 What is Marcel’s win rate right now?
 
-56.82% at Mythical Glory over the last 7 days and 57.34% across all ranks over 30 days, as of 19 December 2026.
+56.92% at Mythical Glory over the last 7 days and 57.45% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Marcel play?
 
@@ -494,11 +494,11 @@ Support, played on roam.
 
 Is Marcel strong in the current meta?
 
-Tier S, #2 of 134 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 86.3% of them; at Mythical Glory over 7 days the hero is in the draft of 69.5% of matches (banned in 66.3%) and wins 56.8%.
+Tier S, #1 of 134 heroes and #1 among supports. In professional games over the last month Marcel is picked or banned in 87.1% of them; at Mythical Glory over 7 days the hero is in the draft of 69.5% of matches (banned in 66.3%) and wins 56.9%.
 
 What is the best build for Marcel?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Flask of the Oasis, Oracle and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Flask of the Oasis first win 57.71% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Flask of the Oasis, Oracle and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Flask of the Oasis first win 58.09% of matches.
 
 When was Marcel last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Кимми MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 47,68% побед, тир A."
+description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 47,69% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/kimmy.html
 language: ru
 ---
@@ -61,7 +61,7 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,8%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -70,8 +70,8 @@ A
 ### Кто контрит Кимми[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
@@ -81,7 +81,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Сборка на Кимми
 
@@ -296,7 +296,7 @@ A
 
 ### Кто контрит Кимми
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Кого контрит Кимми
 
@@ -306,9 +306,9 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/estes.webp)Эстес+3,0%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/valentina.webp)Валентина+1,5%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/estes.webp)Эстес+3,1%](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/ixia.webp)Иксия+1,4%](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/baxia.webp)Баксий+1,2%](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин+1,2%](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Скины Кимми
@@ -359,7 +359,7 @@ A
 
 Кто контрит Кимми в MLBB?
 
-За последние 30 дней Кимми чаще всего обыгрывают Сан, Атлас, Хилос, Инь и Алиса.
+За последние 30 дней Кимми чаще всего обыгрывают Сан, Хилос, Атлас, Инь и Алиса.
 
 Как играть за Кимми?
 
@@ -367,7 +367,7 @@ A
 
 Какой процент побед у Кимми сейчас?
 
-47,68% в Мифической славе за последние 7 дней и 47,88% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,69% в Мифической славе за последние 7 дней и 47,89% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Кимми?
 
@@ -375,11 +375,11 @@ A
 
 Стоит ли брать Кимми в текущей мете?
 
-Тир A, 17-е место из 134 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 56,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 0,5%) и выигрывает 47,7%.
+Тир A, 17-е место из 134 героев и 4-е среди магов. В турнирах за последний месяц Кимми берут или банят в 50,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,8% матчей (бан 0,5%) и выигрывает 47,7%.
 
 Какая сборка на Кимми лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Райское перо», «Пронзающий небеса», «Божественный меч», «Концентрированная энергия» и «Золотой посох»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Точно в цель»; заклинание «Очищение». В рейтинге с ключевыми предметами «Райское перо», «Пронзающий небеса» и «Божественный меч» выигрывают 48,13% матчей.
+Полная сборка: «Сапоги-скороходы», «Райское перо», «Пронзающий небеса», «Божественный меч», «Концентрированная энергия» и «Золотой посох»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Точно в цель»; заклинание «Очищение». В рейтинге с ключевыми предметами «Райское перо», «Пронзающий небеса» и «Божественный меч» выигрывают 48,37% матчей.
 
 Когда последний раз меняли Кимми?
 

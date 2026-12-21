@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB tanks
 
-25 heroes · Updated 19 December
+25 heroes · Updated 20 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Masha, Carmilla and Atlas lead the tanks right now. Masha wins 59.5% of Mythical Glory games over 7 days and is banned in 58.1% of them. The list has 25 heroes, 8 of them in tier S or A.
+Masha, Carmilla and Atlas lead the tanks right now. Masha wins 59.5% of Mythical Glory games over 7 days and is banned in 57.9% of them. The list has 25 heroes, 8 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-58.1%
+57.9%
 
 [
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-34.5%
+34.3%
 
 [
 
@@ -207,9 +207,9 @@ S
 
 0.6%
 
-58.1%
+57.9%
 
-91.9%
+79.3%
 
 2
 
@@ -221,9 +221,9 @@ S
 
 1.5%
 
-34.5%
+34.3%
 
-65.6%
+69.8%
 
 3
 
@@ -237,9 +237,23 @@ S
 
 5.8%
 
-76.5%
+77.3%
 
 4
+
+[![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+
+S
+
+51.0%
+
+1.5%
+
+57.0%
+
+50.2%
+
+5
 
 [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
@@ -251,37 +265,9 @@ S
 
 1.6%
 
-74.0%
-
-5
-
-[![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
-
-S
-
-50.9%
-
-1.6%
-
-57.1%
-
-48.3%
+70.5%
 
 6
-
-[![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
-
-A
-
-50.3%
-
-0.8%
-
-7.7%
-
-56.6%
-
-7
 
 [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
@@ -293,7 +279,21 @@ A
 
 0.2%
 
-56.5%
+59.1%
+
+7
+
+[![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+
+A
+
+50.3%
+
+0.8%
+
+7.7%
+
+51.9%
 
 8
 
@@ -301,13 +301,13 @@ A
 
 A
 
-52.2%
+52.1%
 
 0.6%
 
 2.0%
 
-38.8%
+36.5%
 
 9
 
@@ -315,13 +315,13 @@ A
 
 B
 
-54.1%
+54.2%
 
 1.1%
 
-10.3%
+10.2%
 
-25.1%
+24.5%
 
 10
 
@@ -333,9 +333,9 @@ B
 
 0.7%
 
-30.8%
+30.5%
 
-23.7%
+22.1%
 
 11
 
@@ -343,13 +343,13 @@ B
 
 B
 
-44.0%
+43.9%
 
 0.3%
 
 0.1%
 
-22.6%
+22.9%
 
 12
 
@@ -363,7 +363,7 @@ C
 
 5.2%
 
-2.5%
+2.3%
 
 13
 
@@ -377,7 +377,7 @@ C
 
 6.5%
 
-1.5%
+1.4%
 
 14
 
@@ -385,13 +385,13 @@ C
 
 D
 
-47.7%
+47.8%
 
 0.2%
 
 0.1%
 
-4.2%
+4.1%
 
 15
 
@@ -399,29 +399,15 @@ D
 
 D
 
-45.4%
+45.5%
 
-1.8%
+1.7%
 
-6.5%
+6.4%
 
 0.2%
 
 16
-
-[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
-
-D
-
-45.7%
-
-0.3%
-
-0.6%
-
-2.0%
-
-17
 
 [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
@@ -429,11 +415,25 @@ D
 
 52.2%
 
-0.7%
+0.6%
 
 1.4%
 
 0.1%
+
+17
+
+[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+
+D
+
+45.6%
+
+0.3%
+
+0.6%
+
+1.8%
 
 18
 
@@ -441,7 +441,7 @@ D
 
 D
 
-47.9%
+47.8%
 
 0.6%
 
@@ -450,6 +450,20 @@ D
 —
 
 19
+
+[![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+
+D
+
+48.0%
+
+0.1%
+
+0.2%
+
+1.6%
+
+20
 
 [![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
@@ -461,15 +475,15 @@ D
 
 0.1%
 
-0.6%
+0.5%
 
-20
+21
 
 [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 D
 
-49.8%
+49.7%
 
 0.3%
 
@@ -477,33 +491,19 @@ D
 
 —
 
-21
+22
 
 [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 D
 
-45.0%
+44.9%
 
 0.1%
 
 0.1%
 
-1.0%
-
-22
-
-[![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
-
-D
-
-48.1%
-
-0.1%
-
-0.2%
-
-0.8%
+0.9%
 
 23
 
@@ -525,7 +525,7 @@ D
 
 D
 
-53.9%
+54.0%
 
 0.1%
 
@@ -539,20 +539,20 @@ D
 
 D
 
-42.4%
+42.3%
 
-0.9%
+1.0%
 
-2.7%
+2.6%
 
 0.0%
 
 ## What they build most
 
--   [![](/images/mlbb/items/3206.webp)Dominance Ice14 of 25](https://boostmlbb.ru/en/items/dominance-ice.html)
--   [![](/images/mlbb/items/3204.webp)Oracle8 of 25](https://boostmlbb.ru/en/items/oracle.html)
--   [![](/images/mlbb/items/2212.webp)Thunder Belt7 of 25](https://boostmlbb.ru/en/items/thunder-belt.html)
--   [![](/images/mlbb/items/3212.webp)Chastise Pauldron6 of 25](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+-   [![](/images/mlbb/items/3206.webp)Dominance Ice15 of 25](https://boostmlbb.ru/en/items/dominance-ice.html)
+-   [![](/images/mlbb/items/3204.webp)Oracle7 of 25](https://boostmlbb.ru/en/items/oracle.html)
+-   [![](/images/mlbb/items/3212.webp)Chastise Pauldron7 of 25](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+-   [![](/images/mlbb/items/2212.webp)Thunder Belt6 of 25](https://boostmlbb.ru/en/items/thunder-belt.html)
 -   [![](/images/mlbb/items/2208.webp)Queen's Wings4 of 25](https://boostmlbb.ru/en/items/queens-wings.html)
 -   [![](/images/mlbb/items/3109.webp)Fleeting Time4 of 25](https://boostmlbb.ru/en/items/fleeting-time.html)
 
@@ -562,11 +562,11 @@ The three core items of every hero’s most common build. Spell: Flicker on 9 an
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/khufra.webp)Khufra55.5%](https://boostmlbb.ru/en/heroes/khufra.html)
+1.  [![](/images/heroes/khufra.webp)Khufra55.6%](https://boostmlbb.ru/en/heroes/khufra.html)
 2.  [![](/images/heroes/minotaur.webp)Minotaur55.0%](https://boostmlbb.ru/en/heroes/minotaur.html)
-3.  [![](/images/heroes/edith.webp)Edith54.0%](https://boostmlbb.ru/en/heroes/edith.html)
-4.  [![](/images/heroes/hilda.webp)Hilda53.1%](https://boostmlbb.ru/en/heroes/hilda.html)
-5.  [![](/images/heroes/atlas.webp)Atlas52.2%](https://boostmlbb.ru/en/heroes/atlas.html)
+3.  [![](/images/heroes/edith.webp)Edith53.9%](https://boostmlbb.ru/en/heroes/edith.html)
+4.  [![](/images/heroes/hilda.webp)Hilda52.8%](https://boostmlbb.ru/en/heroes/hilda.html)
+5.  [![](/images/heroes/atlas.webp)Atlas51.9%](https://boostmlbb.ru/en/heroes/atlas.html)
 6.  [![](/images/heroes/barats.webp)Barats51.4%](https://boostmlbb.ru/en/heroes/barats.html)
 
 ## Who beats tanks
@@ -584,7 +584,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best tank in MLBB right now?
 
-Masha: tier S, 59.5% win rate, banned in 58.1% of Mythical Glory games over 7 days. Carmilla and Atlas follow. Data as of 19 December 2026.
+Masha: tier S, 59.5% win rate, banned in 57.9% of Mythical Glory games over 7 days. Carmilla and Atlas follow. Data as of 20 December 2026.
 
 Which of the tanks should a beginner pick?
 
@@ -592,12 +592,12 @@ Carmilla, Belerick and Hilda are the easiest to play: their difficulty on the in
 
 Which tanks get banned most?
 
-Masha (58.1%), Belerick (57.1%) and Carmilla (34.5%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Masha (57.9%), Belerick (57.0%) and Carmilla (34.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many tanks are there in Mobile Legends?
 
-25 of 134 heroes as of 19 December 2026. The list has every hero with the Tank role.
+25 of 134 heroes as of 20 December 2026. The list has every hero with the Tank role.
 
 Which items do tanks build most often?
 
-The most common builds most often include Dominance Ice (14 of 25), Oracle (8 of 25) and Thunder Belt (7 of 25). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Dominance Ice (15 of 25), Oracle (7 of 25) and Chastise Pauldron (7 of 25). Every hero’s full build is on its page, in the Build tab.

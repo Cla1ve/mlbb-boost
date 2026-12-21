@@ -1,6 +1,6 @@
 ---
 title: "Госсен MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,42% побед, тир D."
+description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,39% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gusion.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№70**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№16**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№69**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№17**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№16**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -61,7 +61,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -77,14 +77,14 @@ D
 
 ### С кем Госсен выигрывает чаще
 
--   [![](/images/heroes/change.webp)Чан'Э+1,5%](https://boostmlbb.ru/heroes/change.html)
--   [![](/images/heroes/zhask.webp)Заск+1,3%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,4%](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/zhask.webp)Заск+1,4%](https://boostmlbb.ru/heroes/zhask.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп+1,2%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/minotaur.webp)Минотавр+1,1%](https://boostmlbb.ru/heroes/minotaur.html)
+-   [![](/images/heroes/minotaur.webp)Минотавр+1,2%](https://boostmlbb.ru/heroes/minotaur.html)
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Сборка на Госсена
 
@@ -341,10 +341,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/change.webp)Чан'Э+1,5%](https://boostmlbb.ru/heroes/change.html)
--   [![](/images/heroes/zhask.webp)Заск+1,3%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/change.webp)Чан'Э+1,4%](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/zhask.webp)Заск+1,4%](https://boostmlbb.ru/heroes/zhask.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп+1,2%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/minotaur.webp)Минотавр+1,1%](https://boostmlbb.ru/heroes/minotaur.html)
+-   [![](/images/heroes/minotaur.webp)Минотавр+1,2%](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Скины Госсена
 
@@ -418,7 +418,7 @@ D
 
 Какой процент побед у Госсена сейчас?
 
-48,42% в Мифической славе за последние 7 дней и 48,65% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,39% в Мифической славе за последние 7 дней и 48,64% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Госсена?
 
@@ -426,8 +426,8 @@ D
 
 Стоит ли брать Госсена в текущей мете?
 
-Тир D, 70-е место из 134 героев и 14-е среди убийц. В турнирах за последний месяц Госсена берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,7% матчей (бан 2,1%) и выигрывает 48,4%.
+Тир D, 69-е место из 134 героев и 14-е среди убийц. В турнирах за последний месяц Госсена берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,8% матчей (бан 2,1%) и выигрывает 48,4%.
 
 Какая сборка на Госсена лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Жезл молний» и «Зимняя корона»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Священный кристалл» выигрывают 55,00% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Жезл молний» и «Зимняя корона»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Священный кристалл» выигрывают 54,99% матчей.

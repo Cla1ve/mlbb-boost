@@ -47,12 +47,12 @@ Blade of Despair
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/chou.webp)Чу54,4%](https://boostmlbb.ru/heroes/chou.html#build)
+-   [![](/images/heroes/chou.webp)Чу53,9%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/lesley.webp)Лесли57,0%](https://boostmlbb.ru/heroes/lesley.html#build)
--   [![](/images/heroes/beatrix.webp)Беатрис55,4%](https://boostmlbb.ru/heroes/beatrix.html#build)
--   [![](/images/heroes/bane.webp)Бэйн55,1%](https://boostmlbb.ru/heroes/bane.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа56,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/alucard.webp)Алукард61,1%](https://boostmlbb.ru/heroes/alucard.html#build)
+-   [![](/images/heroes/beatrix.webp)Беатрис55,6%](https://boostmlbb.ru/heroes/beatrix.html#build)
+-   [![](/images/heroes/bane.webp)Бэйн54,7%](https://boostmlbb.ru/heroes/bane.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,9%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/alucard.webp)Алукард60,8%](https://boostmlbb.ru/heroes/alucard.html#build)
 
 ## История
 

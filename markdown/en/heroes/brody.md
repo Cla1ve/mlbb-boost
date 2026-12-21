@@ -1,6 +1,6 @@
 ---
 title: "Brody MLBB guide: build, combos and counters | MLBB Boost"
-description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.38% win rate, tier B."
+description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 50.42% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/brody.html
 language: en
 ---
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **50.2%**![](/images/ranks/Legend.webp)Legend
+2.  **50.3%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -355,9 +355,9 @@ Adjusted Brody's power curve by buffing his early and late game while slightly t
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/harith.webp)Harith+3.1%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.2%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.3%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Estes+1.3%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/estes.webp)Estes+1.2%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Brody skins
 
@@ -449,7 +449,7 @@ Level "Abyss Impact" first and take the ultimate whenever it is available. Stron
 
 What is Brody’s win rate right now?
 
-50.38% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 19 December 2026.
+50.42% at Mythical Glory over the last 7 days and 50.22% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Brody play?
 
@@ -457,11 +457,11 @@ Marksman, played in the Gold Lane.
 
 Is Brody strong in the current meta?
 
-Tier B, #45 of 134 heroes and #7 among marksmen. In professional games over the last month Brody is picked or banned in 16.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.1%) and wins 50.4%.
+Tier B, #45 of 134 heroes and #7 among marksmen. In professional games over the last month Brody is picked or banned in 15.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.1%) and wins 50.4%.
 
 What is the best build for Brody?
 
-A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Gun, Rose Gold Meteor and Sea Halberd, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 55.63% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Gun, Rose Gold Meteor and Sea Halberd, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 55.57% of matches.
 
 When was Brody last changed?
 

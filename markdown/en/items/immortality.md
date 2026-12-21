@@ -43,7 +43,7 @@ Parts cost 1,220, assembly adds 900 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/chip.webp)Chip52.9%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/chip.webp)Chip52.8%](https://boostmlbb.ru/en/heroes/chip.html#build)
 
 ## Story
 

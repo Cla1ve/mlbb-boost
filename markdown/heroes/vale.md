@@ -1,6 +1,6 @@
 ---
 title: "Вэйл MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 49,27% побед, тир D."
+description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 49,30% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/vale.html
 language: ru
 ---
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Вэйла
 
@@ -311,8 +311,8 @@ D
 
 -   [![](/images/heroes/cyclops.webp)Циклоп+2,4%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/hilda.webp)Хильда+1,8%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/khaleed.webp)Халид+1,4%](https://boostmlbb.ru/heroes/khaleed.html)
--   [![](/images/heroes/zilong.webp)Зилонг+1,3%](https://boostmlbb.ru/heroes/zilong.html)
+-   [![](/images/heroes/khaleed.webp)Халид+1,3%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/roger.webp)Роджер+1,3%](https://boostmlbb.ru/heroes/roger.html)
 
 ## Скины Вэйла
 
@@ -348,7 +348,7 @@ D
 
 Какой процент побед у Вэйла сейчас?
 
-49,27% в Мифической славе за последние 7 дней и 50,15% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,30% в Мифической славе за последние 7 дней и 50,12% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Вэйла?
 
@@ -360,7 +360,7 @@ D
 
 Какая сборка на Вэйла лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Палочка гения», «Пылающий жезл», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Пылающий жезл» и «Божественный меч» выигрывают 55,37% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Палочка гения», «Пылающий жезл», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Пылающий жезл» и «Божественный меч» выигрывают 55,24% матчей.
 
 Когда последний раз меняли Вэйла?
 

@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№80**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№82**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№15**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,9 +59,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
+1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -347,16 +347,16 @@ D
 
 ### Кого контрит Лейла
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Лейла выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/roger.webp)Роджер+2,4%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+1,9%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Роджер+2,1%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,1%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль+1,5%](https://boostmlbb.ru/heroes/rafaela.html)
--   [![](/images/heroes/franco.webp)Франко+1,4%](https://boostmlbb.ru/heroes/franco.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,5%](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Скины Лейлы
 
@@ -422,7 +422,7 @@ D
 
 Какой процент побед у Лейлы сейчас?
 
-48,34% в Мифической славе за последние 7 дней и 49,16% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,34% в Мифической славе за последние 7 дней и 49,11% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Лейлы?
 
@@ -430,11 +430,11 @@ D
 
 Стоит ли брать Лейлу в текущей мете?
 
-Тир D, 80-е место из 134 героев и 15-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 0,7%) и выигрывает 48,3%.
+Тир D, 82-е место из 134 героев и 15-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 0,7%) и выигрывает 48,3%.
 
 Какая сборка на Лейлу лучшая?
 
-Полная сборка: «Сапоги воина», «Говорящий с ветром», «Ярость берсерка», «Когти Хааса», «Губительный пулемет» и «Трезубец»; эмблема убийцы с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 54,29% матчей.
+Полная сборка: «Сапоги воина», «Говорящий с ветром», «Ярость берсерка», «Когти Хааса», «Губительный пулемет» и «Трезубец»; эмблема убийцы с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 54,08% матчей.
 
 Когда последний раз меняли Лейлу?
 

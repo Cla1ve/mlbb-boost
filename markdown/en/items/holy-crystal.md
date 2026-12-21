@@ -44,18 +44,18 @@ Parts cost 2,460, assembly adds 540 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/harith.webp)Harith55.0%](https://boostmlbb.ru/en/heroes/harith.html#build)
--   [![](/images/heroes/novaria.webp)Novaria53.6%](https://boostmlbb.ru/en/heroes/novaria.html#build)
--   [![](/images/heroes/karina.webp)Karina56.5%](https://boostmlbb.ru/en/heroes/karina.html#build)
+-   [![](/images/heroes/novaria.webp)Novaria53.5%](https://boostmlbb.ru/en/heroes/novaria.html#build)
+-   [![](/images/heroes/harith.webp)Harith55.4%](https://boostmlbb.ru/en/heroes/harith.html#build)
+-   [![](/images/heroes/karina.webp)Karina56.2%](https://boostmlbb.ru/en/heroes/karina.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.0%](https://boostmlbb.ru/en/heroes/gusion.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita57.4%](https://boostmlbb.ru/en/heroes/kadita.html#build)
--   [![](/images/heroes/aamon.webp)Aamon53.9%](https://boostmlbb.ru/en/heroes/aamon.html#build)
--   [![](/images/heroes/joy.webp)Joy52.6%](https://boostmlbb.ru/en/heroes/joy.html#build)
--   [![](/images/heroes/odette.webp)Odette55.9%](https://boostmlbb.ru/en/heroes/odette.html#build)
--   [![](/images/heroes/faramis.webp)Faramis57.3%](https://boostmlbb.ru/en/heroes/faramis.html#build)
--   [![](/images/heroes/zhask.webp)Zhask57.6%](https://boostmlbb.ru/en/heroes/zhask.html#build)
--   [![](/images/heroes/change.webp)Chang'e55.9%](https://boostmlbb.ru/en/heroes/change.html#build)
--   [![](/images/heroes/dori.webp)Dori48.7%](https://boostmlbb.ru/en/heroes/dori.html#build)
+-   [![](/images/heroes/aamon.webp)Aamon53.6%](https://boostmlbb.ru/en/heroes/aamon.html#build)
+-   [![](/images/heroes/joy.webp)Joy52.9%](https://boostmlbb.ru/en/heroes/joy.html#build)
+-   [![](/images/heroes/odette.webp)Odette55.1%](https://boostmlbb.ru/en/heroes/odette.html#build)
+-   [![](/images/heroes/faramis.webp)Faramis57.0%](https://boostmlbb.ru/en/heroes/faramis.html#build)
+-   [![](/images/heroes/zhask.webp)Zhask57.1%](https://boostmlbb.ru/en/heroes/zhask.html#build)
+-   [![](/images/heroes/change.webp)Chang'e56.1%](https://boostmlbb.ru/en/heroes/change.html#build)
+-   [![](/images/heroes/dori.webp)Dori50.4%](https://boostmlbb.ru/en/heroes/dori.html#build)
 
 ## Patch changes
 
@@ -91,4 +91,4 @@ What does Holy Crystal give?
 
 Which heroes build Holy Crystal?
 
-It is in the popular ranked builds of 12 heroes, among them Harith, Novaria, Karina, Gusion, Kadita and Aamon.
+It is in the popular ranked builds of 12 heroes, among them Novaria, Harith, Karina, Gusion, Kadita and Aamon.

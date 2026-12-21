@@ -1,6 +1,6 @@
 ---
 title: "Фанни MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 41,94% побед, тир A."
+description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 41,84% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/fanny.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-41,9%
+41,8%
 
 Выбор
 
@@ -30,7 +30,7 @@ A
 Мифическая слава, 7 дней
 
 -   [**№20**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№6**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№6**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№4**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **44,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **43,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **44,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,0%**![](/images/ranks/Mythic.webp)Мифик
+3.  **42,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **42,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -76,14 +76,14 @@ A
 
 ### С кем Фанни выигрывает чаще
 
--   [![](/images/heroes/dori.webp)Дори+2,4%](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/bruno.webp)Бруно+2,1%](https://boostmlbb.ru/heroes/bruno.html)
--   [![](/images/heroes/natan.webp)Натан+1,9%](https://boostmlbb.ru/heroes/natan.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,6%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/dori.webp)Дори+2,0%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/natan.webp)Натан+2,0%](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,8%](https://boostmlbb.ru/heroes/khufra.html)
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Фанни
 
@@ -328,10 +328,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/dori.webp)Дори+2,4%](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/bruno.webp)Бруно+2,1%](https://boostmlbb.ru/heroes/bruno.html)
--   [![](/images/heroes/natan.webp)Натан+1,9%](https://boostmlbb.ru/heroes/natan.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,6%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/dori.webp)Дори+2,0%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/natan.webp)Натан+2,0%](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,8%](https://boostmlbb.ru/heroes/khufra.html)
 
 ## Скины Фанни
 
@@ -377,7 +377,7 @@ A
 
 Какой процент побед у Фанни сейчас?
 
-41,94% в Мифической славе за последние 7 дней и 42,95% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+41,84% в Мифической славе за последние 7 дней и 43,01% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Фанни?
 
@@ -385,8 +385,8 @@ A
 
 Стоит ли брать Фанни в текущей мете?
 
-Тир A, 20-е место из 134 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 45,9% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 1,8%) и выигрывает 41,9%.
+Тир A, 20-е место из 134 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 47,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,0% матчей (бан 1,8%) и выигрывает 41,8%.
 
 Какая сборка на Фанни лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Злобный рык», «Золотой метеор», «Трезубец» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Топор войны» и «Злобный рык» выигрывают 45,67% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Злобный рык», «Золотой метеор», «Трезубец» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Злобный рык» выигрывают 51,44% матчей.

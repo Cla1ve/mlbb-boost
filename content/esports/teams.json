@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:25:53Z",
+ "updated": "2026-12-21T09:11:52Z",
  "source": "Liquipedia Mobile Legends (CC BY-SA)",
  "teams": {
   "bigetron by vitality": {
@@ -6302,6 +6302,14 @@
     }
    ],
    "achievements": [
+    {
+     "date": "2026-12-20",
+     "place": "17th",
+     "tier": "S",
+     "tournament": "M8 World Championship",
+     "result": "0:3",
+     "prize": "$12,000"
+    },
     {
      "date": "2026-12-12",
      "place": "4th",

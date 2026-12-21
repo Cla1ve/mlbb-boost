@@ -96,17 +96,17 @@ language: ru
 
 120 ₽
 
-190 ₽
+185 ₽
 
 ![](/images/ranks/Legend.webp)Легенда
 
-105 ₽
+100 ₽
 
 115 ₽
 
-130 ₽
+125 ₽
 
-205 ₽
+200 ₽
 
 ![](/images/ranks/Mythic.webp)Мифическая калибровка
 
@@ -116,7 +116,7 @@ language: ru
 
 225 ₽
 
-445 ₽
+440 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
@@ -126,7 +126,7 @@ language: ru
 
 160 ₽
 
-320 ₽
+315 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
@@ -136,7 +136,7 @@ language: ru
 
 175 ₽
 
-330 ₽
+320 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -162,7 +162,7 @@ language: ru
 
 ## Примеры маршрутов на герое
 
-[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 3 250 ₽**](https://boostmlbb.ru/order.html?type=hero&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 2 400 ₽**](https://boostmlbb.ru/order.html?type=hero&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 4 375 ₽**](https://boostmlbb.ru/order.html?type=hero&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 10 750 ₽**](https://boostmlbb.ru/order.html?type=hero&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 11 250 ₽**](https://boostmlbb.ru/order.html?type=hero&from=immortal&fs=100&to=immortal&ts=150)
+[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 3 125 ₽**](https://boostmlbb.ru/order.html?type=hero&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 2 400 ₽**](https://boostmlbb.ru/order.html?type=hero&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 4 375 ₽**](https://boostmlbb.ru/order.html?type=hero&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 10 750 ₽**](https://boostmlbb.ru/order.html?type=hero&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 11 250 ₽**](https://boostmlbb.ru/order.html?type=hero&from=immortal&fs=100&to=immortal&ts=150)
 
 ## Чем отличается от других форматов
 
@@ -195,6 +195,62 @@ language: ru
 
 Последние отзывы из Telegram-канала, без правок.
 
+V
+
+Бустер
+
+VlapTzy
+
+Проверенный бустер
+
+★★★★★
+
+Оценка клиента
+
+На герое
+
+Старт![](/images/ranks/Legend.webp)Легенда V, 0⭐
+
+Цель![](/images/ranks/Legend.webp)Легенда III, 1⭐
+
+Все супер Быстро и надежно
+
+ГеройКлинт
+
+Срок3ч 52м после оплаты
+
+21 декабря 2026
+
+[Открыть отзыв](https://t.me/Cla1ve_boost/2448)
+
+T
+
+Бустер
+
+tomioka
+
+Проверенный бустер
+
+★★★★★
+
+Оценка клиента
+
+На герое
+
+Старт![](/images/ranks/Epic.webp)Эпик I, 1⭐
+
+Цель![](/images/ranks/Mythic.webp)Мифик, 0⭐
+
+Быстро и четко
+
+ГеройХарли
+
+Срок2д 2ч 8м после оплаты
+
+20 декабря 2026
+
+[Открыть отзыв](https://t.me/Cla1ve_boost/2437)
+
 W
 
 Бустер
@@ -222,62 +278,6 @@ Whoopty
 19 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2435)
-
-М
-
-Бустер
-
-Мутант990
-
-Проверенный бустер
-
-★★★★★
-
-Оценка клиента
-
-На герое
-
-Старт![](/images/ranks/Legend.webp)Легенда V, 2⭐
-
-Цель![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Быстро, четко, советую У ребят сильная фулка, сделают быстро
-
-ГеройБенечка
-
-Срок12ч 6м после оплаты
-
-19 декабря 2026
-
-[Открыть отзыв](https://t.me/Cla1ve_boost/2430)
-
-K
-
-Бустер
-
-Koldunishkawkwk
-
-Проверенный бустер
-
-★★★★★
-
-Оценка клиента
-
-На герое
-
-Старт![](/images/ranks/Epic.webp)Эпик II, 1⭐
-
-Цель![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Лучший бустер, с эпика до мифа меньше чем за 12 часов, без поражений 80% мвп. Рекомендую!
-
-Геройкерри
-
-Срок11ч 5м после оплаты
-
-19 декабря 2026
-
-[Открыть отзыв](https://t.me/Cla1ve_boost/2429)
 
 ## Сколько стоит ваш герой
 

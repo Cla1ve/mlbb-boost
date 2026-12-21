@@ -1,6 +1,6 @@
 ---
 title: "Lylia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.72% win rate, tier A."
+description: "Lylia in Mobile Legends: ranked build, skill combos, how to play and who counters Lylia. Mage, 47.71% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lylia.html
 language: en
 ---
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
-2.  **49.7%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+2.  **49.4%**![](/images/ranks/Legend.webp)Legend
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
 
 ## Lylia build
 
@@ -324,10 +324,10 @@ Therefore, we've increased the cast range of her Skills 1 and 2, and increased t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/harley.webp)Harley+2.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/valentina.webp)Valentina+1.1%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/gusion.webp)Gusion+1.1%](https://boostmlbb.ru/en/heroes/gusion.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.4%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/harley.webp)Harley+2.4%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.1%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/franco.webp)Franco+1.0%](https://boostmlbb.ru/en/heroes/franco.html)
 
 ## Lylia skins
 
@@ -373,7 +373,7 @@ Level "Shadow Energy" first and take the ultimate whenever it is available. Stro
 
 What is Lylia’s win rate right now?
 
-47.72% at Mythical Glory over the last 7 days and 48.74% across all ranks over 30 days, as of 19 December 2026.
+47.71% at Mythical Glory over the last 7 days and 48.75% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Lylia play?
 
@@ -381,7 +381,7 @@ Mage, played in the Mid Lane.
 
 Is Lylia strong in the current meta?
 
-Tier A, #25 of 134 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 35.6% of them; at Mythical Glory over 7 days the hero is in the draft of 5.7% of matches (banned in 0.3%) and wins 47.7%.
+Tier A, #25 of 134 heroes and #8 among mages. In professional games over the last month Lylia is picked or banned in 35.9% of them; at Mythical Glory over 7 days the hero is in the draft of 5.7% of matches (banned in 0.3%) and wins 47.7%.
 
 What is the best build for Lylia?
 

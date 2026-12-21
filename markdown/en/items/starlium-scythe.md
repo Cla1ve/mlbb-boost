@@ -47,9 +47,10 @@ Parts cost 1,870, assembly adds 250 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/selena.webp)Selena55.8%](https://boostmlbb.ru/en/heroes/selena.html#build)
--   [![](/images/heroes/harith.webp)Harith55.0%](https://boostmlbb.ru/en/heroes/harith.html#build)
--   [![](/images/heroes/karina.webp)Karina56.5%](https://boostmlbb.ru/en/heroes/karina.html#build)
+-   [![](/images/heroes/selena.webp)Selena55.9%](https://boostmlbb.ru/en/heroes/selena.html#build)
+-   [![](/images/heroes/harith.webp)Harith55.4%](https://boostmlbb.ru/en/heroes/harith.html#build)
+-   [![](/images/heroes/guinevere.webp)Guinevere56.1%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
+-   [![](/images/heroes/karina.webp)Karina56.2%](https://boostmlbb.ru/en/heroes/karina.html#build)
 
 ## Patch changes
 
@@ -99,4 +100,4 @@ What does Starlium Scythe give?
 
 Which heroes build Starlium Scythe?
 
-It is in the popular ranked builds of 3 heroes, among them Selena, Harith and Karina.
+It is in the popular ranked builds of 4 heroes, among them Selena, Harith, Guinevere and Karina.

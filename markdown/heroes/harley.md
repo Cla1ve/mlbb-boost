@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,18% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,08% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,2%
+48,1%
 
 Выбор
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№37**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№9**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№12**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№39**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№11**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№13**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№8**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,7 +62,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **47,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -81,7 +81,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Харли
 
@@ -326,10 +326,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhask.webp)Заск+2,6%](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/lylia.webp)Лилия+2,5%](https://boostmlbb.ru/heroes/lylia.html)
--   [![](/images/heroes/valentina.webp)Валентина+2,2%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/zhask.webp)Заск+2,7%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/lylia.webp)Лилия+2,4%](https://boostmlbb.ru/heroes/lylia.html)
 -   [![](/images/heroes/yve.webp)Ив+2,2%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/zetian.webp)Цзэтянь+2,1%](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Скины Харли
 
@@ -427,7 +427,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,18% в Мифической славе за последние 7 дней и 48,06% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,08% в Мифической славе за последние 7 дней и 48,00% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Харли?
 
@@ -435,11 +435,11 @@ B
 
 Стоит ли брать Харли в текущей мете?
 
-Тир B, 37-е место из 134 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 17,8% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,0%) и выигрывает 48,2%.
+Тир B, 39-е место из 134 героев и 8-е среди убийц. В турнирах за последний месяц Харли берут или банят в 19,5% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,0%) и выигрывает 48,1%.
 
 Какая сборка на Харли лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Концентрированная энергия», «Палочка гения» и «Пылающий жезл» выигрывают 50,24% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Пронзающий небеса», «Концентрированная энергия» и «Кираса грубой силы» выигрывают 43,57% матчей.
 
 Когда последний раз меняли Харли?
 

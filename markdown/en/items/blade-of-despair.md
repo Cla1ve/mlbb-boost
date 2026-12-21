@@ -45,12 +45,12 @@ Parts cost 1,820, assembly adds 1,190 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/chou.webp)Chou54.4%](https://boostmlbb.ru/en/heroes/chou.html#build)
+-   [![](/images/heroes/chou.webp)Chou53.9%](https://boostmlbb.ru/en/heroes/chou.html#build)
 -   [![](/images/heroes/lesley.webp)Lesley57.0%](https://boostmlbb.ru/en/heroes/lesley.html#build)
--   [![](/images/heroes/beatrix.webp)Beatrix55.4%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
--   [![](/images/heroes/bane.webp)Bane55.1%](https://boostmlbb.ru/en/heroes/bane.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa56.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/alucard.webp)Alucard61.1%](https://boostmlbb.ru/en/heroes/alucard.html#build)
+-   [![](/images/heroes/beatrix.webp)Beatrix55.6%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
+-   [![](/images/heroes/bane.webp)Bane54.7%](https://boostmlbb.ru/en/heroes/bane.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa55.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/alucard.webp)Alucard60.8%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 
 ## Story
 

@@ -51,12 +51,11 @@ Guardian Helmet
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/masha.webp)Маша64,3%](https://boostmlbb.ru/heroes/masha.html#build)
--   [![](/images/heroes/kalea.webp)Калеа55,3%](https://boostmlbb.ru/heroes/kalea.html#build)
--   [![](/images/heroes/belerick.webp)Белерик60,5%](https://boostmlbb.ru/heroes/belerick.html#build)
+-   [![](/images/heroes/masha.webp)Маша60,7%](https://boostmlbb.ru/heroes/masha.html#build)
+-   [![](/images/heroes/kalea.webp)Калеа54,9%](https://boostmlbb.ru/heroes/kalea.html#build)
+-   [![](/images/heroes/belerick.webp)Белерик60,0%](https://boostmlbb.ru/heroes/belerick.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги63,1%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/akai.webp)Акай55,3%](https://boostmlbb.ru/heroes/akai.html#build)
--   [![](/images/heroes/lolita.webp)Лолита59,3%](https://boostmlbb.ru/heroes/lolita.html#build)
+-   [![](/images/heroes/akai.webp)Акай54,5%](https://boostmlbb.ru/heroes/akai.html#build)
 
 ## Изменения в патчах
 
@@ -100,4 +99,4 @@ Guardian Helmet
 
 Каким героям собирать предмет «Защитный шлем»?
 
-Предмет есть в популярных сборках 6 героев в рейтинге, среди них Маша, Калеа, Белерик, Дигги, Акай и Лолита.
+Предмет есть в популярных сборках 5 героев в рейтинге, среди них Маша, Калеа, Белерик, Дигги и Акай.

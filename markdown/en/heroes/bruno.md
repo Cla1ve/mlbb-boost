@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.11% win rate, tier A."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.20% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-55.1%
+55.2%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-1.6%
+1.7%
 
 Mythical Glory, 7 days
 
--   [**#19**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#18**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.9%**![](/images/ranks/Epic.webp)Epic
-2.  **55.7%**![](/images/ranks/Legend.webp)Legend
-3.  **52.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **54.7%**![](/images/ranks/Epic.webp)Epic
+2.  **56.1%**![](/images/ranks/Legend.webp)Legend
+3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **54.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Bruno[All counters](https://boostmlbb.ru/#draft)
@@ -310,10 +310,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/dori.webp)Dori+3.4%](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+2.9%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/harith.webp)Harith+2.4%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.6%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/dori.webp)Dori+2.2%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/harith.webp)Harith+2.1%](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## Bruno skins
 
@@ -407,7 +407,7 @@ Level "Volley Shot" first and take the ultimate whenever it is available. Strong
 
 What is Bruno’s win rate right now?
 
-55.11% at Mythical Glory over the last 7 days and 54.69% across all ranks over 30 days, as of 19 December 2026.
+55.20% at Mythical Glory over the last 7 days and 54.80% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Bruno play?
 
@@ -415,11 +415,11 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier A, #19 of 134 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 41.4% of them; at Mythical Glory over 7 days the hero is in the draft of 14.2% of matches (banned in 1.6%) and wins 55.1%.
+Tier A, #18 of 134 heroes and #3 among marksmen. In professional games over the last month Bruno is picked or banned in 44.0% of them; at Mythical Glory over 7 days the hero is in the draft of 14.4% of matches (banned in 1.7%) and wins 55.2%.
 
 What is the best build for Bruno?
 
-A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 61.94% of matches.
+A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 62.91% of matches.
 
 When was Bruno last changed?
 

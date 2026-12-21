@@ -1,6 +1,6 @@
 ---
 title: "Линг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,34% побед, тир D."
+description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 51,30% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ling.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№78**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№19**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№79**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№17**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Линга
 
@@ -346,10 +346,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/dyrroth.webp)Дариус+1,9%](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/dori.webp)Дори+1,9%](https://boostmlbb.ru/heroes/dori.html)
--   [![](/images/heroes/odette.webp)Одетта+1,3%](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/lesley.webp)Лесли+0,9%](https://boostmlbb.ru/heroes/lesley.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,8%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/dori.webp)Дори+1,3%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/odette.webp)Одетта+1,0%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/pharsa.webp)Фаша+0,8%](https://boostmlbb.ru/heroes/pharsa.html)
 
 ## Скины Линга
 
@@ -393,7 +393,7 @@ D
 
 Какой процент побед у Линга сейчас?
 
-51,34% в Мифической славе за последние 7 дней и 52,33% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+51,30% в Мифической славе за последние 7 дней и 52,40% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Линга?
 
@@ -401,11 +401,11 @@ D
 
 Стоит ли брать Линга в текущей мете?
 
-Тир D, 78-е место из 134 героев и 17-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 10,2% матчей (бан 0,8%) и выигрывает 51,3%.
+Тир D, 79-е место из 134 героев и 17-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 10,2% матчей (бан 0,8%) и выигрывает 51,3%.
 
 Какая сборка на Линга лучшая?
 
-Полная сборка: «Прочные сапоги», «Ярость берсерка», «Когти Хааса», «Бесконечная битва», «Клинок отчаяния» и «Злобный рык»; эмблема убийцы с талантами «Фатальность», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Ярость берсерка», «Когти Хааса» и «Бесконечная битва» выигрывают 57,59% матчей.
+Полная сборка: «Прочные сапоги», «Ярость берсерка», «Когти Хааса», «Бесконечная битва», «Клинок отчаяния» и «Злобный рык»; эмблема убийцы с талантами «Фатальность», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Ярость берсерка», «Когти Хааса» и «Бесконечная битва» выигрывают 58,06% матчей.
 
 Когда последний раз меняли Линга?
 

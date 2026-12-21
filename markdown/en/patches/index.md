@@ -9,7 +9,7 @@ language: en
 
 Live server S43 (Dec 16) · test server 2.2.42
 
- [![](/images/skins/art/masha/wild-oats-fist.webp) Live server · current**S43 (Dec 16)**December 16, 2026New hero Dori, buffs for Ruby, Argus, Uranus and more, nerfs to Masha, Barats, Paquito and more
+ [![](/images/skins/art/dori/shepherd-of-smiles.webp) Live server · current**S43 (Dec 16)**December 16, 2026New hero Dori, buffs for Ruby, Argus, Uranus and more, nerfs to Masha, Barats, Paquito and more
 
 -   _✦_**1**new heroes
 -   _▲_**28**buffs

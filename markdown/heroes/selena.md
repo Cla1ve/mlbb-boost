@@ -1,6 +1,6 @@
 ---
 title: "Селена MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Селена, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Селену. Убийца и маг, 47,89% побед, тир A."
+description: "Селена, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Селену. Убийца и маг, 47,87% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/selena.html
 language: ru
 ---
@@ -72,8 +72,8 @@ A
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -338,7 +338,7 @@ A
 
 ### Кто контрит Селену
 
-[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Кого контрит Селена
 
@@ -348,10 +348,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/cyclops.webp)Циклоп+2,0%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+1,8%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,7%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/zhask.webp)Заск+1,4%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,7%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,7%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,6%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/harley.webp)Харли+1,2%](https://boostmlbb.ru/heroes/harley.html)
 
 ## Скины Селены
 
@@ -377,7 +377,7 @@ A
 
 Кто контрит Селену в MLBB?
 
-За последние 30 дней Селену чаще всего обыгрывают Бенедетта, Иксия, Икс.Борг, Ив и Хелкарт.
+За последние 30 дней Селену чаще всего обыгрывают Бенедетта, Иксия, Икс.Борг, Хелкарт и Ив.
 
 Как играть за Селену?
 
@@ -385,7 +385,7 @@ A
 
 Какой процент побед у Селены сейчас?
 
-47,89% в Мифической славе за последние 7 дней и 48,85% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,87% в Мифической славе за последние 7 дней и 48,91% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Селены?
 
@@ -393,11 +393,11 @@ A
 
 Стоит ли брать Селену в текущей мете?
 
-Тир A, 23-е место из 134 героев и 6-е среди убийц. В турнирах за последний месяц Селену берут или банят в 35,7% игр; в Мифической славе за 7 дней герой попадает в драфт 15,8% матчей (бан 2,6%) и выигрывает 47,9%.
+Тир A, 23-е место из 134 героев и 6-е среди убийц. В турнирах за последний месяц Селену берут или банят в 35,8% игр; в Мифической славе за 7 дней герой попадает в драфт 15,9% матчей (бан 2,6%) и выигрывает 47,9%.
 
 Какая сборка на Селену лучшая?
 
-Полная сборка: «Магические ботинки», «Жезл молний», «Фонарь желаний», «Пылающий жезл», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Зачарованный талисман» и «Фонарь желаний» выигрывают 53,18% матчей.
+Полная сборка: «Магические ботинки», «Жезл молний», «Фонарь желаний», «Пылающий жезл», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Зачарованный талисман» и «Фонарь желаний» выигрывают 53,44% матчей.
 
 Когда последний раз меняли Селену?
 

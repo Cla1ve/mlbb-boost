@@ -43,9 +43,9 @@ Parts cost 1,250, assembly adds 660 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/guinevere.webp)Guinevere53.1%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
--   [![](/images/heroes/odette.webp)Odette52.0%](https://boostmlbb.ru/en/heroes/odette.html#build)
--   [![](/images/heroes/franco.webp)Franco47.8%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/guinevere.webp)Guinevere56.1%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
+-   [![](/images/heroes/odette.webp)Odette51.3%](https://boostmlbb.ru/en/heroes/odette.html#build)
+-   [![](/images/heroes/franco.webp)Franco47.6%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
 ## Story
 

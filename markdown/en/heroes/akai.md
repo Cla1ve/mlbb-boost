@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB guide: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.77% win rate, tier D."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.73% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.8%
+49.7%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#20**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#29**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#115**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#21**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#30**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.3%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
 3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -363,10 +363,10 @@ Slightly increased Akai's early-to-mid game survivability to adapt to the Roamin
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/natalia.webp)Natalia+3.7%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/angela.webp)Angela+3.5%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/natalia.webp)Natalia+3.3%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt+2.9%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+2.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+2.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Akai skins
 
@@ -482,7 +482,7 @@ Level "Body Slam" first and take the ultimate whenever it is available. Even thr
 
 What is Akai’s win rate right now?
 
-49.77% at Mythical Glory over the last 7 days and 50.29% across all ranks over 30 days, as of 19 December 2026.
+49.73% at Mythical Glory over the last 7 days and 50.28% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Akai play?
 
@@ -490,11 +490,11 @@ Tank, played on roam.
 
 Is Akai strong in the current meta?
 
-Tier D, #114 of 134 heroes and #20 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.8%) and wins 49.8%.
+Tier D, #115 of 134 heroes and #21 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.1% of matches (banned in 0.8%) and wins 49.7%.
 
 What is the best build for Akai?
 
-A full build: Rapid Boots, Dominance Ice, Fleeting Time, Antique Cuirass, Athena's Shield and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Guardian Helmet first win 55.25% of matches.
+A full build: Rapid Boots, Dominance Ice, Fleeting Time, Antique Cuirass, Athena's Shield and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Guardian Helmet first win 54.45% of matches.
 
 When was Akai last changed?
 

@@ -46,23 +46,23 @@ Lightning Truncheon
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/eudora.webp)Эйдора56,1%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/selena.webp)Селена55,8%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/eudora.webp)Эйдора55,8%](https://boostmlbb.ru/heroes/eudora.html#build)
+-   [![](/images/heroes/selena.webp)Селена55,9%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/zetian.webp)Цзэтянь57,7%](https://boostmlbb.ru/heroes/zetian.html#build)
--   [![](/images/heroes/valentina.webp)Валентина51,3%](https://boostmlbb.ru/heroes/valentina.html#build)
--   [![](/images/heroes/xavier.webp)Ксавьер53,3%](https://boostmlbb.ru/heroes/xavier.html#build)
--   [![](/images/heroes/yve.webp)Ив53,0%](https://boostmlbb.ru/heroes/yve.html#build)
--   [![](/images/heroes/novaria.webp)Новария53,6%](https://boostmlbb.ru/heroes/novaria.html#build)
+-   [![](/images/heroes/valentina.webp)Валентина48,4%](https://boostmlbb.ru/heroes/valentina.html#build)
+-   [![](/images/heroes/xavier.webp)Ксавьер53,4%](https://boostmlbb.ru/heroes/xavier.html#build)
+-   [![](/images/heroes/yve.webp)Ив53,9%](https://boostmlbb.ru/heroes/yve.html#build)
+-   [![](/images/heroes/novaria.webp)Новария53,5%](https://boostmlbb.ru/heroes/novaria.html#build)
 -   [![](/images/heroes/gusion.webp)Госсен55,0%](https://boostmlbb.ru/heroes/gusion.html#build)
 -   [![](/images/heroes/kadita.webp)Кадита57,4%](https://boostmlbb.ru/heroes/kadita.html#build)
--   [![](/images/heroes/vexana.webp)Вексана54,8%](https://boostmlbb.ru/heroes/vexana.html#build)
--   [![](/images/heroes/kagura.webp)Кагура55,5%](https://boostmlbb.ru/heroes/kagura.html#build)
--   [![](/images/heroes/aurora.webp)Аврора53,7%](https://boostmlbb.ru/heroes/aurora.html#build)
--   [![](/images/heroes/pharsa.webp)Фаша51,8%](https://boostmlbb.ru/heroes/pharsa.html#build)
--   [![](/images/heroes/faramis.webp)Фарамис57,7%](https://boostmlbb.ru/heroes/faramis.html#build)
--   [![](/images/heroes/change.webp)Чан'Э56,3%](https://boostmlbb.ru/heroes/change.html#build)
--   [![](/images/heroes/nana.webp)Нана52,3%](https://boostmlbb.ru/heroes/nana.html#build)
--   [![](/images/heroes/dori.webp)Дори48,7%](https://boostmlbb.ru/heroes/dori.html#build)
+-   [![](/images/heroes/vexana.webp)Вексана54,6%](https://boostmlbb.ru/heroes/vexana.html#build)
+-   [![](/images/heroes/kagura.webp)Кагура55,4%](https://boostmlbb.ru/heroes/kagura.html#build)
+-   [![](/images/heroes/aurora.webp)Аврора53,6%](https://boostmlbb.ru/heroes/aurora.html#build)
+-   [![](/images/heroes/pharsa.webp)Фаша51,6%](https://boostmlbb.ru/heroes/pharsa.html#build)
+-   [![](/images/heroes/faramis.webp)Фарамис58,5%](https://boostmlbb.ru/heroes/faramis.html#build)
+-   [![](/images/heroes/change.webp)Чан'Э56,1%](https://boostmlbb.ru/heroes/change.html#build)
+-   [![](/images/heroes/nana.webp)Нана51,8%](https://boostmlbb.ru/heroes/nana.html#build)
+-   [![](/images/heroes/dori.webp)Дори50,4%](https://boostmlbb.ru/heroes/dori.html#build)
 
 ## История
 

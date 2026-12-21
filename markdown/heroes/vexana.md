@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№77**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№76**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№19**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№18**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -61,9 +61,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Вексану[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Вексану
 
@@ -301,8 +301,8 @@ D
 
 -   [![](/images/heroes/cyclops.webp)Циклоп+1,6%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Харли+1,5%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,4%](https://boostmlbb.ru/heroes/johnson.html)
--   [![](/images/heroes/aldous.webp)Алдос+1,3%](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,5%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/sun.webp)Сан+1,3%](https://boostmlbb.ru/heroes/sun.html)
 
 ## Скины Вексаны
 
@@ -412,7 +412,7 @@ D
 
 Какой процент побед у Вексаны сейчас?
 
-48,62% в Мифической славе за последние 7 дней и 49,16% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+48,62% в Мифической славе за последние 7 дней и 49,14% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Вексаны?
 
@@ -420,11 +420,11 @@ D
 
 Стоит ли брать Вексану в текущей мете?
 
-Тир D, 77-е место из 134 героев и 19-е среди магов. В турнирах за последний месяц Вексану берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 10,0% матчей (бан 0,4%) и выигрывает 48,6%.
+Тир D, 76-е место из 134 героев и 19-е среди магов. В турнирах за последний месяц Вексану берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 10,0% матчей (бан 0,4%) и выигрывает 48,6%.
 
 Какая сборка на Вексану лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 54,83% матчей.
+Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 54,58% матчей.
 
 Когда последний раз меняли Вексану?
 

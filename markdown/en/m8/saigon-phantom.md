@@ -216,6 +216,16 @@ Final
 
 Prize
 
+2026-12-20
+
+M8 World Championship
+
+place 17
+
+0:3
+
+$12,000
+
 2026-12-12
 
 MCT SEA 2026

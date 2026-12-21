@@ -1,6 +1,6 @@
 ---
 title: "Фаша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фаша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фашу. Маг, 46,64% побед, тир D."
+description: "Фаша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фашу. Маг, 46,60% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/pharsa.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№101**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№103**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№24**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№23**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **47,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **47,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,8%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Фашу
 
@@ -317,10 +317,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+4,0%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+2,0%](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп+1,8%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Харли+1,3%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/roger.webp)Роджер+1,1%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/marcel.webp)Марсель+0,9%](https://boostmlbb.ru/heroes/marcel.html)
 
 ## Скины Фаши
 
@@ -356,7 +356,7 @@ D
 
 Какой процент побед у Фаши сейчас?
 
-46,64% в Мифической славе за последние 7 дней и 47,03% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+46,60% в Мифической славе за последние 7 дней и 47,01% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Фаши?
 
@@ -364,11 +364,11 @@ D
 
 Стоит ли брать Фашу в текущей мете?
 
-Тир D, 101-е место из 134 героев и 24-е среди магов. В турнирах за последний месяц Фашу берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,1%) и выигрывает 46,6%.
+Тир D, 103-е место из 134 героев и 24-е среди магов. В турнирах за последний месяц Фашу берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,1%) и выигрывает 46,6%.
 
 Какая сборка на Фашу лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Божественный меч», «Жезл молний» и «Пылающий жезл» выигрывают 51,78% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Божественный меч», «Жезл молний» и «Пылающий жезл» выигрывают 51,65% матчей.
 
 Когда последний раз меняли Фашу?
 

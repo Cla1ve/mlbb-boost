@@ -1,6 +1,6 @@
 ---
 title: "Chip MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.10% win rate, tier D."
+description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 48.05% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/chip.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.1%
+48.0%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#118**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#22**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#31**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#101**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#19**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#26**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,18 +61,18 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **46.7%**![](/images/ranks/Epic.webp)Epic
-2.  **48.5%**![](/images/ranks/Legend.webp)Legend
-3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **48.2%**![](/images/ranks/Legend.webp)Legend
+3.  **47.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **47.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Chip[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -299,20 +299,20 @@ Increased the hero's survivability to adapt to the Roaming hero attribute adjust
 
 ### Who counters Chip
 
-[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Who Chip counters
 
-[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Chip
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+9.7%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/odette.webp)Odette+5.8%](https://boostmlbb.ru/en/heroes/odette.html)
--   [![](/images/heroes/lunox.webp)Lunox+5.4%](https://boostmlbb.ru/en/heroes/lunox.html)
--   [![](/images/heroes/kalea.webp)Kalea+4.2%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/floryn.webp)Floryn+8.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/lunox.webp)Lunox+5.7%](https://boostmlbb.ru/en/heroes/lunox.html)
+-   [![](/images/heroes/odette.webp)Odette+5.5%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/arlott.webp)Arlott+4.1%](https://boostmlbb.ru/en/heroes/arlott.html)
 
 ## Chip skins
 
@@ -374,7 +374,7 @@ Although it will only reply that it's off duty.
 
 Who counters Chip in MLBB?
 
-Over the last 30 days the toughest opponents are Selena, Helcurt, Lolita, Valentina and Mathilda.
+Over the last 30 days the toughest opponents are Helcurt, Selena, Lolita, Valentina and Floryn.
 
 How do you play Chip?
 
@@ -382,7 +382,7 @@ Level "Shortcut" first and take the ultimate whenever it is available. Even thro
 
 What is Chip’s win rate right now?
 
-48.10% at Mythical Glory over the last 7 days and 47.98% across all ranks over 30 days, as of 19 December 2026.
+48.05% at Mythical Glory over the last 7 days and 47.96% across all ranks over 30 days, as of 20 December 2026.
 
 What role and lane does Chip play?
 
@@ -390,11 +390,11 @@ Tank and support, played on roam.
 
 Is Chip strong in the current meta?
 
-Tier D, #118 of 134 heroes and #22 among tanks. In professional games over the last month Chip is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.2%) and wins 48.1%.
+Tier D, #101 of 134 heroes and #19 among tanks. In professional games over the last month Chip is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.2%) and wins 48.0%.
 
 What is the best build for Chip?
 
-A full build: Rapid Boots, Fleeting Time, Chastise Pauldron, Antique Cuirass, Radiant Armor and Immortality, the Support emblem with Inspire, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Chastise Pauldron and Antique Cuirass first win 54.53% of matches.
+A full build: Rapid Boots, Fleeting Time, Chastise Pauldron, Antique Cuirass, Radiant Armor and Immortality, the Support emblem with Inspire, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Chastise Pauldron and Antique Cuirass first win 54.75% of matches.
 
 When was Chip last changed?
 

@@ -55,7 +55,7 @@ Role 100 ₽/⭐
 
 On hero 120 ₽/⭐
 
-In party 190 ₽/⭐
+In party 185 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=epic-5&fs=1)
 
@@ -63,13 +63,13 @@ In party 190 ₽/⭐
 
 ### Legend
 
-Standard 105 ₽/⭐
+Standard 100 ₽/⭐
 
 Role 115 ₽/⭐
 
-On hero 130 ₽/⭐
+On hero 125 ₽/⭐
 
-In party 205 ₽/⭐
+In party 200 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=legend-5&fs=1)
 
@@ -83,7 +83,7 @@ Role195 ₽/win
 
 On hero225 ₽/win
 
-In party445 ₽/win
+In party440 ₽/win
 
 [Calculate order](https://boostmlbb.ru/en/order.html)
 
@@ -97,7 +97,7 @@ Role 140 ₽/⭐
 
 On hero 160 ₽/⭐
 
-In party 320 ₽/⭐
+In party 315 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=mythic&fs=0)
 
@@ -111,7 +111,7 @@ Role 155 ₽/⭐
 
 On hero 175 ₽/⭐
 
-In party 330 ₽/⭐
+In party 320 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=honor&fs=25)
 

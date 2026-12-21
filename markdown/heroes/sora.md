@@ -1,6 +1,6 @@
 ---
 title: "Сора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,80% побед, тир B."
+description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,82% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sora.html
 language: ru
 ---
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№34**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№10**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№32**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№7**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Сору
 
@@ -399,10 +399,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bane.webp)Бэйн+2,8%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/floryn.webp)Флорин+2,0%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,7%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,1%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/alice.webp)Алиса+1,7%](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/dori.webp)Дори+1,7%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/diggie.webp)Дигги+1,7%](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Скины Соры
 
@@ -484,7 +484,7 @@ B
 
 Какой процент побед у Соры сейчас?
 
-49,80% в Мифической славе за последние 7 дней и 49,58% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,82% в Мифической славе за последние 7 дней и 49,62% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Соры?
 
@@ -492,11 +492,11 @@ B
 
 Стоит ли брать Сору в текущей мете?
 
-Тир B, 34-е место из 134 героев и 10-е среди бойцов. В турнирах за последний месяц Сору берут или банят в 21,9% игр; в Мифической славе за 7 дней герой попадает в драфт 12,1% матчей (бан 3,7%) и выигрывает 49,8%.
+Тир B, 32-е место из 134 героев и 9-е среди бойцов. В турнирах за последний месяц Сору берут или банят в 25,9% игр; в Мифической славе за 7 дней герой попадает в драфт 12,0% матчей (бан 3,7%) и выигрывает 49,8%.
 
 Какая сборка на Сору лучшая?
 
-Полная сборка: «Прочные сапоги», «Крылья королевы», «Оракул», «Господство льда», «Кираса грубой силы» и «Золотой метеор»; эмблема бойца с талантами «Живучесть», «Кровавое пиршество» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Крылья королевы», «Оракул» и «Господство льда» выигрывают 54,33% матчей.
+Полная сборка: «Прочные сапоги», «Крылья королевы», «Оракул», «Господство льда», «Кираса грубой силы» и «Золотой метеор»; эмблема бойца с талантами «Живучесть», «Кровавое пиршество» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Крылья королевы», «Оракул» и «Господство льда» выигрывают 54,27% матчей.
 
 Когда последний раз меняли Сору?
 

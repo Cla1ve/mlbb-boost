@@ -1,6 +1,6 @@
 ---
 title: "Мартис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,88% побед, тир D."
+description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,92% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/martis.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№112**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№30**среди лесниковиз 36](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№113**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№31**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№39**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **47,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мартиса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ## Сборка на Мартиса
 
@@ -325,16 +325,16 @@ D
 
 ### Кого контрит Мартис
 
-[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### С кем Мартис выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/angela.webp)Ангела+2,0%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/angela.webp)Ангела+1,9%](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/sun.webp)Сан+1,3%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/kaja.webp)Кайя+1,2%](https://boostmlbb.ru/heroes/kaja.html)
--   [![](/images/heroes/estes.webp)Эстес+1,2%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби+1,3%](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,3%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Мартиса
 
@@ -366,7 +366,7 @@ D
 
 Какой процент побед у Мартиса сейчас?
 
-47,88% в Мифической славе за последние 7 дней и 47,14% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+47,92% в Мифической славе за последние 7 дней и 47,11% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Мартиса?
 
@@ -374,11 +374,11 @@ D
 
 Стоит ли брать Мартиса в текущей мете?
 
-Тир D, 112-е место из 134 героев и 39-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,2%) и выигрывает 47,9%.
+Тир D, 113-е место из 134 героев и 39-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,2%) и выигрывает 47,9%.
 
 Какая сборка на Мартиса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Пронзающий небеса», «Трезубец», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Ловкость», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Топор войны» и «Крылья королевы» выигрывают 56,76% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Пронзающий небеса», «Трезубец», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Ловкость», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Топор войны» и «Крылья королевы» выигрывают 56,48% матчей.
 
 Когда последний раз меняли Мартиса?
 

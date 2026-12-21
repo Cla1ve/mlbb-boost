@@ -1,6 +1,6 @@
 ---
 title: "Халид MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Халид, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Халида. Боец, 49,57% побед, тир D."
+description: "Халид, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Халида. Боец, 49,55% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/khaleed.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,6%
+49,5%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№103**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№102**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№34**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№27**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ## Сборка на Халида
 
@@ -342,10 +342,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/silvanna.webp)Сильвана+2,1%](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана+2,2%](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/saber.webp)Сабер+1,8%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/alpha.webp)Альфа+1,7%](https://boostmlbb.ru/heroes/alpha.html)
--   [![](/images/heroes/dyrroth.webp)Дариус+1,6%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/julian.webp)Джулиан+1,5%](https://boostmlbb.ru/heroes/julian.html)
+-   [![](/images/heroes/alpha.webp)Альфа+1,5%](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Скины Халида
 
@@ -407,7 +407,7 @@ D
 
 Какой процент побед у Халида сейчас?
 
-49,57% в Мифической славе за последние 7 дней и 50,54% на всех рангах за 30 дней, данные на 19 декабря 2026 года.
+49,55% в Мифической славе за последние 7 дней и 50,57% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
 
 Какая роль и линия у Халида?
 
@@ -415,11 +415,11 @@ D
 
 Стоит ли брать Халида в текущей мете?
 
-Тир D, 103-е место из 134 героев и 34-е среди бойцов. В турнирах за последний месяц Халида берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 1,4% матчей (бан 0,1%) и выигрывает 49,6%.
+Тир D, 102-е место из 134 героев и 34-е среди бойцов. В турнирах за последний месяц Халида берут или банят в 1,4% игр; в Мифической славе за 7 дней герой попадает в драфт 1,4% матчей (бан 0,1%) и выигрывает 49,5%.
 
 Какая сборка на Халида лучшая?
 
-Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема танка с талантами «Трепет», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Наплечник наказания» выигрывают 56,33% матчей.
+Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема танка с талантами «Трепет», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Наплечник наказания» выигрывают 55,89% матчей.
 
 Когда последний раз меняли Халида?
 

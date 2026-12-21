@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "sources": {
   "list": "MLBBDex API (mlbbdex.com/api/v1), data from the Mobile Legends Wiki, CC BY-SA",
   "details": "Mobile Legends Wiki (mobile-legends.fandom.com), Module:Skin/data, CC BY-SA",
@@ -5996,6 +5996,23 @@
      "Appearance",
      "Attribute"
     ],
+    "painted": [],
+    "card": true,
+    "art": true
+   }
+  ],
+  "dori": [
+   {
+    "id": "1341",
+    "slug": "shepherd-of-smiles",
+    "en": "Shepherd of Smiles",
+    "base": true,
+    "release": "",
+    "availability": "",
+    "tier": "",
+    "series": "",
+    "price": {},
+    "features": [],
     "painted": [],
     "card": true,
     "art": true

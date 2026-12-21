@@ -44,24 +44,23 @@ Parts cost 1,420, assembly adds 580 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/eudora.webp)Eudora56.5%](https://boostmlbb.ru/en/heroes/eudora.html#build)
--   [![](/images/heroes/lunox.webp)Lunox54.9%](https://boostmlbb.ru/en/heroes/lunox.html#build)
--   [![](/images/heroes/harley.webp)Harley50.2%](https://boostmlbb.ru/en/heroes/harley.html#build)
--   [![](/images/heroes/xavier.webp)Xavier53.3%](https://boostmlbb.ru/en/heroes/xavier.html#build)
--   [![](/images/heroes/guinevere.webp)Guinevere53.1%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
+-   [![](/images/heroes/eudora.webp)Eudora56.2%](https://boostmlbb.ru/en/heroes/eudora.html#build)
+-   [![](/images/heroes/lunox.webp)Lunox54.5%](https://boostmlbb.ru/en/heroes/lunox.html#build)
+-   [![](/images/heroes/xavier.webp)Xavier53.4%](https://boostmlbb.ru/en/heroes/xavier.html#build)
+-   [![](/images/heroes/harley.webp)Harley50.0%](https://boostmlbb.ru/en/heroes/harley.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.0%](https://boostmlbb.ru/en/heroes/gusion.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita57.4%](https://boostmlbb.ru/en/heroes/kadita.html#build)
--   [![](/images/heroes/kagura.webp)Kagura55.5%](https://boostmlbb.ru/en/heroes/kagura.html#build)
--   [![](/images/heroes/silvanna.webp)Silvanna57.0%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
--   [![](/images/heroes/aamon.webp)Aamon53.9%](https://boostmlbb.ru/en/heroes/aamon.html#build)
--   [![](/images/heroes/joy.webp)Joy52.6%](https://boostmlbb.ru/en/heroes/joy.html#build)
--   [![](/images/heroes/odette.webp)Odette52.0%](https://boostmlbb.ru/en/heroes/odette.html#build)
--   [![](/images/heroes/faramis.webp)Faramis57.7%](https://boostmlbb.ru/en/heroes/faramis.html#build)
--   [![](/images/heroes/vale.webp)Vale55.4%](https://boostmlbb.ru/en/heroes/vale.html#build)
--   [![](/images/heroes/zhask.webp)Zhask59.2%](https://boostmlbb.ru/en/heroes/zhask.html#build)
+-   [![](/images/heroes/kagura.webp)Kagura55.4%](https://boostmlbb.ru/en/heroes/kagura.html#build)
+-   [![](/images/heroes/mathilda.webp)Mathilda52.9%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/silvanna.webp)Silvanna56.9%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
+-   [![](/images/heroes/aamon.webp)Aamon53.6%](https://boostmlbb.ru/en/heroes/aamon.html#build)
+-   [![](/images/heroes/joy.webp)Joy52.9%](https://boostmlbb.ru/en/heroes/joy.html#build)
+-   [![](/images/heroes/odette.webp)Odette51.3%](https://boostmlbb.ru/en/heroes/odette.html#build)
+-   [![](/images/heroes/faramis.webp)Faramis57.9%](https://boostmlbb.ru/en/heroes/faramis.html#build)
+-   [![](/images/heroes/vale.webp)Vale55.2%](https://boostmlbb.ru/en/heroes/vale.html#build)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi49.3%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
--   [![](/images/heroes/nana.webp)Nana52.3%](https://boostmlbb.ru/en/heroes/nana.html#build)
--   [![](/images/heroes/dori.webp)Dori48.7%](https://boostmlbb.ru/en/heroes/dori.html#build)
+-   [![](/images/heroes/nana.webp)Nana51.8%](https://boostmlbb.ru/en/heroes/nana.html#build)
+-   [![](/images/heroes/dori.webp)Dori50.4%](https://boostmlbb.ru/en/heroes/dori.html#build)
 
 ## Story
 
@@ -87,4 +86,4 @@ What does Genius Wand give?
 
 Which heroes build Genius Wand?
 
-It is in the popular ranked builds of 18 heroes, among them Eudora, Lunox, Harley, Xavier, Guinevere and Gusion.
+It is in the popular ranked builds of 17 heroes, among them Eudora, Lunox, Xavier, Harley, Gusion and Kadita.

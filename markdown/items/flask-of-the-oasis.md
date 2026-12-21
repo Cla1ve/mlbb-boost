@@ -47,16 +47,16 @@ Flask of the Oasis
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/marcel.webp)Марсель57,7%](https://boostmlbb.ru/heroes/marcel.html#build)
--   [![](/images/heroes/kalea.webp)Калеа55,3%](https://boostmlbb.ru/heroes/kalea.html#build)
--   [![](/images/heroes/minotaur.webp)Минотавр60,4%](https://boostmlbb.ru/heroes/minotaur.html#build)
--   [![](/images/heroes/estes.webp)Эстес58,3%](https://boostmlbb.ru/heroes/estes.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль61,3%](https://boostmlbb.ru/heroes/rafaela.html#build)
--   [![](/images/heroes/angela.webp)Ангела56,7%](https://boostmlbb.ru/heroes/angela.html#build)
--   [![](/images/heroes/floryn.webp)Флорин54,1%](https://boostmlbb.ru/heroes/floryn.html#build)
+-   [![](/images/heroes/marcel.webp)Марсель58,1%](https://boostmlbb.ru/heroes/marcel.html#build)
+-   [![](/images/heroes/kalea.webp)Калеа54,9%](https://boostmlbb.ru/heroes/kalea.html#build)
+-   [![](/images/heroes/minotaur.webp)Минотавр60,3%](https://boostmlbb.ru/heroes/minotaur.html#build)
+-   [![](/images/heroes/estes.webp)Эстес57,8%](https://boostmlbb.ru/heroes/estes.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль61,0%](https://boostmlbb.ru/heroes/rafaela.html#build)
+-   [![](/images/heroes/angela.webp)Ангела56,5%](https://boostmlbb.ru/heroes/angela.html#build)
+-   [![](/images/heroes/floryn.webp)Флорин54,9%](https://boostmlbb.ru/heroes/floryn.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги63,1%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда53,3%](https://boostmlbb.ru/heroes/mathilda.html#build)
--   [![](/images/heroes/lolita.webp)Лолита65,3%](https://boostmlbb.ru/heroes/lolita.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда53,7%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/lolita.webp)Лолита65,2%](https://boostmlbb.ru/heroes/lolita.html#build)
 
 ## История
 
