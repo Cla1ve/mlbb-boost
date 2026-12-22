@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№109**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№108**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№25**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№24**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
--   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Одетту
 
@@ -315,7 +315,7 @@ D
 
 ### Кто контрит Одетту
 
-[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 
 ### Кого контрит Одетта
 
@@ -384,7 +384,7 @@ D
 
 Кто контрит Одетту в MLBB?
 
-За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Фарамис, Рафаэль и Харит.
+За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Фарамис, Рафаэль и Бруно.
 
 Как играть за Одетту?
 
@@ -392,7 +392,7 @@ D
 
 Какой процент побед у Одетты сейчас?
 
-50,60% в Мифической славе за последние 7 дней и 49,77% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+50,60% в Мифической славе за последние 7 дней и 49,71% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Одетты?
 
@@ -400,7 +400,7 @@ D
 
 Стоит ли брать Одетту в текущей мете?
 
-Тир D, 109-е место из 134 героев и 25-е среди магов. В турнирах за последний месяц Одетту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,7% матчей (бан 0,1%) и выигрывает 50,6%.
+Тир D, 108-е место из 134 героев и 25-е среди магов. В турнирах за последний месяц Одетту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,7% матчей (бан 0,1%) и выигрывает 50,6%.
 
 Какая сборка на Одетту лучшая?
 

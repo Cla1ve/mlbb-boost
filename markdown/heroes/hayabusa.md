@@ -1,6 +1,6 @@
 ---
 title: "Хаябуса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 47,85% побед, тир C."
+description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 47,78% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/hayabusa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-47,9%
+47,8%
 
 Выбор
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№66**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№67**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№16**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№13**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,17 +61,17 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хаябусу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -372,7 +372,7 @@ C
 
 ### Кто контрит Хаябусу
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Хаябуса
 
@@ -447,7 +447,7 @@ C
 
 Кто контрит Хаябусу в MLBB?
 
-За последние 30 дней Хаябусу чаще всего обыгрывают Эймон, Ив, Чжусинь, Грейнджер и Икс.Борг.
+За последние 30 дней Хаябусу чаще всего обыгрывают Эймон, Ив, Грейнджер, Чжусинь и Икс.Борг.
 
 Как играть за Хаябусу?
 
@@ -455,7 +455,7 @@ C
 
 Какой процент побед у Хаябусы сейчас?
 
-47,85% в Мифической славе за последние 7 дней и 48,09% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+47,78% в Мифической славе за последние 7 дней и 48,09% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Хаябусы?
 
@@ -463,7 +463,7 @@ C
 
 Стоит ли брать Хаябусу в текущей мете?
 
-Тир C, 66-е место из 134 героев и 13-е среди убийц. В турнирах за последний месяц Хаябусу берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 8,7% матчей (бан 0,7%) и выигрывает 47,9%.
+Тир C, 67-е место из 134 героев и 14-е среди убийц. В турнирах за последний месяц Хаябусу берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,7% матчей (бан 0,7%) и выигрывает 47,8%.
 
 Какая сборка на Хаябусу лучшая?
 

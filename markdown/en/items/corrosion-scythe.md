@@ -52,14 +52,14 @@ Parts cost 1,600, assembly adds 450 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/masha.webp)Masha60.7%](https://boostmlbb.ru/en/heroes/masha.html#build)
 -   [![](/images/heroes/freya.webp)Freya58.6%](https://boostmlbb.ru/en/heroes/freya.html#build)
+-   [![](/images/heroes/masha.webp)Masha60.7%](https://boostmlbb.ru/en/heroes/masha.html#build)
 -   [![](/images/heroes/obsidia.webp)Obsidia56.3%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
--   [![](/images/heroes/claude.webp)Claude53.7%](https://boostmlbb.ru/en/heroes/claude.html#build)
 -   [![](/images/heroes/melissa.webp)Melissa63.0%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/claude.webp)Claude53.7%](https://boostmlbb.ru/en/heroes/claude.html#build)
 -   [![](/images/heroes/sun.webp)Sun56.0%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/hanabi.webp)Hanabi58.7%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
 -   [![](/images/heroes/moskov.webp)Moskov56.8%](https://boostmlbb.ru/en/heroes/moskov.html#build)
+-   [![](/images/heroes/hanabi.webp)Hanabi58.7%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
 -   [![](/images/heroes/miya.webp)Miya56.3%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/argus.webp)Argus63.0%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/karrie.webp)Karrie56.0%](https://boostmlbb.ru/en/heroes/karrie.html#build)
@@ -96,4 +96,4 @@ What does Corrosion Scythe give?
 
 Which heroes build Corrosion Scythe?
 
-It is in the popular ranked builds of 19 heroes, among them Masha, Freya, Obsidia, Claude, Melissa and Sun.
+It is in the popular ranked builds of 19 heroes, among them Freya, Masha, Obsidia, Melissa, Claude and Sun.

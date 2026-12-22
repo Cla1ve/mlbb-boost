@@ -46,17 +46,17 @@ Sky Piercer
 -   [![](/images/heroes/hirara.webp)Хирара57,8%](https://boostmlbb.ru/heroes/hirara.html#build)
 -   [![](/images/heroes/obsidia.webp)Обсидия56,3%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/paquito.webp)Пакито55,8%](https://boostmlbb.ru/heroes/paquito.html#build)
--   [![](/images/heroes/kimmy.webp)Кимми48,4%](https://boostmlbb.ru/heroes/kimmy.html#build)
 -   [![](/images/heroes/eudora.webp)Эйдора56,2%](https://boostmlbb.ru/heroes/eudora.html#build)
 -   [![](/images/heroes/fanny.webp)Фанни51,4%](https://boostmlbb.ru/heroes/fanny.html#build)
+-   [![](/images/heroes/kimmy.webp)Кимми48,4%](https://boostmlbb.ru/heroes/kimmy.html#build)
 -   [![](/images/heroes/suyou.webp)Су Ё56,2%](https://boostmlbb.ru/heroes/suyou.html#build)
 -   [![](/images/heroes/lunox.webp)Люнокс56,5%](https://boostmlbb.ru/heroes/lunox.html#build)
 -   [![](/images/heroes/xavier.webp)Ксавьер53,4%](https://boostmlbb.ru/heroes/xavier.html#build)
 -   [![](/images/heroes/clint.webp)Клинт55,5%](https://boostmlbb.ru/heroes/clint.html#build)
 -   [![](/images/heroes/harley.webp)Харли43,6%](https://boostmlbb.ru/heroes/harley.html#build)
 -   [![](/images/heroes/chou.webp)Чу51,0%](https://boostmlbb.ru/heroes/chou.html#build)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача53,9%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/brody.webp)Броуди55,6%](https://boostmlbb.ru/heroes/brody.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача53,9%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/novaria.webp)Новария53,5%](https://boostmlbb.ru/heroes/novaria.html#build)
 -   [![](/images/heroes/arlott.webp)Арлотт53,3%](https://boostmlbb.ru/heroes/arlott.html#build)
 -   [![](/images/heroes/karina.webp)Карина56,2%](https://boostmlbb.ru/heroes/karina.html#build)
@@ -72,8 +72,8 @@ Sky Piercer
 -   [![](/images/heroes/martis.webp)Мартис56,5%](https://boostmlbb.ru/heroes/martis.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван53,2%](https://boostmlbb.ru/heroes/wanwan.html#build)
 -   [![](/images/heroes/zhask.webp)Заск57,1%](https://boostmlbb.ru/heroes/zhask.html#build)
--   [![](/images/heroes/change.webp)Чан'Э52,2%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/roger.webp)Роджер55,4%](https://boostmlbb.ru/heroes/roger.html#build)
+-   [![](/images/heroes/change.webp)Чан'Э52,2%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/luo-yi.webp)Ло Йи49,0%](https://boostmlbb.ru/heroes/luo-yi.html#build)
 -   [![](/images/heroes/balmond.webp)Бальмонд51,6%](https://boostmlbb.ru/heroes/balmond.html#build)
 -   [![](/images/heroes/granger.webp)Грейнджер47,8%](https://boostmlbb.ru/heroes/granger.html#build)
@@ -103,4 +103,4 @@ Sky Piercer
 
 Каким героям собирать предмет «Пронзающий небеса»?
 
-Предмет есть в популярных сборках 35 героев в рейтинге, среди них Хирара, Обсидия, Пакито, Кимми, Эйдора и Фанни.
+Предмет есть в популярных сборках 35 героев в рейтинге, среди них Хирара, Обсидия, Пакито, Эйдора, Фанни и Кимми.

@@ -1,6 +1,6 @@
 ---
 title: "Минотавр MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 54,16% побед, тир B."
+description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 54,15% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/minotaur.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-54,2%
+54,1%
 
 Выбор
 
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№28**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№27**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№9**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№7**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -60,7 +60,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **55,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **55,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,8%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -69,8 +69,8 @@ B
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -79,7 +79,7 @@ B
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
 ## Сборка на Минотавра
 
@@ -348,7 +348,7 @@ B
 
 ### Кто контрит Минотавра
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
 ### Кого контрит Минотавр
 
@@ -419,7 +419,7 @@ B
 
 Кто контрит Минотавра в MLBB?
 
-За последние 30 дней Минотавра чаще всего обыгрывают Лолита, Сильвана, Циклоп, Хуфра и Одетта.
+За последние 30 дней Минотавра чаще всего обыгрывают Лолита, Сильвана, Хуфра, Циклоп и Одетта.
 
 Как играть за Минотавра?
 
@@ -427,7 +427,7 @@ B
 
 Какой процент побед у Минотавра сейчас?
 
-54,16% в Мифической славе за последние 7 дней и 54,35% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+54,15% в Мифической славе за последние 7 дней и 54,41% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Минотавра?
 
@@ -435,7 +435,7 @@ B
 
 Стоит ли брать Минотавра в текущей мете?
 
-Тир B, 28-е место из 134 героев и 9-е среди танков. В турнирах за последний месяц Минотавра берут или банят в 24,5% игр; в Мифической славе за 7 дней герой попадает в драфт 21,7% матчей (бан 10,2%) и выигрывает 54,2%.
+Тир B, 27-е место из 134 героев и 9-е среди танков. В турнирах за последний месяц Минотавра берут или банят в 24,1% игр; в Мифической славе за 7 дней герой попадает в драфт 21,6% матчей (бан 10,2%) и выигрывает 54,1%.
 
 Какая сборка на Минотавра лучшая?
 

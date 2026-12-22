@@ -1,6 +1,6 @@
 ---
 title: "Минситтар MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,29% побед, тир D."
+description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,39% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/minsitthar.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-52,3%
+52,4%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-2,9%
+2,8%
 
 Мифическая слава, 7 дней
 
@@ -62,7 +62,7 @@ D
 1.  **54,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **52,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Минситтара[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Минситтара
 
@@ -439,7 +439,7 @@ D
 
 Какой процент побед у Минситтара сейчас?
 
-52,29% в Мифической славе за последние 7 дней и 52,80% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+52,39% в Мифической славе за последние 7 дней и 52,84% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Минситтара?
 
@@ -447,7 +447,7 @@ D
 
 Стоит ли брать Минситтара в текущей мете?
 
-Тир D, 87-е место из 134 героев и 27-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 2,9%) и выигрывает 52,3%.
+Тир D, 87-е место из 134 героев и 27-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 2,8%) и выигрывает 52,4%.
 
 Какая сборка на Минситтара лучшая?
 

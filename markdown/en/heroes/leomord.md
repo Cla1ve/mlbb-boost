@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.18% win rate, tier C."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 50.22% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.3%
+0.2%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#63**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#20**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.9%**![](/images/ranks/Epic.webp)Epic
-2.  **50.7%**![](/images/ranks/Legend.webp)Legend
+1.  **50.8%**![](/images/ranks/Epic.webp)Epic
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -365,7 +365,7 @@ To balance this, we've removed the shield granted in skill 1.
 
 ### Who Leomord counters
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ### Best teammates for Leomord
 
@@ -474,7 +474,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Stronger 
 
 What is Leomord’s win rate right now?
 
-50.18% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 20 December 2026.
+50.22% at Mythical Glory over the last 7 days and 50.19% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Leomord play?
 
@@ -482,7 +482,7 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier C, #63 of 134 heroes and #20 among fighters. In professional games over the last month Leomord is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.2%) and wins 50.2%.
+Tier C, #64 of 134 heroes and #20 among fighters. In professional games over the last month Leomord is picked or banned in 3.2% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.2%) and wins 50.2%.
 
 What is the best build for Leomord?
 

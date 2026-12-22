@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.60% win rate, tier D."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 46.57% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#103**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#24**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#23**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#92**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#21**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.1%**![](/images/ranks/Epic.webp)Epic
-2.  **47.4%**![](/images/ranks/Legend.webp)Legend
+2.  **47.3%**![](/images/ranks/Legend.webp)Legend
 3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
+-   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Pharsa build
 
@@ -311,7 +311,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 ### Who counters Pharsa
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 ### Best teammates for Pharsa
 
@@ -348,7 +348,7 @@ Verri, the love of her life, couldn’t bear to see his betrothed suffer a life 
 
 Who counters Pharsa in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Yve, Melissa, Hanabi and Diggie.
+Over the last 30 days the toughest opponents are Lolita, Yve, Melissa, Valir and Hanabi.
 
 How do you play Pharsa?
 
@@ -356,7 +356,7 @@ Level "Feathered Air Strike" first and take the ultimate whenever it is availabl
 
 What is Pharsa’s win rate right now?
 
-46.60% at Mythical Glory over the last 7 days and 47.01% across all ranks over 30 days, as of 20 December 2026.
+46.57% at Mythical Glory over the last 7 days and 46.99% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Pharsa play?
 
@@ -364,7 +364,7 @@ Mage, played in the Mid Lane.
 
 Is Pharsa strong in the current meta?
 
-Tier D, #103 of 134 heroes and #24 among mages. In professional games over the last month Pharsa is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.6%.
+Tier D, #92 of 134 heroes and #22 among mages. In professional games over the last month Pharsa is picked or banned in 1.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.6%.
 
 What is the best build for Pharsa?
 

@@ -1,6 +1,6 @@
 ---
 title: "Zilong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 44.69% win rate, tier D."
+description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 44.71% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zilong.html
 language: en
 ---
@@ -21,15 +21,15 @@ Win rate
 
 Pick rate
 
-0.4%
+0.5%
 
 Ban rate
 
-0.3%
+0.4%
 
 Mythical Glory, 7 days
 
--   [**#133**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#134**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#44**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#29**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **46.5%**![](/images/ranks/Epic.webp)Epic
-2.  **46.1%**![](/images/ranks/Legend.webp)Legend
-3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
+2.  **46.0%**![](/images/ranks/Legend.webp)Legend
+3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Zilong build
 
@@ -436,7 +436,7 @@ Level "Spear Strike" first and take the ultimate whenever it is available. Stron
 
 What is Zilong’s win rate right now?
 
-44.69% at Mythical Glory over the last 7 days and 46.09% across all ranks over 30 days, as of 20 December 2026.
+44.71% at Mythical Glory over the last 7 days and 46.13% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Zilong play?
 
@@ -444,7 +444,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Zilong strong in the current meta?
 
-Tier D, #133 of 134 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.3%) and wins 44.7%.
+Tier D, #134 of 134 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.9% of matches (banned in 0.4%) and wins 44.7%.
 
 What is the best build for Zilong?
 

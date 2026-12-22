@@ -1,6 +1,6 @@
 ---
 title: "Хилос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 47,83% побед, тир D."
+description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 47,88% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hylos.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,8%
+47,9%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№70**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№69**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№13**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№20**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,9 +70,9 @@ D
 
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
--   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
 ## Сборка на Хилоса
 
@@ -342,11 +342,11 @@ D
 
 ### Кто контрит Хилоса
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Кого контрит Хилос
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Хилос выигрывает чаще
 
@@ -381,7 +381,7 @@ D
 
 Кто контрит Хилоса в MLBB?
 
-За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Нана, Инь, Вэйл и Джонсон.
+За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Нана, Вэйл, Джонсон и Инь.
 
 Как играть за Хилоса?
 
@@ -389,7 +389,7 @@ D
 
 Какой процент побед у Хилоса сейчас?
 
-47,83% в Мифической славе за последние 7 дней и 48,78% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+47,88% в Мифической славе за последние 7 дней и 48,80% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Хилоса?
 
@@ -397,7 +397,7 @@ D
 
 Стоит ли брать Хилоса в текущей мете?
 
-Тир D, 70-е место из 134 героев и 14-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 47,8%.
+Тир D, 69-е место из 134 героев и 13-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 47,9%.
 
 Какая сборка на Хилоса лучшая?
 

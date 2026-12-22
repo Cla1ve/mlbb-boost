@@ -1,6 +1,6 @@
 ---
 title: "Фредрин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,18% побед, тир D."
+description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 52,17% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/fredrinn.html
 language: ru
 ---
@@ -61,9 +61,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
+3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -73,7 +73,7 @@ D
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+-   [![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -351,11 +351,11 @@ D
 
 ### Кто контрит Фредрина
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### Кого контрит Фредрин
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Фредрин выигрывает чаще
 
@@ -478,7 +478,7 @@ D
 
 Кто контрит Фредрина в MLBB?
 
-За последние 30 дней Фредрина чаще всего обыгрывают Глу, Алукард, Эсмеральда, Джой и Люнокс.
+За последние 30 дней Фредрина чаще всего обыгрывают Глу, Алукард, Эсмеральда, Джой и Халид.
 
 Как играть за Фредрина?
 
@@ -486,7 +486,7 @@ D
 
 Какой процент побед у Фредрина сейчас?
 
-52,18% в Мифической славе за последние 7 дней и 51,83% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+52,17% в Мифической славе за последние 7 дней и 51,84% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Фредрина?
 

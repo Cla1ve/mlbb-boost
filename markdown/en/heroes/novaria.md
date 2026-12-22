@@ -1,6 +1,6 @@
 ---
 title: "Novaria MLBB guide: build, combos and counters | MLBB Boost"
-description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 47.64% win rate, tier C."
+description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 47.54% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/novaria.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-47.6%
+47.5%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.7%**![](/images/ranks/Epic.webp)Epic
-2.  **49.3%**![](/images/ranks/Legend.webp)Legend
+1.  **49.8%**![](/images/ranks/Epic.webp)Epic
+2.  **49.2%**![](/images/ranks/Legend.webp)Legend
 3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Novaria build
 
@@ -439,7 +439,7 @@ Level "Astral Recall" first and take the ultimate whenever it is available. Stro
 
 What is Novaria’s win rate right now?
 
-47.64% at Mythical Glory over the last 7 days and 48.77% across all ranks over 30 days, as of 20 December 2026.
+47.54% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Novaria play?
 
@@ -447,7 +447,7 @@ Mage, played in the Mid Lane.
 
 Is Novaria strong in the current meta?
 
-Tier C, #52 of 134 heroes and #15 among mages. In professional games over the last month Novaria is picked or banned in 6.8% of them; at Mythical Glory over 7 days the hero is in the draft of 15.0% of matches (banned in 2.5%) and wins 47.6%.
+Tier C, #52 of 134 heroes and #15 among mages. In professional games over the last month Novaria is picked or banned in 7.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.1% of matches (banned in 2.5%) and wins 47.5%.
 
 What is the best build for Novaria?
 

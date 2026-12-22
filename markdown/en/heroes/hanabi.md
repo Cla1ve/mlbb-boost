@@ -1,6 +1,6 @@
 ---
 title: "Hanabi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.79% win rate, tier C."
+description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 51.85% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hanabi.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.8%
+51.9%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#58**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.7%**![](/images/ranks/Epic.webp)Epic
-2.  **53.5%**![](/images/ranks/Legend.webp)Legend
+2.  **53.1%**![](/images/ranks/Legend.webp)Legend
 3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Hanabi build
 
@@ -341,7 +341,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Hanabi
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ### Who Hanabi counters
 
@@ -428,7 +428,7 @@ She raised her head and looked up at the night sky. The moon was beautiful tonig
 
 Who counters Hanabi in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Kalea, Popol and Kupa, Moskov and Akai.
+Over the last 30 days the toughest opponents are Saber, Kalea, Popol and Kupa, Akai and Moskov.
 
 How do you play Hanabi?
 
@@ -436,7 +436,7 @@ Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is availab
 
 What is Hanabi’s win rate right now?
 
-51.79% at Mythical Glory over the last 7 days and 52.73% across all ranks over 30 days, as of 20 December 2026.
+51.85% at Mythical Glory over the last 7 days and 52.67% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -444,7 +444,7 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier C, #57 of 134 heroes and #9 among marksmen. In professional games over the last month Hanabi is picked or banned in 3.6% of them; at Mythical Glory over 7 days the hero is in the draft of 19.4% of matches (banned in 2.0%) and wins 51.8%.
+Tier C, #58 of 134 heroes and #10 among marksmen. In professional games over the last month Hanabi is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 19.4% of matches (banned in 2.0%) and wins 51.9%.
 
 What is the best build for Hanabi?
 

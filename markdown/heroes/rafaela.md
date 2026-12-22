@@ -1,6 +1,6 @@
 ---
 title: "Рафаэль MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,59% побед, тир B."
+description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,72% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/rafaela.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-53,6%
+53,7%
 
 Выбор
 
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№44**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№43**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№11**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 -   [**№12**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **55,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,0%**![](/images/ranks/Legend.webp)Легенда
+1.  **55,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **54,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -331,7 +331,7 @@ B
 
 ### Кого контрит Рафаэль
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
 ### С кем Рафаэль выигрывает чаще
 
@@ -414,15 +414,15 @@ B
 
 Какой процент побед у Рафаэль сейчас?
 
-53,59% в Мифической славе за последние 7 дней и 54,07% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+53,72% в Мифической славе за последние 7 дней и 54,14% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Рафаэль?
 
-Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (39%) — доля от всех выходов героя за 60 дней.
+Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (38%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Рафаэль в текущей мете?
 
-Тир B, 44-е место из 134 героев и 6-е среди героев поддержки. В турнирах за последний месяц Рафаэль берут или банят в 14,4% игр; в Мифической славе за 7 дней герой попадает в драфт 14,4% матчей (бан 7,1%) и выигрывает 53,6%.
+Тир B, 43-е место из 134 героев и 6-е среди героев поддержки. В турнирах за последний месяц Рафаэль берут или банят в 15,5% игр; в Мифической славе за 7 дней герой попадает в драфт 14,3% матчей (бан 7,1%) и выигрывает 53,7%.
 
 Какая сборка на Рафаэль лучшая?
 

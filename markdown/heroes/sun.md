@@ -1,6 +1,6 @@
 ---
 title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,37% побед, тир B."
+description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 52,38% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
 ---
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№36**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№38**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№9**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -60,11 +60,11 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **53,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **54,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сана[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Сана
 
@@ -500,7 +500,7 @@ B
 
 Какой процент побед у Сана сейчас?
 
-52,37% в Мифической славе за последние 7 дней и 53,51% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+52,38% в Мифической славе за последние 7 дней и 53,43% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Сана?
 
@@ -508,7 +508,7 @@ B
 
 Стоит ли брать Сана в текущей мете?
 
-Тир B, 36-е место из 134 героев и 11-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,2% матчей (бан 61,2%) и выигрывает 52,4%.
+Тир B, 38-е место из 134 героев и 11-е среди бойцов. В турнирах за последний месяц Сана берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 76,2% матчей (бан 61,2%) и выигрывает 52,4%.
 
 Какая сборка на Сана лучшая?
 

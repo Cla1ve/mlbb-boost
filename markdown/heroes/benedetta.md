@@ -1,6 +1,6 @@
 ---
 title: "Бенедетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 50,72% побед, тир D."
+description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 50,60% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-50,7%
+50,6%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№94**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№32**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№95**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№31**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№20**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **53,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
+2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Бенедетту
 
@@ -416,7 +416,7 @@ D
 
 Какой процент побед у Бенедетты сейчас?
 
-50,72% в Мифической славе за последние 7 дней и 52,04% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+50,60% в Мифической славе за последние 7 дней и 52,05% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Бенедетты?
 
@@ -424,7 +424,7 @@ D
 
 Стоит ли брать Бенедетту в текущей мете?
 
-Тир D, 94-е место из 134 героев и 32-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,4%) и выигрывает 50,7%.
+Тир D, 95-е место из 134 героев и 31-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 0,4%) и выигрывает 50,6%.
 
 Какая сборка на Бенедетту лучшая?
 

@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#77**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#24**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#75**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,16 +60,16 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.4%**![](/images/ranks/Legend.webp)Legend
+2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lapu-Lapu[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Lapu-Lapu build
 
@@ -340,7 +340,7 @@ New: Damage Dealt -6%
 
 ### Who counters Lapu-Lapu
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Who Lapu-Lapu counters
 
@@ -407,7 +407,7 @@ After this battle, the Moniyan invaders, who had lost their leader, were unable 
 
 Who counters Lapu-Lapu in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Dori, Hanabi, Zilong and Argus.
+Over the last 30 days the toughest opponents are Silvanna, Hanabi, Dori, Zilong and Argus.
 
 How do you play Lapu-Lapu?
 
@@ -415,7 +415,7 @@ Level "Justice Blades" first and take the ultimate whenever it is available. Str
 
 What is Lapu-Lapu’s win rate right now?
 
-47.24% at Mythical Glory over the last 7 days and 48.63% across all ranks over 30 days, as of 20 December 2026.
+47.24% at Mythical Glory over the last 7 days and 48.80% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Lapu-Lapu play?
 
@@ -423,7 +423,7 @@ Fighter, played in the EXP Lane.
 
 Is Lapu-Lapu strong in the current meta?
 
-Tier D, #77 of 134 heroes and #24 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 2.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 47.2%.
+Tier D, #75 of 134 heroes and #23 among fighters. In professional games over the last month Lapu-Lapu is picked or banned in 2.7% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 47.2%.
 
 What is the best build for Lapu-Lapu?
 

@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.15% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.17% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-52.1%
+52.2%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#22**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#7**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#21**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#6**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#8**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.5%**![](/images/ranks/Epic.webp)Epic
-2.  **50.9%**![](/images/ranks/Legend.webp)Legend
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
 3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -419,7 +419,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-52.15% at Mythical Glory over the last 7 days and 51.65% across all ranks over 30 days, as of 20 December 2026.
+52.17% at Mythical Glory over the last 7 days and 51.63% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Barats play?
 
@@ -427,7 +427,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #22 of 134 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 36.5% of them; at Mythical Glory over 7 days the hero is in the draft of 7.7% of matches (banned in 2.0%) and wins 52.1%.
+Tier A, #21 of 134 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 36.2% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 2.0%) and wins 52.2%.
 
 What is the best build for Barats?
 

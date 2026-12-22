@@ -1,6 +1,6 @@
 ---
 title: "Фаша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фаша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фашу. Маг, 46,60% побед, тир D."
+description: "Фаша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фашу. Маг, 46,57% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/pharsa.html
 language: ru
 ---
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№103**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№24**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№23**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№92**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№22**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№21**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **47,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
+2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,8%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
+-   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Фашу
 
@@ -311,7 +311,7 @@ D
 
 ### Кто контрит Фашу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 ### С кем Фаша выигрывает чаще
 
@@ -348,7 +348,7 @@ D
 
 Кто контрит Фашу в MLBB?
 
-За последние 30 дней Фашу чаще всего обыгрывают Лолита, Ив, Мелисса, Ханаби и Дигги.
+За последние 30 дней Фашу чаще всего обыгрывают Лолита, Ив, Мелисса, Валир и Ханаби.
 
 Как играть за Фашу?
 
@@ -356,7 +356,7 @@ D
 
 Какой процент побед у Фаши сейчас?
 
-46,60% в Мифической славе за последние 7 дней и 47,01% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+46,57% в Мифической славе за последние 7 дней и 46,99% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Фаши?
 
@@ -364,7 +364,7 @@ D
 
 Стоит ли брать Фашу в текущей мете?
 
-Тир D, 103-е место из 134 героев и 24-е среди магов. В турнирах за последний месяц Фашу берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,1%) и выигрывает 46,6%.
+Тир D, 92-е место из 134 героев и 22-е среди магов. В турнирах за последний месяц Фашу берут или банят в 1,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,1%) и выигрывает 46,6%.
 
 Какая сборка на Фашу лучшая?
 

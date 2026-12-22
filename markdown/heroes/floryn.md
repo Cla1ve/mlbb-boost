@@ -1,6 +1,6 @@
 ---
 title: "Флорин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Флорин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Флорин. Поддержка, 54,42% побед, тир C."
+description: "Флорин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Флорин. Поддержка, 54,45% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/floryn.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-54,4%
+54,5%
 
 Выбор
 
@@ -25,11 +25,11 @@ C
 
 Баны
 
-17,2%
+17,3%
 
 Мифическая слава, 7 дней
 
--   [**№50**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№51**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№15**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **56,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **56,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **54,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -336,7 +336,7 @@ C
 
 ### Кого контрит Флорин
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### С кем Флорин выигрывает чаще
 
@@ -421,7 +421,7 @@ C
 
 Какой процент побед у Флорин сейчас?
 
-54,42% в Мифической славе за последние 7 дней и 54,62% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+54,45% в Мифической славе за последние 7 дней и 54,72% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Флорин?
 
@@ -429,7 +429,7 @@ C
 
 Стоит ли брать Флорин в текущей мете?
 
-Тир C, 50-е место из 134 героев и 8-е среди героев поддержки. В турнирах за последний месяц Флорин берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 30,0% матчей (бан 17,2%) и выигрывает 54,4%.
+Тир C, 51-е место из 134 героев и 8-е среди героев поддержки. В турнирах за последний месяц Флорин берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 30,0% матчей (бан 17,3%) и выигрывает 54,5%.
 
 Какая сборка на Флорин лучшая?
 

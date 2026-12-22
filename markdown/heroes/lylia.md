@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№25**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№8**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№6**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№26**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№7**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
+2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,7 +72,7 @@ A
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ## Сборка на Лилию
 
@@ -318,7 +318,7 @@ A
 
 ### Кто контрит Лилию
 
-[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 ### С кем Лилия выигрывает чаще
 
@@ -365,7 +365,7 @@ A
 
 Кто контрит Лилию в MLBB?
 
-За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Альфа, Ханаби, Гатоткача и Баксий.
+За последние 30 дней Лилию чаще всего обыгрывают Джонсон, Альфа, Ханаби, Гатоткача и Алиса.
 
 Как играть за Лилию?
 
@@ -373,7 +373,7 @@ A
 
 Какой процент побед у Лилии сейчас?
 
-47,71% в Мифической славе за последние 7 дней и 48,75% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+47,71% в Мифической славе за последние 7 дней и 48,75% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Лилии?
 
@@ -381,7 +381,7 @@ A
 
 Стоит ли брать Лилию в текущей мете?
 
-Тир A, 25-е место из 134 героев и 8-е среди магов. В турнирах за последний месяц Лилию берут или банят в 35,9% игр; в Мифической славе за 7 дней герой попадает в драфт 5,7% матчей (бан 0,3%) и выигрывает 47,7%.
+Тир A, 26-е место из 134 героев и 9-е среди магов. В турнирах за последний месяц Лилию берут или банят в 34,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,6% матчей (бан 0,3%) и выигрывает 47,7%.
 
 Какая сборка на Лилию лучшая?
 

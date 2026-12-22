@@ -1,6 +1,6 @@
 ---
 title: "Кусака MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,19% побед, тир D."
+description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,10% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/jawhead.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,2%
+47,1%
 
 Выбор
 
@@ -60,17 +60,17 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кусаку[Все контрпики](https://boostmlbb.ru/#draft)
 
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
--   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 
@@ -295,7 +295,7 @@ D
 
 ### Кто контрит Кусаку
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 
 ### Кого контрит Кусака
 
@@ -336,7 +336,7 @@ D
 
 Кто контрит Кусаку в MLBB?
 
-За последние 30 дней Кусаку чаще всего обыгрывают Сабер, Нолан, Зилонг, Арлотт и Грейнджер.
+За последние 30 дней Кусаку чаще всего обыгрывают Зилонг, Сабер, Нолан, Арлотт и Грейнджер.
 
 Как играть за Кусаку?
 
@@ -344,7 +344,7 @@ D
 
 Какой процент побед у Кусаки сейчас?
 
-47,19% в Мифической славе за последние 7 дней и 48,23% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+47,10% в Мифической славе за последние 7 дней и 48,31% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Кусаки?
 
@@ -352,7 +352,7 @@ D
 
 Стоит ли брать Кусаку в текущей мете?
 
-Тир D, 121-е место из 134 героев и 41-е среди бойцов. В турнирах за последний месяц Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,2%) и выигрывает 47,2%.
+Тир D, 121-е место из 134 героев и 41-е среди бойцов. В турнирах за последний месяц Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,2%) и выигрывает 47,1%.
 
 Какая сборка на Кусаку лучшая?
 

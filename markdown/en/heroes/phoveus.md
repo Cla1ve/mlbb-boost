@@ -1,6 +1,6 @@
 ---
 title: "Phoveus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.77% win rate, tier B."
+description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.90% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/phoveus.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.8%
+48.9%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#13**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#41**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -359,7 +359,7 @@ Phoveus is strong in the early and mid game but struggles in the late game. We h
 
 ### Who Phoveus counters
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Best teammates for Phoveus
 
@@ -450,7 +450,7 @@ Level "Demonic Impact" first and take the ultimate whenever it is available. Eve
 
 What is Phoveus’s win rate right now?
 
-48.77% at Mythical Glory over the last 7 days and 49.04% across all ranks over 30 days, as of 20 December 2026.
+48.90% at Mythical Glory over the last 7 days and 49.15% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Phoveus play?
 
@@ -458,7 +458,7 @@ Fighter, played in the EXP Lane.
 
 Is Phoveus strong in the current meta?
 
-Tier B, #42 of 134 heroes and #13 among fighters. In professional games over the last month Phoveus is picked or banned in 19.4% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.6%) and wins 48.8%.
+Tier B, #41 of 134 heroes and #12 among fighters. In professional games over the last month Phoveus is picked or banned in 21.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.6%) and wins 48.9%.
 
 What is the best build for Phoveus?
 

@@ -1,6 +1,6 @@
 ---
 title: "Thamuz MLBB guide: build, combos and counters | MLBB Boost"
-description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.65% win rate, tier D."
+description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 48.70% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/thamuz.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.6%
+48.7%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.5%**![](/images/ranks/Epic.webp)Epic
-2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+1.  **48.4%**![](/images/ranks/Epic.webp)Epic
+2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -418,7 +418,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-48.65% at Mythical Glory over the last 7 days and 48.68% across all ranks over 30 days, as of 20 December 2026.
+48.70% at Mythical Glory over the last 7 days and 48.64% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Thamuz play?
 
@@ -426,7 +426,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Thamuz strong in the current meta?
 
-Tier D, #86 of 134 heroes and #26 among fighters. In professional games over the last month Thamuz is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 6.0% of matches (banned in 0.6%) and wins 48.6%.
+Tier D, #86 of 134 heroes and #26 among fighters. In professional games over the last month Thamuz is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 6.0% of matches (banned in 0.6%) and wins 48.7%.
 
 What is the best build for Thamuz?
 

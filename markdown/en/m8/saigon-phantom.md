@@ -1,6 +1,6 @@
 ---
 title: "Saigon Phantom MLBB: roster, M8 matches and results | MLBB Boost"
-description: "Saigon Phantom at M8, the Mobile Legends world championship: roster (Meow, HHN, Jowga, Hehehehehehe, HoàngTĐ), match schedule and results, most picked heroes by lane, titles."
+description: "Saigon Phantom at M8, the Mobile Legends world championship: roster (Meow, HHN, Joww, Hehehehehehe, HoàngTĐ), match schedule and results, most picked heroes by lane, titles."
 canonical: https://boostmlbb.ru/en/m8/saigon-phantom.html
 language: en
 ---
@@ -49,7 +49,7 @@ Titles
 
 -   ![](/images/mlbb/filters/jungle.webp)Jungle
 
-    Jowga
+    Joww
 
     Nguyễn Văn Tô Đô · Vietnam
 
@@ -182,7 +182,7 @@ Meow, HHN
 
 ![](/images/mlbb/filters/jungle.webp)Jungle
 
-Jowga
+Joww
 
 [![](/images/heroes/hirara.webp)Hirara3](https://boostmlbb.ru/en/heroes/hirara.html "Hirara")[![](/images/heroes/aulus.webp)Aulus3](https://boostmlbb.ru/en/heroes/aulus.html "Aulus")[![](/images/heroes/harley.webp)Harley2](https://boostmlbb.ru/en/heroes/harley.html "Harley")[![](/images/heroes/suyou.webp)Suyou1](https://boostmlbb.ru/en/heroes/suyou.html "Suyou")
 
@@ -306,7 +306,7 @@ place 4
 
 Who plays for Saigon Phantom in MLBB?
 
-Meow (exp lane), HHN (exp lane), Jowga (jungle), Hehehehehehe (mid), HoàngTĐ (gold lane), Daylight (gold lane), Rai (gold lane), GNART (roam).
+Meow (exp lane), HHN (exp lane), Joww (jungle), Hehehehehehe (mid), HoàngTĐ (gold lane), Daylight (gold lane), Rai (gold lane), GNART (roam).
 
 When does Saigon Phantom play at M8?
 

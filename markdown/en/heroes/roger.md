@@ -1,6 +1,6 @@
 ---
 title: "Roger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 46.77% win rate, tier D."
+description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 46.79% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/roger.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#125**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#124**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#35**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#22**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#42**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **49.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+2.  **49.4%**![](/images/ranks/Legend.webp)Legend
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -283,7 +283,7 @@ Level "Open Fire" first and take the ultimate whenever it is available. Even thr
 
 What is Roger’s win rate right now?
 
-46.77% at Mythical Glory over the last 7 days and 48.45% across all ranks over 30 days, as of 20 December 2026.
+46.79% at Mythical Glory over the last 7 days and 48.52% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Roger play?
 
@@ -291,7 +291,7 @@ Fighter and marksman, played in the jungle.
 
 Is Roger strong in the current meta?
 
-Tier D, #125 of 134 heroes and #42 among fighters. In professional games over the last month Roger is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.8%.
+Tier D, #124 of 134 heroes and #42 among fighters. In professional games over the last month Roger is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 46.8%.
 
 What is the best build for Roger?
 

@@ -1,6 +1,6 @@
 ---
 title: "Баданг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 50,18% побед, тир C."
+description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 50,27% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/badang.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,2%
+50,3%
 
 Выбор
 
@@ -25,11 +25,11 @@ C
 
 Баны
 
-5,6%
+5,5%
 
 Мифическая слава, 7 дней
 
--   [**№54**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№55**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№16**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№17**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -62,7 +62,7 @@ C
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
+3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,7 +72,7 @@ C
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
--   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -325,7 +325,7 @@ C
 
 ### Кто контрит Баданга
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### С кем Баданг выигрывает чаще
 
@@ -390,7 +390,7 @@ C
 
 Кто контрит Баданга в MLBB?
 
-За последние 30 дней Баданга чаще всего обыгрывают Фанни, Сан, Зилонг, Хаябуса и Джой.
+За последние 30 дней Баданга чаще всего обыгрывают Фанни, Сан, Зилонг, Хаябуса и Пополь и Купа.
 
 Как играть за Баданга?
 
@@ -398,7 +398,7 @@ C
 
 Какой процент побед у Баданга сейчас?
 
-50,18% в Мифической славе за последние 7 дней и 50,06% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+50,27% в Мифической славе за последние 7 дней и 50,06% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Баданга?
 
@@ -406,7 +406,7 @@ C
 
 Стоит ли брать Баданга в текущей мете?
 
-Тир C, 54-е место из 134 героев и 16-е среди бойцов. В турнирах за последний месяц Баданга берут или банят в 4,8% игр; в Мифической славе за 7 дней герой попадает в драфт 19,7% матчей (бан 5,6%) и выигрывает 50,2%.
+Тир C, 55-е место из 134 героев и 16-е среди бойцов. В турнирах за последний месяц Баданга берут или банят в 4,6% игр; в Мифической славе за 7 дней герой попадает в драфт 19,5% матчей (бан 5,5%) и выигрывает 50,3%.
 
 Какая сборка на Баданга лучшая?
 

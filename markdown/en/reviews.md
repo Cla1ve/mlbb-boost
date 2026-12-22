@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1413 Reviews
+1420 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1413 published reviews with screenshots
+1420 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,145 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1413 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1420 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+V
+
+Booster
+
+valetace
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Legend.webp)Легенда V, 1⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
+
+Всё сделано идеально и качественно
+
+Time1д 19ч 32м после оплаты
+
+21 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2455)
+
+Т
+
+Booster
+
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Legend.webp)Легенда IV, 1⭐
+
+Target![](/images/ranks/Legend.webp)Легенда III, 3⭐
+
+быстро и моментально
+
+Heroкалея
+
+Time2ч 9м после оплаты
+
+[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
+
+21 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2453)
+
+F
+
+Booster
+
+Frilzan
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
+
+все отлично, благодарю
+
+HeroКсавьер
+
+Time12ч 41м после оплаты
+
+[Calculate · Xavier](https://boostmlbb.ru/en/order.html?type=hero&hero=xavier&hn=Xavier)
+
+21 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2452)
+
+A
+
+Booster
+
+Amoral
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Legend.webp)Легенда III, 2⭐
+
+Target![](/images/ranks/Legend.webp)Легенда I, 1⭐
+
+быстро и качественно, рекомендую
+
+Time4ч 3м после оплаты
+
+21 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2451)
+
+V
+
+Booster
+
+VenomSkie.
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 26⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
+
+Быстро👍, стрик вначале сезона 100%
+
+Time6ч 25м после оплаты
+
+21 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2450)
 
 V
 
@@ -1526,141 +1664,3 @@ Time22ч 18м после оплаты
 1 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2328)
-
-I
-
-Booster
-
-Izy
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 102⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 150⭐
-
-Рекомендую Хорошо выполнил работу Без сомнений
-
-Time1д 15ч 42м после оплаты
-
-1 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2327)
-
-V
-
-Booster
-
-VlapTzy
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 173⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 193⭐
-
-Классный чувак, быстро и без лишних вопросов выполнил, очень советую.
-
-HeroЛюнокс
-
-Time16ч 26м после оплаты
-
-[Calculate · Lunox](https://boostmlbb.ru/en/order.html?type=hero&hero=lunox&hn=Lunox)
-
-1 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2324)
-
-L
-
-Booster
-
-lavkkyu
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 285⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 315⭐
-
-Мне очень понравился буст сделано все в лучшем виде быстро и качественно
-
-Time22ч 31м после оплаты
-
-30 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2319)
-
-D
-
-Booster
-
-Dere
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 62⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 72⭐
-
-спасибо 🫶🫶🫶
-
-HeroКагура
-
-Time4ч 51м после оплаты
-
-[Calculate · Kagura](https://boostmlbb.ru/en/order.html?type=hero&hero=kagura&hn=Kagura)
-
-30 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2317)
-
-Z
-
-Booster
-
-Zwihsk
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 170⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 285⭐
-
-Я очень доволен бустеров выполнил свою работу, сделал самый большой старик за все время моих заказов чему я благодарен, всем советую
-
-Time12д 14ч 20м после оплаты
-
-29 November 2026
-
-[Open review](https://t.me/Cla1ve_boost/2316)

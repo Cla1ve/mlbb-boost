@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-23.9%
+23.8%
 
 Mythical Glory, 7 days
 
--   [**#53**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#54**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
 3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -461,7 +461,7 @@ Level "Ring of Order" first and take the ultimate whenever it is available. Stro
 
 What is Kaja’s win rate right now?
 
-49.88% at Mythical Glory over the last 7 days and 49.85% across all ranks over 30 days, as of 20 December 2026.
+49.88% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Kaja play?
 
@@ -469,7 +469,7 @@ Support, played on roam.
 
 Is Kaja strong in the current meta?
 
-Tier C, #53 of 134 heroes and #9 among supports. In professional games over the last month Kaja is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 31.7% of matches (banned in 23.9%) and wins 49.9%.
+Tier C, #54 of 134 heroes and #9 among supports. In professional games over the last month Kaja is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 31.6% of matches (banned in 23.8%) and wins 49.9%.
 
 What is the best build for Kaja?
 

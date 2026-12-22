@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.92% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 47.98% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.9%
+48.0%
 
 Pick rate
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -321,11 +321,11 @@ Increased Martis's damage in the mid-to-late game.
 
 ### Who counters Martis
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Who Martis counters
 
-[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Best teammates for Martis
 
@@ -358,7 +358,7 @@ No one knows how many years passed before Martis reached the final secret world,
 
 Who counters Martis in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Chip, Moskov, Khufra and Sora.
+Over the last 30 days the toughest opponents are Saber, Chip, Moskov, Khufra and Harith.
 
 How do you play Martis?
 
@@ -366,7 +366,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Even th
 
 What is Martis’s win rate right now?
 
-47.92% at Mythical Glory over the last 7 days and 47.11% across all ranks over 30 days, as of 20 December 2026.
+47.98% at Mythical Glory over the last 7 days and 47.08% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Martis play?
 
@@ -374,7 +374,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #113 of 134 heroes and #39 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 47.9%.
+Tier D, #113 of 134 heroes and #39 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 48.0%.
 
 What is the best build for Martis?
 

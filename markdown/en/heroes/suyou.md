@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.14% win rate, tier A."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.19% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.1%
+49.2%
 
 Pick rate
 
@@ -25,14 +25,14 @@ Pick rate
 
 Ban rate
 
-4.8%
+4.9%
 
 Mythical Glory, 7 days
 
--   [**#21**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#23**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#6**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#5**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#7**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#6**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,15 +62,15 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.9%**![](/images/ranks/Legend.webp)Legend
+2.  **51.0%**![](/images/ranks/Legend.webp)Legend
 3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Suyou[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
@@ -348,7 +348,7 @@ Improved the hero's skill casting flexibility in the mid to late game.
 
 ### Who counters Suyou
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Best teammates for Suyou
 
@@ -409,7 +409,7 @@ The world always assumes that those who take on great responsibilities must carr
 
 Who counters Suyou in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, Sun, Yin, Lapu-Lapu and X.Borg.
+Over the last 30 days the toughest opponents are Sun, Natalia, Yin, Lapu-Lapu and X.Borg.
 
 How do you play Suyou?
 
@@ -417,7 +417,7 @@ Level "Soul Sever" first and take the ultimate whenever it is available. Stronge
 
 What is Suyou’s win rate right now?
 
-49.14% at Mythical Glory over the last 7 days and 49.70% across all ranks over 30 days, as of 20 December 2026.
+49.19% at Mythical Glory over the last 7 days and 49.78% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Suyou play?
 
@@ -425,7 +425,7 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier A, #21 of 134 heroes and #6 among fighters. In professional games over the last month Suyou is picked or banned in 31.2% of them; at Mythical Glory over 7 days the hero is in the draft of 26.6% of matches (banned in 4.8%) and wins 49.1%.
+Tier A, #23 of 134 heroes and #7 among fighters. In professional games over the last month Suyou is picked or banned in 29.2% of them; at Mythical Glory over 7 days the hero is in the draft of 26.7% of matches (banned in 4.9%) and wins 49.2%.
 
 What is the best build for Suyou?
 

@@ -1,6 +1,6 @@
 ---
 title: "Khaleed MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khaleed in Mobile Legends: ranked build, skill combos, how to play and who counters Khaleed. Fighter, 49.55% win rate, tier D."
+description: "Khaleed in Mobile Legends: ranked build, skill combos, how to play and who counters Khaleed. Fighter, 49.46% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/khaleed.html
 language: en
 ---
@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#102**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#34**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#27**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#26**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.0%**![](/images/ranks/Epic.webp)Epic
-2.  **51.5%**![](/images/ranks/Legend.webp)Legend
+2.  **51.4%**![](/images/ranks/Legend.webp)Legend
 3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **52.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Khaleed[All counters](https://boostmlbb.ru/#draft)
@@ -336,7 +336,7 @@ Reduced the hero's early to mid game burst capability, and increased his durabil
 
 ### Who Khaleed counters
 
-[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Best teammates for Khaleed
 
@@ -407,7 +407,7 @@ Level "Desert Tornado" first and take the ultimate whenever it is available. Eve
 
 What is Khaleed’s win rate right now?
 
-49.55% at Mythical Glory over the last 7 days and 50.57% across all ranks over 30 days, as of 20 December 2026.
+49.46% at Mythical Glory over the last 7 days and 50.61% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Khaleed play?
 

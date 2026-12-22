@@ -1,6 +1,6 @@
 ---
 title: "Фанни MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 41,84% побед, тир A."
+description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 41,71% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/fanny.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-41,8%
+41,7%
 
 Выбор
 
@@ -25,11 +25,11 @@ A
 
 Баны
 
-1,8%
+1,9%
 
 Мифическая слава, 7 дней
 
--   [**№20**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№19**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№6**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№4**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -61,8 +61,8 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **43,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **44,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **44,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **42,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **42,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -322,7 +322,7 @@ A
 
 ### Кого контрит Фанни
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 
 ### С кем Фанни выигрывает чаще
 
@@ -377,7 +377,7 @@ A
 
 Какой процент побед у Фанни сейчас?
 
-41,84% в Мифической славе за последние 7 дней и 43,01% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+41,71% в Мифической славе за последние 7 дней и 43,06% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Фанни?
 
@@ -385,7 +385,7 @@ A
 
 Стоит ли брать Фанни в текущей мете?
 
-Тир A, 20-е место из 134 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 47,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,0% матчей (бан 1,8%) и выигрывает 41,8%.
+Тир A, 19-е место из 134 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 48,2% игр; в Мифической славе за 7 дней герой попадает в драфт 10,2% матчей (бан 1,9%) и выигрывает 41,7%.
 
 Какая сборка на Фанни лучшая?
 

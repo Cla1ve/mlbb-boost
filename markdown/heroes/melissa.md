@@ -1,6 +1,6 @@
 ---
 title: "Мелисса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 51,99% побед, тир B."
+description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 51,88% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/melissa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-52,0%
+51,9%
 
 Выбор
 
@@ -29,8 +29,8 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№33**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№5**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№30**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№4**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,9 +59,9 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+1.  **52,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,8 +70,8 @@ B
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
--   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+-   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ B
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Мелиссу
 
@@ -365,11 +365,11 @@ B
 
 ### Кто контрит Мелиссу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
 ### Кого контрит Мелисса
 
-[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
 ### С кем Мелисса выигрывает чаще
 
@@ -454,7 +454,7 @@ B
 
 Кто контрит Мелиссу в MLBB?
 
-За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Алукард и Линг.
+За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Линг и Алукард.
 
 Как играть за Мелиссу?
 
@@ -462,7 +462,7 @@ B
 
 Какой процент побед у Мелиссы сейчас?
 
-51,99% в Мифической славе за последние 7 дней и 51,72% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+51,88% в Мифической славе за последние 7 дней и 51,86% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Мелиссы?
 
@@ -470,7 +470,7 @@ B
 
 Стоит ли брать Мелиссу в текущей мете?
 
-Тир B, 33-е место из 134 героев и 5-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 28,2% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,4%) и выигрывает 52,0%.
+Тир B, 30-е место из 134 героев и 4-е среди стрелков. В турнирах за последний месяц Мелиссу берут или банят в 29,2% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,4%) и выигрывает 51,9%.
 
 Какая сборка на Мелиссу лучшая?
 

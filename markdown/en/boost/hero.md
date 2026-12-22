@@ -116,7 +116,7 @@ Party
 
 225 ₽
 
-440 ₽
+430 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
@@ -126,7 +126,7 @@ Party
 
 160 ₽
 
-315 ₽
+305 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
@@ -136,7 +136,7 @@ Party
 
 175 ₽
 
-320 ₽
+315 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -146,7 +146,7 @@ Party
 
 215 ₽
 
-375 ₽
+370 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Immortal
 
@@ -195,6 +195,66 @@ A hero leaderboard place for a server or country is not guaranteed: hero rating 
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+Т
+
+Booster
+
+Терпение
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Legend.webp)Легенда IV, 1⭐
+
+Target![](/images/ranks/Legend.webp)Легенда III, 3⭐
+
+быстро и моментально
+
+Heroкалея
+
+Time2ч 9м после оплаты
+
+[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
+
+21 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2453)
+
+F
+
+Booster
+
+Frilzan
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
+
+все отлично, благодарю
+
+HeroКсавьер
+
+Time12ч 41м после оплаты
+
+[Calculate · Xavier](https://boostmlbb.ru/en/order.html?type=hero&hero=xavier&hn=Xavier)
+
+21 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2452)
+
 V
 
 Booster
@@ -224,66 +284,6 @@ Time3ч 52м после оплаты
 21 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2448)
-
-T
-
-Booster
-
-tomioka
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Epic.webp)Эпик I, 1⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Быстро и четко
-
-HeroХарли
-
-Time2д 2ч 8м после оплаты
-
-[Calculate · Harley](https://boostmlbb.ru/en/order.html?type=hero&hero=harley&hn=Harley)
-
-20 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2437)
-
-W
-
-Booster
-
-Whoopty
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythic.webp)Мифик, 21⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
-
-Да ладно, нормально все, благодарен, мне все равно приятно иметь с тобой дело
-
-HeroСан
-
-Time14ч 21м после оплаты
-
-[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
-
-19 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2435)
 
 ## What your hero costs
 

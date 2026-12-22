@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№58**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№10**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№56**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,11 +59,11 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,4%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Москова[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Москова
 
@@ -428,7 +428,7 @@ C
 
 Какой процент побед у Москова сейчас?
 
-50,74% в Мифической славе за последние 7 дней и 50,28% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+50,74% в Мифической славе за последние 7 дней и 50,28% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Москова?
 
@@ -436,7 +436,7 @@ C
 
 Стоит ли брать Москова в текущей мете?
 
-Тир C, 58-е место из 134 героев и 10-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 7,5% игр; в Мифической славе за 7 дней герой попадает в драфт 10,2% матчей (бан 0,2%) и выигрывает 50,7%.
+Тир C, 56-е место из 134 героев и 9-е среди стрелков. В турнирах за последний месяц Москова берут или банят в 8,8% игр; в Мифической славе за 7 дней герой попадает в драфт 10,1% матчей (бан 0,2%) и выигрывает 50,7%.
 
 Какая сборка на Москова лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Коса коррозии в MLBB: цена 2050, сборка и эффект | MLBB Boost"
-description: "Коса коррозии (Corrosion Scythe) в Mobile Legends: 2 050 золота, +30 физическая атака, +5% скорость передвижения, +30% скорость атаки. Собирают Маша, Фрейя и Обсидия."
+description: "Коса коррозии (Corrosion Scythe) в Mobile Legends: 2 050 золота, +30 физическая атака, +5% скорость передвижения, +30% скорость атаки. Собирают Фрейя, Маша и Обсидия."
 canonical: https://boostmlbb.ru/items/corrosion-scythe.html
 language: ru
 ---
@@ -54,14 +54,14 @@ Corrosion Scythe
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/masha.webp)Маша60,7%](https://boostmlbb.ru/heroes/masha.html#build)
 -   [![](/images/heroes/freya.webp)Фрейя58,6%](https://boostmlbb.ru/heroes/freya.html#build)
+-   [![](/images/heroes/masha.webp)Маша60,7%](https://boostmlbb.ru/heroes/masha.html#build)
 -   [![](/images/heroes/obsidia.webp)Обсидия56,3%](https://boostmlbb.ru/heroes/obsidia.html#build)
--   [![](/images/heroes/claude.webp)Клауд53,7%](https://boostmlbb.ru/heroes/claude.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса63,0%](https://boostmlbb.ru/heroes/melissa.html#build)
+-   [![](/images/heroes/claude.webp)Клауд53,7%](https://boostmlbb.ru/heroes/claude.html#build)
 -   [![](/images/heroes/sun.webp)Сан56,0%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/hanabi.webp)Ханаби58,7%](https://boostmlbb.ru/heroes/hanabi.html#build)
 -   [![](/images/heroes/moskov.webp)Москов56,8%](https://boostmlbb.ru/heroes/moskov.html#build)
+-   [![](/images/heroes/hanabi.webp)Ханаби58,7%](https://boostmlbb.ru/heroes/hanabi.html#build)
 -   [![](/images/heroes/miya.webp)Мия56,3%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/argus.webp)Аргус63,0%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/karrie.webp)Кэрри56,0%](https://boostmlbb.ru/heroes/karrie.html#build)
@@ -98,4 +98,4 @@ Corrosion Scythe
 
 Каким героям собирать предмет «Коса коррозии»?
 
-Предмет есть в популярных сборках 19 героев в рейтинге, среди них Маша, Фрейя, Обсидия, Клауд, Мелисса и Сан.
+Предмет есть в популярных сборках 19 героев в рейтинге, среди них Фрейя, Маша, Обсидия, Мелисса, Клауд и Сан.

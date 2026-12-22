@@ -1,6 +1,6 @@
 ---
 title: "Белерик MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Белерик, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Белерика. Танк, 50,96% побед, тир S."
+description: "Белерик, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Белерика. Танк, 51,02% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/belerick.html
 language: ru
 ---
@@ -61,8 +61,8 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **53,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
+2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
 ## Сборка на Белерика
 
@@ -397,15 +397,15 @@ S
 
 Какой процент побед у Белерика сейчас?
 
-50,96% в Мифической славе за последние 7 дней и 52,13% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+51,02% в Мифической славе за последние 7 дней и 52,13% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Белерика?
 
-Танк, играет в роуме. В турнирах героя ставят ещё и на линии опыта (36%) — доля от всех выходов героя за 60 дней.
+Танк, играет в роуме. В турнирах героя ставят ещё и на линии опыта (34%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Белерика в текущей мете?
 
-Тир S, 10-е место из 134 героев и 4-е среди танков. В турнирах за последний месяц Белерика берут или банят в 50,2% игр; в Мифической славе за 7 дней герой попадает в драфт 72,4% матчей (бан 57,0%) и выигрывает 51,0%.
+Тир S, 10-е место из 134 героев и 4-е среди танков. В турнирах за последний месяц Белерика берут или банят в 51,3% игр; в Мифической славе за 7 дней герой попадает в драфт 72,4% матчей (бан 57,0%) и выигрывает 51,0%.
 
 Какая сборка на Белерика лучшая?
 

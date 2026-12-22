@@ -46,8 +46,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/eudora.webp)Eudora55.8%](https://boostmlbb.ru/en/heroes/eudora.html#build)
 -   [![](/images/heroes/selena.webp)Selena55.9%](https://boostmlbb.ru/en/heroes/selena.html#build)
--   [![](/images/heroes/zetian.webp)Zetian57.7%](https://boostmlbb.ru/en/heroes/zetian.html#build)
 -   [![](/images/heroes/valentina.webp)Valentina48.4%](https://boostmlbb.ru/en/heroes/valentina.html#build)
+-   [![](/images/heroes/zetian.webp)Zetian57.7%](https://boostmlbb.ru/en/heroes/zetian.html#build)
 -   [![](/images/heroes/xavier.webp)Xavier53.4%](https://boostmlbb.ru/en/heroes/xavier.html#build)
 -   [![](/images/heroes/yve.webp)Yve53.9%](https://boostmlbb.ru/en/heroes/yve.html#build)
 -   [![](/images/heroes/novaria.webp)Novaria53.5%](https://boostmlbb.ru/en/heroes/novaria.html#build)
@@ -55,8 +55,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/kadita.webp)Kadita57.4%](https://boostmlbb.ru/en/heroes/kadita.html#build)
 -   [![](/images/heroes/vexana.webp)Vexana54.6%](https://boostmlbb.ru/en/heroes/vexana.html#build)
 -   [![](/images/heroes/kagura.webp)Kagura55.4%](https://boostmlbb.ru/en/heroes/kagura.html#build)
--   [![](/images/heroes/aurora.webp)Aurora53.6%](https://boostmlbb.ru/en/heroes/aurora.html#build)
 -   [![](/images/heroes/pharsa.webp)Pharsa51.6%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
+-   [![](/images/heroes/aurora.webp)Aurora53.6%](https://boostmlbb.ru/en/heroes/aurora.html#build)
 -   [![](/images/heroes/faramis.webp)Faramis58.5%](https://boostmlbb.ru/en/heroes/faramis.html#build)
 -   [![](/images/heroes/change.webp)Chang'e56.1%](https://boostmlbb.ru/en/heroes/change.html#build)
 -   [![](/images/heroes/nana.webp)Nana51.8%](https://boostmlbb.ru/en/heroes/nana.html#build)
@@ -86,4 +86,4 @@ What does Lightning Truncheon give?
 
 Which heroes build Lightning Truncheon?
 
-It is in the popular ranked builds of 17 heroes, among them Eudora, Selena, Zetian, Valentina, Xavier and Yve.
+It is in the popular ranked builds of 17 heroes, among them Eudora, Selena, Valentina, Zetian, Xavier and Yve.

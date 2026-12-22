@@ -1,6 +1,6 @@
 ---
 title: "Аулус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 54,09% побед, тир S."
+description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 54,11% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/aulus.html
 language: ru
 ---
@@ -25,7 +25,7 @@ S
 
 Баны
 
-5,9%
+5,8%
 
 Мифическая слава, 7 дней
 
@@ -61,7 +61,7 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,5%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Аулуса
 
@@ -508,7 +508,7 @@ S
 
 Какой процент побед у Аулуса сейчас?
 
-54,09% в Мифической славе за последние 7 дней и 53,13% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+54,11% в Мифической славе за последние 7 дней и 53,15% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Аулуса?
 
@@ -516,7 +516,7 @@ S
 
 Стоит ли брать Аулуса в текущей мете?
 
-Тир S, 9-е место из 134 героев и 4-е среди бойцов. В турнирах за последний месяц Аулуса берут или банят в 78,2% игр; в Мифической славе за 7 дней герой попадает в драфт 11,2% матчей (бан 5,9%) и выигрывает 54,1%.
+Тир S, 9-е место из 134 героев и 4-е среди бойцов. В турнирах за последний месяц Аулуса берут или банят в 78,7% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 5,8%) и выигрывает 54,1%.
 
 Какая сборка на Аулуса лучшая?
 

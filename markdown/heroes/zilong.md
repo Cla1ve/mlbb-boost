@@ -1,6 +1,6 @@
 ---
 title: "Зилонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 44,69% побед, тир D."
+description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 44,71% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/zilong.html
 language: ru
 ---
@@ -21,15 +21,15 @@ D
 
 Выбор
 
-0,4%
+0,5%
 
 Баны
 
-0,3%
+0,4%
 
 Мифическая слава, 7 дней
 
--   [**№133**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№134**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№44**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№29**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **46,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **46,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Зилонга
 
@@ -436,7 +436,7 @@ D
 
 Какой процент побед у Зилонга сейчас?
 
-44,69% в Мифической славе за последние 7 дней и 46,09% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+44,71% в Мифической славе за последние 7 дней и 46,13% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Зилонга?
 
@@ -444,7 +444,7 @@ D
 
 Стоит ли брать Зилонга в текущей мете?
 
-Тир D, 133-е место из 134 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,7% матчей (бан 0,3%) и выигрывает 44,7%.
+Тир D, 134-е место из 134 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,9% матчей (бан 0,4%) и выигрывает 44,7%.
 
 Какая сборка на Зилонга лучшая?
 

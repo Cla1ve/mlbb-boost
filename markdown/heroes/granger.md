@@ -1,6 +1,6 @@
 ---
 title: "Грейнджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 44,20% побед, тир D."
+description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 44,29% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/granger.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,2%
+44,3%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-1,4%
+1,5%
 
 Мифическая слава, 7 дней
 
@@ -59,9 +59,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **43,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **43,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **41,2%**![](/images/ranks/Mythic.webp)Мифик
+1.  **42,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **44,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **41,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **41,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 ## Сборка на Грейнджера
 
@@ -335,7 +335,7 @@ D
 
 ### Кого контрит Грейнджер
 
-[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ### С кем Грейнджер выигрывает чаще
 
@@ -424,7 +424,7 @@ D
 
 Какой процент побед у Грейнджера сейчас?
 
-44,20% в Мифической славе за последние 7 дней и 43,27% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+44,29% в Мифической славе за последние 7 дней и 43,31% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 
@@ -432,7 +432,7 @@ D
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир D, 131-е место из 134 героев и 23-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 16,5% матчей (бан 1,4%) и выигрывает 44,2%.
+Тир D, 131-е место из 134 героев и 23-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 16,7% матчей (бан 1,5%) и выигрывает 44,3%.
 
 Какая сборка на Грейнджера лучшая?
 

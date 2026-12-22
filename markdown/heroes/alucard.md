@@ -1,6 +1,6 @@
 ---
 title: "Алукард MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 49,53% побед, тир D."
+description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 49,47% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alucard.html
 language: ru
 ---
@@ -337,7 +337,7 @@ D
 
 ### Кого контрит Алукард
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### С кем Алукард выигрывает чаще
 
@@ -396,7 +396,7 @@ D
 
 Какой процент побед у Алукарда сейчас?
 
-49,53% в Мифической славе за последние 7 дней и 49,43% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+49,47% в Мифической славе за последние 7 дней и 49,44% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Алукарда?
 
@@ -404,7 +404,7 @@ D
 
 Стоит ли брать Алукарда в текущей мете?
 
-Тир D, 117-е место из 134 героев и 40-е среди бойцов. В турнирах за последний месяц Алукарда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,7% матчей (бан 0,1%) и выигрывает 49,5%.
+Тир D, 117-е место из 134 героев и 40-е среди бойцов. В турнирах за последний месяц Алукарда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,1%) и выигрывает 49,5%.
 
 Какая сборка на Алукарда лучшая?
 

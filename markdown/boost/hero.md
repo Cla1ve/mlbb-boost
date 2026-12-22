@@ -116,7 +116,7 @@ language: ru
 
 225 ₽
 
-440 ₽
+430 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
@@ -126,7 +126,7 @@ language: ru
 
 160 ₽
 
-315 ₽
+305 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
@@ -136,7 +136,7 @@ language: ru
 
 175 ₽
 
-320 ₽
+315 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -146,7 +146,7 @@ language: ru
 
 215 ₽
 
-375 ₽
+370 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Бессмертный
 
@@ -195,6 +195,66 @@ language: ru
 
 Последние отзывы из Telegram-канала, без правок.
 
+Т
+
+Бустер
+
+Терпение
+
+Проверенный бустер
+
+★★★★★
+
+Оценка клиента
+
+На герое
+
+Старт![](/images/ranks/Legend.webp)Легенда IV, 1⭐
+
+Цель![](/images/ranks/Legend.webp)Легенда III, 3⭐
+
+быстро и моментально
+
+Геройкалея
+
+Срок2ч 9м после оплаты
+
+[Рассчитать буст на герое](https://boostmlbb.ru/order.html?type=hero)
+
+21 декабря 2026
+
+[Открыть отзыв](https://t.me/Cla1ve_boost/2453)
+
+F
+
+Бустер
+
+Frilzan
+
+Проверенный бустер
+
+★★★★★
+
+Оценка клиента
+
+На герое
+
+Старт![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Цель![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
+
+все отлично, благодарю
+
+ГеройКсавьер
+
+Срок12ч 41м после оплаты
+
+[Рассчитать · Ксавьер](https://boostmlbb.ru/order.html?type=hero&hero=xavier&hn=Ксавьер)
+
+21 декабря 2026
+
+[Открыть отзыв](https://t.me/Cla1ve_boost/2452)
+
 V
 
 Бустер
@@ -224,66 +284,6 @@ VlapTzy
 21 декабря 2026
 
 [Открыть отзыв](https://t.me/Cla1ve_boost/2448)
-
-T
-
-Бустер
-
-tomioka
-
-Проверенный бустер
-
-★★★★★
-
-Оценка клиента
-
-На герое
-
-Старт![](/images/ranks/Epic.webp)Эпик I, 1⭐
-
-Цель![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Быстро и четко
-
-ГеройХарли
-
-Срок2д 2ч 8м после оплаты
-
-[Рассчитать · Харли](https://boostmlbb.ru/order.html?type=hero&hero=harley&hn=Харли)
-
-20 декабря 2026
-
-[Открыть отзыв](https://t.me/Cla1ve_boost/2437)
-
-W
-
-Бустер
-
-Whoopty
-
-Проверенный бустер
-
-★★★★★
-
-Оценка клиента
-
-На герое
-
-Старт![](/images/ranks/Mythic.webp)Мифик, 21⭐
-
-Цель![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
-
-Да ладно, нормально все, благодарен, мне все равно приятно иметь с тобой дело
-
-ГеройСан
-
-Срок14ч 21м после оплаты
-
-[Рассчитать · Сан](https://boostmlbb.ru/order.html?type=hero&hero=sun&hn=Сан)
-
-19 декабря 2026
-
-[Открыть отзыв](https://t.me/Cla1ve_boost/2435)
 
 ## Сколько стоит ваш герой
 

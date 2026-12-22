@@ -1,6 +1,6 @@
 ---
 title: "Badang MLBB guide: build, combos and counters | MLBB Boost"
-description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 50.18% win rate, tier C."
+description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 50.27% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.2%
+50.3%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-5.6%
+5.5%
 
 Mythical Glory, 7 days
 
--   [**#54**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#17**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
--   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -325,7 +325,7 @@ Badang is immune to control effects for the duration.
 
 ### Who counters Badang
 
-[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Best teammates for Badang
 
@@ -390,7 +390,7 @@ Badang clenched his fist. The power had always been there, within his hands—wa
 
 Who counters Badang in MLBB?
 
-Over the last 30 days the toughest opponents are Fanny, Sun, Zilong, Hayabusa and Joy.
+Over the last 30 days the toughest opponents are Fanny, Sun, Zilong, Hayabusa and Popol and Kupa.
 
 How do you play Badang?
 
@@ -398,7 +398,7 @@ Level "Fist Wind" first and take the ultimate whenever it is available. Even thr
 
 What is Badang’s win rate right now?
 
-50.18% at Mythical Glory over the last 7 days and 50.06% across all ranks over 30 days, as of 20 December 2026.
+50.27% at Mythical Glory over the last 7 days and 50.06% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Badang play?
 
@@ -406,7 +406,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Badang strong in the current meta?
 
-Tier C, #54 of 134 heroes and #16 among fighters. In professional games over the last month Badang is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 19.7% of matches (banned in 5.6%) and wins 50.2%.
+Tier C, #55 of 134 heroes and #16 among fighters. In professional games over the last month Badang is picked or banned in 4.6% of them; at Mythical Glory over 7 days the hero is in the draft of 19.5% of matches (banned in 5.5%) and wins 50.3%.
 
 What is the best build for Badang?
 

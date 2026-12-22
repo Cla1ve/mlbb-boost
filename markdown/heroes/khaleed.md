@@ -1,6 +1,6 @@
 ---
 title: "Халид MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Халид, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Халида. Боец, 49,55% побед, тир D."
+description: "Халид, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Халида. Боец, 49,46% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/khaleed.html
 language: ru
 ---
@@ -31,7 +31,7 @@ D
 
 -   [**№102**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№34**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№27**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№26**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **52,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
+2.  **51,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **52,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Халида[Все контрпики](https://boostmlbb.ru/#draft)
@@ -336,7 +336,7 @@ D
 
 ### Кого контрит Халид
 
-[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### С кем Халид выигрывает чаще
 
@@ -407,7 +407,7 @@ D
 
 Какой процент побед у Халида сейчас?
 
-49,55% в Мифической славе за последние 7 дней и 50,57% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+49,46% в Мифической славе за последние 7 дней и 50,61% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Халида?
 

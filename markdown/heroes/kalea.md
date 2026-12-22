@@ -25,7 +25,7 @@ S
 
 Баны
 
-14,8%
+15,0%
 
 Мифическая слава, 7 дней
 
@@ -61,17 +61,17 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Калеа[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -378,7 +378,7 @@ S
 
 ### Кто контрит Калеа
 
-[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Кого контрит Калеа
 
@@ -459,7 +459,7 @@ S
 
 Кто контрит Калеа в MLBB?
 
-За последние 30 дней Калеа чаще всего обыгрывают Ив, Фанни, Хуфра, Матильда и Валентина.
+За последние 30 дней Калеа чаще всего обыгрывают Ив, Фанни, Матильда, Хуфра и Валентина.
 
 Как играть за Калеа?
 
@@ -467,7 +467,7 @@ S
 
 Какой процент побед у Калеа сейчас?
 
-52,76% в Мифической славе за последние 7 дней и 51,48% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+52,76% в Мифической славе за последние 7 дней и 51,50% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Калеа?
 
@@ -475,7 +475,7 @@ S
 
 Стоит ли брать Калеа в текущей мете?
 
-Тир S, 5-е место из 134 героев и 3-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 81,3% игр; в Мифической славе за 7 дней герой попадает в драфт 23,1% матчей (бан 14,8%) и выигрывает 52,8%.
+Тир S, 5-е место из 134 героев и 3-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 81,4% игр; в Мифической славе за 7 дней герой попадает в драфт 23,3% матчей (бан 15,0%) и выигрывает 52,8%.
 
 Какая сборка на Калеа лучшая?
 

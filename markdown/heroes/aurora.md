@@ -1,6 +1,6 @@
 ---
 title: "Аврора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 49,11% побед, тир D."
+description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 49,19% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aurora.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,1%
+49,2%
 
 Выбор
 
@@ -30,8 +30,8 @@ D
 Мифическая слава, 7 дней
 
 -   [**№98**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№22**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№21**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№23**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№22**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Аврору
 
@@ -519,7 +519,7 @@ D
 
 Какой процент побед у Авроры сейчас?
 
-49,11% в Мифической славе за последние 7 дней и 48,62% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+49,19% в Мифической славе за последние 7 дней и 48,60% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Авроры?
 
@@ -527,7 +527,7 @@ D
 
 Стоит ли брать Аврору в текущей мете?
 
-Тир D, 98-е место из 134 героев и 22-е среди магов. В турнирах за последний месяц Аврору берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,8% матчей (бан 0,2%) и выигрывает 49,1%.
+Тир D, 98-е место из 134 героев и 23-е среди магов. В турнирах за последний месяц Аврору берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,8% матчей (бан 0,2%) и выигрывает 49,2%.
 
 Какая сборка на Аврору лучшая?
 

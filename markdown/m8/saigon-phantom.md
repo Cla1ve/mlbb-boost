@@ -1,6 +1,6 @@
 ---
 title: "Saigon Phantom MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Saigon Phantom на M8 по Mobile Legends: состав (Meow, HHN, Jowga, Hehehehehehe, HoàngTĐ), расписание и результаты матчей, любимые герои по линиям."
+description: "Saigon Phantom на M8 по Mobile Legends: состав (Meow, HHN, Joww, Hehehehehehe, HoàngTĐ), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/saigon-phantom.html
 language: ru
 ---
@@ -49,7 +49,7 @@ MCT SEA, 4-е место
 
 -   ![](/images/mlbb/filters/jungle.webp)Лес
 
-    Jowga
+    Joww
 
     Nguyễn Văn Tô Đô · Вьетнам
 
@@ -182,7 +182,7 @@ Meow, HHN
 
 ![](/images/mlbb/filters/jungle.webp)Лес
 
-Jowga
+Joww
 
 [![](/images/heroes/hirara.webp)Хирара3](https://boostmlbb.ru/heroes/hirara.html "Хирара")[![](/images/heroes/aulus.webp)Аулус3](https://boostmlbb.ru/heroes/aulus.html "Аулус")[![](/images/heroes/harley.webp)Харли2](https://boostmlbb.ru/heroes/harley.html "Харли")[![](/images/heroes/suyou.webp)Су Ё1](https://boostmlbb.ru/heroes/suyou.html "Су Ё")
 
@@ -306,7 +306,7 @@ Vietnam MLBB Championship Spring 2025
 
 Кто играет в Saigon Phantom по MLBB?
 
-Meow (линия опыта), HHN (линия опыта), Jowga (лес), Hehehehehehe (мид), HoàngTĐ (линия золота), Daylight (линия золота), Rai (линия золота), GNART (роум).
+Meow (линия опыта), HHN (линия опыта), Joww (лес), Hehehehehehe (мид), HoàngTĐ (линия золота), Daylight (линия золота), Rai (линия золота), GNART (роум).
 
 Когда Saigon Phantom играет на M8?
 

@@ -1,6 +1,6 @@
 ---
 title: "Новария MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 47,64% побед, тир C."
+description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 47,54% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/novaria.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-47,6%
+47,5%
 
 Выбор
 
@@ -60,8 +60,8 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Новарию
 
@@ -439,7 +439,7 @@ C
 
 Какой процент побед у Новарии сейчас?
 
-47,64% в Мифической славе за последние 7 дней и 48,77% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+47,54% в Мифической славе за последние 7 дней и 48,81% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Новарии?
 
@@ -447,7 +447,7 @@ C
 
 Стоит ли брать Новарию в текущей мете?
 
-Тир C, 52-е место из 134 героев и 15-е среди магов. В турнирах за последний месяц Новарию берут или банят в 6,8% игр; в Мифической славе за 7 дней герой попадает в драфт 15,0% матчей (бан 2,5%) и выигрывает 47,6%.
+Тир C, 52-е место из 134 героев и 15-е среди магов. В турнирах за последний месяц Новарию берут или банят в 7,2% игр; в Мифической славе за 7 дней герой попадает в драфт 15,1% матчей (бан 2,5%) и выигрывает 47,5%.
 
 Какая сборка на Новарию лучшая?
 

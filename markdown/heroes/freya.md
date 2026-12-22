@@ -1,6 +1,6 @@
 ---
 title: "Фрейя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фрейя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фрейю. Боец, 53,22% побед, тир S."
+description: "Фрейя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фрейю. Боец, 53,17% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/freya.html
 language: ru
 ---
@@ -25,12 +25,12 @@ S
 
 Баны
 
-19,8%
+20,0%
 
 Мифическая слава, 7 дней
 
--   [**№4**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№2**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№3**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№1**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **47,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фрейю[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Фрейю
 
@@ -472,15 +472,15 @@ S
 
 Какой процент побед у Фрейи сейчас?
 
-53,22% в Мифической славе за последние 7 дней и 50,99% на всех рангах за 30 дней, данные на 20 декабря 2026 года.
+53,17% в Мифической славе за последние 7 дней и 50,95% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
 
 Какая роль и линия у Фрейи?
 
-Боец, играет на линии опыта или в лесу. В турнирах героя ставят ещё и на линии золота (52%) — доля от всех выходов героя за 60 дней.
+Боец, играет на линии опыта или в лесу. В турнирах героя ставят ещё и на линии золота (51%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Фрейю в текущей мете?
 
-Тир S, 4-е место из 134 героев и 2-е среди бойцов. В турнирах за последний месяц Фрейю берут или банят в 91,8% игр; в Мифической славе за 7 дней герой попадает в драфт 33,4% матчей (бан 19,8%) и выигрывает 53,2%.
+Тир S, 3-е место из 134 героев и 1-е среди бойцов. В турнирах за последний месяц Фрейю берут или банят в 93,0% игр; в Мифической славе за 7 дней герой попадает в драфт 33,5% матчей (бан 20,0%) и выигрывает 53,2%.
 
 Какая сборка на Фрейю лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Golden Staff MLBB: 2,000 gold, recipe and effect | MLBB Boost"
-description: "Golden Staff in Mobile Legends: 2,000 gold, +55 Physical Attack, +15% Attack Speed. Builds from Regular Spear and Dagger ×2. Built by Freya, Obsidia and Claude."
+description: "Golden Staff in Mobile Legends: 2,000 gold, +55 Physical Attack, +15% Attack Speed. Builds from Regular Spear and Dagger ×2. Built by Freya, Obsidia and Melissa."
 canonical: https://boostmlbb.ru/en/items/golden-staff.html
 language: en
 ---
@@ -52,11 +52,11 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/freya.webp)Freya60.0%](https://boostmlbb.ru/en/heroes/freya.html#build)
 -   [![](/images/heroes/obsidia.webp)Obsidia54.5%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
--   [![](/images/heroes/claude.webp)Claude53.7%](https://boostmlbb.ru/en/heroes/claude.html#build)
 -   [![](/images/heroes/melissa.webp)Melissa55.0%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/claude.webp)Claude53.7%](https://boostmlbb.ru/en/heroes/claude.html#build)
 -   [![](/images/heroes/badang.webp)Badang55.5%](https://boostmlbb.ru/en/heroes/badang.html#build)
--   [![](/images/heroes/hanabi.webp)Hanabi58.7%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
 -   [![](/images/heroes/moskov.webp)Moskov56.8%](https://boostmlbb.ru/en/heroes/moskov.html#build)
+-   [![](/images/heroes/hanabi.webp)Hanabi58.7%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
 -   [![](/images/heroes/miya.webp)Miya56.3%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/karrie.webp)Karrie56.0%](https://boostmlbb.ru/en/heroes/karrie.html#build)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar59.0%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
@@ -87,4 +87,4 @@ What does Golden Staff give?
 
 Which heroes build Golden Staff?
 
-It is in the popular ranked builds of 12 heroes, among them Freya, Obsidia, Claude, Melissa, Badang and Hanabi.
+It is in the popular ranked builds of 12 heroes, among them Freya, Obsidia, Melissa, Claude, Badang and Moskov.

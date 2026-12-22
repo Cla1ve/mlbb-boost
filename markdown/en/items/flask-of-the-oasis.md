@@ -52,8 +52,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/rafaela.webp)Rafaela61.0%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
 -   [![](/images/heroes/angela.webp)Angela56.5%](https://boostmlbb.ru/en/heroes/angela.html#build)
 -   [![](/images/heroes/floryn.webp)Floryn54.9%](https://boostmlbb.ru/en/heroes/floryn.html#build)
--   [![](/images/heroes/diggie.webp)Diggie63.1%](https://boostmlbb.ru/en/heroes/diggie.html#build)
 -   [![](/images/heroes/mathilda.webp)Mathilda53.7%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/diggie.webp)Diggie63.1%](https://boostmlbb.ru/en/heroes/diggie.html#build)
 -   [![](/images/heroes/lolita.webp)Lolita65.2%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
 ## Story

@@ -107,7 +107,7 @@ language: ru
 
 225 ₽
 
-440 ₽
+430 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
@@ -117,7 +117,7 @@ language: ru
 
 160 ₽
 
-315 ₽
+305 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
@@ -127,7 +127,7 @@ language: ru
 
 175 ₽
 
-320 ₽
+315 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -137,7 +137,7 @@ language: ru
 
 215 ₽
 
-375 ₽
+370 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Бессмертный
 

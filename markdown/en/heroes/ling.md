@@ -1,6 +1,6 @@
 ---
 title: "Ling MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 51.30% win rate, tier D."
+description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 51.20% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ling.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.3%
+51.2%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#79**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#80**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#17**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#18**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.6%**![](/images/ranks/Epic.webp)Epic
-2.  **53.6%**![](/images/ranks/Legend.webp)Legend
+2.  **53.7%**![](/images/ranks/Legend.webp)Legend
 3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Ling[All counters](https://boostmlbb.ru/#draft)
@@ -393,7 +393,7 @@ Level "Defiant Sword" first and take the ultimate whenever it is available. Stro
 
 What is Ling’s win rate right now?
 
-51.30% at Mythical Glory over the last 7 days and 52.40% across all ranks over 30 days, as of 20 December 2026.
+51.20% at Mythical Glory over the last 7 days and 52.47% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Ling play?
 
@@ -401,7 +401,7 @@ Assassin, played in the jungle.
 
 Is Ling strong in the current meta?
 
-Tier D, #79 of 134 heroes and #17 among assassins. In professional games over the last month Ling is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 0.8%) and wins 51.3%.
+Tier D, #80 of 134 heroes and #18 among assassins. In professional games over the last month Ling is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 0.8%) and wins 51.2%.
 
 What is the best build for Ling?
 

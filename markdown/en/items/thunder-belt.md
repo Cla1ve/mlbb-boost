@@ -54,11 +54,11 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca57.3%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/kaja.webp)Kaja56.3%](https://boostmlbb.ru/en/heroes/kaja.html#build)
 -   [![](/images/heroes/badang.webp)Badang56.2%](https://boostmlbb.ru/en/heroes/badang.html#build)
--   [![](/images/heroes/khufra.webp)Khufra61.6%](https://boostmlbb.ru/en/heroes/khufra.html#build)
 -   [![](/images/heroes/hilda.webp)Hilda58.0%](https://boostmlbb.ru/en/heroes/hilda.html#build)
 -   [![](/images/heroes/hylos.webp)Hylos54.8%](https://boostmlbb.ru/en/heroes/hylos.html#build)
--   [![](/images/heroes/grock.webp)Grock51.0%](https://boostmlbb.ru/en/heroes/grock.html#build)
+-   [![](/images/heroes/khufra.webp)Khufra61.6%](https://boostmlbb.ru/en/heroes/khufra.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo50.4%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
+-   [![](/images/heroes/grock.webp)Grock51.0%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/khaleed.webp)Khaleed55.9%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
 -   [![](/images/heroes/aldous.webp)Aldous61.4%](https://boostmlbb.ru/en/heroes/aldous.html#build)
 

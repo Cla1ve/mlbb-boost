@@ -54,8 +54,8 @@ Flask of the Oasis
 -   [![](/images/heroes/rafaela.webp)Рафаэль61,0%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/angela.webp)Ангела56,5%](https://boostmlbb.ru/heroes/angela.html#build)
 -   [![](/images/heroes/floryn.webp)Флорин54,9%](https://boostmlbb.ru/heroes/floryn.html#build)
--   [![](/images/heroes/diggie.webp)Дигги63,1%](https://boostmlbb.ru/heroes/diggie.html#build)
 -   [![](/images/heroes/mathilda.webp)Матильда53,7%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/diggie.webp)Дигги63,1%](https://boostmlbb.ru/heroes/diggie.html#build)
 -   [![](/images/heroes/lolita.webp)Лолита65,2%](https://boostmlbb.ru/heroes/lolita.html#build)
 
 ## История

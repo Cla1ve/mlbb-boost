@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-36.4%
+36.3%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.1%**![](/images/ranks/Epic.webp)Epic
-2.  **52.5%**![](/images/ranks/Legend.webp)Legend
+2.  **52.3%**![](/images/ranks/Legend.webp)Legend
 3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -403,7 +403,7 @@ Level "Moonlight Immersion" first and take the ultimate whenever it is available
 
 What is Estes’s win rate right now?
 
-52.71% at Mythical Glory over the last 7 days and 52.54% across all ranks over 30 days, as of 20 December 2026.
+52.71% at Mythical Glory over the last 7 days and 52.49% across all ranks over 30 days, as of 22 December 2026.
 
 What role and lane does Estes play?
 
@@ -411,7 +411,7 @@ Support, played on roam. In professional games the hero also goes in the Mid Lan
 
 Is Estes strong in the current meta?
 
-Tier B, #40 of 134 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 8.0% of them; at Mythical Glory over 7 days the hero is in the draft of 42.3% of matches (banned in 36.4%) and wins 52.7%.
+Tier B, #40 of 134 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 7.3% of them; at Mythical Glory over 7 days the hero is in the draft of 42.2% of matches (banned in 36.3%) and wins 52.7%.
 
 What is the best build for Estes?
 
