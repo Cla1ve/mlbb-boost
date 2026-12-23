@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.08% win rate, tier B."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.04% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-44.1%
+44.0%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#43**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#13**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#10**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#11**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Chou build
 
@@ -393,15 +393,15 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-44.08% at Mythical Glory over the last 7 days and 44.84% across all ranks over 30 days, as of 22 December 2026.
+44.04% at Mythical Glory over the last 7 days and 44.84% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Chou play?
 
-Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (66%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (65%) of the hero's picks over 60 days.
 
 Is Chou strong in the current meta?
 
-Tier B, #42 of 134 heroes and #13 among fighters. In professional games over the last month Chou is picked or banned in 17.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.9% of matches (banned in 2.1%) and wins 44.1%.
+Tier B, #43 of 134 heroes and #13 among fighters. In professional games over the last month Chou is picked or banned in 16.3% of them; at Mythical Glory over 7 days the hero is in the draft of 13.1% of matches (banned in 2.1%) and wins 44.0%.
 
 What is the best build for Chou?
 

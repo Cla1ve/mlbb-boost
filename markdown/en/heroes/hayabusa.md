@@ -1,6 +1,6 @@
 ---
 title: "Hayabusa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 47.78% win rate, tier C."
+description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 47.76% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hayabusa.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#67**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#68**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#14**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.3%**![](/images/ranks/Epic.webp)Epic
-2.  **47.9%**![](/images/ranks/Legend.webp)Legend
+2.  **48.0%**![](/images/ranks/Legend.webp)Legend
 3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -372,7 +372,7 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 ### Who counters Hayabusa
 
-[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Hayabusa counters
 
@@ -447,7 +447,7 @@ Just then, lit up by a blinding flash of lightning, Hayabusa caught sight of Han
 
 Who counters Hayabusa in MLBB?
 
-Over the last 30 days the toughest opponents are Aamon, Yve, Granger, Zhuxin and X.Borg.
+Over the last 30 days the toughest opponents are Aamon, Yve, Zhuxin, Granger and X.Borg.
 
 How do you play Hayabusa?
 
@@ -455,7 +455,7 @@ Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is av
 
 What is Hayabusa’s win rate right now?
 
-47.78% at Mythical Glory over the last 7 days and 48.09% across all ranks over 30 days, as of 22 December 2026.
+47.76% at Mythical Glory over the last 7 days and 48.09% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -463,7 +463,7 @@ Assassin, played in the jungle.
 
 Is Hayabusa strong in the current meta?
 
-Tier C, #67 of 134 heroes and #14 among assassins. In professional games over the last month Hayabusa is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.7%) and wins 47.8%.
+Tier C, #68 of 134 heroes and #14 among assassins. In professional games over the last month Hayabusa is picked or banned in 2.9% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.7%) and wins 47.8%.
 
 What is the best build for Hayabusa?
 

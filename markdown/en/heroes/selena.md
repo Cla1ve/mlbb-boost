@@ -1,6 +1,6 @@
 ---
 title: "Selena MLBB guide: build, combos and counters | MLBB Boost"
-description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 47.79% win rate, tier A."
+description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 47.77% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/selena.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-1.3%
+1.4%
 
 Ban rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#22**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#6**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#23**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#7**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#5**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#4**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#5**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **50.5%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Selena[All counters](https://boostmlbb.ru/#draft)
@@ -72,8 +72,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -338,7 +338,7 @@ Adjusted the hero to align with Mage Mana Cost adjustments.
 
 ### Who counters Selena
 
-[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Who Selena counters
 
@@ -377,7 +377,7 @@ The God of Darkness then spoke: "This dark elf is special. A great power dwells 
 
 Who counters Selena in MLBB?
 
-Over the last 30 days the toughest opponents are Benedetta, X.Borg, Ixia, Yve and Helcurt.
+Over the last 30 days the toughest opponents are Benedetta, X.Borg, Ixia, Helcurt and Yve.
 
 How do you play Selena?
 
@@ -385,7 +385,7 @@ Level "Abyssal Trap" first and take the ultimate whenever it is available. Even 
 
 What is Selena’s win rate right now?
 
-47.79% at Mythical Glory over the last 7 days and 48.96% across all ranks over 30 days, as of 22 December 2026.
+47.77% at Mythical Glory over the last 7 days and 49.02% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Selena play?
 
@@ -393,7 +393,7 @@ Assassin and mage, played in the Mid Lane.
 
 Is Selena strong in the current meta?
 
-Tier A, #22 of 134 heroes and #5 among assassins. In professional games over the last month Selena is picked or banned in 36.8% of them; at Mythical Glory over 7 days the hero is in the draft of 16.0% of matches (banned in 2.6%) and wins 47.8%.
+Tier A, #23 of 134 heroes and #5 among assassins. In professional games over the last month Selena is picked or banned in 35.9% of them; at Mythical Glory over 7 days the hero is in the draft of 16.2% of matches (banned in 2.6%) and wins 47.8%.
 
 What is the best build for Selena?
 

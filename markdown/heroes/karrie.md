@@ -1,6 +1,6 @@
 ---
 title: "Кэрри MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,82% побед, тир D."
+description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,75% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karrie.html
 language: ru
 ---
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№79**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№83**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№15**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Кэрри
 
@@ -400,7 +400,7 @@ D
 
 Какой процент побед у Кэрри сейчас?
 
-49,82% в Мифической славе за последние 7 дней и 49,38% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+49,75% в Мифической славе за последние 7 дней и 49,40% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Кэрри?
 
@@ -408,7 +408,7 @@ D
 
 Стоит ли брать Кэрри в текущей мете?
 
-Тир D, 79-е место из 134 героев и 14-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 7,1% матчей (бан 0,8%) и выигрывает 49,8%.
+Тир D, 83-е место из 134 героев и 15-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,1% матчей (бан 0,8%) и выигрывает 49,8%.
 
 Какая сборка на Кэрри лучшая?
 

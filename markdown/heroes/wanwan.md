@@ -1,6 +1,6 @@
 ---
 title: "Ванван MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 45,93% побед, тир D."
+description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 45,79% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/wanwan.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,9%
+45,8%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№115**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№116**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№19**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,9 +59,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
+1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Ванван
 
@@ -301,11 +301,11 @@ D
 
 ### Кто контрит Ванван
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ### Кого контрит Ванван
 
-[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### С кем Ванван выигрывает чаще
 
@@ -342,7 +342,7 @@ D
 
 Кто контрит Ванван в MLBB?
 
-За последние 30 дней Ванван чаще всего обыгрывают Инь, Иксия, Атлас, Ханаби и Глу.
+За последние 30 дней Ванван чаще всего обыгрывают Инь, Иксия, Атлас, Ханаби и Альфа.
 
 Как играть за Ванван?
 
@@ -350,7 +350,7 @@ D
 
 Какой процент побед у Ванван сейчас?
 
-45,93% в Мифической славе за последние 7 дней и 48,46% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+45,79% в Мифической славе за последние 7 дней и 48,60% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Ванван?
 
@@ -358,7 +358,7 @@ D
 
 Стоит ли брать Ванван в текущей мете?
 
-Тир D, 115-е место из 134 героев и 19-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,1%) и выигрывает 45,9%.
+Тир D, 116-е место из 134 героев и 19-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,1%) и выигрывает 45,8%.
 
 Какая сборка на Ванван лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Иритель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Иритель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иритель. Стрелок, 53,52% побед, тир D."
+description: "Иритель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иритель. Стрелок, 53,55% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/irithel.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№103**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№101**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№17**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,17 +60,17 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Иритель[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Иритель
 
@@ -303,7 +303,7 @@ D
 
 ### Кто контрит Иритель
 
-[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Иритель
 
@@ -394,7 +394,7 @@ D
 
 Кто контрит Иритель в MLBB?
 
-За последние 30 дней Иритель чаще всего обыгрывают Ванван, Инь, Беатрис, Бенедетта и Икс.Борг.
+За последние 30 дней Иритель чаще всего обыгрывают Ванван, Инь, Бенедетта, Беатрис и Икс.Борг.
 
 Как играть за Иритель?
 
@@ -402,7 +402,7 @@ D
 
 Какой процент побед у Иритель сейчас?
 
-53,52% в Мифической славе за последние 7 дней и 53,11% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+53,55% в Мифической славе за последние 7 дней и 53,10% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Иритель?
 
@@ -410,7 +410,7 @@ D
 
 Стоит ли брать Иритель в текущей мете?
 
-Тир D, 103-е место из 134 героев и 17-е среди стрелков. В турнирах за последний месяц Иритель берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 5,0% матчей (бан 0,2%) и выигрывает 53,5%.
+Тир D, 101-е место из 134 героев и 17-е среди стрелков. В турнирах за последний месяц Иритель берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,9% матчей (бан 0,2%) и выигрывает 53,5%.
 
 Какая сборка на Иритель лучшая?
 

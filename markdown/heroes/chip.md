@@ -1,6 +1,6 @@
 ---
 title: "Чип MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,22% побед, тир D."
+description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 48,42% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/chip.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,2%
+48,4%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№104**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№19**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№27**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№108**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№29**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,19 +60,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **46,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **47,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чипа[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Чипа
 
@@ -299,11 +299,11 @@ D
 
 ### Кто контрит Чипа
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Чип
 
-[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### С кем Чип выигрывает чаще
 
@@ -374,7 +374,7 @@ D
 
 Кто контрит Чипа в MLBB?
 
-За последние 30 дней Чипа чаще всего обыгрывают Хелкарт, Селена, Валентина, Лолита и Флорин.
+За последние 30 дней Чипа чаще всего обыгрывают Селена, Хелкарт, Валентина, Лолита и Рафаэль.
 
 Как играть за Чипа?
 
@@ -382,7 +382,7 @@ D
 
 Какой процент побед у Чипа сейчас?
 
-48,22% в Мифической славе за последние 7 дней и 47,97% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+48,42% в Мифической славе за последние 7 дней и 47,98% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Чипа?
 
@@ -390,7 +390,7 @@ D
 
 Стоит ли брать Чипа в текущей мете?
 
-Тир D, 104-е место из 134 героев и 19-е среди танков. В турнирах за последний месяц Чипа берут или банят в 1,4% игр; в Мифической славе за 7 дней герой попадает в драфт 0,9% матчей (бан 0,3%) и выигрывает 48,2%.
+Тир D, 108-е место из 134 героев и 20-е среди танков. В турнирах за последний месяц Чипа берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 0,9% матчей (бан 0,3%) и выигрывает 48,4%.
 
 Какая сборка на Чипа лучшая?
 

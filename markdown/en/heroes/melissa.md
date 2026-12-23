@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 51.88% win rate, tier B."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 52.08% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-51.9%
+52.1%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-0.4%
+0.5%
 
 Mythical Glory, 7 days
 
--   [**#30**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#29**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#4**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.7%**![](/images/ranks/Epic.webp)Epic
-2.  **51.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+2.  **52.2%**![](/images/ranks/Legend.webp)Legend
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
--   [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
+-   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ## Melissa build
 
@@ -365,7 +365,7 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 ### Who counters Melissa
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 
 ### Who Melissa counters
 
@@ -454,7 +454,7 @@ If you also find yourself in trouble in the Lumina City, just go to Melissa's Ta
 
 Who counters Melissa in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Joy, Leomord, Ling and Alucard.
+Over the last 30 days the toughest opponents are Lolita, Joy, Leomord, Alucard and Karina.
 
 How do you play Melissa?
 
@@ -462,7 +462,7 @@ Level "Falling!" first and take the ultimate whenever it is available. Stronger 
 
 What is Melissa’s win rate right now?
 
-51.88% at Mythical Glory over the last 7 days and 51.86% across all ranks over 30 days, as of 22 December 2026.
+52.08% at Mythical Glory over the last 7 days and 51.98% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Melissa play?
 
@@ -470,7 +470,7 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier B, #30 of 134 heroes and #4 among marksmen. In professional games over the last month Melissa is picked or banned in 29.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.4%) and wins 51.9%.
+Tier B, #29 of 134 heroes and #4 among marksmen. In professional games over the last month Melissa is picked or banned in 31.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.5%) and wins 52.1%.
 
 What is the best build for Melissa?
 

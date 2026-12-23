@@ -1,6 +1,6 @@
 ---
 title: "Floryn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 54.45% win rate, tier C."
+description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 54.38% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/floryn.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-54.5%
+54.4%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-17.3%
+17.5%
 
 Mythical Glory, 7 days
 
--   [**#51**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#52**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#15**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **56.6%**![](/images/ranks/Epic.webp)Epic
-2.  **56.2%**![](/images/ranks/Legend.webp)Legend
-3.  **53.9%**![](/images/ranks/Mythic.webp)Mythic
+1.  **56.5%**![](/images/ranks/Epic.webp)Epic
+2.  **56.3%**![](/images/ranks/Legend.webp)Legend
+3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **54.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -336,7 +336,7 @@ Increased the bonus that Equipment \[Flower of Hope\] grants to teammates.
 
 ### Who Floryn counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### Best teammates for Floryn
 
@@ -421,7 +421,7 @@ Level "Sow" first and take the ultimate whenever it is available. Stronger early
 
 What is Floryn’s win rate right now?
 
-54.45% at Mythical Glory over the last 7 days and 54.72% across all ranks over 30 days, as of 22 December 2026.
+54.38% at Mythical Glory over the last 7 days and 54.80% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Floryn play?
 
@@ -429,7 +429,7 @@ Support, played on roam.
 
 Is Floryn strong in the current meta?
 
-Tier C, #51 of 134 heroes and #8 among supports. In professional games over the last month Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 30.0% of matches (banned in 17.3%) and wins 54.5%.
+Tier C, #52 of 134 heroes and #8 among supports. In professional games over the last month Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 30.2% of matches (banned in 17.5%) and wins 54.4%.
 
 What is the best build for Floryn?
 

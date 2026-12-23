@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 55.77% win rate, tier D."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 55.73% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-55.8%
+55.7%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-6.3%
+6.6%
 
 Mythical Glory, 7 days
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.6%**![](/images/ranks/Epic.webp)Epic
-2.  **56.5%**![](/images/ranks/Legend.webp)Legend
-3.  **53.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **53.5%**![](/images/ranks/Epic.webp)Epic
+2.  **56.6%**![](/images/ranks/Legend.webp)Legend
+3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Diggie[All counters](https://boostmlbb.ru/#draft)
@@ -341,7 +341,7 @@ Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. St
 
 What is Diggie’s win rate right now?
 
-55.77% at Mythical Glory over the last 7 days and 55.33% across all ranks over 30 days, as of 22 December 2026.
+55.73% at Mythical Glory over the last 7 days and 55.37% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Diggie play?
 
@@ -349,7 +349,7 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier D, #72 of 134 heroes and #11 among supports. In professional games over the last month Diggie is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 6.3%) and wins 55.8%.
+Tier D, #72 of 134 heroes and #11 among supports. In professional games over the last month Diggie is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 9.3% of matches (banned in 6.6%) and wins 55.7%.
 
 What is the best build for Diggie?
 

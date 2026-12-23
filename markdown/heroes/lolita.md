@@ -1,6 +1,6 @@
 ---
 title: "Лолита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 53,95% побед, тир D."
+description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 54,36% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lolita.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-54,0%
+54,4%
 
 Выбор
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Лолиту
 
@@ -421,7 +421,7 @@ D
 
 Какой процент побед у Лолиты сейчас?
 
-53,95% в Мифической славе за последние 7 дней и 54,30% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+54,36% в Мифической славе за последние 7 дней и 54,38% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Лолиты?
 
@@ -429,7 +429,7 @@ D
 
 Стоит ли брать Лолиту в текущей мете?
 
-Тир D, 128-е место из 134 героев и 24-е среди танков. В турнирах за последний месяц Лолиту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,1% матчей (бан 0,2%) и выигрывает 54,0%.
+Тир D, 128-е место из 134 героев и 24-е среди танков. В турнирах за последний месяц Лолиту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,1% матчей (бан 0,2%) и выигрывает 54,4%.
 
 Какая сборка на Лолиту лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Badang MLBB guide: build, combos and counters | MLBB Boost"
-description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 50.27% win rate, tier C."
+description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 50.46% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.3%
+50.5%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#53**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#17**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#16**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.0%**![](/images/ranks/Epic.webp)Epic
-2.  **49.9%**![](/images/ranks/Legend.webp)Legend
+1.  **50.1%**![](/images/ranks/Epic.webp)Epic
+2.  **50.0%**![](/images/ranks/Legend.webp)Legend
 3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Badang build
 
@@ -398,7 +398,7 @@ Level "Fist Wind" first and take the ultimate whenever it is available. Even thr
 
 What is Badang’s win rate right now?
 
-50.27% at Mythical Glory over the last 7 days and 50.06% across all ranks over 30 days, as of 22 December 2026.
+50.46% at Mythical Glory over the last 7 days and 50.06% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Badang play?
 
@@ -406,7 +406,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Badang strong in the current meta?
 
-Tier C, #55 of 134 heroes and #16 among fighters. In professional games over the last month Badang is picked or banned in 4.6% of them; at Mythical Glory over 7 days the hero is in the draft of 19.5% of matches (banned in 5.5%) and wins 50.3%.
+Tier C, #53 of 134 heroes and #16 among fighters. In professional games over the last month Badang is picked or banned in 5.3% of them; at Mythical Glory over 7 days the hero is in the draft of 19.6% of matches (banned in 5.5%) and wins 50.5%.
 
 What is the best build for Badang?
 

@@ -1,6 +1,6 @@
 ---
 title: "Бруно MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,27% побед, тир A."
+description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,33% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/bruno.html
 language: ru
 ---
@@ -25,7 +25,7 @@ A
 
 Баны
 
-1,8%
+2,0%
 
 Мифическая слава, 7 дней
 
@@ -60,9 +60,9 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **54,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **56,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **55,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бруно[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ A
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 
 ## Сборка на Бруно
 
@@ -304,7 +304,7 @@ A
 
 ### Кого контрит Бруно
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
 ### С кем Бруно выигрывает чаще
 
@@ -407,7 +407,7 @@ A
 
 Какой процент побед у Бруно сейчас?
 
-55,27% в Мифической славе за последние 7 дней и 54,89% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+55,33% в Мифической славе за последние 7 дней и 54,99% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Бруно?
 
@@ -415,7 +415,7 @@ A
 
 Стоит ли брать Бруно в текущей мете?
 
-Тир A, 17-е место из 134 героев и 2-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 47,6% игр; в Мифической славе за 7 дней герой попадает в драфт 14,6% матчей (бан 1,8%) и выигрывает 55,3%.
+Тир A, 17-е место из 134 героев и 2-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 49,2% игр; в Мифической славе за 7 дней герой попадает в драфт 14,9% матчей (бан 2,0%) и выигрывает 55,3%.
 
 Какая сборка на Бруно лучшая?
 

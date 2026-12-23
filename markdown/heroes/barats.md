@@ -1,6 +1,6 @@
 ---
 title: "Бартс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бартс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бартса. Танк и боец, 52,17% побед, тир A."
+description: "Бартс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бартса. Танк и боец, 52,19% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/barats.html
 language: ru
 ---
@@ -25,7 +25,7 @@ A
 
 Баны
 
-2,0%
+1,9%
 
 Мифическая слава, 7 дней
 
@@ -72,7 +72,7 @@ A
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
--   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+-   [![](/images/heroes/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -342,7 +342,7 @@ A
 
 ### Кто контрит Бартса
 
-[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)
 
 ### Кого контрит Бартс
 
@@ -411,7 +411,7 @@ A
 
 Кто контрит Бартса в MLBB?
 
-За последние 30 дней Бартса чаще всего обыгрывают Аргус, Сильвана, Фовиус, Алукард и Эйдора.
+За последние 30 дней Бартса чаще всего обыгрывают Аргус, Сильвана, Фовиус, Алукард и Броуди.
 
 Как играть за Бартса?
 
@@ -419,7 +419,7 @@ A
 
 Какой процент побед у Бартса сейчас?
 
-52,17% в Мифической славе за последние 7 дней и 51,63% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+52,19% в Мифической славе за последние 7 дней и 51,59% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Бартса?
 
@@ -427,7 +427,7 @@ A
 
 Стоит ли брать Бартса в текущей мете?
 
-Тир A, 21-е место из 134 героев и 8-е среди танков. В турнирах за последний месяц Бартса берут или банят в 36,2% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 2,0%) и выигрывает 52,2%.
+Тир A, 21-е место из 134 героев и 8-е среди танков. В турнирах за последний месяц Бартса берут или банят в 36,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,4% матчей (бан 1,9%) и выигрывает 52,2%.
 
 Какая сборка на Бартса лучшая?
 

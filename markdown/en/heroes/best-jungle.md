@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB junglers
 
-37 heroes · Updated 22 December
+37 heroes · Updated 23 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Hirara, Nolan and Aulus lead the junglers right now. Hirara wins 50.1% of Mythical Glory games over 7 days and is banned in 82.5% of them. The list has 37 heroes, 7 of them in tier S or A.
+Hirara, Nolan and Aulus lead the junglers right now. Hirara wins 50.1% of Mythical Glory games over 7 days and is banned in 82.2% of them. The list has 37 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-82.5%
+82.2%
 
 [
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-48.2%
+48.0%
 
 [
 
@@ -135,7 +135,7 @@ S
 
 Win rate
 
-54.1%
+54.0%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-5.8%
+5.7%
 
 [
 
@@ -207,9 +207,9 @@ S
 
 0.8%
 
-82.5%
+82.2%
 
-73.8%
+74.4%
 
 2
 
@@ -221,9 +221,9 @@ S
 
 1.9%
 
-48.2%
+48.0%
 
-61.3%
+58.4%
 
 3
 
@@ -231,13 +231,13 @@ S
 
 S
 
-54.1%
+54.0%
 
 0.5%
 
-5.8%
+5.7%
 
-78.7%
+78.6%
 
 4
 
@@ -251,7 +251,7 @@ A
 
 7.9%
 
-59.5%
+59.4%
 
 5
 
@@ -259,13 +259,13 @@ A
 
 A
 
-50.3%
+50.4%
 
 0.8%
 
-7.7%
+7.6%
 
-52.4%
+51.9%
 
 6
 
@@ -273,13 +273,13 @@ A
 
 A
 
-41.7%
+41.6%
 
-0.8%
+0.9%
 
-1.9%
+2.0%
 
-48.2%
+49.8%
 
 7
 
@@ -291,9 +291,9 @@ A
 
 2.2%
 
-4.9%
+4.8%
 
-29.2%
+28.2%
 
 8
 
@@ -301,13 +301,13 @@ A
 
 B
 
-52.0%
+51.9%
 
 0.9%
 
-2.3%
+2.2%
 
-24.3%
+24.9%
 
 9
 
@@ -319,25 +319,11 @@ B
 
 1.5%
 
-61.2%
+60.7%
 
 0.1%
 
 10
-
-[![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
-
-B
-
-51.7%
-
-0.7%
-
-12.7%
-
-23.5%
-
-11
 
 [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 
@@ -349,7 +335,21 @@ B
 
 1.0%
 
-18.9%
+18.1%
+
+11
+
+[![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
+
+B
+
+51.9%
+
+0.7%
+
+12.6%
+
+25.4%
 
 12
 
@@ -361,9 +361,9 @@ C
 
 1.0%
 
-21.9%
+22.2%
 
-2.8%
+2.6%
 
 13
 
@@ -377,7 +377,7 @@ C
 
 1.2%
 
-6.9%
+6.7%
 
 14
 
@@ -391,7 +391,7 @@ C
 
 0.2%
 
-3.2%
+3.0%
 
 15
 
@@ -399,11 +399,11 @@ C
 
 D
 
-49.6%
+49.7%
 
 0.9%
 
-9.7%
+9.6%
 
 0.1%
 
@@ -419,7 +419,7 @@ C
 
 0.7%
 
-3.1%
+2.9%
 
 17
 
@@ -427,11 +427,11 @@ C
 
 D
 
-48.4%
+48.3%
 
 1.3%
 
-2.1%
+2.2%
 
 0.1%
 
@@ -441,13 +441,13 @@ D
 
 C
 
-48.5%
+48.6%
 
 1.1%
 
 1.5%
 
-3.7%
+3.6%
 
 19
 
@@ -455,13 +455,13 @@ C
 
 D
 
-48.4%
+48.6%
 
-0.8%
+0.7%
 
 0.3%
 
-1.5%
+1.4%
 
 20
 
@@ -469,7 +469,7 @@ D
 
 D
 
-51.2%
+51.0%
 
 0.9%
 
@@ -497,9 +497,9 @@ D
 
 D
 
-52.2%
+52.3%
 
-0.6%
+0.7%
 
 1.4%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-49.3%
+49.4%
 
 0.6%
 
@@ -545,7 +545,7 @@ D
 
 0.8%
 
-0.7%
+0.6%
 
 26
 
@@ -553,7 +553,7 @@ D
 
 D
 
-49.1%
+49.0%
 
 0.6%
 
@@ -563,11 +563,39 @@ D
 
 27
 
+[![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+
+D
+
+44.6%
+
+0.1%
+
+0.1%
+
+1.5%
+
+28
+
+[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+
+D
+
+49.4%
+
+0.4%
+
+0.7%
+
+—
+
+29
+
 [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 D
 
-46.3%
+46.2%
 
 0.6%
 
@@ -575,7 +603,7 @@ D
 
 —
 
-28
+30
 
 [![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 
@@ -589,27 +617,13 @@ D
 
 0.1%
 
-29
-
-[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
-
-D
-
-49.6%
-
-0.4%
-
-0.7%
-
-—
-
-30
+31
 
 [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 D
 
-49.4%
+49.2%
 
 0.3%
 
@@ -617,13 +631,13 @@ D
 
 —
 
-31
+32
 
 [![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
 
 D
 
-48.0%
+48.1%
 
 0.4%
 
@@ -631,13 +645,13 @@ D
 
 —
 
-32
+33
 
 [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 D
 
-51.5%
+51.6%
 
 0.3%
 
@@ -645,33 +659,19 @@ D
 
 —
 
-33
+34
 
 [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
 D
 
-49.5%
+49.7%
 
 0.3%
 
 0.1%
 
 —
-
-34
-
-[![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
-
-D
-
-44.9%
-
-0.1%
-
-0.1%
-
-0.8%
 
 35
 
@@ -709,11 +709,11 @@ D
 
 41.5%
 
-0.5%
+0.6%
 
 0.2%
 
-2.7%
+2.5%
 
 ## What they build most
 
@@ -731,28 +731,28 @@ The three core items of every hero’s most common build. Spell: Retribution on 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
 1.  [![](/images/heroes/ling.webp)Ling53.2%](https://boostmlbb.ru/en/heroes/ling.html)
-2.  [![](/images/heroes/aulus.webp)Aulus52.6%](https://boostmlbb.ru/en/heroes/aulus.html)
-3.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa52.2%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
-4.  [![](/images/heroes/bane.webp)Bane52.1%](https://boostmlbb.ru/en/heroes/bane.html)
+2.  [![](/images/heroes/aulus.webp)Aulus52.7%](https://boostmlbb.ru/en/heroes/aulus.html)
+3.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa52.4%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+4.  [![](/images/heroes/bane.webp)Bane52.2%](https://boostmlbb.ru/en/heroes/bane.html)
 5.  [![](/images/heroes/lunox.webp)Lunox52.1%](https://boostmlbb.ru/en/heroes/lunox.html)
-6.  [![](/images/heroes/natalia.webp)Natalia52.0%](https://boostmlbb.ru/en/heroes/natalia.html)
+6.  [![](/images/heroes/natalia.webp)Natalia51.9%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Who beats junglers
 
 How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/saber.webp)Saber9 of 37](https://boostmlbb.ru/en/heroes/saber.html)
-2.  [![](/images/heroes/x-borg.webp)X.Borg8 of 37](https://boostmlbb.ru/en/heroes/x-borg.html)
-3.  [![](/images/heroes/natalia.webp)Natalia7 of 37](https://boostmlbb.ru/en/heroes/natalia.html)
+2.  [![](/images/heroes/natalia.webp)Natalia8 of 37](https://boostmlbb.ru/en/heroes/natalia.html)
+3.  [![](/images/heroes/x-borg.webp)X.Borg8 of 37](https://boostmlbb.ru/en/heroes/x-borg.html)
 4.  [![](/images/heroes/gloo.webp)Gloo6 of 37](https://boostmlbb.ru/en/heroes/gloo.html)
 5.  [![](/images/heroes/alice.webp)Alice5 of 37](https://boostmlbb.ru/en/heroes/alice.html)
-6.  [![](/images/heroes/chip.webp)Chip4 of 37](https://boostmlbb.ru/en/heroes/chip.html)
+6.  [![](/images/heroes/atlas.webp)Atlas4 of 37](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Frequently asked questions
 
 Who is the best jungler in MLBB right now?
 
-Hirara: tier S, 50.1% win rate, banned in 82.5% of Mythical Glory games over 7 days. Nolan and Aulus follow. Data as of 22 December 2026.
+Hirara: tier S, 50.1% win rate, banned in 82.2% of Mythical Glory games over 7 days. Nolan and Aulus follow. Data as of 23 December 2026.
 
 Which of the junglers should a beginner pick?
 
@@ -760,11 +760,11 @@ Alpha, Aulus and Balmond are the easiest to play: their difficulty on the in-gam
 
 Which junglers get banned most?
 
-Hirara (82.5%), Sun (61.2%) and Nolan (48.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Hirara (82.2%), Sun (60.7%) and Nolan (48.0%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many junglers are there in Mobile Legends?
 
-37 of 134 heroes as of 22 December 2026. The list has every hero that plays the jungle, according to the game.
+37 of 134 heroes as of 23 December 2026. The list has every hero that plays the jungle, according to the game.
 
 Which items do junglers build most often?
 

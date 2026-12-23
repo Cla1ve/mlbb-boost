@@ -1,6 +1,6 @@
 ---
 title: "Цзэтянь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 50,55% побед, тир B."
+description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 50,58% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/zetian.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-50,5%
+50,6%
 
 Выбор
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№28**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№10**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№8**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№32**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№11**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№9**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,8%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Сборка на Цзэтянь
 
@@ -348,6 +348,10 @@ B
 
 [![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
+### Кого контрит Цзэтянь
+
+[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+
 ### С кем Цзэтянь выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
@@ -445,7 +449,7 @@ B
 
 Какой процент побед у Цзэтянь сейчас?
 
-50,55% в Мифической славе за последние 7 дней и 50,89% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+50,58% в Мифической славе за последние 7 дней и 50,91% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Цзэтянь?
 
@@ -453,7 +457,7 @@ B
 
 Стоит ли брать Цзэтянь в текущей мете?
 
-Тир B, 28-е место из 134 героев и 10-е среди магов. В турнирах за последний месяц Цзэтянь берут или банят в 24,1% игр; в Мифической славе за 7 дней герой попадает в драфт 20,9% матчей (бан 3,6%) и выигрывает 50,5%.
+Тир B, 32-е место из 134 героев и 11-е среди магов. В турнирах за последний месяц Цзэтянь берут или банят в 23,3% игр; в Мифической славе за 7 дней герой попадает в драфт 20,7% матчей (бан 3,6%) и выигрывает 50,6%.
 
 Какая сборка на Цзэтянь лучшая?
 

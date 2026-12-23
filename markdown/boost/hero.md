@@ -102,21 +102,21 @@ language: ru
 
 100 ₽
 
-115 ₽
+110 ₽
 
 125 ₽
 
-200 ₽
+195 ₽
 
 ![](/images/ranks/Mythic.webp)Мифическая калибровка
 
-180 ₽
+175 ₽
 
 195 ₽
 
 225 ₽
 
-430 ₽
+420 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
@@ -126,27 +126,27 @@ language: ru
 
 160 ₽
 
-305 ₽
+300 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
 140 ₽
 
-155 ₽
+150 ₽
 
-175 ₽
+170 ₽
 
-315 ₽
+310 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 
 160 ₽
 
-175 ₽
+170 ₽
 
-215 ₽
+210 ₽
 
-370 ₽
+365 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Бессмертный
 
@@ -162,7 +162,7 @@ language: ru
 
 ## Примеры маршрутов на герое
 
-[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 3 125 ₽**](https://boostmlbb.ru/order.html?type=hero&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 2 400 ₽**](https://boostmlbb.ru/order.html?type=hero&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 4 375 ₽**](https://boostmlbb.ru/order.html?type=hero&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 10 750 ₽**](https://boostmlbb.ru/order.html?type=hero&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 11 250 ₽**](https://boostmlbb.ru/order.html?type=hero&from=immortal&fs=100&to=immortal&ts=150)
+[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Легенда V → Мифик25 звёзд · Узнать срок**от 3 125 ₽**](https://boostmlbb.ru/order.html?type=hero&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Мифик 10⭐ → Честь 25⭐15 звёзд · Узнать срок**от 2 400 ₽**](https://boostmlbb.ru/order.html?type=hero&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Честь 25⭐ → Слава 50⭐25 звёзд · Узнать срок**от 4 250 ₽**](https://boostmlbb.ru/order.html?type=hero&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Слава 50⭐ → Бессмертный 100⭐50 звёзд · Узнать срок**от 10 500 ₽**](https://boostmlbb.ru/order.html?type=hero&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Бессмертный 100⭐ → Бессмертный 150⭐50 звёзд · Узнать срок**от 11 250 ₽**](https://boostmlbb.ru/order.html?type=hero&from=immortal&fs=100&to=immortal&ts=150)
 
 ## Чем отличается от других форматов
 
@@ -209,57 +209,27 @@ language: ru
 
 На герое
 
-Старт![](/images/ranks/Legend.webp)Легенда IV, 1⭐
+Старт![](/images/ranks/Legend.webp)Легенда V, 1⭐
 
-Цель![](/images/ranks/Legend.webp)Легенда III, 3⭐
+Цель![](/images/ranks/Legend.webp)Легенда I, 1⭐
 
-быстро и моментально
-
-Геройкалея
-
-Срок2ч 9м после оплаты
-
-[Рассчитать буст на герое](https://boostmlbb.ru/order.html?type=hero)
-
-21 декабря 2026
-
-[Открыть отзыв](https://t.me/Cla1ve_boost/2453)
-
-F
-
-Бустер
-
-Frilzan
-
-Проверенный бустер
-
-★★★★★
-
-Оценка клиента
-
-На герое
-
-Старт![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
-
-Цель![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
-
-все отлично, благодарю
+Спасибо за быстрый буст )
 
 ГеройКсавьер
 
-Срок12ч 41м после оплаты
+Срок8ч 48м после оплаты
 
 [Рассчитать · Ксавьер](https://boostmlbb.ru/order.html?type=hero&hero=xavier&hn=Ксавьер)
 
-21 декабря 2026
+23 декабря 2026
 
-[Открыть отзыв](https://t.me/Cla1ve_boost/2452)
+[Открыть отзыв](https://t.me/Cla1ve_boost/2464)
 
 V
 
 Бустер
 
-VlapTzy
+VenomSkie.
 
 Проверенный бустер
 
@@ -269,21 +239,51 @@ VlapTzy
 
 На герое
 
-Старт![](/images/ranks/Legend.webp)Легенда V, 0⭐
+Старт![](/images/ranks/Mythic.webp)Мифик, 15⭐
 
-Цель![](/images/ranks/Legend.webp)Легенда III, 1⭐
+Цель![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
 
-Все супер Быстро и надежно
+Сделал всё быстро и качественно, идеальная работа
 
-ГеройКлинт
+ГеройКсавьер, Валир
 
-Срок3ч 52м после оплаты
+Срок23ч 37м после оплаты
 
-[Рассчитать · Клинт](https://boostmlbb.ru/order.html?type=hero&hero=clint&hn=Клинт)
+[Рассчитать буст на герое](https://boostmlbb.ru/order.html?type=hero)
 
-21 декабря 2026
+22 декабря 2026
 
-[Открыть отзыв](https://t.me/Cla1ve_boost/2448)
+[Открыть отзыв](https://t.me/Cla1ve_boost/2463)
+
+B
+
+Бустер
+
+boonis
+
+Проверенный бустер
+
+★★★★★
+
+Оценка клиента
+
+На герое
+
+Старт![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 35⭐
+
+Цель![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
+
+Благодарю, все четко🤝😎
+
+ГеройСан
+
+Срок1д 5ч 34м после оплаты
+
+[Рассчитать · Сан](https://boostmlbb.ru/order.html?type=hero&hero=sun&hn=Сан)
+
+22 декабря 2026
+
+[Открыть отзыв](https://t.me/Cla1ve_boost/2461)
 
 ## Сколько стоит ваш герой
 

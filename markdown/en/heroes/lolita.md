@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.95% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 54.36% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-54.0%
+54.4%
 
 Pick rate
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Lolita build
 
@@ -421,7 +421,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Stron
 
 What is Lolita’s win rate right now?
 
-53.95% at Mythical Glory over the last 7 days and 54.30% across all ranks over 30 days, as of 22 December 2026.
+54.36% at Mythical Glory over the last 7 days and 54.38% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Lolita play?
 
@@ -429,7 +429,7 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #128 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 54.0%.
+Tier D, #128 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 54.4%.
 
 What is the best build for Lolita?
 

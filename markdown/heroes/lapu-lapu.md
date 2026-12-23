@@ -1,6 +1,6 @@
 ---
 title: "Лапу-Лапу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 47,24% побед, тир D."
+description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 47,27% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lapu-lapu.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,2%
+47,3%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№75**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№76**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№23**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -69,9 +69,9 @@ D
 
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Лапу-Лапу
 
@@ -340,7 +340,7 @@ D
 
 ### Кто контрит Лапу-Лапу
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ### Кого контрит Лапу-Лапу
 
@@ -407,7 +407,7 @@ D
 
 Кто контрит Лапу-Лапу в MLBB?
 
-За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Дори, Зилонг и Аргус.
+За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Зилонг, Аргус и Дори.
 
 Как играть за Лапу-Лапу?
 
@@ -415,7 +415,7 @@ D
 
 Какой процент побед у Лапу-Лапу сейчас?
 
-47,24% в Мифической славе за последние 7 дней и 48,80% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+47,27% в Мифической славе за последние 7 дней и 48,93% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Лапу-Лапу?
 
@@ -423,7 +423,7 @@ D
 
 Стоит ли брать Лапу-Лапу в текущей мете?
 
-Тир D, 75-е место из 134 героев и 23-е среди бойцов. В турнирах за последний месяц Лапу-Лапу берут или банят в 2,7% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 0,1%) и выигрывает 47,2%.
+Тир D, 76-е место из 134 героев и 23-е среди бойцов. В турнирах за последний месяц Лапу-Лапу берут или банят в 2,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 0,1%) и выигрывает 47,3%.
 
 Какая сборка на Лапу-Лапу лучшая?
 

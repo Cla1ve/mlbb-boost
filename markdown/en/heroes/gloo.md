@@ -1,6 +1,6 @@
 ---
 title: "Gloo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.84% win rate, tier B."
+description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.89% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gloo.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-50.8%
+50.9%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-30.4%
+30.0%
 
 Mythical Glory, 7 days
 
--   [**#35**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#10**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#8**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#7**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.4%**![](/images/ranks/Epic.webp)Epic
-2.  **52.1%**![](/images/ranks/Legend.webp)Legend
-3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
+2.  **51.9%**![](/images/ranks/Legend.webp)Legend
+3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -415,7 +415,7 @@ Level "Slam, Slam" first and take the ultimate whenever it is available. Even th
 
 What is Gloo’s win rate right now?
 
-50.84% at Mythical Glory over the last 7 days and 51.82% across all ranks over 30 days, as of 22 December 2026.
+50.89% at Mythical Glory over the last 7 days and 51.83% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Gloo play?
 
@@ -423,7 +423,7 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier B, #35 of 134 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 22.1% of them; at Mythical Glory over 7 days the hero is in the draft of 37.1% of matches (banned in 30.4%) and wins 50.8%.
+Tier B, #27 of 134 heroes and #9 among tanks. In professional games over the last month Gloo is picked or banned in 22.6% of them; at Mythical Glory over 7 days the hero is in the draft of 36.6% of matches (banned in 30.0%) and wins 50.9%.
 
 What is the best build for Gloo?
 

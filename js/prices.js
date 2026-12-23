@@ -21,7 +21,7 @@ let lastDataStatusMode = 'fallback';
 let lastDataStatusTimestamp = null;
 let lastRenderedPrices = null;
 
-// Последний проверенный fallback с API на 2026-12-22.
+// Последний проверенный fallback с API на 2026-12-23.
 // Он нужен для первого визита, если API временно недоступен и localStorage ещё пуст.
 const LAST_KNOWN_PRICES = [
   {
@@ -130,13 +130,13 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 200,
+        "price": 195,
         "unit": "star"
       },
       {
         "type": "role",
         "type_name": "На роли",
-        "price": 115,
+        "price": 110,
         "unit": "star"
       },
       {
@@ -161,7 +161,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 430,
+        "price": 420,
         "unit": "win"
       },
       {
@@ -173,7 +173,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "standard",
         "type_name": "Стандарт",
-        "price": 180,
+        "price": 175,
         "unit": "win"
       }
     ],
@@ -192,7 +192,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 305,
+        "price": 300,
         "unit": "star"
       },
       {
@@ -217,19 +217,19 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "hero",
         "type_name": "На герое",
-        "price": 175,
+        "price": 170,
         "unit": "star"
       },
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 315,
+        "price": 310,
         "unit": "star"
       },
       {
         "type": "role",
         "type_name": "На роли",
-        "price": 155,
+        "price": 150,
         "unit": "star"
       },
       {
@@ -248,19 +248,19 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "hero",
         "type_name": "На герое",
-        "price": 215,
+        "price": 210,
         "unit": "star"
       },
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 370,
+        "price": 365,
         "unit": "star"
       },
       {
         "type": "role",
         "type_name": "На роли",
-        "price": 175,
+        "price": 170,
         "unit": "star"
       },
       {

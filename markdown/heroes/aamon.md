@@ -1,6 +1,6 @@
 ---
 title: "Эймон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 49,31% побед, тир D."
+description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 49,39% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aamon.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,3%
+49,4%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№91**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№93**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№23**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№20**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эймона[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
 -   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
--   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -332,7 +332,7 @@ D
 
 ### Кто контрит Эймона
 
-[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 ### Кого контрит Эймон
 
@@ -391,7 +391,7 @@ D
 
 Кто контрит Эймона в MLBB?
 
-За последние 30 дней Эймона чаще всего обыгрывают Чичи, Марсель, Клауд, Бруно и Хильда.
+За последние 30 дней Эймона чаще всего обыгрывают Чичи, Марсель, Клауд, Бруно и Ксавьер.
 
 Как играть за Эймона?
 
@@ -399,7 +399,7 @@ D
 
 Какой процент побед у Эймона сейчас?
 
-49,31% в Мифической славе за последние 7 дней и 48,95% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+49,39% в Мифической славе за последние 7 дней и 48,90% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Эймона?
 
@@ -407,7 +407,7 @@ D
 
 Стоит ли брать Эймона в текущей мете?
 
-Тир D, 91-е место из 134 героев и 19-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 1,5%) и выигрывает 49,3%.
+Тир D, 93-е место из 134 героев и 20-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 1,5%) и выигрывает 49,4%.
 
 Какая сборка на Эймона лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Джулиан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,11% побед, тир D."
+description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,02% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/julian.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,1%
+49,0%
 
 Выбор
 
@@ -61,8 +61,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
+1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,7 +84,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ## Сборка на Джулиана
 
@@ -449,7 +449,7 @@ D
 
 Какой процент побед у Джулиана сейчас?
 
-49,11% в Мифической славе за последние 7 дней и 49,51% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+49,02% в Мифической славе за последние 7 дней и 49,46% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Джулиана?
 
@@ -457,7 +457,7 @@ D
 
 Стоит ли брать Джулиана в текущей мете?
 
-Тир D, 99-е место из 134 героев и 32-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,3% матчей (бан 0,4%) и выигрывает 49,1%.
+Тир D, 99-е место из 134 героев и 32-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,3% матчей (бан 0,4%) и выигрывает 49,0%.
 
 Какая сборка на Джулиана лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Уранус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 49,29% побед, тир A."
+description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 49,25% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/uranus.html
 language: ru
 ---
@@ -59,10 +59,10 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Урануса[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -300,7 +300,7 @@ A
 
 ### Кого контрит Уранус
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Уранус выигрывает чаще
 
@@ -339,7 +339,7 @@ A
 
 Какой процент побед у Урануса сейчас?
 
-49,29% в Мифической славе за последние 7 дней и 50,18% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+49,25% в Мифической славе за последние 7 дней и 50,30% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Урануса?
 
@@ -347,7 +347,7 @@ A
 
 Стоит ли брать Урануса в текущей мете?
 
-Тир A, 15-е место из 134 героев и 6-е среди танков. В турнирах за последний месяц Урануса берут или банят в 62,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,2%) и выигрывает 49,3%.
+Тир A, 15-е место из 134 героев и 6-е среди танков. В турнирах за последний месяц Урануса берут или банят в 62,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,2%) и выигрывает 49,3%.
 
 Какая сборка на Урануса лучшая?
 

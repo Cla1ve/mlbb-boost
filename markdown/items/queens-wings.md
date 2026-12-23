@@ -56,8 +56,8 @@ Queen's Wings
 -   [![](/images/heroes/hirara.webp)Хирара53,6%](https://boostmlbb.ru/heroes/hirara.html#build)
 -   [![](/images/heroes/barats.webp)Бартс58,8%](https://boostmlbb.ru/heroes/barats.html#build)
 -   [![](/images/heroes/suyou.webp)Су Ё53,7%](https://boostmlbb.ru/heroes/suyou.html#build)
--   [![](/images/heroes/sora.webp)Сора54,3%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/lukas.webp)Лукас55,3%](https://boostmlbb.ru/heroes/lukas.html#build)
+-   [![](/images/heroes/sora.webp)Сора54,3%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/phoveus.webp)Фовиус58,0%](https://boostmlbb.ru/heroes/phoveus.html#build)
 -   [![](/images/heroes/rafaela.webp)Рафаэль61,0%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача53,9%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
@@ -105,4 +105,4 @@ Queen's Wings
 
 Каким героям собирать предмет «Крылья королевы»?
 
-Предмет есть в популярных сборках 21 героя в рейтинге, среди них Хирара, Бартс, Су Ё, Сора, Лукас и Фовиус.
+Предмет есть в популярных сборках 21 героя в рейтинге, среди них Хирара, Бартс, Су Ё, Лукас, Сора и Фовиус.

@@ -1,6 +1,6 @@
 ---
 title: "Johnson MLBB guide: build, combos and counters | MLBB Boost"
-description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 47.87% win rate, tier D."
+description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 47.90% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/johnson.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.6%
+0.7%
 
 Ban rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
-2.  **50.3%**![](/images/ranks/Legend.webp)Legend
+2.  **49.9%**![](/images/ranks/Legend.webp)Legend
 3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## Johnson build
 
@@ -430,7 +430,7 @@ Level "Electromagnetic Waves" first and take the ultimate whenever it is availab
 
 What is Johnson’s win rate right now?
 
-47.87% at Mythical Glory over the last 7 days and 49.65% across all ranks over 30 days, as of 22 December 2026.
+47.90% at Mythical Glory over the last 7 days and 49.59% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Johnson play?
 
@@ -438,7 +438,7 @@ Tank and support, played on roam.
 
 Is Johnson strong in the current meta?
 
-Tier D, #94 of 134 heroes and #17 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 1.1%) and wins 47.9%.
+Tier D, #94 of 134 heroes and #17 among tanks. In professional games over the last month Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 1.1%) and wins 47.9%.
 
 What is the best build for Johnson?
 

@@ -54,8 +54,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/hirara.webp)Hirara53.6%](https://boostmlbb.ru/en/heroes/hirara.html#build)
 -   [![](/images/heroes/barats.webp)Barats58.8%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/suyou.webp)Suyou53.7%](https://boostmlbb.ru/en/heroes/suyou.html#build)
--   [![](/images/heroes/sora.webp)Sora54.3%](https://boostmlbb.ru/en/heroes/sora.html#build)
 -   [![](/images/heroes/lukas.webp)Lukas55.3%](https://boostmlbb.ru/en/heroes/lukas.html#build)
+-   [![](/images/heroes/sora.webp)Sora54.3%](https://boostmlbb.ru/en/heroes/sora.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus58.0%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
 -   [![](/images/heroes/rafaela.webp)Rafaela61.0%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca53.9%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
@@ -103,4 +103,4 @@ What does Queen's Wings give?
 
 Which heroes build Queen's Wings?
 
-It is in the popular ranked builds of 21 heroes, among them Hirara, Barats, Suyou, Sora, Lukas and Phoveus.
+It is in the popular ranked builds of 21 heroes, among them Hirara, Barats, Suyou, Lukas, Sora and Phoveus.

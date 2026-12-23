@@ -1,6 +1,6 @@
 ---
 title: "Мартис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 47,98% побед, тир D."
+description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 48,07% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/martis.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,0%
+48,1%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№113**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№31**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№114**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№32**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№39**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ## Сборка на Мартиса
 
@@ -325,7 +325,7 @@ D
 
 ### Кого контрит Мартис
 
-[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### С кем Мартис выигрывает чаще
 
@@ -366,7 +366,7 @@ D
 
 Какой процент побед у Мартиса сейчас?
 
-47,98% в Мифической славе за последние 7 дней и 47,08% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+48,07% в Мифической славе за последние 7 дней и 47,06% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Мартиса?
 
@@ -374,7 +374,7 @@ D
 
 Стоит ли брать Мартиса в текущей мете?
 
-Тир D, 113-е место из 134 героев и 39-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,2%) и выигрывает 48,0%.
+Тир D, 114-е место из 134 героев и 39-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,2%) и выигрывает 48,1%.
 
 Какая сборка на Мартиса лучшая?
 

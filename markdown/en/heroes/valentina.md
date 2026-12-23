@@ -1,6 +1,6 @@
 ---
 title: "Valentina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 43.45% win rate, tier B."
+description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 43.60% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/valentina.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-43.5%
+43.6%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#25**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#8**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#6**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#26**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#7**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **44.8%**![](/images/ranks/Epic.webp)Epic
-2.  **44.6%**![](/images/ranks/Legend.webp)Legend
-3.  **42.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **43.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **44.5%**![](/images/ranks/Legend.webp)Legend
+3.  **42.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **43.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Valentina[All counters](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Valentina build
 
@@ -343,7 +343,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who counters Valentina
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ### Who Valentina counters
 
@@ -424,7 +424,7 @@ Since then, Valentina had been hiding among the shadows, silently waiting for th
 
 Who counters Valentina in MLBB?
 
-Over the last 30 days the toughest opponents are Carmilla, Atlas, Lukas, X.Borg and Lolita.
+Over the last 30 days the toughest opponents are Carmilla, Atlas, Lukas, X.Borg and Zetian.
 
 How do you play Valentina?
 
@@ -432,7 +432,7 @@ Level "Shadow Strike" first and take the ultimate whenever it is available. Stro
 
 What is Valentina’s win rate right now?
 
-43.45% at Mythical Glory over the last 7 days and 44.22% across all ranks over 30 days, as of 22 December 2026.
+43.60% at Mythical Glory over the last 7 days and 44.24% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Valentina play?
 
@@ -440,7 +440,7 @@ Mage, played in the Mid Lane.
 
 Is Valentina strong in the current meta?
 
-Tier B, #25 of 134 heroes and #8 among mages. In professional games over the last month Valentina is picked or banned in 34.4% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 43.5%.
+Tier B, #26 of 134 heroes and #9 among mages. In professional games over the last month Valentina is picked or banned in 34.2% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.1%) and wins 43.6%.
 
 What is the best build for Valentina?
 

@@ -1,6 +1,6 @@
 ---
 title: "Пополь и Купа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 51,53% побед, тир D."
+description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 51,58% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/popol-and-kupa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,5%
+51,6%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№116**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№32**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№117**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№33**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№20**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **53,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Пополя и Купу[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Пополя и Купу
 
@@ -440,7 +440,7 @@ D
 
 Какой процент побед у Пополя и Купы сейчас?
 
-51,53% в Мифической славе за последние 7 дней и 51,71% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+51,58% в Мифической славе за последние 7 дней и 51,90% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Пополя и Купы?
 
@@ -448,7 +448,7 @@ D
 
 Стоит ли брать Пополя и Купу в текущей мете?
 
-Тир D, 116-е место из 134 героев и 20-е среди стрелков. В турнирах за последний месяц Пополя и Купу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,4%) и выигрывает 51,5%.
+Тир D, 117-е место из 134 героев и 20-е среди стрелков. В турнирах за последний месяц Пополя и Купу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,4%) и выигрывает 51,6%.
 
 Какая сборка на Пополя и Купу лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Cici MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.27% win rate, tier B."
+description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 48.26% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#29**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#8**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#33**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.8%**![](/images/ranks/Epic.webp)Epic
-2.  **48.9%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **48.7%**![](/images/ranks/Epic.webp)Epic
+2.  **48.7%**![](/images/ranks/Legend.webp)Legend
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Cici[All counters](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## Cici build
 
@@ -500,15 +500,15 @@ Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Strong
 
 What is Cici’s win rate right now?
 
-48.27% at Mythical Glory over the last 7 days and 48.65% across all ranks over 30 days, as of 22 December 2026.
+48.26% at Mythical Glory over the last 7 days and 48.61% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Cici play?
 
-Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (55%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (56%) of the hero's picks over 60 days.
 
 Is Cici strong in the current meta?
 
-Tier B, #29 of 134 heroes and #8 among fighters. In professional games over the last month Cici is picked or banned in 28.2% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 0.7%) and wins 48.3%.
+Tier B, #33 of 134 heroes and #9 among fighters. In professional games over the last month Cici is picked or banned in 28.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 0.7%) and wins 48.3%.
 
 What is the best build for Cici?
 

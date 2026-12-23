@@ -1,6 +1,6 @@
 ---
 title: "Gatotkaca MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 43.99% win rate, tier B."
+description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 43.96% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gatotkaca.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#45**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#46**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#11**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#12**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.1%**![](/images/ranks/Epic.webp)Epic
-2.  **45.9%**![](/images/ranks/Legend.webp)Legend
+1.  **45.9%**![](/images/ranks/Epic.webp)Epic
+2.  **45.6%**![](/images/ranks/Legend.webp)Legend
 3.  **45.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,8 +72,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
--   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -303,11 +303,11 @@ Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was t
 
 ### Who counters Gatotkaca
 
-[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ### Who Gatotkaca counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Best teammates for Gatotkaca
 
@@ -340,7 +340,7 @@ Gatotkaca, the Knight of Pringgadani, is a symbol of bravery and devotion. Based
 
 Who counters Gatotkaca in MLBB?
 
-Over the last 30 days the toughest opponents are Odette, Saber, Miya, Zilong and Argus.
+Over the last 30 days the toughest opponents are Odette, Saber, Miya, Argus and Zilong.
 
 How do you play Gatotkaca?
 
@@ -348,7 +348,7 @@ Level "Blast Iron Fist" first and take the ultimate whenever it is available. St
 
 What is Gatotkaca’s win rate right now?
 
-43.99% at Mythical Glory over the last 7 days and 45.21% across all ranks over 30 days, as of 22 December 2026.
+43.96% at Mythical Glory over the last 7 days and 45.15% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Gatotkaca play?
 
@@ -356,7 +356,7 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Gatotkaca strong in the current meta?
 
-Tier B, #45 of 134 heroes and #11 among tanks. In professional games over the last month Gatotkaca is picked or banned in 22.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 0.1%) and wins 44.0%.
+Tier B, #46 of 134 heroes and #11 among tanks. In professional games over the last month Gatotkaca is picked or banned in 20.9% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 0.1%) and wins 44.0%.
 
 What is the best build for Gatotkaca?
 

@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие убийцы MLBB
 
-29 героев · Обновлено 22 декабря
+29 героев · Обновлено 23 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди убийц сейчас лидируют Хирара, Нолан и Пакито. Хирара: 50,1% побед и бан в 82,5% матчей Мифической славы за 7 дней. В списке 29 героев, из них 6 в тире S или A.
+Среди убийц сейчас лидируют Хирара, Нолан и Пакито. Хирара: 50,1% побед и бан в 82,2% матчей Мифической славы за 7 дней. В списке 29 героев, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-82,5%
+82,2%
 
 [
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-48,2%
+48,0%
 
 [
 
@@ -207,9 +207,9 @@ S
 
 0,8%
 
-82,5%
+82,2%
 
-73,8%
+74,4%
 
 2
 
@@ -221,9 +221,9 @@ S
 
 1,9%
 
-48,2%
+48,0%
 
-61,3%
+58,4%
 
 3
 
@@ -237,7 +237,7 @@ A
 
 7,9%
 
-59,5%
+59,4%
 
 4
 
@@ -245,13 +245,13 @@ A
 
 A
 
-41,7%
+41,6%
 
-0,8%
+0,9%
 
-1,9%
+2,0%
 
-48,2%
+49,8%
 
 5
 
@@ -261,11 +261,11 @@ A
 
 47,8%
 
-1,3%
+1,4%
 
 2,6%
 
-36,8%
+35,9%
 
 6
 
@@ -277,9 +277,9 @@ A
 
 2,2%
 
-4,9%
+4,8%
 
-29,2%
+28,2%
 
 7
 
@@ -287,13 +287,13 @@ A
 
 B
 
-49,8%
+49,9%
 
 0,8%
 
 3,7%
 
-26,6%
+25,5%
 
 8
 
@@ -307,7 +307,7 @@ B
 
 1,0%
 
-18,9%
+18,1%
 
 9
 
@@ -319,9 +319,9 @@ C
 
 1,0%
 
-21,9%
+22,2%
 
-2,8%
+2,6%
 
 10
 
@@ -329,13 +329,13 @@ C
 
 C
 
-48,4%
+48,5%
 
 2,2%
 
 8,4%
 
-3,5%
+3,3%
 
 11
 
@@ -345,11 +345,11 @@ C
 
 47,4%
 
-0,6%
+0,7%
 
 1,1%
 
-7,1%
+7,5%
 
 12
 
@@ -357,13 +357,13 @@ C
 
 C
 
-44,9%
+45,0%
 
 0,3%
 
 1,3%
 
-6,3%
+7,3%
 
 13
 
@@ -371,11 +371,11 @@ C
 
 D
 
-49,6%
+49,7%
 
 0,9%
 
-9,7%
+9,6%
 
 0,1%
 
@@ -391,7 +391,7 @@ C
 
 0,7%
 
-3,1%
+2,9%
 
 15
 
@@ -399,29 +399,15 @@ C
 
 D
 
-48,4%
+48,3%
 
 1,3%
 
-2,1%
+2,2%
 
 0,1%
 
 16
-
-[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
-
-C
-
-48,5%
-
-1,1%
-
-1,5%
-
-3,7%
-
-17
 
 [![](/images/heroes/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
 
@@ -433,7 +419,21 @@ D
 
 2,1%
 
-0,6%
+0,5%
+
+17
+
+[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+
+C
+
+48,6%
+
+1,1%
+
+1,5%
+
+3,6%
 
 18
 
@@ -441,7 +441,7 @@ D
 
 D
 
-51,2%
+51,0%
 
 0,9%
 
@@ -451,31 +451,31 @@ D
 
 19
 
+[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+
+D
+
+50,5%
+
+0,5%
+
+0,4%
+
+1,3%
+
+20
+
 [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
 D
 
-49,3%
+49,4%
 
 0,6%
 
 1,5%
 
 —
-
-20
-
-[![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
-
-D
-
-50,6%
-
-0,5%
-
-0,4%
-
-0,6%
 
 21
 
@@ -503,7 +503,7 @@ D
 
 0,8%
 
-0,7%
+0,6%
 
 23
 
@@ -511,7 +511,7 @@ D
 
 D
 
-49,1%
+49,0%
 
 0,6%
 
@@ -521,29 +521,29 @@ D
 
 24
 
-[![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 D
 
-46,3%
+49,4%
 
-0,6%
+0,4%
 
-3,2%
+0,7%
 
 —
 
 25
 
-[![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+[![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 D
 
-49,6%
+46,2%
 
-0,4%
+0,6%
 
-0,7%
+3,2%
 
 —
 
@@ -553,7 +553,7 @@ D
 
 D
 
-49,4%
+49,2%
 
 0,3%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-49,5%
+49,7%
 
 0,3%
 
@@ -583,11 +583,11 @@ D
 
 41,5%
 
-0,5%
+0,6%
 
 0,2%
 
-2,7%
+2,5%
 
 29
 
@@ -620,10 +620,10 @@ D
 
 1.  [![](/images/heroes/ling.webp)Линг53,2%](https://boostmlbb.ru/heroes/ling.html)
 2.  [![](/images/heroes/benedetta.webp)Бенедетта52,2%](https://boostmlbb.ru/heroes/benedetta.html)
-3.  [![](/images/heroes/natalia.webp)Наталья52,0%](https://boostmlbb.ru/heroes/natalia.html)
-4.  [![](/images/heroes/saber.webp)Сабер50,7%](https://boostmlbb.ru/heroes/saber.html)
-5.  [![](/images/heroes/kadita.webp)Кадита50,5%](https://boostmlbb.ru/heroes/kadita.html)
-6.  [![](/images/heroes/suyou.webp)Су Ё50,2%](https://boostmlbb.ru/heroes/suyou.html)
+3.  [![](/images/heroes/natalia.webp)Наталья51,9%](https://boostmlbb.ru/heroes/natalia.html)
+4.  [![](/images/heroes/saber.webp)Сабер50,8%](https://boostmlbb.ru/heroes/saber.html)
+5.  [![](/images/heroes/kadita.webp)Кадита50,6%](https://boostmlbb.ru/heroes/kadita.html)
+6.  [![](/images/heroes/suyou.webp)Су Ё50,3%](https://boostmlbb.ru/heroes/suyou.html)
 
 ## Кто обыгрывает убийц
 
@@ -631,8 +631,8 @@ D
 
 1.  [![](/images/heroes/x-borg.webp)Икс.Борг13 из 29](https://boostmlbb.ru/heroes/x-borg.html)
 2.  [![](/images/heroes/natalia.webp)Наталья7 из 29](https://boostmlbb.ru/heroes/natalia.html)
-3.  [![](/images/heroes/yve.webp)Ив5 из 29](https://boostmlbb.ru/heroes/yve.html)
-4.  [![](/images/heroes/atlas.webp)Атлас4 из 29](https://boostmlbb.ru/heroes/atlas.html)
+3.  [![](/images/heroes/atlas.webp)Атлас5 из 29](https://boostmlbb.ru/heroes/atlas.html)
+4.  [![](/images/heroes/yve.webp)Ив5 из 29](https://boostmlbb.ru/heroes/yve.html)
 5.  [![](/images/heroes/benedetta.webp)Бенедетта4 из 29](https://boostmlbb.ru/heroes/benedetta.html)
 6.  [![](/images/heroes/diggie.webp)Дигги4 из 29](https://boostmlbb.ru/heroes/diggie.html)
 
@@ -640,7 +640,7 @@ D
 
 Кто лучший убийца в MLBB сейчас?
 
-Хирара: тир S, 50,1% побед, бан в 82,5% матчей Мифической славы за 7 дней. Следом идут Нолан и Пакито. Данные на 22 декабря 2026 года.
+Хирара: тир S, 50,1% побед, бан в 82,2% матчей Мифической славы за 7 дней. Следом идут Нолан и Пакито. Данные на 23 декабря 2026 года.
 
 Что выбрать новичку среди убийц?
 
@@ -648,11 +648,11 @@ D
 
 Каких убийц чаще всего банят?
 
-Хирара (82,5%), Нолан (48,2%) и Сабер (21,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Хирара (82,2%), Нолан (48,0%) и Сабер (22,2%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько убийц в Mobile Legends?
 
-29 из 134 героев на 22 декабря 2026 года. В списке все герои роли «Убийца».
+29 из 134 героев на 23 декабря 2026 года. В списке все герои роли «Убийца».
 
 Какие предметы чаще всего собирают на убийцах?
 

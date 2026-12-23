@@ -1,6 +1,6 @@
 ---
 title: "Мия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 49,97% побед, тир C."
+description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 50,02% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/miya.html
 language: ru
 ---
@@ -62,7 +62,7 @@ C
 1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мию[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Мию
 
@@ -470,7 +470,7 @@ C
 
 Какой процент побед у Мии сейчас?
 
-49,97% в Мифической славе за последние 7 дней и 49,24% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+50,02% в Мифической славе за последние 7 дней и 49,19% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Мии?
 
@@ -478,7 +478,7 @@ C
 
 Стоит ли брать Мию в текущей мете?
 
-Тир C, 60-е место из 134 героев и 11-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 15,7% матчей (бан 1,7%) и выигрывает 50,0%.
+Тир C, 60-е место из 134 героев и 11-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 15,6% матчей (бан 1,7%) и выигрывает 50,0%.
 
 Какая сборка на Мию лучшая?
 

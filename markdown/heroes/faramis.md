@@ -1,6 +1,6 @@
 ---
 title: "Фарамис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 49,54% побед, тир D."
+description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 49,44% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/faramis.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,5%
+49,4%
 
 Выбор
 
@@ -64,7 +64,7 @@ D
 1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фарамиса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -81,7 +81,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Фарамиса
 
@@ -437,7 +437,7 @@ D
 
 Какой процент побед у Фарамиса сейчас?
 
-49,54% в Мифической славе за последние 7 дней и 50,17% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+49,44% в Мифической славе за последние 7 дней и 50,15% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Фарамиса?
 
@@ -445,7 +445,7 @@ D
 
 Стоит ли брать Фарамиса в текущей мете?
 
-Тир D, 119-е место из 134 героев и 27-е среди магов. В турнирах за последний месяц Фарамиса берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,3%) и выигрывает 49,5%.
+Тир D, 119-е место из 134 героев и 27-е среди магов. В турнирах за последний месяц Фарамиса берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,3%) и выигрывает 49,4%.
 
 Какая сборка на Фарамиса лучшая?
 

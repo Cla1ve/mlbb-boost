@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T09:11:05.123Z",
+ "updated": "2026-12-23T08:56:59.251Z",
  "source": "Liquipedia Mobile Legends (CC BY-SA)",
- "windowDays": 88,
+ "windowDays": 89,
  "windowStart": "2026-09-25",
  "halfLifeDays": 21,
  "patch": {
@@ -9,14 +9,14 @@
   "since": "2026-11-11",
   "previous": "2.2.16",
   "games": {
-   "current": 156,
+   "current": 163,
    "previous": 733
   },
   "effective": {
-   "current": 121,
+   "current": 124,
    "previous": 628
   },
-  "currentWeight": 60,
+  "currentWeight": 61,
   "changed": [
    "popol-and-kupa",
    "aldous",
@@ -35,20 +35,20 @@
   ]
  },
  "aimedBans": {
-  "overall": 0.117,
-  "bans": 8886
+  "overall": 0.116,
+  "bans": 8956
  },
  "minPrize": 10000,
- "games": 889,
+ "games": 896,
  "laneDays": 60,
- "laneGames": 355,
+ "laneGames": 341,
  "tournaments": [
   {
    "name": "EPL World Series: Southeast Asia Season 1",
    "tier": 3,
    "prize": 10000,
    "end": "2026-12-30",
-   "games": 13
+   "games": 20
   },
   {
    "name": "ML Masters Series Season 2",
@@ -166,13 +166,13 @@
  "unused": 24,
  "heroes": {
   "masha": {
-   "presence": 73.07,
-   "pick": 16.47,
-   "ban": 56.61,
-   "win": 44.17,
+   "presence": 67.66,
+   "pick": 15.06,
+   "ban": 52.61,
+   "win": 44.04,
    "games": 858,
    "picks": 146,
-   "winPicks": 29.6,
+   "winPicks": 29.2,
    "aim": 0.02,
    "changed": "2.2.23",
    "lanes": {
@@ -181,13 +181,13 @@
    }
   },
   "marcel": {
-   "presence": 87.02,
-   "pick": 25.25,
-   "ban": 61.77,
-   "win": 47.48,
-   "games": 698,
-   "picks": 223,
-   "winPicks": 60.9,
+   "presence": 87.6,
+   "pick": 25.28,
+   "ban": 62.32,
+   "win": 51.23,
+   "games": 705,
+   "picks": 225,
+   "winPicks": 60.3,
    "aim": 0.08,
    "lanes": {
     "roam": 109,
@@ -202,48 +202,45 @@
    "games": 6,
    "picks": 6,
    "winPicks": 5.7,
-   "aim": 0.117,
-   "lanes": {
-    "gold": 1
-   }
+   "aim": 0.116
   },
   "khufra": {
-   "presence": 2.11,
-   "pick": 1.17,
-   "ban": 0.94,
+   "presence": 2.74,
+   "pick": 1.11,
+   "ban": 1.63,
    "win": 49.97,
-   "games": 30,
+   "games": 31,
    "picks": 18,
    "winPicks": 16.3,
-   "aim": 0.17,
+   "aim": 0.16,
    "lanes": {
     "roam": 3
    }
   },
   "diggie": {
-   "presence": 0.44,
-   "pick": 0.44,
+   "presence": 0.43,
+   "pick": 0.43,
    "ban": 0,
    "win": null,
    "games": 1,
    "picks": 1,
    "winPicks": 1,
-   "aim": 0.117,
+   "aim": 0.116,
    "lanes": {
     "mid": 1
    }
   },
   "bruno": {
-   "presence": 47.59,
-   "pick": 34.02,
-   "ban": 13.57,
-   "win": 52.29,
-   "games": 245,
-   "picks": 179,
-   "winPicks": 68.6,
-   "aim": 0.15,
+   "presence": 49.2,
+   "pick": 34.97,
+   "ban": 14.23,
+   "win": 52.09,
+   "games": 251,
+   "picks": 183,
+   "winPicks": 71.4,
+   "aim": 0.16,
    "lanes": {
-    "gold": 103
+    "gold": 104
    }
   },
   "floryn": {
@@ -254,20 +251,20 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "minotaur": {
-   "presence": 24.13,
-   "pick": 13.39,
-   "ban": 10.74,
-   "win": 47.83,
-   "games": 372,
-   "picks": 222,
-   "winPicks": 31.4,
+   "presence": 26.11,
+   "pick": 15.1,
+   "ban": 11.01,
+   "win": 50.52,
+   "games": 376,
+   "picks": 225,
+   "winPicks": 32,
    "aim": 0.05,
    "lanes": {
     "exp": 10,
-    "roam": 29
+    "roam": 26
    }
   },
   "lolita": {
@@ -278,31 +275,31 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "rafaela": {
-   "presence": 15.5,
-   "pick": 8.04,
-   "ban": 7.46,
-   "win": 51.76,
-   "games": 267,
-   "picks": 126,
-   "winPicks": 23.9,
+   "presence": 16.41,
+   "pick": 8.48,
+   "ban": 7.93,
+   "win": 54.1,
+   "games": 269,
+   "picks": 127,
+   "winPicks": 24.9,
    "aim": 0.1,
    "lanes": {
     "roam": 15,
-    "mid": 9
+    "mid": 8
    }
   },
   "valir": {
-   "presence": 33.89,
-   "pick": 17.94,
-   "ban": 15.95,
-   "win": 46.6,
-   "games": 156,
-   "picks": 87,
-   "winPicks": 45.9,
-   "aim": 0.21,
+   "presence": 34.74,
+   "pick": 17.67,
+   "ban": 17.08,
+   "win": 48.32,
+   "games": 160,
+   "picks": 88,
+   "winPicks": 46.1,
+   "aim": 0.2,
    "lanes": {
     "mid": 60,
     "exp": 4
@@ -316,7 +313,7 @@
    "games": 2,
    "picks": 2,
    "winPicks": 2,
-   "aim": 0.117
+   "aim": 0.116
   },
   "edith": {
    "presence": 0,
@@ -326,33 +323,22 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "aulus": {
-   "presence": 78.71,
-   "pick": 37.49,
-   "ban": 41.21,
-   "win": 46.93,
-   "games": 754,
-   "picks": 401,
-   "winPicks": 61.3,
+   "presence": 78.64,
+   "pick": 39.07,
+   "ban": 39.58,
+   "win": 44,
+   "games": 759,
+   "picks": 406,
+   "winPicks": 64.4,
    "aim": 0.12,
    "lanes": {
     "jungle": 118,
-    "exp": 9,
-    "gold": 4
+    "exp": 7,
+    "gold": 3
    }
-  },
-  "aldous": {
-   "presence": 0,
-   "pick": 0,
-   "ban": 0,
-   "win": null,
-   "games": 0,
-   "picks": 0,
-   "winPicks": 0,
-   "aim": 0.117,
-   "changed": "2.2.23"
   },
   "irithel": {
    "presence": 0.04,
@@ -362,20 +348,31 @@
    "games": 1,
    "picks": 1,
    "winPicks": 1,
-   "aim": 0.117
+   "aim": 0.116
+  },
+  "aldous": {
+   "presence": 0,
+   "pick": 0,
+   "ban": 0,
+   "win": null,
+   "games": 0,
+   "picks": 0,
+   "winPicks": 0,
+   "aim": 0.116,
+   "changed": "2.2.23"
   },
   "carmilla": {
-   "presence": 70.07,
-   "pick": 27.86,
-   "ban": 42.21,
-   "win": 50.42,
-   "games": 719,
-   "picks": 250,
-   "winPicks": 49,
+   "presence": 68.87,
+   "pick": 27.33,
+   "ban": 41.55,
+   "win": 49.24,
+   "games": 722,
+   "picks": 251,
+   "winPicks": 49.3,
    "aim": 0.06,
    "lanes": {
-    "exp": 22,
-    "roam": 56
+    "exp": 21,
+    "roam": 49
    }
   },
   "minsitthar": {
@@ -386,60 +383,33 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "hanabi": {
-   "presence": 4.2,
-   "pick": 2.97,
-   "ban": 1.23,
-   "win": 62.8,
+   "presence": 4.01,
+   "pick": 2.87,
+   "ban": 1.14,
+   "win": 62.67,
    "games": 16,
    "picks": 13,
-   "winPicks": 12.6,
+   "winPicks": 12.5,
    "aim": 0.11,
    "lanes": {
     "gold": 7
    }
   },
   "xavier": {
-   "presence": 18.02,
-   "pick": 11.53,
-   "ban": 6.5,
-   "win": 29.03,
-   "games": 19,
-   "picks": 13,
-   "winPicks": 11.6,
-   "aim": 0.1,
+   "presence": 23.86,
+   "pick": 15.66,
+   "ban": 8.2,
+   "win": 31.98,
+   "games": 26,
+   "picks": 18,
+   "winPicks": 16.4,
+   "aim": 0.11,
    "changed": "2.2.23",
    "lanes": {
-    "mid": 13
-   }
-  },
-  "estes": {
-   "presence": 7.34,
-   "pick": 2.53,
-   "ban": 4.81,
-   "win": 65.25,
-   "games": 63,
-   "picks": 27,
-   "winPicks": 23.9,
-   "aim": 0.18,
-   "lanes": {
-    "mid": 8,
-    "roam": 4
-   }
-  },
-  "obsidia": {
-   "presence": 37.97,
-   "pick": 22.12,
-   "ban": 15.85,
-   "win": 45.54,
-   "games": 494,
-   "picks": 288,
-   "winPicks": 46.3,
-   "aim": 0.12,
-   "lanes": {
-    "gold": 95
+    "mid": 18
    }
   },
   "ling": {
@@ -452,6 +422,33 @@
    "winPicks": 3.8,
    "aim": 0.11
   },
+  "natan": {
+   "presence": 0.27,
+   "pick": 0.27,
+   "ban": 0,
+   "win": null,
+   "games": 1,
+   "picks": 1,
+   "winPicks": 1,
+   "aim": 0.116,
+   "lanes": {
+    "gold": 1
+   }
+  },
+  "estes": {
+   "presence": 6.95,
+   "pick": 2.36,
+   "ban": 4.59,
+   "win": 65.25,
+   "games": 63,
+   "picks": 27,
+   "winPicks": 23.9,
+   "aim": 0.18,
+   "lanes": {
+    "mid": 8,
+    "roam": 2
+   }
+  },
   "zhask": {
    "presence": 0,
    "pick": 0,
@@ -460,75 +457,89 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
-  "natan": {
-   "presence": 0.3,
-   "pick": 0.3,
-   "ban": 0,
-   "win": null,
-   "games": 1,
-   "picks": 1,
-   "winPicks": 1,
-   "aim": 0.117,
+  "obsidia": {
+   "presence": 36.37,
+   "pick": 21.18,
+   "ban": 15.19,
+   "win": 45.76,
+   "games": 494,
+   "picks": 288,
+   "winPicks": 46,
+   "aim": 0.12,
    "lanes": {
-    "gold": 1
+    "gold": 88
    }
   },
   "lunox": {
-   "presence": 24.25,
-   "pick": 20.13,
-   "ban": 4.12,
-   "win": 52.14,
-   "games": 40,
-   "picks": 30,
-   "winPicks": 25.2,
+   "presence": 24.92,
+   "pick": 21.11,
+   "ban": 3.8,
+   "win": 55.74,
+   "games": 42,
+   "picks": 32,
+   "winPicks": 27,
    "aim": 0.1,
    "changed": "2.2.23",
    "lanes": {
     "mid": 14,
-    "jungle": 11
+    "jungle": 13
    }
   },
   "belerick": {
-   "presence": 51.29,
-   "pick": 28.77,
-   "ban": 22.52,
-   "win": 47.44,
-   "games": 402,
-   "picks": 231,
-   "winPicks": 52.1,
+   "presence": 50.07,
+   "pick": 28.08,
+   "ban": 21.99,
+   "win": 46.42,
+   "games": 404,
+   "picks": 232,
+   "winPicks": 52.5,
    "aim": 0.07,
    "lanes": {
-    "roam": 50,
-    "exp": 26,
+    "roam": 48,
+    "exp": 24,
     "mid": 1
    }
   },
   "gord": {
-   "presence": 0.42,
-   "pick": 0.42,
+   "presence": 0.38,
+   "pick": 0.38,
    "ban": 0,
    "win": null,
    "games": 3,
    "picks": 3,
    "winPicks": 3,
-   "aim": 0.117,
+   "aim": 0.116,
    "lanes": {
     "mid": 1
    }
   },
   "benedetta": {
-   "presence": 0.55,
-   "pick": 0.49,
+   "presence": 1.28,
+   "pick": 1.23,
    "ban": 0.06,
-   "win": 28.66,
-   "games": 8,
-   "picks": 7,
-   "winPicks": 6.3,
+   "win": 24.71,
+   "games": 9,
+   "picks": 8,
+   "winPicks": 7.3,
    "aim": 0.11,
    "lanes": {
-    "exp": 3
+    "exp": 4
+   }
+  },
+  "guinevere": {
+   "presence": 2.6,
+   "pick": 1.81,
+   "ban": 0.79,
+   "win": 19.28,
+   "games": 29,
+   "picks": 15,
+   "winPicks": 12.1,
+   "aim": 0.26,
+   "lanes": {
+    "jungle": 5,
+    "roam": 1
    }
   },
   "bane": {
@@ -539,80 +550,21 @@
    "games": 1,
    "picks": 1,
    "winPicks": 1,
-   "aim": 0.117
-  },
-  "guinevere": {
-   "presence": 2.71,
-   "pick": 1.89,
-   "ban": 0.82,
-   "win": 19.17,
-   "games": 29,
-   "picks": 15,
-   "winPicks": 12.1,
-   "aim": 0.26,
-   "lanes": {
-    "jungle": 6,
-    "roam": 1
-   }
+   "aim": 0.116
   },
   "melissa": {
-   "presence": 29.2,
-   "pick": 19.79,
-   "ban": 9.41,
-   "win": 51.39,
-   "games": 61,
-   "picks": 42,
-   "winPicks": 26.9,
+   "presence": 31.54,
+   "pick": 22.61,
+   "ban": 8.93,
+   "win": 50.75,
+   "games": 65,
+   "picks": 46,
+   "winPicks": 30.4,
    "aim": 0.19,
    "changed": "2.2.23",
    "lanes": {
-    "gold": 29
+    "gold": 33
    }
-  },
-  "fredrinn": {
-   "presence": 0.15,
-   "pick": 0.12,
-   "ban": 0.03,
-   "win": null,
-   "games": 3,
-   "picks": 2,
-   "winPicks": 2,
-   "aim": 0.11
-  },
-  "gloo": {
-   "presence": 22.15,
-   "pick": 10.3,
-   "ban": 11.85,
-   "win": 24.95,
-   "games": 352,
-   "picks": 174,
-   "winPicks": 20.8,
-   "aim": 0.14,
-   "changed": "2.2.23",
-   "lanes": {
-    "roam": 46,
-    "exp": 1
-   }
-  },
-  "cyclops": {
-   "presence": 0.04,
-   "pick": 0.04,
-   "ban": 0,
-   "win": null,
-   "games": 1,
-   "picks": 1,
-   "winPicks": 1,
-   "aim": 0.117
-  },
-  "silvanna": {
-   "presence": 0,
-   "pick": 0,
-   "ban": 0,
-   "win": null,
-   "games": 0,
-   "picks": 0,
-   "winPicks": 0,
-   "aim": 0.117
   },
   "popol-and-kupa": {
    "presence": 0,
@@ -622,69 +574,141 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117,
+   "aim": 0.116,
    "changed": "2.2.23"
   },
+  "fredrinn": {
+   "presence": 0.15,
+   "pick": 0.11,
+   "ban": 0.03,
+   "win": null,
+   "games": 3,
+   "picks": 2,
+   "winPicks": 2,
+   "aim": 0.11
+  },
+  "gloo": {
+   "presence": 22.61,
+   "pick": 11.66,
+   "ban": 10.94,
+   "win": 40.18,
+   "games": 354,
+   "picks": 176,
+   "winPicks": 20.3,
+   "aim": 0.14,
+   "changed": "2.2.23",
+   "lanes": {
+    "roam": 45,
+    "exp": 1
+   }
+  },
+  "silvanna": {
+   "presence": 0,
+   "pick": 0,
+   "ban": 0,
+   "win": null,
+   "games": 0,
+   "picks": 0,
+   "winPicks": 0,
+   "aim": 0.116
+  },
+  "cyclops": {
+   "presence": 0.04,
+   "pick": 0.04,
+   "ban": 0,
+   "win": null,
+   "games": 1,
+   "picks": 1,
+   "winPicks": 1,
+   "aim": 0.116
+  },
   "barats": {
-   "presence": 36.18,
-   "pick": 15.14,
-   "ban": 21.05,
-   "win": 61.22,
-   "games": 285,
-   "picks": 129,
-   "winPicks": 48.8,
+   "presence": 36.01,
+   "pick": 16.38,
+   "ban": 19.63,
+   "win": 61.54,
+   "games": 288,
+   "picks": 132,
+   "winPicks": 48.1,
    "aim": 0.12,
    "lanes": {
-    "exp": 73
+    "exp": 75
    }
   },
   "kalea": {
-   "presence": 81.44,
-   "pick": 27.88,
-   "ban": 53.55,
+   "presence": 81.7,
+   "pick": 26.4,
+   "ban": 55.3,
    "win": 66.68,
-   "games": 455,
+   "games": 462,
    "picks": 188,
-   "winPicks": 66.7,
+   "winPicks": 65.2,
    "aim": 0.15,
    "lanes": {
-    "roam": 125,
-    "exp": 13
+    "roam": 119,
+    "exp": 10
    }
   },
   "lukas": {
-   "presence": 23.54,
-   "pick": 11.37,
-   "ban": 12.17,
-   "win": 65.97,
-   "games": 184,
-   "picks": 103,
-   "winPicks": 14.9,
-   "aim": 0.25,
+   "presence": 25.44,
+   "pick": 13.87,
+   "ban": 11.57,
+   "win": 66.36,
+   "games": 187,
+   "picks": 106,
+   "winPicks": 17.8,
+   "aim": 0.26,
    "changed": "2.2.23",
    "lanes": {
     "exp": 17,
-    "jungle": 5,
+    "jungle": 3,
     "gold": 1
    }
   },
   "yve": {
-   "presence": 12.94,
-   "pick": 9.73,
-   "ban": 3.21,
-   "win": 68.83,
-   "games": 70,
-   "picks": 55,
-   "winPicks": 33.3,
+   "presence": 14.5,
+   "pick": 10.7,
+   "ban": 3.81,
+   "win": 71.73,
+   "games": 73,
+   "picks": 57,
+   "winPicks": 34.7,
    "aim": 0.17,
    "lanes": {
     "mid": 35
    }
   },
+  "kagura": {
+   "presence": 0.12,
+   "pick": 0.12,
+   "ban": 0,
+   "win": 7.77,
+   "games": 6,
+   "picks": 6,
+   "winPicks": 4.7,
+   "aim": 0.116,
+   "changed": "2.2.23",
+   "lanes": {
+    "mid": 2
+   }
+  },
+  "hirara": {
+   "presence": 74.43,
+   "pick": 40.56,
+   "ban": 33.87,
+   "win": 51.58,
+   "games": 735,
+   "picks": 364,
+   "winPicks": 65.3,
+   "aim": 0.06,
+   "lanes": {
+    "jungle": 130
+   }
+  },
   "saber": {
-   "presence": 2.78,
-   "pick": 1.85,
-   "ban": 0.93,
+   "presence": 2.6,
+   "pick": 1.73,
+   "ban": 0.87,
    "win": 44.83,
    "games": 29,
    "picks": 19,
@@ -694,51 +718,9 @@
     "jungle": 7
    }
   },
-  "kagura": {
-   "presence": 0.13,
-   "pick": 0.13,
-   "ban": 0,
-   "win": 7.77,
-   "games": 6,
-   "picks": 6,
-   "winPicks": 4.7,
-   "aim": 0.117,
-   "changed": "2.2.23",
-   "lanes": {
-    "mid": 3
-   }
-  },
-  "freya": {
-   "presence": 92.96,
-   "pick": 19.15,
-   "ban": 73.82,
-   "win": 39.67,
-   "games": 807,
-   "picks": 282,
-   "winPicks": 30.4,
-   "aim": 0.13,
-   "changed": "2.2.23",
-   "lanes": {
-    "exp": 46,
-    "gold": 48
-   }
-  },
-  "hirara": {
-   "presence": 73.75,
-   "pick": 41.85,
-   "ban": 31.9,
-   "win": 52.82,
-   "games": 729,
-   "picks": 363,
-   "winPicks": 65.4,
-   "aim": 0.06,
-   "lanes": {
-    "jungle": 136
-   }
-  },
   "kadita": {
-   "presence": 0.58,
-   "pick": 0.52,
+   "presence": 0.54,
+   "pick": 0.48,
    "ban": 0.06,
    "win": null,
    "games": 5,
@@ -749,6 +731,47 @@
     "mid": 1
    }
   },
+  "freya": {
+   "presence": 93.65,
+   "pick": 18.73,
+   "ban": 74.93,
+   "win": 43.85,
+   "games": 814,
+   "picks": 283,
+   "winPicks": 29.9,
+   "aim": 0.13,
+   "changed": "2.2.23",
+   "lanes": {
+    "exp": 42,
+    "gold": 42
+   }
+  },
+  "zetian": {
+   "presence": 23.28,
+   "pick": 13.02,
+   "ban": 10.26,
+   "win": 58.68,
+   "games": 190,
+   "picks": 116,
+   "winPicks": 48.5,
+   "aim": 0.21,
+   "lanes": {
+    "mid": 59
+   }
+  },
+  "terizla": {
+   "presence": 0.45,
+   "pick": 0.45,
+   "ban": 0,
+   "win": 10.86,
+   "games": 6,
+   "picks": 6,
+   "winPicks": 5.4,
+   "aim": 0.116,
+   "lanes": {
+    "exp": 2
+   }
+  },
   "natalia": {
    "presence": 0,
    "pick": 0,
@@ -757,38 +780,12 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
-  },
-  "zetian": {
-   "presence": 24.07,
-   "pick": 13.86,
-   "ban": 10.2,
-   "win": 58.72,
-   "games": 189,
-   "picks": 116,
-   "winPicks": 49,
-   "aim": 0.21,
-   "lanes": {
-    "mid": 62
-   }
-  },
-  "terizla": {
-   "presence": 0.48,
-   "pick": 0.48,
-   "ban": 0,
-   "win": 10.86,
-   "games": 6,
-   "picks": 6,
-   "winPicks": 5.4,
-   "aim": 0.117,
-   "lanes": {
-    "exp": 2
-   }
+   "aim": 0.116
   },
   "hilda": {
-   "presence": 2.17,
-   "pick": 1.68,
-   "ban": 0.49,
+   "presence": 2.05,
+   "pick": 1.57,
+   "ban": 0.48,
    "win": 50.47,
    "games": 23,
    "picks": 15,
@@ -799,8 +796,8 @@
    }
   },
   "khaleed": {
-   "presence": 1.38,
-   "pick": 1.09,
+   "presence": 1.34,
+   "pick": 1.05,
    "ban": 0.29,
    "win": 49.63,
    "games": 21,
@@ -812,57 +809,72 @@
    }
   },
   "atlas": {
-   "presence": 78.74,
-   "pick": 28.27,
-   "ban": 50.47,
-   "win": 47.31,
-   "games": 748,
-   "picks": 236,
-   "winPicks": 38.6,
+   "presence": 78.3,
+   "pick": 27.34,
+   "ban": 50.95,
+   "win": 45.44,
+   "games": 753,
+   "picks": 237,
+   "winPicks": 39.2,
    "aim": 0.09,
    "changed": "2.2.23",
    "lanes": {
-    "roam": 103,
+    "roam": 98,
     "exp": 8
    }
   },
   "cecilion": {
-   "presence": 5.36,
-   "pick": 3.63,
-   "ban": 1.73,
+   "presence": 5.2,
+   "pick": 3.56,
+   "ban": 1.64,
    "win": 55.91,
    "games": 99,
    "picks": 73,
    "winPicks": 21,
    "aim": 0.06,
    "lanes": {
-    "mid": 10
+    "mid": 8
+   }
+  },
+  "uranus": {
+   "presence": 62.68,
+   "pick": 41.41,
+   "ban": 21.28,
+   "win": 48.02,
+   "games": 444,
+   "picks": 230,
+   "winPicks": 51.1,
+   "aim": 0.12,
+   "changed": "2.2.23",
+   "lanes": {
+    "exp": 95,
+    "jungle": 1
+   }
+  },
+  "brody": {
+   "presence": 14.77,
+   "pick": 8.28,
+   "ban": 6.49,
+   "win": 46.25,
+   "games": 175,
+   "picks": 88,
+   "winPicks": 29.6,
+   "aim": 0.11,
+   "lanes": {
+    "gold": 28
    }
   },
   "moskov": {
-   "presence": 8.81,
-   "pick": 7.52,
-   "ban": 1.29,
-   "win": 38.1,
-   "games": 107,
-   "picks": 79,
-   "winPicks": 26.2,
+   "presence": 9.2,
+   "pick": 7.93,
+   "ban": 1.27,
+   "win": 36.32,
+   "games": 108,
+   "picks": 80,
+   "winPicks": 27.1,
    "aim": 0.22,
    "lanes": {
     "gold": 26
-   }
-  },
-  "eudora": {
-   "presence": 30.75,
-   "pick": 17.83,
-   "ban": 12.92,
-   "win": 51.18,
-   "games": 312,
-   "picks": 178,
-   "winPicks": 43.1,
-   "aim": 0.06,
-   "lanes": {
-    "mid": 68
    }
   },
   "akai": {
@@ -873,100 +885,85 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "beatrix": {
-   "presence": 0.79,
-   "pick": 0.71,
+   "presence": 1.48,
+   "pick": 1.4,
    "ban": 0.08,
-   "win": 31.7,
-   "games": 9,
-   "picks": 7,
-   "winPicks": 6.3,
+   "win": 31.45,
+   "games": 10,
+   "picks": 8,
+   "winPicks": 6.4,
    "aim": 0.11,
    "lanes": {
-    "gold": 3,
+    "gold": 4,
     "roam": 1
    }
   },
-  "brody": {
-   "presence": 15.37,
-   "pick": 8.66,
-   "ban": 6.71,
-   "win": 46.28,
-   "games": 175,
-   "picks": 88,
-   "winPicks": 29.7,
-   "aim": 0.11,
+  "eudora": {
+   "presence": 30.55,
+   "pick": 17.64,
+   "ban": 12.91,
+   "win": 52.92,
+   "games": 314,
+   "picks": 179,
+   "winPicks": 43.3,
+   "aim": 0.06,
    "lanes": {
-    "gold": 28
+    "mid": 64
    }
-  },
-  "alice": {
-   "presence": 52.35,
-   "pick": 31,
-   "ban": 21.35,
-   "win": 46.38,
-   "games": 475,
-   "picks": 280,
-   "winPicks": 58,
-   "aim": 0.14,
-   "lanes": {
-    "roam": 1,
-    "exp": 91,
-    "jungle": 33
-   }
-  },
-  "leomord": {
-   "presence": 3.18,
-   "pick": 1.82,
-   "ban": 1.36,
-   "win": 74.24,
-   "games": 34,
-   "picks": 25,
-   "winPicks": 21.8,
-   "aim": 0.12,
-   "lanes": {
-    "jungle": 6
-   }
-  },
-  "uranus": {
-   "presence": 62.78,
-   "pick": 43.02,
-   "ban": 19.77,
-   "win": 46.8,
-   "games": 440,
-   "picks": 229,
-   "winPicks": 50.6,
-   "aim": 0.12,
-   "changed": "2.2.23",
-   "lanes": {
-    "exp": 100,
-    "jungle": 1
-   }
-  },
-  "faramis": {
-   "presence": 0.63,
-   "pick": 0.4,
-   "ban": 0.23,
-   "win": 59.23,
-   "games": 14,
-   "picks": 10,
-   "winPicks": 9.5,
-   "aim": 0.1
   },
   "joy": {
-   "presence": 0.66,
-   "pick": 0.66,
+   "presence": 0.61,
+   "pick": 0.61,
    "ban": 0,
    "win": 0,
    "games": 7,
    "picks": 7,
    "winPicks": 6.7,
-   "aim": 0.117,
+   "aim": 0.116,
    "lanes": {
     "jungle": 2
    }
+  },
+  "alice": {
+   "presence": 51.9,
+   "pick": 30.23,
+   "ban": 21.67,
+   "win": 47.74,
+   "games": 478,
+   "picks": 281,
+   "winPicks": 58,
+   "aim": 0.14,
+   "lanes": {
+    "roam": 1,
+    "exp": 88,
+    "jungle": 29
+   }
+  },
+  "leomord": {
+   "presence": 3.04,
+   "pick": 1.77,
+   "ban": 1.27,
+   "win": 74.2,
+   "games": 34,
+   "picks": 25,
+   "winPicks": 21.8,
+   "aim": 0.12,
+   "lanes": {
+    "jungle": 5
+   }
+  },
+  "faramis": {
+   "presence": 0.62,
+   "pick": 0.4,
+   "ban": 0.22,
+   "win": 59.23,
+   "games": 14,
+   "picks": 10,
+   "winPicks": 9.5,
+   "aim": 0.1
   },
   "vale": {
    "presence": 0,
@@ -976,14 +973,29 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
+  },
+  "paquito": {
+   "presence": 59.35,
+   "pick": 35.48,
+   "ban": 23.87,
+   "win": 49.2,
+   "games": 594,
+   "picks": 367,
+   "winPicks": 63.9,
+   "aim": 0.09,
+   "lanes": {
+    "jungle": 73,
+    "gold": 60,
+    "exp": 4
+   }
   },
   "badang": {
-   "presence": 4.64,
-   "pick": 2.84,
-   "ban": 1.8,
+   "presence": 5.29,
+   "pick": 2.78,
+   "ban": 2.5,
    "win": 56.09,
-   "games": 54,
+   "games": 55,
    "picks": 34,
    "winPicks": 23,
    "aim": 0.21,
@@ -992,61 +1004,36 @@
     "exp": 1
    }
   },
-  "paquito": {
-   "presence": 59.49,
-   "pick": 35.06,
-   "ban": 24.43,
-   "win": 44.72,
-   "games": 590,
-   "picks": 364,
-   "winPicks": 63.1,
-   "aim": 0.09,
-   "lanes": {
-    "jungle": 73,
-    "gold": 68,
-    "exp": 4
-   }
-  },
   "clint": {
-   "presence": 24.32,
-   "pick": 19,
-   "ban": 5.31,
-   "win": 48.93,
-   "games": 139,
-   "picks": 99,
-   "winPicks": 46.5,
+   "presence": 24.79,
+   "pick": 19.81,
+   "ban": 4.98,
+   "win": 53,
+   "games": 142,
+   "picks": 102,
+   "winPicks": 48.9,
    "aim": 0.14,
    "lanes": {
-    "gold": 45
+    "gold": 48
    }
   },
   "angela": {
-   "presence": 2.51,
-   "pick": 1.15,
-   "ban": 1.36,
+   "presence": 2.41,
+   "pick": 1.1,
+   "ban": 1.31,
    "win": 37.34,
    "games": 48,
    "picks": 22,
    "winPicks": 20.5,
    "aim": 0.18,
    "lanes": {
-    "mid": 2,
+    "mid": 1,
     "roam": 1
    }
   },
-  "ixia": {
-   "presence": 0.35,
-   "pick": 0.08,
-   "ban": 0.26,
-   "win": null,
-   "games": 7,
-   "picks": 2,
-   "winPicks": 1.8,
-   "aim": 0.1
-  },
   "x-borg": {
-   "presence": 0.97,
-   "pick": 0.91,
+   "presence": 0.95,
+   "pick": 0.89,
    "ban": 0.06,
    "win": 39.12,
    "games": 10,
@@ -1060,8 +1047,8 @@
    }
   },
   "kaja": {
-   "presence": 0.5,
-   "pick": 0.43,
+   "presence": 0.46,
+   "pick": 0.39,
    "ban": 0.07,
    "win": 44.92,
    "games": 14,
@@ -1073,36 +1060,49 @@
     "roam": 1
    }
   },
-  "zhuxin": {
-   "presence": 65.54,
-   "pick": 38.87,
-   "ban": 26.67,
-   "win": 43.08,
-   "games": 635,
-   "picks": 366,
-   "winPicks": 65.2,
-   "aim": 0.09,
+  "ixia": {
+   "presence": 1.08,
+   "pick": 0.82,
+   "ban": 0.26,
+   "win": null,
+   "games": 8,
+   "picks": 3,
+   "winPicks": 2.8,
+   "aim": 0.1,
    "lanes": {
-    "mid": 146
+    "gold": 1
+   }
+  },
+  "zhuxin": {
+   "presence": 64.27,
+   "pick": 37.62,
+   "ban": 26.65,
+   "win": 44.15,
+   "games": 638,
+   "picks": 367,
+   "winPicks": 65.1,
+   "aim": 0.1,
+   "lanes": {
+    "mid": 137
    }
   },
   "suyou": {
-   "presence": 29.18,
-   "pick": 25.17,
-   "ban": 4,
-   "win": 44.3,
-   "games": 172,
-   "picks": 148,
-   "winPicks": 57.7,
+   "presence": 28.17,
+   "pick": 24.32,
+   "ban": 3.85,
+   "win": 45.71,
+   "games": 173,
+   "picks": 149,
+   "winPicks": 57.6,
    "aim": 0.12,
    "lanes": {
-    "jungle": 97
+    "jungle": 95
    }
   },
   "ruby": {
-   "presence": 1.29,
-   "pick": 0.89,
-   "ban": 0.4,
+   "presence": 1.25,
+   "pick": 0.86,
+   "ban": 0.39,
    "win": 39.37,
    "games": 25,
    "picks": 16,
@@ -1120,7 +1120,7 @@
    "games": 1,
    "picks": 1,
    "winPicks": 1,
-   "aim": 0.117
+   "aim": 0.116
   },
   "odette": {
    "presence": 0.06,
@@ -1130,7 +1130,21 @@
    "games": 1,
    "picks": 1,
    "winPicks": 1,
-   "aim": 0.117
+   "aim": 0.116
+  },
+  "sora": {
+   "presence": 25.54,
+   "pick": 16.64,
+   "ban": 8.89,
+   "win": 53.04,
+   "games": 159,
+   "picks": 101,
+   "winPicks": 41.8,
+   "aim": 0.22,
+   "lanes": {
+    "exp": 48,
+    "gold": 2
+   }
   },
   "johnson": {
    "presence": 0,
@@ -1140,33 +1154,19 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
-  },
-  "sora": {
-   "presence": 26.58,
-   "pick": 17.88,
-   "ban": 8.7,
-   "win": 49.83,
-   "games": 158,
-   "picks": 101,
-   "winPicks": 42.1,
-   "aim": 0.23,
-   "lanes": {
-    "exp": 53,
-    "gold": 2
-   }
+   "aim": 0.116
   },
   "nolan": {
-   "presence": 61.28,
-   "pick": 35,
-   "ban": 26.28,
-   "win": 46.71,
+   "presence": 58.42,
+   "pick": 33.46,
+   "ban": 24.96,
+   "win": 47.06,
    "games": 666,
    "picks": 369,
-   "winPicks": 72.6,
+   "winPicks": 71.5,
    "aim": 0.08,
    "lanes": {
-    "jungle": 143
+    "jungle": 132
    }
   },
   "julian": {
@@ -1177,7 +1177,7 @@
    "games": 1,
    "picks": 1,
    "winPicks": 1,
-   "aim": 0.117
+   "aim": 0.116
   },
   "alucard": {
    "presence": 0,
@@ -1187,20 +1187,33 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "karrie": {
-   "presence": 1.18,
-   "pick": 1.12,
+   "presence": 1.12,
+   "pick": 1.06,
    "ban": 0.06,
-   "win": 35.07,
+   "win": 35.4,
    "games": 20,
    "picks": 15,
    "winPicks": 6.8,
    "aim": 0.13,
    "changed": "2.2.23",
    "lanes": {
-    "gold": 4
+    "gold": 3
+   }
+  },
+  "yi-sun-shin": {
+   "presence": 3.57,
+   "pick": 2.83,
+   "ban": 0.74,
+   "win": 31.34,
+   "games": 57,
+   "picks": 43,
+   "winPicks": 21.6,
+   "aim": 0.16,
+   "lanes": {
+    "jungle": 4
    }
   },
   "yin": {
@@ -1211,19 +1224,45 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
+  },
+  "phoveus": {
+   "presence": 20.43,
+   "pick": 8.98,
+   "ban": 11.45,
+   "win": 53.72,
+   "games": 158,
+   "picks": 74,
+   "winPicks": 33.9,
+   "aim": 0.07,
+   "lanes": {
+    "exp": 32
+   }
+  },
+  "yu-zhong": {
+   "presence": 14.16,
+   "pick": 8.22,
+   "ban": 5.94,
+   "win": 45.2,
+   "games": 84,
+   "picks": 50,
+   "winPicks": 38.3,
+   "aim": 0.15,
+   "lanes": {
+    "exp": 45
+   }
   },
   "miya": {
-   "presence": 3.11,
-   "pick": 2.16,
-   "ban": 0.95,
+   "presence": 3.07,
+   "pick": 2.13,
+   "ban": 0.94,
    "win": 56.33,
    "games": 71,
    "picks": 45,
    "winPicks": 20,
-   "aim": 0.09,
+   "aim": 0.08,
    "lanes": {
-    "gold": 6
+    "gold": 4
    }
   },
   "karina": {
@@ -1234,56 +1273,31 @@
    "games": 1,
    "picks": 1,
    "winPicks": 1,
-   "aim": 0.117
-  },
-  "yi-sun-shin": {
-   "presence": 3.71,
-   "pick": 2.96,
-   "ban": 0.75,
-   "win": 31.34,
-   "games": 57,
-   "picks": 43,
-   "winPicks": 21.6,
-   "aim": 0.16,
-   "lanes": {
-    "jungle": 6
-   }
-  },
-  "yu-zhong": {
-   "presence": 14.34,
-   "pick": 8.06,
-   "ban": 6.28,
-   "win": 46.81,
-   "games": 83,
-   "picks": 49,
-   "winPicks": 39.7,
-   "aim": 0.15,
-   "lanes": {
-    "exp": 44
-   }
-  },
-  "phoveus": {
-   "presence": 20.99,
-   "pick": 8.79,
-   "ban": 12.2,
-   "win": 56.77,
-   "games": 157,
-   "picks": 73,
-   "winPicks": 34.2,
-   "aim": 0.07,
-   "lanes": {
-    "exp": 32
-   }
+   "aim": 0.116
   },
   "vexana": {
-   "presence": 0.4,
-   "pick": 0.32,
+   "presence": 0.39,
+   "pick": 0.31,
    "ban": 0.08,
    "win": 22.58,
    "games": 10,
    "picks": 8,
    "winPicks": 7.5,
    "aim": 0.11
+  },
+  "selena": {
+   "presence": 35.88,
+   "pick": 14.01,
+   "ban": 21.88,
+   "win": 52.98,
+   "games": 395,
+   "picks": 162,
+   "winPicks": 36.2,
+   "aim": 0.18,
+   "lanes": {
+    "mid": 42,
+    "roam": 1
+   }
   },
   "layla": {
    "presence": 0,
@@ -1293,33 +1307,19 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
-  "dyrroth": {
-   "presence": 6.89,
-   "pick": 3.17,
-   "ban": 3.72,
-   "win": 40.68,
-   "games": 106,
-   "picks": 44,
-   "winPicks": 21.5,
-   "aim": 0.15,
+  "lapu-lapu": {
+   "presence": 2.48,
+   "pick": 2.48,
+   "ban": 0,
+   "win": 42.73,
+   "games": 11,
+   "picks": 11,
+   "winPicks": 9.4,
+   "aim": 0.116,
    "lanes": {
-    "exp": 8
-   }
-  },
-  "selena": {
-   "presence": 36.83,
-   "pick": 14.69,
-   "ban": 22.13,
-   "win": 52.68,
-   "games": 394,
-   "picks": 162,
-   "winPicks": 36.4,
-   "aim": 0.18,
-   "lanes": {
-    "mid": 44,
-    "roam": 1
+    "exp": 6
    }
   },
   "aamon": {
@@ -1330,73 +1330,59 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
-  "novaria": {
-   "presence": 7.22,
-   "pick": 6.45,
-   "ban": 0.77,
-   "win": 55.46,
-   "games": 80,
-   "picks": 57,
-   "winPicks": 26.4,
-   "aim": 0.27,
+  "dyrroth": {
+   "presence": 6.7,
+   "pick": 3.1,
+   "ban": 3.6,
+   "win": 40.62,
+   "games": 106,
+   "picks": 44,
+   "winPicks": 21.5,
+   "aim": 0.15,
    "lanes": {
-    "mid": 13
+    "exp": 6
    }
   },
   "hylos": {
-   "presence": 4.83,
-   "pick": 4.12,
-   "ban": 0.72,
+   "presence": 4.67,
+   "pick": 3.97,
+   "ban": 0.71,
    "win": 40,
    "games": 80,
    "picks": 66,
    "winPicks": 21.6,
    "aim": 0.13,
    "lanes": {
-    "roam": 9,
-    "exp": 4
+    "roam": 7,
+    "exp": 2
    }
   },
-  "lapu-lapu": {
-   "presence": 2.73,
-   "pick": 2.73,
-   "ban": 0,
-   "win": 42.73,
-   "games": 11,
-   "picks": 11,
-   "winPicks": 9.4,
-   "aim": 0.117,
+  "novaria": {
+   "presence": 8.36,
+   "pick": 6.86,
+   "ban": 1.5,
+   "win": 53.03,
+   "games": 82,
+   "picks": 58,
+   "winPicks": 27.3,
+   "aim": 0.28,
    "lanes": {
-    "exp": 6
+    "mid": 14
    }
   },
   "lylia": {
-   "presence": 34.23,
-   "pick": 17.3,
-   "ban": 16.93,
-   "win": 52.14,
-   "games": 226,
-   "picks": 111,
-   "winPicks": 41.5,
+   "presence": 34.89,
+   "pick": 18.07,
+   "ban": 16.82,
+   "win": 52.22,
+   "games": 229,
+   "picks": 113,
+   "winPicks": 43,
    "aim": 0.16,
    "lanes": {
-    "mid": 69
-   }
-  },
-  "cici": {
-   "presence": 28.18,
-   "pick": 17.91,
-   "ban": 10.27,
-   "win": 53.94,
-   "games": 379,
-   "picks": 247,
-   "winPicks": 32.6,
-   "aim": 0.14,
-   "lanes": {
-    "exp": 39,
-    "gold": 48
+    "mid": 68
    }
   },
   "gusion": {
@@ -1407,60 +1393,25 @@
    "games": 1,
    "picks": 1,
    "winPicks": 1,
-   "aim": 0.117
+   "aim": 0.116
   },
-  "thamuz": {
-   "presence": 0.92,
-   "pick": 0.73,
-   "ban": 0.18,
-   "win": 76.66,
-   "games": 7,
-   "picks": 5,
-   "winPicks": 4.9,
-   "aim": 0.16,
+  "cici": {
+   "presence": 28.02,
+   "pick": 17.41,
+   "ban": 10.61,
+   "win": 54.21,
+   "games": 380,
+   "picks": 247,
+   "winPicks": 32.3,
+   "aim": 0.13,
    "lanes": {
-    "exp": 5
+    "exp": 36,
+    "gold": 45
    }
-  },
-  "aurora": {
-   "presence": 0.2,
-   "pick": 0.2,
-   "ban": 0,
-   "win": 43.65,
-   "games": 5,
-   "picks": 5,
-   "winPicks": 4.5,
-   "aim": 0.117,
-   "lanes": {
-    "mid": 1
-   }
-  },
-  "claude": {
-   "presence": 24.24,
-   "pick": 19.14,
-   "ban": 5.1,
-   "win": 51.88,
-   "games": 174,
-   "picks": 138,
-   "winPicks": 48.1,
-   "aim": 0.2,
-   "lanes": {
-    "gold": 70
-   }
-  },
-  "roger": {
-   "presence": 0,
-   "pick": 0,
-   "ban": 0,
-   "win": null,
-   "games": 0,
-   "picks": 0,
-   "winPicks": 0,
-   "aim": 0.117
   },
   "wanwan": {
-   "presence": 0.57,
-   "pick": 0.51,
+   "presence": 0.54,
+   "pick": 0.49,
    "ban": 0.06,
    "win": 45.45,
    "games": 7,
@@ -1471,30 +1422,53 @@
     "gold": 2
    }
   },
-  "alpha": {
-   "presence": 1.46,
-   "pick": 1.04,
-   "ban": 0.41,
-   "win": 52.18,
-   "games": 28,
-   "picks": 21,
-   "winPicks": 19.3,
+  "roger": {
+   "presence": 0,
+   "pick": 0,
+   "ban": 0,
+   "win": null,
+   "games": 0,
+   "picks": 0,
+   "winPicks": 0,
+   "aim": 0.116
+  },
+  "thamuz": {
+   "presence": 0.9,
+   "pick": 0.72,
+   "ban": 0.18,
+   "win": 76.66,
+   "games": 7,
+   "picks": 5,
+   "winPicks": 4.9,
    "aim": 0.16,
    "lanes": {
-    "jungle": 3
+    "exp": 4
    }
   },
-  "lesley": {
-   "presence": 3.5,
-   "pick": 1.05,
-   "ban": 2.45,
-   "win": 63.9,
-   "games": 21,
-   "picks": 10,
-   "winPicks": 8.7,
-   "aim": 0.25,
+  "aurora": {
+   "presence": 0.2,
+   "pick": 0.2,
+   "ban": 0,
+   "win": 43.65,
+   "games": 5,
+   "picks": 5,
+   "winPicks": 4.5,
+   "aim": 0.116,
    "lanes": {
-    "gold": 6
+    "mid": 1
+   }
+  },
+  "claude": {
+   "presence": 23.67,
+   "pick": 18.06,
+   "ban": 5.61,
+   "win": 51.49,
+   "games": 175,
+   "picks": 138,
+   "winPicks": 47.4,
+   "aim": 0.2,
+   "lanes": {
+    "gold": 68
    }
   },
   "jawhead": {
@@ -1505,25 +1479,51 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "harith": {
-   "presence": 10.84,
-   "pick": 7.16,
-   "ban": 3.68,
-   "win": 59.27,
+   "presence": 10.03,
+   "pick": 6.68,
+   "ban": 3.35,
+   "win": 59.06,
    "games": 79,
    "picks": 58,
    "winPicks": 32.1,
    "aim": 0.14,
    "lanes": {
-    "gold": 35
+    "gold": 33
+   }
+  },
+  "lesley": {
+   "presence": 3.26,
+   "pick": 0.99,
+   "ban": 2.27,
+   "win": 63.9,
+   "games": 21,
+   "picks": 10,
+   "winPicks": 8.7,
+   "aim": 0.25,
+   "lanes": {
+    "gold": 6
+   }
+  },
+  "alpha": {
+   "presence": 1.43,
+   "pick": 1.03,
+   "ban": 0.41,
+   "win": 52.18,
+   "games": 28,
+   "picks": 21,
+   "winPicks": 19.3,
+   "aim": 0.16,
+   "lanes": {
+    "jungle": 2
    }
   },
   "hayabusa": {
-   "presence": 3.1,
-   "pick": 2.26,
-   "ban": 0.84,
+   "presence": 2.91,
+   "pick": 2.1,
+   "ban": 0.81,
    "win": 42.16,
    "games": 36,
    "picks": 23,
@@ -1541,11 +1541,11 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "chip": {
-   "presence": 1.39,
-   "pick": 1.3,
+   "presence": 1.26,
+   "pick": 1.17,
    "ban": 0.09,
    "win": null,
    "games": 6,
@@ -1557,38 +1557,24 @@
    }
   },
   "harley": {
-   "presence": 18.93,
-   "pick": 10.09,
-   "ban": 8.85,
-   "win": 64.9,
+   "presence": 18.05,
+   "pick": 9.56,
+   "ban": 8.49,
+   "win": 65.35,
    "games": 153,
    "picks": 76,
-   "winPicks": 34.3,
+   "winPicks": 34,
    "aim": 0.17,
    "lanes": {
-    "jungle": 36
-   }
-  },
-  "kimmy": {
-   "presence": 45.87,
-   "pick": 25.7,
-   "ban": 20.18,
-   "win": 48.78,
-   "games": 381,
-   "picks": 245,
-   "winPicks": 59.9,
-   "aim": 0.24,
-   "lanes": {
-    "gold": 38,
-    "mid": 93
+    "jungle": 34
    }
   },
   "arlott": {
-   "presence": 7.08,
-   "pick": 3.36,
-   "ban": 3.72,
+   "presence": 7.49,
+   "pick": 3.19,
+   "ban": 4.3,
    "win": 61.37,
-   "games": 87,
+   "games": 88,
    "picks": 40,
    "winPicks": 22.2,
    "aim": 0.23,
@@ -1596,19 +1582,32 @@
     "exp": 10
    }
   },
+  "kimmy": {
+   "presence": 43.94,
+   "pick": 24.4,
+   "ban": 19.55,
+   "win": 48.67,
+   "games": 382,
+   "picks": 245,
+   "winPicks": 58.9,
+   "aim": 0.24,
+   "lanes": {
+    "gold": 38,
+    "mid": 88
+   }
+  },
   "esmeralda": {
-   "presence": 69.98,
-   "pick": 19.38,
-   "ban": 50.6,
-   "win": 45.97,
-   "games": 571,
-   "picks": 225,
-   "winPicks": 43.3,
+   "presence": 69.94,
+   "pick": 19.36,
+   "ban": 50.58,
+   "win": 43.63,
+   "games": 576,
+   "picks": 226,
+   "winPicks": 42.8,
    "aim": 0.08,
    "lanes": {
-    "exp": 56,
-    "gold": 11,
-    "mid": 1
+    "exp": 57,
+    "gold": 7
    }
   },
   "helcurt": {
@@ -1619,7 +1618,7 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "martis": {
    "presence": 0,
@@ -1629,19 +1628,19 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "pharsa": {
-   "presence": 1.81,
-   "pick": 1.77,
-   "ban": 0.05,
-   "win": 55.73,
-   "games": 12,
-   "picks": 11,
-   "winPicks": 9.2,
+   "presence": 2.38,
+   "pick": 2.34,
+   "ban": 0.04,
+   "win": 50.59,
+   "games": 13,
+   "picks": 12,
+   "winPicks": 10.1,
    "aim": 0.11,
    "lanes": {
-    "mid": 5
+    "mid": 6
    }
   },
   "nana": {
@@ -1652,10 +1651,10 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "luo-yi": {
-   "presence": 0.16,
+   "presence": 0.15,
    "pick": 0.04,
    "ban": 0.11,
    "win": null,
@@ -1665,14 +1664,14 @@
    "aim": 0.11
   },
   "grock": {
-   "presence": 1.53,
-   "pick": 1.53,
+   "presence": 1.38,
+   "pick": 1.38,
    "ban": 0,
    "win": 55.09,
    "games": 6,
    "picks": 6,
    "winPicks": 5.8,
-   "aim": 0.117,
+   "aim": 0.116,
    "lanes": {
     "roam": 5
    }
@@ -1685,7 +1684,7 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "zilong": {
    "presence": 0,
@@ -1695,19 +1694,20 @@
    "games": 0,
    "picks": 0,
    "winPicks": 0,
-   "aim": 0.117
+   "aim": 0.116
   },
   "baxia": {
-   "presence": 0.82,
-   "pick": 0.73,
+   "presence": 1.51,
+   "pick": 1.42,
    "ban": 0.09,
-   "win": 35.71,
-   "games": 11,
-   "picks": 9,
-   "winPicks": 8.4,
+   "win": 27.67,
+   "games": 12,
+   "picks": 10,
+   "winPicks": 8.5,
    "aim": 0.14,
    "lanes": {
-    "roam": 2
+    "roam": 2,
+    "jungle": 1
    }
   },
   "balmond": {
@@ -1718,68 +1718,68 @@
    "games": 7,
    "picks": 7,
    "winPicks": 6.4,
-   "aim": 0.117,
+   "aim": 0.116,
    "lanes": {
     "exp": 1
    }
   },
   "mathilda": {
-   "presence": 6.26,
-   "pick": 3.13,
-   "ban": 3.13,
+   "presence": 7.34,
+   "pick": 2.94,
+   "ban": 4.4,
    "win": 39.96,
-   "games": 70,
+   "games": 72,
    "picks": 34,
    "winPicks": 22,
    "aim": 0.13,
    "lanes": {
-    "roam": 6,
+    "roam": 5,
     "mid": 1
    }
   },
   "tigreal": {
-   "presence": 0.18,
-   "pick": 0.18,
+   "presence": 0.17,
+   "pick": 0.17,
    "ban": 0,
    "win": null,
    "games": 3,
    "picks": 3,
    "winPicks": 3,
-   "aim": 0.117
+   "aim": 0.116
   },
   "gatotkaca": {
-   "presence": 22.02,
-   "pick": 14.98,
-   "ban": 7.04,
-   "win": 36.07,
+   "presence": 20.92,
+   "pick": 14.23,
+   "ban": 6.69,
+   "win": 36.09,
    "games": 173,
    "picks": 122,
-   "winPicks": 39.9,
+   "winPicks": 39.5,
    "aim": 0.13,
    "lanes": {
-    "roam": 45,
+    "roam": 43,
     "exp": 1,
     "gold": 1
    }
   },
   "chou": {
-   "presence": 17.36,
-   "pick": 9.94,
-   "ban": 7.43,
-   "win": 45.35,
+   "presence": 16.31,
+   "pick": 9.32,
+   "ban": 6.98,
+   "win": 45.18,
    "games": 111,
    "picks": 71,
    "winPicks": 36,
    "aim": 0.24,
    "lanes": {
-    "gold": 25,
+    "gold": 24,
     "roam": 13
    }
   },
   "lancelot": {
-   "presence": 2.71,
+   "presence": 2.52,
    "pick": 0.25,
-   "ban": 2.46,
+   "ban": 2.27,
    "win": 14.64,
    "games": 8,
    "picks": 5,
@@ -1790,55 +1790,58 @@
    }
   },
   "valentina": {
-   "presence": 34.44,
-   "pick": 20.01,
-   "ban": 14.44,
-   "win": 53.69,
-   "games": 381,
-   "picks": 197,
-   "winPicks": 40,
+   "presence": 34.18,
+   "pick": 20.33,
+   "ban": 13.85,
+   "win": 53.22,
+   "games": 383,
+   "picks": 199,
+   "winPicks": 41.5,
    "aim": 0.11,
    "lanes": {
-    "mid": 49,
+    "mid": 44,
     "exp": 5,
-    "roam": 3
+    "roam": 4
    }
   },
   "granger": {
-   "presence": 0.63,
-   "pick": 0.63,
+   "presence": 0.6,
+   "pick": 0.6,
    "ban": 0,
    "win": 52,
    "games": 12,
    "picks": 12,
    "winPicks": 11.6,
-   "aim": 0.117,
+   "aim": 0.116,
    "lanes": {
     "gold": 1
    }
   },
   "fanny": {
-   "presence": 48.21,
-   "pick": 7.03,
-   "ban": 41.18,
-   "win": 56.54,
-   "games": 381,
-   "picks": 52,
-   "winPicks": 27.7,
-   "aim": 0.18,
+   "presence": 49.83,
+   "pick": 7.38,
+   "ban": 42.45,
+   "win": 57.89,
+   "games": 386,
+   "picks": 53,
+   "winPicks": 28.7,
+   "aim": 0.19,
    "lanes": {
-    "jungle": 17
+    "jungle": 18
    }
   },
   "franco": {
-   "presence": 0.04,
-   "pick": 0.04,
+   "presence": 1.52,
+   "pick": 1.52,
    "ban": 0,
    "win": null,
-   "games": 1,
-   "picks": 1,
-   "winPicks": 1,
-   "aim": 0.117
+   "games": 3,
+   "picks": 3,
+   "winPicks": 3,
+   "aim": 0.116,
+   "lanes": {
+    "roam": 2
+   }
   }
  }
 }

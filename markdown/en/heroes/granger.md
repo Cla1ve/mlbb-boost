@@ -1,6 +1,6 @@
 ---
 title: "Granger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.29% win rate, tier D."
+description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.37% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/granger.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.3%
+44.4%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-1.5%
+1.6%
 
 Mythical Glory, 7 days
 
--   [**#131**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#133**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#23**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **42.9%**![](/images/ranks/Epic.webp)Epic
-2.  **44.0%**![](/images/ranks/Legend.webp)Legend
-3.  **41.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **41.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **42.8%**![](/images/ranks/Epic.webp)Epic
+2.  **44.1%**![](/images/ranks/Legend.webp)Legend
+3.  **41.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **41.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Granger[All counters](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Granger build
 
@@ -424,7 +424,7 @@ Level "Rhapsody" first and take the ultimate whenever it is available. Stronger 
 
 What is Granger’s win rate right now?
 
-44.29% at Mythical Glory over the last 7 days and 43.31% across all ranks over 30 days, as of 22 December 2026.
+44.37% at Mythical Glory over the last 7 days and 43.34% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Granger play?
 
@@ -432,7 +432,7 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier D, #131 of 134 heroes and #23 among marksmen. In professional games over the last month Granger is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 16.7% of matches (banned in 1.5%) and wins 44.3%.
+Tier D, #133 of 134 heroes and #23 among marksmen. In professional games over the last month Granger is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 16.9% of matches (banned in 1.6%) and wins 44.4%.
 
 What is the best build for Granger?
 

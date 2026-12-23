@@ -11,7 +11,7 @@ Placement
 
 # Mythic placement in Mobile Legends
 
-10 matches where a win gives two stars and a loss removes none. A boost costs 180 ₽ per win.
+10 matches where a win gives two stars and a loss removes none. A boost costs 175 ₽ per win.
 
 [Calculate the price](https://boostmlbb.ru/en/order.html)[Ask a question](https://t.me/Cla1ve)
 
@@ -29,7 +29,7 @@ Mythic**8⭐**
 
 **up to 10**Mythic stars
 
-**180 ₽**per win, account boost
+**175 ₽**per win, account boost
 
 ## How placement works
 
@@ -70,13 +70,13 @@ Party
 
 ![](/images/ranks/Mythic.webp)Mythic placement
 
-180 ₽
+175 ₽
 
 195 ₽
 
 225 ₽
 
-430 ₽
+420 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=standard)
 
@@ -93,6 +93,62 @@ From Legend V it is 25 stars to Mythic. Prices for them and for stars after plac
 ## Customer reviews in Mythic
 
 Latest reviews from our Telegram channel, unedited and in Russian.
+
+V
+
+Booster
+
+VenomSkie.
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythic.webp)Мифик, 15⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
+
+Сделал всё быстро и качественно, идеальная работа
+
+HeroКсавьер, Валир
+
+Time23ч 37м после оплаты
+
+[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
+
+22 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2463)
+
+V
+
+Booster
+
+VenomSkie.
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Legend.webp)Легенда I, 1⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 10⭐
+
+100/100 как и всегда
+
+Time3ч 47м после оплаты
+
+22 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2459)
 
 V
 
@@ -120,58 +176,6 @@ Time1д 19ч 32м после оплаты
 
 [Open review](https://t.me/Cla1ve_boost/2455)
 
-L
-
-Booster
-
-lavkkyu
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-Start![](/images/ranks/Mythic.webp)Мифик, 6⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
-
-все прекрасно, он просто лучший, все прошло очень хорошо
-
-Time9ч 31м после оплаты
-
-21 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2447)
-
-M
-
-Booster
-
-Mina
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Role
-
-Start![](/images/ranks/Legend.webp)Легенда II, 0⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Все быстро, качественно с хорошим вр и оценками
-
-Time4ч 36м после оплаты
-
-17 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2421)
-
 ## Price your placement
 
 Enter the matches played and your goal — the calculator shows the price.
@@ -190,7 +194,7 @@ Up to 10 Mythic stars — five wins.
 
 How much is a placement boost?
 
-It is priced per win: 180 ₽ for an account boost and 430 ₽ in a party. The calculator shows the total for the matches you have played.
+It is priced per win: 175 ₽ for an account boost and 420 ₽ in a party. The calculator shows the total for the matches you have played.
 
 Related
 

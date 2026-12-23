@@ -49,8 +49,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/esmeralda.webp)Esmeralda55.1%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
 -   [![](/images/heroes/uranus.webp)Uranus57.8%](https://boostmlbb.ru/en/heroes/uranus.html#build)
 -   [![](/images/heroes/alice.webp)Alice56.7%](https://boostmlbb.ru/en/heroes/alice.html#build)
--   [![](/images/heroes/sora.webp)Sora54.3%](https://boostmlbb.ru/en/heroes/sora.html#build)
 -   [![](/images/heroes/gloo.webp)Gloo57.4%](https://boostmlbb.ru/en/heroes/gloo.html#build)
+-   [![](/images/heroes/sora.webp)Sora54.3%](https://boostmlbb.ru/en/heroes/sora.html#build)
 -   [![](/images/heroes/sun.webp)Sun59.4%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus58.0%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
 -   [![](/images/heroes/hilda.webp)Hilda58.0%](https://boostmlbb.ru/en/heroes/hilda.html#build)
@@ -97,4 +97,4 @@ What does Oracle give?
 
 Which heroes build Oracle?
 
-It is in the popular ranked builds of 18 heroes, among them Kalea, Belerick, Esmeralda, Uranus, Alice and Sora.
+It is in the popular ranked builds of 18 heroes, among them Kalea, Belerick, Esmeralda, Uranus, Alice and Gloo.

@@ -1,6 +1,6 @@
 ---
 title: "Гвиневра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,55% побед, тир C."
+description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 51,59% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/guinevere.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,5%
+51,6%
 
 Выбор
 
@@ -25,11 +25,11 @@ C
 
 Баны
 
-2,0%
+2,1%
 
 Мифическая слава, 7 дней
 
--   [**№61**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№62**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№19**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,6%**![](/images/ranks/Mythic.webp)Мифик
+2.  **53,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -69,8 +69,8 @@ C
 
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 -   [![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
--   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -79,7 +79,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Гвиневру
 
@@ -331,7 +331,7 @@ C
 
 ### Кто контрит Гвиневру
 
-[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
+[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
 
 ### Кого контрит Гвиневра
 
@@ -372,7 +372,7 @@ C
 
 Кто контрит Гвиневру в MLBB?
 
-За последние 30 дней Гвиневру чаще всего обыгрывают Люнокс, Джулиан, Эсмеральда, Хильда и Тамуз.
+За последние 30 дней Гвиневру чаще всего обыгрывают Люнокс, Джулиан, Хильда, Эсмеральда и Тамуз.
 
 Как играть за Гвиневру?
 
@@ -380,7 +380,7 @@ C
 
 Какой процент побед у Гвиневры сейчас?
 
-51,55% в Мифической славе за последние 7 дней и 51,92% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+51,59% в Мифической славе за последние 7 дней и 52,03% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Гвиневры?
 
@@ -388,7 +388,7 @@ C
 
 Стоит ли брать Гвиневру в текущей мете?
 
-Тир C, 61-е место из 134 героев и 19-е среди бойцов. В турнирах за последний месяц Гвиневру берут или банят в 2,7% игр; в Мифической славе за 7 дней герой попадает в драфт 15,6% матчей (бан 2,0%) и выигрывает 51,5%.
+Тир C, 62-е место из 134 героев и 19-е среди бойцов. В турнирах за последний месяц Гвиневру берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 15,8% матчей (бан 2,1%) и выигрывает 51,6%.
 
 Какая сборка на Гвиневру лучшая?
 

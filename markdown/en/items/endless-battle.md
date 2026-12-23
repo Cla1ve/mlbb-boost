@@ -58,8 +58,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin55.1%](https://boostmlbb.ru/en/heroes/yi-sun-shin.html#build)
 -   [![](/images/heroes/ling.webp)Ling58.1%](https://boostmlbb.ru/en/heroes/ling.html#build)
 -   [![](/images/heroes/aldous.webp)Aldous58.1%](https://boostmlbb.ru/en/heroes/aldous.html#build)
--   [![](/images/heroes/bane.webp)Bane54.2%](https://boostmlbb.ru/en/heroes/bane.html#build)
 -   [![](/images/heroes/yin.webp)Yin56.5%](https://boostmlbb.ru/en/heroes/yin.html#build)
+-   [![](/images/heroes/bane.webp)Bane54.2%](https://boostmlbb.ru/en/heroes/bane.html#build)
 -   [![](/images/heroes/alucard.webp)Alucard60.8%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 -   [![](/images/heroes/lancelot.webp)Lancelot49.7%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 

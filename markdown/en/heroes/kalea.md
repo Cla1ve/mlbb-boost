@@ -1,6 +1,6 @@
 ---
 title: "Kalea MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.76% win rate, tier S."
+description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 52.84% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/kalea.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-15.0%
+15.4%
 
 Mythical Glory, 7 days
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
-3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kalea[All counters](https://boostmlbb.ru/#draft)
 
@@ -467,7 +467,7 @@ Level "Tidal Strike" first and take the ultimate whenever it is available. Stron
 
 What is Kalea’s win rate right now?
 
-52.76% at Mythical Glory over the last 7 days and 51.50% across all ranks over 30 days, as of 22 December 2026.
+52.84% at Mythical Glory over the last 7 days and 51.52% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Kalea play?
 
@@ -475,7 +475,7 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #5 of 134 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 81.4% of them; at Mythical Glory over 7 days the hero is in the draft of 23.3% of matches (banned in 15.0%) and wins 52.8%.
+Tier S, #5 of 134 heroes and #3 among fighters. In professional games over the last month Kalea is picked or banned in 81.7% of them; at Mythical Glory over 7 days the hero is in the draft of 23.7% of matches (banned in 15.4%) and wins 52.8%.
 
 What is the best build for Kalea?
 

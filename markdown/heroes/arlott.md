@@ -21,7 +21,7 @@ C
 
 Выбор
 
-0,6%
+0,7%
 
 Баны
 
@@ -62,9 +62,9 @@ C
 
 1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **46,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **47,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **47,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Арлотта[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Арлотта
 
@@ -342,7 +342,7 @@ C
 
 ### Кого контрит Арлотт
 
-[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### С кем Арлотт выигрывает чаще
 
@@ -451,7 +451,7 @@ C
 
 Какой процент побед у Арлотта сейчас?
 
-47,43% в Мифической славе за последние 7 дней и 47,83% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+47,43% в Мифической славе за последние 7 дней и 47,88% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 
@@ -459,7 +459,7 @@ C
 
 Стоит ли брать Арлотта в текущей мете?
 
-Тир C, 59-е место из 134 героев и 18-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,5% матчей (бан 1,1%) и выигрывает 47,4%.
+Тир C, 59-е место из 134 героев и 18-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,5% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,1%) и выигрывает 47,4%.
 
 Какая сборка на Арлотта лучшая?
 

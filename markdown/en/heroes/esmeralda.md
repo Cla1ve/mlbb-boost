@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.82% win rate, tier S."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 46.90% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-46.8%
+46.9%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.0%**![](/images/ranks/Epic.webp)Epic
-2.  **47.8%**![](/images/ranks/Legend.webp)Legend
+1.  **49.1%**![](/images/ranks/Epic.webp)Epic
+2.  **47.9%**![](/images/ranks/Legend.webp)Legend
 3.  **48.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -395,7 +395,7 @@ Level "Stardust Dance" first and take the ultimate whenever it is available. Str
 
 What is Esmeralda’s win rate right now?
 
-46.82% at Mythical Glory over the last 7 days and 47.49% across all ranks over 30 days, as of 22 December 2026.
+46.90% at Mythical Glory over the last 7 days and 47.55% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Esmeralda play?
 
@@ -403,7 +403,7 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier S, #11 of 134 heroes and #5 among tanks. In professional games over the last month Esmeralda is picked or banned in 70.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.1% of matches (banned in 1.6%) and wins 46.8%.
+Tier S, #11 of 134 heroes and #5 among tanks. In professional games over the last month Esmeralda is picked or banned in 69.9% of them; at Mythical Glory over 7 days the hero is in the draft of 10.0% of matches (banned in 1.6%) and wins 46.9%.
 
 What is the best build for Esmeralda?
 

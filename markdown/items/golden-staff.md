@@ -57,8 +57,8 @@ Golden Staff
 -   [![](/images/heroes/melissa.webp)Мелисса55,0%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/claude.webp)Клауд53,7%](https://boostmlbb.ru/heroes/claude.html#build)
 -   [![](/images/heroes/badang.webp)Баданг55,5%](https://boostmlbb.ru/heroes/badang.html#build)
--   [![](/images/heroes/moskov.webp)Москов56,8%](https://boostmlbb.ru/heroes/moskov.html#build)
 -   [![](/images/heroes/hanabi.webp)Ханаби58,7%](https://boostmlbb.ru/heroes/hanabi.html#build)
+-   [![](/images/heroes/moskov.webp)Москов56,8%](https://boostmlbb.ru/heroes/moskov.html#build)
 -   [![](/images/heroes/miya.webp)Мия56,3%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/karrie.webp)Кэрри56,0%](https://boostmlbb.ru/heroes/karrie.html#build)
 -   [![](/images/heroes/minsitthar.webp)Минситтар59,0%](https://boostmlbb.ru/heroes/minsitthar.html#build)
@@ -89,4 +89,4 @@ Golden Staff
 
 Каким героям собирать предмет «Золотой посох»?
 
-Предмет есть в популярных сборках 12 героев в рейтинге, среди них Фрейя, Обсидия, Мелисса, Клауд, Баданг и Москов.
+Предмет есть в популярных сборках 12 героев в рейтинге, среди них Фрейя, Обсидия, Мелисса, Клауд, Баданг и Ханаби.

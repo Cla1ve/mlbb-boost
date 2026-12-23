@@ -60,8 +60,8 @@ Endless Battle
 -   [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син55,1%](https://boostmlbb.ru/heroes/yi-sun-shin.html#build)
 -   [![](/images/heroes/ling.webp)Линг58,1%](https://boostmlbb.ru/heroes/ling.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос58,1%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/bane.webp)Бэйн54,2%](https://boostmlbb.ru/heroes/bane.html#build)
 -   [![](/images/heroes/yin.webp)Инь56,5%](https://boostmlbb.ru/heroes/yin.html#build)
+-   [![](/images/heroes/bane.webp)Бэйн54,2%](https://boostmlbb.ru/heroes/bane.html#build)
 -   [![](/images/heroes/alucard.webp)Алукард60,8%](https://boostmlbb.ru/heroes/alucard.html#build)
 -   [![](/images/heroes/lancelot.webp)Ланселот49,7%](https://boostmlbb.ru/heroes/lancelot.html#build)
 

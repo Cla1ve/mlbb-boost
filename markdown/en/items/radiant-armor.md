@@ -47,8 +47,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/atlas.webp)Atlas52.6%](https://boostmlbb.ru/en/heroes/atlas.html#build)
 -   [![](/images/heroes/tigreal.webp)Tigreal48.9%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
--   [![](/images/heroes/grock.webp)Grock51.0%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/baxia.webp)Baxia55.2%](https://boostmlbb.ru/en/heroes/baxia.html#build)
+-   [![](/images/heroes/grock.webp)Grock51.0%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/edith.webp)Edith59.9%](https://boostmlbb.ru/en/heroes/edith.html#build)
 -   [![](/images/heroes/lolita.webp)Lolita60.9%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
@@ -76,4 +76,4 @@ What does Radiant Armor give?
 
 Which heroes build Radiant Armor?
 
-It is in the popular ranked builds of 6 heroes, among them Atlas, Tigreal, Grock, Baxia, Edith and Lolita.
+It is in the popular ranked builds of 6 heroes, among them Atlas, Tigreal, Baxia, Grock, Edith and Lolita.

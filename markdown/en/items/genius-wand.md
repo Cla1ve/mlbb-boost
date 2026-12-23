@@ -45,8 +45,8 @@ Parts cost 1,420, assembly adds 580 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/eudora.webp)Eudora56.2%](https://boostmlbb.ru/en/heroes/eudora.html#build)
--   [![](/images/heroes/lunox.webp)Lunox54.5%](https://boostmlbb.ru/en/heroes/lunox.html#build)
 -   [![](/images/heroes/xavier.webp)Xavier53.4%](https://boostmlbb.ru/en/heroes/xavier.html#build)
+-   [![](/images/heroes/lunox.webp)Lunox54.5%](https://boostmlbb.ru/en/heroes/lunox.html#build)
 -   [![](/images/heroes/harley.webp)Harley50.0%](https://boostmlbb.ru/en/heroes/harley.html#build)
 -   [![](/images/heroes/mathilda.webp)Mathilda52.9%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.0%](https://boostmlbb.ru/en/heroes/gusion.html#build)
@@ -86,4 +86,4 @@ What does Genius Wand give?
 
 Which heroes build Genius Wand?
 
-It is in the popular ranked builds of 17 heroes, among them Eudora, Lunox, Xavier, Harley, Mathilda and Gusion.
+It is in the popular ranked builds of 17 heroes, among them Eudora, Xavier, Lunox, Harley, Mathilda and Gusion.

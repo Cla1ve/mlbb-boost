@@ -1,6 +1,6 @@
 ---
 title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.51% win rate, tier S."
+description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.42% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-59.5%
+59.4%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-57.7%
+57.2%
 
 Mythical Glory, 7 days
 
@@ -63,9 +63,9 @@ Mythical Glory, 7 days
 
 1.  **54.9%**![](/images/ranks/Epic.webp)Epic
 2.  **54.7%**![](/images/ranks/Legend.webp)Legend
-3.  **56.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **58.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **59.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **56.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **58.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **59.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Masha[All counters](https://boostmlbb.ru/#draft)
 
@@ -424,7 +424,7 @@ Level "Feral Swipe" first and take the ultimate whenever it is available. Even t
 
 What is Masha’s win rate right now?
 
-59.51% at Mythical Glory over the last 7 days and 58.21% across all ranks over 30 days, as of 22 December 2026.
+59.42% at Mythical Glory over the last 7 days and 58.10% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Masha play?
 
@@ -432,7 +432,7 @@ Tank and fighter, played in the EXP Lane. In professional games the hero also go
 
 Is Masha strong in the current meta?
 
-Tier S, #4 of 134 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 73.1% of them; at Mythical Glory over 7 days the hero is in the draft of 63.6% of matches (banned in 57.7%) and wins 59.5%.
+Tier S, #4 of 134 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 67.7% of them; at Mythical Glory over 7 days the hero is in the draft of 63.0% of matches (banned in 57.2%) and wins 59.4%.
 
 What is the best build for Masha?
 

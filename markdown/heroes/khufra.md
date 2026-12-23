@@ -1,6 +1,6 @@
 ---
 title: "Хуфра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 55,54% побед, тир C."
+description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 55,49% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/khufra.html
 language: ru
 ---
@@ -25,13 +25,13 @@ C
 
 Баны
 
-5,2%
+5,3%
 
 Мифическая слава, 7 дней
 
--   [**№70**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№21**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№67**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№12**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№19**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,11 +60,11 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **56,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,9%**![](/images/ranks/Mythic.webp)Мифик
+1.  **56,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **56,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **55,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **55,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **55,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **55,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хуфру[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ## Сборка на Хуфру
 
@@ -386,7 +386,7 @@ C
 
 Какой процент побед у Хуфры сейчас?
 
-55,54% в Мифической славе за последние 7 дней и 55,58% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+55,49% в Мифической славе за последние 7 дней и 55,66% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Хуфры?
 
@@ -394,7 +394,7 @@ C
 
 Стоит ли брать Хуфру в текущей мете?
 
-Тир C, 70-е место из 134 героев и 14-е среди танков. В турнирах за последний месяц Хуфру берут или банят в 2,1% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 5,2%) и выигрывает 55,5%.
+Тир C, 67-е место из 134 героев и 12-е среди танков. В турнирах за последний месяц Хуфру берут или банят в 2,7% игр; в Мифической славе за 7 дней герой попадает в драфт 11,1% матчей (бан 5,3%) и выигрывает 55,5%.
 
 Какая сборка на Хуфру лучшая?
 

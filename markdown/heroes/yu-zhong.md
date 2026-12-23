@@ -1,6 +1,6 @@
 ---
 title: "Чонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,72% побед, тир B."
+description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,69% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yu-zhong.html
 language: ru
 ---
@@ -61,7 +61,7 @@ B
 
 1.  **50,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **48,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Чонга
 
@@ -418,7 +418,7 @@ B
 
 Какой процент побед у Чонга сейчас?
 
-48,72% в Мифической славе за последние 7 дней и 49,16% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+48,69% в Мифической славе за последние 7 дней и 49,20% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Чонга?
 
@@ -426,7 +426,7 @@ B
 
 Стоит ли брать Чонга в текущей мете?
 
-Тир B, 47-е место из 134 героев и 15-е среди бойцов. В турнирах за последний месяц Чонга берут или банят в 14,3% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,4%) и выигрывает 48,7%.
+Тир B, 47-е место из 134 героев и 15-е среди бойцов. В турнирах за последний месяц Чонга берут или банят в 14,2% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,4%) и выигрывает 48,7%.
 
 Какая сборка на Чонга лучшая?
 

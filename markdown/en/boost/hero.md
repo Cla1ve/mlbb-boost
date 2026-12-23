@@ -102,21 +102,21 @@ Party
 
 100 ₽
 
-115 ₽
+110 ₽
 
 125 ₽
 
-200 ₽
+195 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic placement
 
-180 ₽
+175 ₽
 
 195 ₽
 
 225 ₽
 
-430 ₽
+420 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
@@ -126,27 +126,27 @@ Party
 
 160 ₽
 
-305 ₽
+300 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
 140 ₽
 
-155 ₽
+150 ₽
 
-175 ₽
+170 ₽
 
-315 ₽
+310 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
 160 ₽
 
-175 ₽
+170 ₽
 
-215 ₽
+210 ₽
 
-370 ₽
+365 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Immortal
 
@@ -162,7 +162,7 @@ Party
 
 ## Hero route examples
 
-[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Legend V → Mythic25 stars · Check duration**from 3,125 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Mythic 10⭐ → Honor 25⭐15 stars · Check duration**from 2,400 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Honor 25⭐ → Glory 50⭐25 stars · Check duration**from 4,375 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Glory 50⭐ → Immortal 100⭐50 stars · Check duration**from 10,750 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Immortal 100⭐ → Immortal 150⭐50 stars · Check duration**from 11,250 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=immortal&fs=100&to=immortal&ts=150)
+[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Legend V → Mythic25 stars · Check duration**from 3,125 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Mythic 10⭐ → Honor 25⭐15 stars · Check duration**from 2,400 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Honor 25⭐ → Glory 50⭐25 stars · Check duration**from 4,250 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Glory 50⭐ → Immortal 100⭐50 stars · Check duration**from 10,500 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Immortal 100⭐ → Immortal 150⭐50 stars · Check duration**from 11,250 ₽**](https://boostmlbb.ru/en/order.html?type=hero&from=immortal&fs=100&to=immortal&ts=150)
 
 ## How it differs from other formats
 
@@ -209,57 +209,27 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Legend.webp)Легенда IV, 1⭐
+Start![](/images/ranks/Legend.webp)Легенда V, 1⭐
 
-Target![](/images/ranks/Legend.webp)Легенда III, 3⭐
+Target![](/images/ranks/Legend.webp)Легенда I, 1⭐
 
-быстро и моментально
-
-Heroкалея
-
-Time2ч 9м после оплаты
-
-[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
-
-21 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2453)
-
-F
-
-Booster
-
-Frilzan
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
-
-все отлично, благодарю
+Спасибо за быстрый буст )
 
 HeroКсавьер
 
-Time12ч 41м после оплаты
+Time8ч 48м после оплаты
 
 [Calculate · Xavier](https://boostmlbb.ru/en/order.html?type=hero&hero=xavier&hn=Xavier)
 
-21 December 2026
+23 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2452)
+[Open review](https://t.me/Cla1ve_boost/2464)
 
 V
 
 Booster
 
-VlapTzy
+VenomSkie.
 
 Verified booster
 
@@ -269,21 +239,51 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Legend.webp)Легенда V, 0⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 15⭐
 
-Target![](/images/ranks/Legend.webp)Легенда III, 1⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
 
-Все супер Быстро и надежно
+Сделал всё быстро и качественно, идеальная работа
 
-HeroКлинт
+HeroКсавьер, Валир
 
-Time3ч 52м после оплаты
+Time23ч 37м после оплаты
 
-[Calculate · Clint](https://boostmlbb.ru/en/order.html?type=hero&hero=clint&hn=Clint)
+[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
 
-21 December 2026
+22 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2448)
+[Open review](https://t.me/Cla1ve_boost/2463)
+
+B
+
+Booster
+
+boonis
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 35⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
+
+Благодарю, все четко🤝😎
+
+HeroСан
+
+Time1д 5ч 34м после оплаты
+
+[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
+
+22 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2461)
 
 ## What your hero costs
 

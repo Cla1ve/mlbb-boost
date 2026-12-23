@@ -1,6 +1,6 @@
 ---
 title: "Эдит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эдит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эдит. Танк и стрелок, 52,23% побед, тир D."
+description: "Эдит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эдит. Танк и стрелок, 52,06% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/edith.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-52,2%
+52,1%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№123**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№124**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№21**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№23**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **54,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
+2.  **53,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
--   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -356,7 +356,7 @@ D
 
 ### Кто контрит Эдит
 
-[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### Кого контрит Эдит
 
@@ -461,7 +461,7 @@ D
 
 Кто контрит Эдит в MLBB?
 
-За последние 30 дней Эдит чаще всего обыгрывают Харит, Сильвана, Алиса, Фарамис и Одетта.
+За последние 30 дней Эдит чаще всего обыгрывают Харит, Сильвана, Алиса, Фарамис и Матильда.
 
 Как играть за Эдит?
 
@@ -469,7 +469,7 @@ D
 
 Какой процент побед у Эдит сейчас?
 
-52,23% в Мифической славе за последние 7 дней и 53,18% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+52,06% в Мифической славе за последние 7 дней и 53,19% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Эдит?
 
@@ -477,7 +477,7 @@ D
 
 Стоит ли брать Эдит в текущей мете?
 
-Тир D, 123-е место из 134 героев и 23-е среди танков. В турнирах за последний месяц Эдит берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,4% матчей (бан 0,1%) и выигрывает 52,2%.
+Тир D, 124-е место из 134 героев и 23-е среди танков. В турнирах за последний месяц Эдит берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,4% матчей (бан 0,1%) и выигрывает 52,1%.
 
 Какая сборка на Эдит лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.17% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.19% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.0%
+1.9%
 
 Mythical Glory, 7 days
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
--   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+-   [![](/images/heroes/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -342,7 +342,7 @@ The payoff for landing Barats' Ultimate was low, while missing it was too punish
 
 ### Who counters Barats
 
-[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)
 
 ### Who Barats counters
 
@@ -411,7 +411,7 @@ In the next couple of years, Barats and Detona traveled between Los Pecados and 
 
 Who counters Barats in MLBB?
 
-Over the last 30 days the toughest opponents are Argus, Silvanna, Phoveus, Alucard and Eudora.
+Over the last 30 days the toughest opponents are Argus, Silvanna, Phoveus, Alucard and Brody.
 
 How do you play Barats?
 
@@ -419,7 +419,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-52.17% at Mythical Glory over the last 7 days and 51.63% across all ranks over 30 days, as of 22 December 2026.
+52.19% at Mythical Glory over the last 7 days and 51.59% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Barats play?
 
@@ -427,7 +427,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #21 of 134 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 36.2% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 2.0%) and wins 52.2%.
+Tier A, #21 of 134 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 36.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 1.9%) and wins 52.2%.
 
 What is the best build for Barats?
 

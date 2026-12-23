@@ -1,6 +1,6 @@
 ---
 title: "Гатоткача MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 43,99% побед, тир B."
+description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 43,96% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
 ---
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№45**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№46**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№11**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№12**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
@@ -61,8 +61,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **46,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **45,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **45,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **45,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **44,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,8 +72,8 @@ B
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
--   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -303,11 +303,11 @@ B
 
 ### Кто контрит Гатоткачу
 
-[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Кого контрит Гатоткача
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Гатоткача выигрывает чаще
 
@@ -340,7 +340,7 @@ B
 
 Кто контрит Гатоткачу в MLBB?
 
-За последние 30 дней Гатоткачу чаще всего обыгрывают Одетта, Сабер, Мия, Зилонг и Аргус.
+За последние 30 дней Гатоткачу чаще всего обыгрывают Одетта, Сабер, Мия, Аргус и Зилонг.
 
 Как играть за Гатоткачу?
 
@@ -348,7 +348,7 @@ B
 
 Какой процент побед у Гатоткачи сейчас?
 
-43,99% в Мифической славе за последние 7 дней и 45,21% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+43,96% в Мифической славе за последние 7 дней и 45,15% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Гатоткачи?
 
@@ -356,7 +356,7 @@ B
 
 Стоит ли брать Гатоткачу в текущей мете?
 
-Тир B, 45-е место из 134 героев и 11-е среди танков. В турнирах за последний месяц Гатоткачу берут или банят в 22,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,4% матчей (бан 0,1%) и выигрывает 44,0%.
+Тир B, 46-е место из 134 героев и 11-е среди танков. В турнирах за последний месяц Гатоткачу берут или банят в 20,9% игр; в Мифической славе за 7 дней герой попадает в драфт 3,4% матчей (бан 0,1%) и выигрывает 44,0%.
 
 Какая сборка на Гатоткачу лучшая?
 

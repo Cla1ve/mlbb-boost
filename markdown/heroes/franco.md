@@ -1,6 +1,6 @@
 ---
 title: "Франко MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 42,25% побед, тир D."
+description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 42,12% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/franco.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-42,3%
+42,1%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-2,6%
+2,7%
 
 Мифическая слава, 7 дней
 
@@ -61,10 +61,10 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **43,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **43,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **43,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **43,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **42,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **41,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **42,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **41,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Франко[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Франко
 
@@ -373,7 +373,7 @@ D
 
 Какой процент побед у Франко сейчас?
 
-42,25% в Мифической славе за последние 7 дней и 42,84% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+42,12% в Мифической славе за последние 7 дней и 42,89% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Франко?
 
@@ -381,7 +381,7 @@ D
 
 Стоит ли брать Франко в текущей мете?
 
-Тир D, 132-е место из 134 героев и 25-е среди танков. В турнирах за последний месяц Франко берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 12,3% матчей (бан 2,6%) и выигрывает 42,3%.
+Тир D, 132-е место из 134 героев и 25-е среди танков. В турнирах за последний месяц Франко берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 12,6% матчей (бан 2,7%) и выигрывает 42,1%.
 
 Какая сборка на Франко лучшая?
 

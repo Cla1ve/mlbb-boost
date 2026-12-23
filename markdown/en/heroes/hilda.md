@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#68**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#69**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#12**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#19**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#13**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#20**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **51.5%**![](/images/ranks/Legend.webp)Legend
+2.  **51.0%**![](/images/ranks/Legend.webp)Legend
 3.  **53.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -256,7 +256,7 @@ Hilda's late-game minion clearing efficiency and durability are low, and she rel
 
 ### Who Hilda counters
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ### Best teammates for Hilda
 
@@ -325,7 +325,7 @@ Level "Art of Hunting" first and take the ultimate whenever it is available. Str
 
 What is Hilda’s win rate right now?
 
-49.28% at Mythical Glory over the last 7 days and 50.80% across all ranks over 30 days, as of 22 December 2026.
+49.28% at Mythical Glory over the last 7 days and 50.74% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Hilda play?
 
@@ -333,7 +333,7 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Hilda strong in the current meta?
 
-Tier C, #68 of 134 heroes and #12 among tanks. In professional games over the last month Hilda is picked or banned in 2.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 6.5%) and wins 49.3%.
+Tier C, #69 of 134 heroes and #13 among tanks. In professional games over the last month Hilda is picked or banned in 2.0% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 6.5%) and wins 49.3%.
 
 What is the best build for Hilda?
 

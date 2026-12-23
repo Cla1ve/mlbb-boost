@@ -51,8 +51,8 @@ Oracle
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда55,1%](https://boostmlbb.ru/heroes/esmeralda.html#build)
 -   [![](/images/heroes/uranus.webp)Уранус57,8%](https://boostmlbb.ru/heroes/uranus.html#build)
 -   [![](/images/heroes/alice.webp)Алиса56,7%](https://boostmlbb.ru/heroes/alice.html#build)
--   [![](/images/heroes/sora.webp)Сора54,3%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/gloo.webp)Глу57,4%](https://boostmlbb.ru/heroes/gloo.html#build)
+-   [![](/images/heroes/sora.webp)Сора54,3%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/sun.webp)Сан59,4%](https://boostmlbb.ru/heroes/sun.html#build)
 -   [![](/images/heroes/phoveus.webp)Фовиус58,0%](https://boostmlbb.ru/heroes/phoveus.html#build)
 -   [![](/images/heroes/hilda.webp)Хильда58,0%](https://boostmlbb.ru/heroes/hilda.html#build)
@@ -99,4 +99,4 @@ Oracle
 
 Каким героям собирать предмет «Оракул»?
 
-Предмет есть в популярных сборках 18 героев в рейтинге, среди них Калеа, Белерик, Эсмеральда, Уранус, Алиса и Сора.
+Предмет есть в популярных сборках 18 героев в рейтинге, среди них Калеа, Белерик, Эсмеральда, Уранус, Алиса и Глу.

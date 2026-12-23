@@ -31,7 +31,7 @@ D
 
 -   [**№74**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№18**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№17**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№16**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№17**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
+2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -340,10 +340,6 @@ D
 
 [![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
-### Кого контрит Кадита
-
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
-
 ### С кем Кадита выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
@@ -449,7 +445,7 @@ D
 
 Какой процент побед у Кадиты сейчас?
 
-50,74% в Мифической славе за последние 7 дней и 50,91% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+50,74% в Мифической славе за последние 7 дней и 50,93% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Кадиты?
 
@@ -457,7 +453,7 @@ D
 
 Стоит ли брать Кадиту в текущей мете?
 
-Тир D, 74-е место из 134 героев и 17-е среди убийц. В турнирах за последний месяц Кадиту берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 11,2% матчей (бан 2,1%) и выигрывает 50,7%.
+Тир D, 74-е место из 134 героев и 16-е среди убийц. В турнирах за последний месяц Кадиту берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 11,2% матчей (бан 2,1%) и выигрывает 50,7%.
 
 Какая сборка на Кадиту лучшая?
 

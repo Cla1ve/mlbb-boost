@@ -56,15 +56,15 @@ Chastise Pauldron
 -   [![](/images/heroes/belerick.webp)Белерик57,5%](https://boostmlbb.ru/heroes/belerick.html#build)
 -   [![](/images/heroes/uranus.webp)Уранус57,8%](https://boostmlbb.ru/heroes/uranus.html#build)
 -   [![](/images/heroes/minotaur.webp)Минотавр63,1%](https://boostmlbb.ru/heroes/minotaur.html#build)
--   [![](/images/heroes/hylos.webp)Хилос57,1%](https://boostmlbb.ru/heroes/hylos.html#build)
 -   [![](/images/heroes/khufra.webp)Хуфра60,9%](https://boostmlbb.ru/heroes/khufra.html#build)
+-   [![](/images/heroes/hylos.webp)Хилос57,1%](https://boostmlbb.ru/heroes/hylos.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу55,3%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/fredrinn.webp)Фредрин59,8%](https://boostmlbb.ru/heroes/fredrinn.html#build)
+-   [![](/images/heroes/baxia.webp)Баксий55,2%](https://boostmlbb.ru/heroes/baxia.html#build)
 -   [![](/images/heroes/grock.webp)Грок51,0%](https://boostmlbb.ru/heroes/grock.html#build)
 -   [![](/images/heroes/khaleed.webp)Халид55,9%](https://boostmlbb.ru/heroes/khaleed.html#build)
 -   [![](/images/heroes/chip.webp)Чип54,8%](https://boostmlbb.ru/heroes/chip.html#build)
 -   [![](/images/heroes/akai.webp)Акай55,4%](https://boostmlbb.ru/heroes/akai.html#build)
--   [![](/images/heroes/baxia.webp)Баксий55,2%](https://boostmlbb.ru/heroes/baxia.html#build)
 -   [![](/images/heroes/balmond.webp)Бальмонд51,3%](https://boostmlbb.ru/heroes/balmond.html#build)
 -   [![](/images/heroes/lolita.webp)Лолита65,2%](https://boostmlbb.ru/heroes/lolita.html#build)
 
@@ -102,4 +102,4 @@ Chastise Pauldron
 
 Каким героям собирать предмет «Наплечник наказания»?
 
-Предмет есть в популярных сборках 16 героев в рейтинге, среди них Кармилла, Атлас, Белерик, Уранус, Минотавр и Хилос.
+Предмет есть в популярных сборках 16 героев в рейтинге, среди них Кармилла, Атлас, Белерик, Уранус, Минотавр и Хуфра.

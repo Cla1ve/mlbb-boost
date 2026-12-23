@@ -29,10 +29,10 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№68**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№69**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№22**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№12**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№19**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№13**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№20**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
+2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -256,7 +256,7 @@ C
 
 ### Кого контрит Хильда
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
 ### С кем Хильда выигрывает чаще
 
@@ -325,7 +325,7 @@ C
 
 Какой процент побед у Хильды сейчас?
 
-49,28% в Мифической славе за последние 7 дней и 50,80% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+49,28% в Мифической славе за последние 7 дней и 50,74% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Хильды?
 
@@ -333,7 +333,7 @@ C
 
 Стоит ли брать Хильду в текущей мете?
 
-Тир C, 68-е место из 134 героев и 12-е среди танков. В турнирах за последний месяц Хильду берут или банят в 2,2% игр; в Мифической славе за 7 дней герой попадает в драфт 11,1% матчей (бан 6,5%) и выигрывает 49,3%.
+Тир C, 69-е место из 134 героев и 13-е среди танков. В турнирах за последний месяц Хильду берут или банят в 2,0% игр; в Мифической славе за 7 дней герой попадает в драфт 11,1% матчей (бан 6,5%) и выигрывает 49,3%.
 
 Какая сборка на Хильду лучшая?
 

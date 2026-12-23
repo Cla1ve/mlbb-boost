@@ -53,15 +53,15 @@ Parts cost 1,890, assembly adds 180 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/esmeralda.webp)Esmeralda55.1%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
--   [![](/images/heroes/selena.webp)Selena53.4%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/valir.webp)Valir56.3%](https://boostmlbb.ru/en/heroes/valir.html#build)
+-   [![](/images/heroes/selena.webp)Selena53.4%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/lylia.webp)Lylia52.0%](https://boostmlbb.ru/en/heroes/lylia.html#build)
 -   [![](/images/heroes/xavier.webp)Xavier61.2%](https://boostmlbb.ru/en/heroes/xavier.html#build)
 -   [![](/images/heroes/estes.webp)Estes57.8%](https://boostmlbb.ru/en/heroes/estes.html#build)
 -   [![](/images/heroes/rafaela.webp)Rafaela61.0%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
 -   [![](/images/heroes/angela.webp)Angela56.5%](https://boostmlbb.ru/en/heroes/angela.html#build)
--   [![](/images/heroes/cecilion.webp)Cecilion54.1%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
 -   [![](/images/heroes/mathilda.webp)Mathilda53.7%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/cecilion.webp)Cecilion54.1%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
 -   [![](/images/heroes/cyclops.webp)Cyclops57.7%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi49.0%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
 -   [![](/images/heroes/dori.webp)Dori51.4%](https://boostmlbb.ru/en/heroes/dori.html#build)
@@ -110,4 +110,4 @@ What does Enchanted Talisman give?
 
 Which heroes build Enchanted Talisman?
 
-It is in the popular ranked builds of 13 heroes, among them Esmeralda, Selena, Valir, Lylia, Xavier and Estes.
+It is in the popular ranked builds of 13 heroes, among them Esmeralda, Valir, Selena, Lylia, Xavier and Estes.

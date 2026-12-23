@@ -1,6 +1,6 @@
 ---
 title: "Kaja MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.88% win rate, tier C."
+description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 49.82% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kaja.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-49.9%
+49.8%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-23.8%
+23.6%
 
 Mythical Glory, 7 days
 
 -   [**#54**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#16**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#17**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.2%**![](/images/ranks/Legend.webp)Legend
+1.  **50.7%**![](/images/ranks/Epic.webp)Epic
+2.  **50.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -461,7 +461,7 @@ Level "Ring of Order" first and take the ultimate whenever it is available. Stro
 
 What is Kaja’s win rate right now?
 
-49.88% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 22 December 2026.
+49.82% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Kaja play?
 
@@ -469,7 +469,7 @@ Support, played on roam.
 
 Is Kaja strong in the current meta?
 
-Tier C, #54 of 134 heroes and #9 among supports. In professional games over the last month Kaja is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 31.6% of matches (banned in 23.8%) and wins 49.9%.
+Tier C, #54 of 134 heroes and #9 among supports. In professional games over the last month Kaja is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 31.4% of matches (banned in 23.6%) and wins 49.8%.
 
 What is the best build for Kaja?
 

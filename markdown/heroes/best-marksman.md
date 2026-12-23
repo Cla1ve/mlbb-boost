@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие стрелки MLBB
 
-23 героя · Обновлено 22 декабря
+23 героя · Обновлено 23 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди стрелков сейчас лидируют Обсидия, Бруно и Кимми. Обсидия: 52,7% побед и бан в 66,2% матчей Мифической славы за 7 дней. В списке 23 героя, из них 3 в тире S или A.
+Среди стрелков сейчас лидируют Обсидия, Бруно и Кимми. Обсидия: 52,7% побед и бан в 65,7% матчей Мифической славы за 7 дней. В списке 23 героя, из них 3 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -35,7 +35,7 @@ A
 
 Баны
 
-66,2%
+65,7%
 
 [
 
@@ -89,7 +89,7 @@ A
 
 Баны
 
-1,8%
+2,0%
 
 [
 
@@ -135,7 +135,7 @@ A
 
 Победы
 
-47,6%
+47,5%
 
 Выбор
 
@@ -207,9 +207,9 @@ A
 
 2,1%
 
-66,2%
+65,7%
 
-38,0%
+36,4%
 
 2
 
@@ -221,9 +221,9 @@ A
 
 1,3%
 
-1,8%
+2,0%
 
-47,6%
+49,2%
 
 3
 
@@ -231,13 +231,13 @@ A
 
 A
 
-47,6%
+47,5%
 
 0,7%
 
 0,5%
 
-45,9%
+43,9%
 
 4
 
@@ -245,13 +245,13 @@ A
 
 B
 
-51,9%
+52,1%
 
 0,3%
 
-0,4%
+0,5%
 
-29,2%
+31,5%
 
 5
 
@@ -265,7 +265,7 @@ B
 
 0,5%
 
-24,3%
+24,8%
 
 6
 
@@ -273,13 +273,13 @@ B
 
 B
 
-47,9%
+47,8%
 
 0,9%
 
 0,2%
 
-24,2%
+23,7%
 
 7
 
@@ -293,7 +293,7 @@ B
 
 1,1%
 
-15,4%
+14,8%
 
 8
 
@@ -301,15 +301,29 @@ B
 
 C
 
-48,4%
+48,5%
 
 2,2%
 
 8,4%
 
-3,5%
+3,3%
 
 9
+
+[![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+
+C
+
+52,0%
+
+1,7%
+
+2,0%
+
+4,0%
+
+10
 
 [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
@@ -321,21 +335,7 @@ C
 
 0,2%
 
-8,8%
-
-10
-
-[![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
-
-C
-
-51,9%
-
-1,7%
-
-2,0%
-
-4,2%
+9,2%
 
 11
 
@@ -353,33 +353,47 @@ C
 
 12
 
-[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
-
-C
-
-48,5%
-
-1,1%
-
-1,5%
-
-3,7%
-
-13
-
 [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 D
 
-49,9%
+49,8%
 
 0,8%
 
 0,5%
 
-0,8%
+1,5%
+
+13
+
+[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+
+C
+
+48,6%
+
+1,1%
+
+1,5%
+
+3,6%
 
 14
+
+[![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+
+D
+
+50,5%
+
+0,7%
+
+0,6%
+
+1,1%
+
+15
 
 [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
@@ -391,35 +405,21 @@ D
 
 0,8%
 
-1,2%
+1,1%
 
-15
+16
 
 [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 
 D
 
-48,3%
+48,4%
 
 0,9%
 
 0,7%
 
 —
-
-16
-
-[![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
-
-D
-
-50,5%
-
-0,8%
-
-0,6%
-
-0,3%
 
 17
 
@@ -441,7 +441,7 @@ D
 
 D
 
-51,4%
+51,5%
 
 0,4%
 
@@ -455,13 +455,13 @@ D
 
 D
 
-45,9%
+45,8%
 
 0,2%
 
 0,1%
 
-0,6%
+0,5%
 
 20
 
@@ -469,7 +469,7 @@ D
 
 D
 
-51,5%
+51,6%
 
 0,3%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-52,2%
+52,1%
 
 0,2%
 
@@ -511,11 +511,11 @@ D
 
 D
 
-44,3%
+44,4%
 
 1,5%
 
-1,5%
+1,6%
 
 0,6%
 
@@ -534,12 +534,12 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/bruno.webp)Бруно54,8%](https://boostmlbb.ru/heroes/bruno.html)
-2.  [![](/images/heroes/edith.webp)Эдит53,9%](https://boostmlbb.ru/heroes/edith.html)
-3.  [![](/images/heroes/hanabi.webp)Ханаби53,6%](https://boostmlbb.ru/heroes/hanabi.html)
+1.  [![](/images/heroes/bruno.webp)Бруно55,1%](https://boostmlbb.ru/heroes/bruno.html)
+2.  [![](/images/heroes/edith.webp)Эдит53,8%](https://boostmlbb.ru/heroes/edith.html)
+3.  [![](/images/heroes/hanabi.webp)Ханаби53,5%](https://boostmlbb.ru/heroes/hanabi.html)
 4.  [![](/images/heroes/irithel.webp)Иритель52,8%](https://boostmlbb.ru/heroes/irithel.html)
-5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа52,2%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
-6.  [![](/images/heroes/natan.webp)Натан51,7%](https://boostmlbb.ru/heroes/natan.html)
+5.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа52,4%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+6.  [![](/images/heroes/natan.webp)Натан51,8%](https://boostmlbb.ru/heroes/natan.html)
 
 ## Кто обыгрывает стрелков
 
@@ -550,13 +550,13 @@ D
 3.  [![](/images/heroes/belerick.webp)Белерик4 из 23](https://boostmlbb.ru/heroes/belerick.html)
 4.  [![](/images/heroes/benedetta.webp)Бенедетта4 из 23](https://boostmlbb.ru/heroes/benedetta.html)
 5.  [![](/images/heroes/joy.webp)Джой4 из 23](https://boostmlbb.ru/heroes/joy.html)
-6.  [![](/images/heroes/wanwan.webp)Ванван4 из 23](https://boostmlbb.ru/heroes/wanwan.html)
+6.  [![](/images/heroes/karina.webp)Карина4 из 23](https://boostmlbb.ru/heroes/karina.html)
 
 ## Частые вопросы
 
 Кто лучший стрелок в MLBB сейчас?
 
-Обсидия: тир A, 52,7% побед, бан в 66,2% матчей Мифической славы за 7 дней. Следом идут Бруно и Кимми. Данные на 22 декабря 2026 года.
+Обсидия: тир A, 52,7% побед, бан в 65,7% матчей Мифической славы за 7 дней. Следом идут Бруно и Кимми. Данные на 23 декабря 2026 года.
 
 Что выбрать новичку среди стрелков?
 
@@ -564,11 +564,11 @@ D
 
 Каких стрелков чаще всего банят?
 
-Обсидия (66,2%), Лесли (8,4%) и Ханаби (2,0%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Обсидия (65,7%), Лесли (8,4%) и Бруно (2,0%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько стрелков в Mobile Legends?
 
-23 из 134 героев на 22 декабря 2026 года. В списке все герои роли «Стрелок».
+23 из 134 героев на 23 декабря 2026 года. В списке все герои роли «Стрелок».
 
 Какие предметы чаще всего собирают на стрелках?
 

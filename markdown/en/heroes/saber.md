@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-21.9%
+22.2%
 
 Mythical Glory, 7 days
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
 2.  **50.3%**![](/images/ranks/Legend.webp)Legend
-3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **51.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -417,7 +417,7 @@ Level "Orbiting Swords" first and take the ultimate whenever it is available. St
 
 What is Saber’s win rate right now?
 
-53.04% at Mythical Glory over the last 7 days and 51.13% across all ranks over 30 days, as of 22 December 2026.
+53.04% at Mythical Glory over the last 7 days and 51.07% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Saber play?
 
@@ -425,7 +425,7 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier C, #48 of 134 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 2.8% of them; at Mythical Glory over 7 days the hero is in the draft of 32.1% of matches (banned in 21.9%) and wins 53.0%.
+Tier C, #48 of 134 heroes and #9 among assassins. In professional games over the last month Saber is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 32.5% of matches (banned in 22.2%) and wins 53.0%.
 
 What is the best build for Saber?
 

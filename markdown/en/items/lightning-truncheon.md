@@ -47,8 +47,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/eudora.webp)Eudora55.8%](https://boostmlbb.ru/en/heroes/eudora.html#build)
 -   [![](/images/heroes/selena.webp)Selena55.9%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/valentina.webp)Valentina48.4%](https://boostmlbb.ru/en/heroes/valentina.html#build)
--   [![](/images/heroes/zetian.webp)Zetian57.7%](https://boostmlbb.ru/en/heroes/zetian.html#build)
 -   [![](/images/heroes/xavier.webp)Xavier53.4%](https://boostmlbb.ru/en/heroes/xavier.html#build)
+-   [![](/images/heroes/zetian.webp)Zetian57.7%](https://boostmlbb.ru/en/heroes/zetian.html#build)
 -   [![](/images/heroes/yve.webp)Yve53.9%](https://boostmlbb.ru/en/heroes/yve.html#build)
 -   [![](/images/heroes/novaria.webp)Novaria53.5%](https://boostmlbb.ru/en/heroes/novaria.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.0%](https://boostmlbb.ru/en/heroes/gusion.html#build)
@@ -86,4 +86,4 @@ What does Lightning Truncheon give?
 
 Which heroes build Lightning Truncheon?
 
-It is in the popular ranked builds of 17 heroes, among them Eudora, Selena, Valentina, Zetian, Xavier and Yve.
+It is in the popular ranked builds of 17 heroes, among them Eudora, Selena, Valentina, Xavier, Zetian and Yve.

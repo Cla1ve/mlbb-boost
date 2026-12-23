@@ -54,15 +54,15 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/belerick.webp)Belerick57.5%](https://boostmlbb.ru/en/heroes/belerick.html#build)
 -   [![](/images/heroes/uranus.webp)Uranus57.8%](https://boostmlbb.ru/en/heroes/uranus.html#build)
 -   [![](/images/heroes/minotaur.webp)Minotaur63.1%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
--   [![](/images/heroes/hylos.webp)Hylos57.1%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/khufra.webp)Khufra60.9%](https://boostmlbb.ru/en/heroes/khufra.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos57.1%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu55.3%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn59.8%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
+-   [![](/images/heroes/baxia.webp)Baxia55.2%](https://boostmlbb.ru/en/heroes/baxia.html#build)
 -   [![](/images/heroes/grock.webp)Grock51.0%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/khaleed.webp)Khaleed55.9%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
 -   [![](/images/heroes/chip.webp)Chip54.8%](https://boostmlbb.ru/en/heroes/chip.html#build)
 -   [![](/images/heroes/akai.webp)Akai55.4%](https://boostmlbb.ru/en/heroes/akai.html#build)
--   [![](/images/heroes/baxia.webp)Baxia55.2%](https://boostmlbb.ru/en/heroes/baxia.html#build)
 -   [![](/images/heroes/balmond.webp)Balmond51.3%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 -   [![](/images/heroes/lolita.webp)Lolita65.2%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
@@ -100,4 +100,4 @@ What does Chastise Pauldron give?
 
 Which heroes build Chastise Pauldron?
 
-It is in the popular ranked builds of 16 heroes, among them Carmilla, Atlas, Belerick, Uranus, Minotaur and Hylos.
+It is in the popular ranked builds of 16 heroes, among them Carmilla, Atlas, Belerick, Uranus, Minotaur and Khufra.

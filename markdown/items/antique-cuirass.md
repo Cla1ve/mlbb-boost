@@ -53,9 +53,9 @@ Antique Cuirass
 -   [![](/images/heroes/badang.webp)Баданг56,2%](https://boostmlbb.ru/heroes/badang.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги59,1%](https://boostmlbb.ru/heroes/diggie.html#build)
 -   [![](/images/heroes/johnson.webp)Джонсон55,8%](https://boostmlbb.ru/heroes/johnson.html#build)
+-   [![](/images/heroes/baxia.webp)Баксий49,8%](https://boostmlbb.ru/heroes/baxia.html#build)
 -   [![](/images/heroes/grock.webp)Грок53,9%](https://boostmlbb.ru/heroes/grock.html#build)
 -   [![](/images/heroes/chip.webp)Чип54,8%](https://boostmlbb.ru/heroes/chip.html#build)
--   [![](/images/heroes/baxia.webp)Баксий49,8%](https://boostmlbb.ru/heroes/baxia.html#build)
 -   [![](/images/heroes/franco.webp)Франко49,1%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## Изменения в патчах

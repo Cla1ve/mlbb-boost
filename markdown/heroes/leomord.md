@@ -1,6 +1,6 @@
 ---
 title: "Леоморд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,22% побед, тир C."
+description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 50,19% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/leomord.html
 language: ru
 ---
@@ -365,7 +365,7 @@ C
 
 ### Кого контрит Леоморд
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### С кем Леоморд выигрывает чаще
 
@@ -474,7 +474,7 @@ C
 
 Какой процент побед у Леоморда сейчас?
 
-50,22% в Мифической славе за последние 7 дней и 50,19% на всех рангах за 30 дней, данные на 22 декабря 2026 года.
+50,19% в Мифической славе за последние 7 дней и 50,21% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 
@@ -482,7 +482,7 @@ C
 
 Стоит ли брать Леоморда в текущей мете?
 
-Тир C, 64-е место из 134 героев и 20-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 3,2% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,2%) и выигрывает 50,2%.
+Тир C, 64-е место из 134 героев и 20-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 3,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,2%) и выигрывает 50,2%.
 
 Какая сборка на Леоморда лучшая?
 
