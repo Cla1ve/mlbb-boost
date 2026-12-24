@@ -1,6 +1,6 @@
 ---
 title: "Hayabusa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 47.76% win rate, tier C."
+description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 42.36% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hayabusa.html
 language: en
 ---
@@ -11,27 +11,27 @@ language: en
 
 # Hayabusa
 
-C
+D
 
 ![](/images/mlbb/filters/assassin.webp)Assassin![](/images/mlbb/filters/jungle.webp)Jungle
 
 Win rate
 
-47.8%
+42.4%
 
 Pick rate
 
-0.8%
+0.2%
 
 Ban rate
 
-0.7%
+0.1%
 
 Mythical Glory, 7 days
 
--   [**#68**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#16**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#14**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#82**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#17**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.3%**![](/images/ranks/Epic.webp)Epic
-2.  **48.0%**![](/images/ranks/Legend.webp)Legend
-3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
+2.  **48.1%**![](/images/ranks/Legend.webp)Legend
+3.  **47.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Hayabusa build
 
-Build 1pick-offBuild 2early gameBuild 3standardBuild 4Standard
+Build 1pick-offBuild 2early gameBuild 3standard
 
 ### Jungle · pick-off
 
-11,950 gold · from a previous patch
+11,950 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · early game
 
-11,400 gold · from a previous patch
+11,400 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Jungle · standard
 
-11,270 gold · from a previous patch
+11,270 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -186,42 +186,6 @@ Assassin
 -   ![](/images/mlbb/talents/133.webp)
 
     War Cry
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-### Standard
-
-11,330 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Temporal Reign
 
 
 #### Battle spell
@@ -372,7 +336,7 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 ### Who counters Hayabusa
 
-[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Hayabusa counters
 
@@ -447,7 +411,7 @@ Just then, lit up by a blinding flash of lightning, Hayabusa caught sight of Han
 
 Who counters Hayabusa in MLBB?
 
-Over the last 30 days the toughest opponents are Aamon, Yve, Zhuxin, Granger and X.Borg.
+Over the last 30 days the toughest opponents are Aamon, Yve, Granger, Zhuxin and X.Borg.
 
 How do you play Hayabusa?
 
@@ -455,7 +419,7 @@ Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is av
 
 What is Hayabusa’s win rate right now?
 
-47.76% at Mythical Glory over the last 7 days and 48.09% across all ranks over 30 days, as of 23 December 2026.
+42.36% at Mythical Glory over the last 7 days and 48.10% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -463,7 +427,7 @@ Assassin, played in the jungle.
 
 Is Hayabusa strong in the current meta?
 
-Tier C, #68 of 134 heroes and #14 among assassins. In professional games over the last month Hayabusa is picked or banned in 2.9% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.7%) and wins 47.8%.
+Tier D, #82 of 134 heroes and #17 among assassins. In professional games over the last month Hayabusa is picked or banned in 2.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 42.4%.
 
 What is the best build for Hayabusa?
 

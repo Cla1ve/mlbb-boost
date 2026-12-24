@@ -1,6 +1,6 @@
 ---
 title: "Carmilla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 52.24% win rate, tier S."
+description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 47.03% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/carmilla.html
 language: en
 ---
@@ -17,21 +17,21 @@ S
 
 Win rate
 
-52.2%
+47.0%
 
 Pick rate
 
-1.5%
+1.7%
 
 Ban rate
 
-34.3%
+39.7%
 
 Mythical Glory, 7 days
 
--   [**#6**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#2**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#4**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#5**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#1**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#3**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **54.7%**![](/images/ranks/Epic.webp)Epic
 2.  **52.9%**![](/images/ranks/Legend.webp)Legend
-3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **53.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Carmilla[All counters](https://boostmlbb.ru/#draft)
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Carmilla build
 
-Build 1Encourage, durabilityBuild 2Encourage, durabilityBuild 3anti burst, burstBuild 4standard
+Build 1Encourage, durabilityBuild 2Encourage, durabilityBuild 3anti burst, burst
 
 ### Roam · Encourage, durability
 
-10,790 gold · from a previous patch
+10,790 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
@@ -124,7 +124,7 @@ Petrify
 
 ### Roam · Encourage, durability
 
-11,380 gold · from a previous patch
+11,380 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
@@ -160,7 +160,7 @@ Petrify
 
 ### Roam · anti burst, burst
 
-11,270 gold · from a previous patch
+11,270 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
@@ -193,42 +193,6 @@ Tank
 ![](/images/mlbb/spells/20050.webp)
 
 Revitalize
-
-### Roam · standard
-
-11,310 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
-3.  [_3_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20001.webp)
-
-Common
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20070.webp)
-
-Petrify
 
 ## How to play Carmilla
 
@@ -389,7 +353,7 @@ Level "Crimson Flower" first and take the ultimate whenever it is available. Str
 
 What is Carmilla’s win rate right now?
 
-52.24% at Mythical Glory over the last 7 days and 52.93% across all ranks over 30 days, as of 23 December 2026.
+47.03% at Mythical Glory over the last 7 days and 52.95% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Carmilla play?
 
@@ -397,7 +361,7 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Carmilla strong in the current meta?
 
-Tier S, #6 of 134 heroes and #2 among tanks. In professional games over the last month Carmilla is picked or banned in 68.9% of them; at Mythical Glory over 7 days the hero is in the draft of 49.4% of matches (banned in 34.3%) and wins 52.2%.
+Tier S, #5 of 134 heroes and #1 among tanks. In professional games over the last month Carmilla is picked or banned in 67.5% of them; at Mythical Glory over 7 days the hero is in the draft of 56.9% of matches (banned in 39.7%) and wins 47.0%.
 
 What is the best build for Carmilla?
 

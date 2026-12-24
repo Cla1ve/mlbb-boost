@@ -1,6 +1,6 @@
 ---
 title: "Luo Yi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 45.42% win rate, tier D."
+description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 46.68% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/luo-yi.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.4%
+46.7%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.1%
+0.0%
 
 Mythical Glory, 7 days
 
--   [**#126**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#31**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#29**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#100**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#24**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#23**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -39,14 +39,14 @@ Mythical Glory, 7 days
 
 ### Luo Yi build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 3.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
 4.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
 5.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 6.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
-![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20140.webp)Flameshot
+![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Luo Yi build
 
@@ -88,9 +88,9 @@ Build 1burst, penetrationBuild 2control, cooldownBuild 3anti burst
 
 ### Mid · burst, penetration
 
-11,260 gold · from a previous patch
+11,260 gold · patch 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
 4.  [_4_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
@@ -103,9 +103,9 @@ Build 1burst, penetrationBuild 2control, cooldownBuild 3anti burst
 
 Mage
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Rupture
+    Inspire
 
 -   ![](/images/mlbb/talents/621.webp)
 
@@ -118,13 +118,13 @@ Mage
 
 #### Battle spell
 
-![](/images/mlbb/spells/20140.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Flameshot
+Flicker
 
 ### Mid · control, cooldown
 
-12,060 gold · from a previous patch
+12,060 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst
 
-10,840 gold · from a previous patch
+10,840 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -309,7 +309,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who counters Luo Yi
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Who Luo Yi counters
 
@@ -378,7 +378,7 @@ Since then, Luo Yi has closely connected her life with Yu Zhong. No matter where
 
 Who counters Luo Yi in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Popol and Kupa, Baxia, Fredrinn and Chip.
+Over the last 30 days the toughest opponents are Estes, Popol and Kupa, Baxia, Chip and Fredrinn.
 
 How do you play Luo Yi?
 
@@ -386,7 +386,7 @@ Level "Dispersion" first and take the ultimate whenever it is available. Even th
 
 What is Luo Yi’s win rate right now?
 
-45.42% at Mythical Glory over the last 7 days and 46.81% across all ranks over 30 days, as of 23 December 2026.
+46.68% at Mythical Glory over the last 7 days and 46.81% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Luo Yi play?
 
@@ -394,11 +394,11 @@ Mage, played in the Mid Lane.
 
 Is Luo Yi strong in the current meta?
 
-Tier D, #126 of 134 heroes and #31 among mages. In professional games over the last month Luo Yi is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 1.4% of matches (banned in 0.1%) and wins 45.4%.
+Tier D, #100 of 134 heroes and #24 among mages. In professional games over the last month Luo Yi is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 0.6% of matches (banned in 0.0%) and wins 46.7%.
 
 What is the best build for Luo Yi?
 
-A full build: Arcane Boots, Enchanted Talisman, Genius Wand, Sky Piercer, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition and Flameshot. Ranked players who build Sky Piercer, Enchanted Talisman and Glowing Wand first win 49.05% of matches.
+A full build: Magic Boots, Enchanted Talisman, Genius Wand, Sky Piercer, Holy Crystal and Divine Glaive, the Mage emblem with Inspire, Bargain Hunter and Lethal Ignition and Flicker. Ranked players who build Sky Piercer, Enchanted Talisman and Glowing Wand first win 49.05% of matches.
 
 When was Luo Yi last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Кайя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 49,82% побед, тир C."
+description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 42,60% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/kaja.html
 language: ru
 ---
@@ -11,26 +11,26 @@ language: ru
 
 # Кайя
 
-C
+D
 
 ![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
 
 Победы
 
-49,8%
+42,6%
 
 Выбор
 
-0,8%
+0,6%
 
 Баны
 
-23,6%
+15,8%
 
 Мифическая слава, 7 дней
 
--   [**№54**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№17**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№122**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№35**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **50,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кайю[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,15 +79,15 @@ C
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 ## Сборка на Кайю
 
-Сборка 1стандартСборка 2Поощрение, живучестьСборка 3стандартСборка 4стандарт
+Сборка 1стандартСборка 2Поощрение, живучестьСборка 3стандарт
 
 ### Роум · стандарт
 
-11 150 золота · из прошлого патча
+11 150 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
@@ -123,7 +123,7 @@ C
 
 ### Роум · Поощрение, живучесть
 
-10 950 золота · из прошлого патча
+10 950 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
@@ -159,7 +159,7 @@ C
 
 ### Роум · стандарт
 
-10 820 золота · из прошлого патча
+10 820 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -185,42 +185,6 @@ C
 -   ![](/images/mlbb/talents/132.webp)
 
     Квантовый заряд
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Роум · стандарт
-
-10 920 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
-6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
 
 
 #### Заклинание
@@ -368,7 +332,7 @@ C
 
 ### Кто контрит Кайю
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ### Кого контрит Кайя
 
@@ -455,7 +419,7 @@ C
 
 Кто контрит Кайю в MLBB?
 
-За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Альфа и Баксий.
+За последние 30 дней Кайю чаще всего обыгрывают Валир, Акай, Грок, Альфа и Глу.
 
 Как играть за Кайю?
 
@@ -463,7 +427,7 @@ C
 
 Какой процент побед у Кайи сейчас?
 
-49,82% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+42,60% в Мифической славе за последние 7 дней и 49,99% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Кайи?
 
@@ -471,7 +435,7 @@ C
 
 Стоит ли брать Кайю в текущей мете?
 
-Тир C, 54-е место из 134 героев и 9-е среди героев поддержки. В турнирах за последний месяц Кайю берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 31,4% матчей (бан 23,6%) и выигрывает 49,8%.
+Тир D, 122-е место из 134 героев и 15-е среди героев поддержки. В турнирах за последний месяц Кайю берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 22,2% матчей (бан 15,8%) и выигрывает 42,6%.
 
 Какая сборка на Кайю лучшая?
 

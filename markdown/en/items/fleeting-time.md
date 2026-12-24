@@ -47,15 +47,15 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/atlas.webp)Atlas52.6%](https://boostmlbb.ru/en/heroes/atlas.html#build)
 -   [![](/images/heroes/zetian.webp)Zetian57.0%](https://boostmlbb.ru/en/heroes/zetian.html#build)
 -   [![](/images/heroes/estes.webp)Estes57.8%](https://boostmlbb.ru/en/heroes/estes.html#build)
--   [![](/images/heroes/angela.webp)Angela55.8%](https://boostmlbb.ru/en/heroes/angela.html#build)
 -   [![](/images/heroes/floryn.webp)Floryn54.9%](https://boostmlbb.ru/en/heroes/floryn.html#build)
--   [![](/images/heroes/kaja.webp)Kaja56.3%](https://boostmlbb.ru/en/heroes/kaja.html#build)
 -   [![](/images/heroes/diggie.webp)Diggie63.1%](https://boostmlbb.ru/en/heroes/diggie.html#build)
--   [![](/images/heroes/tigreal.webp)Tigreal47.9%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
--   [![](/images/heroes/johnson.webp)Johnson51.9%](https://boostmlbb.ru/en/heroes/johnson.html#build)
+-   [![](/images/heroes/angela.webp)Angela55.8%](https://boostmlbb.ru/en/heroes/angela.html#build)
 -   [![](/images/heroes/chip.webp)Chip54.8%](https://boostmlbb.ru/en/heroes/chip.html#build)
--   [![](/images/heroes/akai.webp)Akai54.5%](https://boostmlbb.ru/en/heroes/akai.html#build)
+-   [![](/images/heroes/johnson.webp)Johnson51.9%](https://boostmlbb.ru/en/heroes/johnson.html#build)
 -   [![](/images/heroes/franco.webp)Franco47.6%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/akai.webp)Akai54.5%](https://boostmlbb.ru/en/heroes/akai.html#build)
+-   [![](/images/heroes/tigreal.webp)Tigreal47.9%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
+-   [![](/images/heroes/kaja.webp)Kaja56.3%](https://boostmlbb.ru/en/heroes/kaja.html#build)
 
 ## Story
 
@@ -81,4 +81,4 @@ What does Fleeting Time give?
 
 Which heroes build Fleeting Time?
 
-It is in the popular ranked builds of 13 heroes, among them Kalea, Atlas, Zetian, Estes, Angela and Floryn.
+It is in the popular ranked builds of 13 heroes, among them Kalea, Atlas, Zetian, Estes, Floryn and Diggie.

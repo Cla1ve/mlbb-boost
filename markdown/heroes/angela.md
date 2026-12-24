@@ -1,6 +1,6 @@
 ---
 title: "Ангела MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 49,73% побед, тир C."
+description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 41,39% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/angela.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-49,7%
+41,4%
 
 Выбор
 
@@ -25,12 +25,12 @@ C
 
 Баны
 
-11,7%
+17,4%
 
 Мифическая слава, 7 дней
 
 -   [**№51**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№15**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ C
 
 1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ангелу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,15 +79,15 @@ C
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Сборка на Ангелу
 
-Сборка 1БлагосклонностьСборка 2против лечения, живучестьСборка 3стандартСборка 4стандарт
+Сборка 1БлагосклонностьСборка 2против лечения, живучестьСборка 3стандарт
 
 ### Роум · Благосклонность
 
-11 710 золота · из прошлого патча
+11 710 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -123,7 +123,7 @@ C
 
 ### Роум · против лечения, живучесть
 
-10 650 золота · из прошлого патча
+10 650 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -159,7 +159,7 @@ C
 
 ### Роум · стандарт
 
-11 790 золота · из прошлого патча
+11 790 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -192,42 +192,6 @@ C
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Роум · стандарт
-
-11 710 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-6.  [_6_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Фокус-метка
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)
-
-Исцеление
 
 ## Как играть за Ангелу
 
@@ -406,7 +370,7 @@ C
 
 Какой процент побед у Ангелы сейчас?
 
-49,73% в Мифической славе за последние 7 дней и 49,96% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+41,39% в Мифической славе за последние 7 дней и 49,96% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Ангелы?
 
@@ -414,7 +378,7 @@ C
 
 Стоит ли брать Ангелу в текущей мете?
 
-Тир C, 51-е место из 134 героев и 7-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 2,4% игр; в Мифической славе за 7 дней герой попадает в драфт 31,1% матчей (бан 11,7%) и выигрывает 49,7%.
+Тир C, 51-е место из 134 героев и 9-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 2,3% игр; в Мифической славе за 7 дней герой попадает в драфт 36,2% матчей (бан 17,4%) и выигрывает 41,4%.
 
 Какая сборка на Ангелу лучшая?
 

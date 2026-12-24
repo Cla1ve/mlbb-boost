@@ -1,6 +1,6 @@
 ---
 title: "Минситтар MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 52,40% побед, тир D."
+description: "Минситтар, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минситтара. Боец, 44,65% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/minsitthar.html
 language: ru
 ---
@@ -17,20 +17,20 @@ D
 
 Победы
 
-52,4%
+44,6%
 
 Выбор
 
-0,6%
+0,4%
 
 Баны
 
-2,8%
+0,9%
 
 Мифическая слава, 7 дней
 
--   [**№88**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№27**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№131**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№42**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -43,7 +43,7 @@ D
 3.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 4.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
 5.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-6.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 ![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20100.webp)Вспышка
 
@@ -59,7 +59,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **54,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **54,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,8%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -79,22 +79,22 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Минситтара
 
-Сборка 1уронСборка 2живучестьСборка 3МаскировкаСборка 4крит, урон
+Сборка 1уронСборка 2живучестьСборка 3Маскировка
 
 ### Опыт · урон
 
-11 060 золота · из прошлого патча
+11 030 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
 5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Эмблема и таланты
 
@@ -123,7 +123,7 @@ D
 
 ### Опыт · живучесть
 
-10 750 золота · из прошлого патча
+10 750 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -159,7 +159,7 @@ D
 
 ### Роум · Маскировка
 
-10 600 золота · из прошлого патча
+10 600 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -185,42 +185,6 @@ D
 -   ![](/images/mlbb/talents/331.webp)
 
     Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Опыт · крит, урон
-
-10 880 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-2.  [_2_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
-3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
-5.  [_5_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-6.  [_6_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/133.webp)
-
-    Боевой клич
 
 
 #### Заклинание
@@ -439,7 +403,7 @@ D
 
 Какой процент побед у Минситтара сейчас?
 
-52,40% в Мифической славе за последние 7 дней и 52,88% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+44,65% в Мифической славе за последние 7 дней и 52,93% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Минситтара?
 
@@ -447,11 +411,11 @@ D
 
 Стоит ли брать Минситтара в текущей мете?
 
-Тир D, 88-е место из 134 героев и 27-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 2,8%) и выигрывает 52,4%.
+Тир D, 131-е место из 134 героев и 42-е среди бойцов. В турнирах за последний месяц Минситтара берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,6% матчей (бан 0,9%) и выигрывает 44,6%.
 
 Какая сборка на Минситтара лучшая?
 
-Полная сборка: «Прочные сапоги», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Трезубец» и «Злобный рык»; эмблема стрелка с талантами «Проворность», «Мастер-убийца» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,02% матчей.
+Полная сборка: «Прочные сапоги», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Трезубец» и «Золотой метеор»; эмблема стрелка с талантами «Проворность», «Мастер-убийца» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Меч охотника на демонов» и «Золотой посох» выигрывают 59,02% матчей.
 
 Когда последний раз меняли Минситтара?
 

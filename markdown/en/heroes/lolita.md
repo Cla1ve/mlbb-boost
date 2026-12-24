@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 54.36% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 58.92% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-54.4%
+58.9%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.2%
+0.5%
 
 Mythical Glory, 7 days
 
--   [**#128**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#111**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#34**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#32**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -44,7 +44,7 @@ Mythical Glory, 7 days
 3.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
 4.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 5.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+6.  [![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
 
 ![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20050.webp)Revitalize
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **55.7%**![](/images/ranks/Epic.webp)Epic
-2.  **55.4%**![](/images/ranks/Legend.webp)Legend
+2.  **55.5%**![](/images/ranks/Legend.webp)Legend
 3.  **55.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Lolita build
 
@@ -88,14 +88,14 @@ Build 1Favor, utilityBuild 2Conceal, pick-offBuild 3anti basic attacks
 
 ### Roam · Favor, utility
 
-11,040 gold · from a previous patch
+10,420 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
 3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
 4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
 
 #### Emblem and talents
 
@@ -124,7 +124,7 @@ Revitalize
 
 ### Roam · Conceal, pick-off
 
-10,570 gold · from a previous patch
+10,570 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -147,9 +147,9 @@ Support
 
     Pull Yourself Together
 
--   ![](/images/mlbb/talents/831.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Focusing Mark
+    Concussive Blast
 
 
 #### Battle spell
@@ -160,7 +160,7 @@ Flicker
 
 ### Roam · anti basic attacks
 
-10,450 gold · from a previous patch
+10,450 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -421,7 +421,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Stron
 
 What is Lolita’s win rate right now?
 
-54.36% at Mythical Glory over the last 7 days and 54.38% across all ranks over 30 days, as of 23 December 2026.
+58.92% at Mythical Glory over the last 7 days and 54.45% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Lolita play?
 
@@ -429,11 +429,11 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #128 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 54.4%.
+Tier D, #111 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.5%) and wins 58.9%.
 
 What is the best build for Lolita?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Dominance Ice, Flask of the Oasis and Chastise Pauldron first win 65.21% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Radiant Armor, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Dominance Ice, Flask of the Oasis and Chastise Pauldron first win 65.21% of matches.
 
 When was Lolita last changed?
 

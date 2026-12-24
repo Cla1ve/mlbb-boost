@@ -1,6 +1,6 @@
 ---
 title: "Кармилла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кармилла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кармиллу. Танк и поддержка, 52,24% побед, тир S."
+description: "Кармилла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кармиллу. Танк и поддержка, 47,03% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/carmilla.html
 language: ru
 ---
@@ -17,21 +17,21 @@ S
 
 Победы
 
-52,2%
+47,0%
 
 Выбор
 
-1,5%
+1,7%
 
 Баны
 
-34,3%
+39,7%
 
 Мифическая слава, 7 дней
 
--   [**№6**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№2**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№4**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№5**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№1**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№3**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ S
 
 1.  **54,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **53,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кармиллу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,15 +80,15 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Сборка на Кармиллу
 
-Сборка 1Поощрение, живучестьСборка 2Поощрение, живучестьСборка 3против взрывного урона, взрывной уронСборка 4стандарт
+Сборка 1Поощрение, живучестьСборка 2Поощрение, живучестьСборка 3против взрывного урона, взрывной урон
 
 ### Роум · Поощрение, живучесть
 
-10 790 золота · из прошлого патча
+10 790 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
@@ -124,7 +124,7 @@ S
 
 ### Роум · Поощрение, живучесть
 
-11 380 золота · из прошлого патча
+11 380 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
@@ -160,7 +160,7 @@ S
 
 ### Роум · против взрывного урона, взрывной урон
 
-11 270 золота · из прошлого патча
+11 270 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
@@ -193,42 +193,6 @@ S
 ![](/images/mlbb/spells/20050.webp)
 
 Исцеление
-
-### Роум · стандарт
-
-11 310 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
-3.  [_3_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20001.webp)
-
-Обычная эмблема
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)
-
-Оцепенение
 
 ## Как играть за Кармиллу
 
@@ -389,7 +353,7 @@ S
 
 Какой процент побед у Кармиллы сейчас?
 
-52,24% в Мифической славе за последние 7 дней и 52,93% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+47,03% в Мифической славе за последние 7 дней и 52,95% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Кармиллы?
 
@@ -397,7 +361,7 @@ S
 
 Стоит ли брать Кармиллу в текущей мете?
 
-Тир S, 6-е место из 134 героев и 2-е среди танков. В турнирах за последний месяц Кармиллу берут или банят в 68,9% игр; в Мифической славе за 7 дней герой попадает в драфт 49,4% матчей (бан 34,3%) и выигрывает 52,2%.
+Тир S, 5-е место из 134 героев и 1-е среди танков. В турнирах за последний месяц Кармиллу берут или банят в 67,5% игр; в Мифической славе за 7 дней герой попадает в драфт 56,9% матчей (бан 39,7%) и выигрывает 47,0%.
 
 Какая сборка на Кармиллу лучшая?
 

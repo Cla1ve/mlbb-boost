@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 52.19% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 48.80% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -17,21 +17,21 @@ A
 
 Win rate
 
-52.2%
+48.8%
 
 Pick rate
 
-0.6%
+0.5%
 
 Ban rate
 
-1.9%
+0.6%
 
 Mythical Glory, 7 days
 
--   [**#21**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#22**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#6**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#8**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#9**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.5%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.7%**![](/images/ranks/Legend.webp)Legend
+3.  **51.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Barats[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
+[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ## Barats build
 
-Build 1durabilityBuild 2anti healing, durabilityBuild 3ConcealBuild 4early game
+Build 1durabilityBuild 2anti healing, durabilityBuild 3Conceal
 
 ### Jungle · durability
 
-11,330 gold · from a previous patch
+11,330 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · anti healing, durability
 
-11,320 gold · from a previous patch
+11,320 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Roam · Conceal
 
-11,080 gold · from a previous patch
+11,080 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -193,42 +193,6 @@ Tank
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### EXP · early game
-
-11,740 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20001.webp)
-
-Common
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/133.webp)
-
-    War Cry
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20070.webp)
-
-Petrify
 
 ## How to play Barats
 
@@ -419,7 +383,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-52.19% at Mythical Glory over the last 7 days and 51.59% across all ranks over 30 days, as of 23 December 2026.
+48.80% at Mythical Glory over the last 7 days and 51.56% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Barats play?
 
@@ -427,7 +391,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #21 of 134 heroes and #8 among tanks. In professional games over the last month Barats is picked or banned in 36.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 1.9%) and wins 52.2%.
+Tier A, #22 of 134 heroes and #9 among tanks. In professional games over the last month Barats is picked or banned in 38.6% of them; at Mythical Glory over 7 days the hero is in the draft of 5.7% of matches (banned in 0.6%) and wins 48.8%.
 
 What is the best build for Barats?
 

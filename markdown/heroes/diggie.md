@@ -1,6 +1,6 @@
 ---
 title: "Дигги MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 55,73% побед, тир D."
+description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 52,25% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/diggie.html
 language: ru
 ---
@@ -11,26 +11,26 @@ language: ru
 
 # Дигги
 
-D
+B
 
 ![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
 
 Победы
 
-55,7%
+52,3%
 
 Выбор
 
-0,3%
+0,4%
 
 Баны
 
-6,6%
+54,5%
 
 Мифическая слава, 7 дней
 
--   [**№72**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№22**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№42**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№12**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ D
 
 1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **53,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **56,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дигги[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ D
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Сборка на Дигги
 
@@ -87,7 +87,7 @@ D
 
 ### Роум · вампиризм
 
-11 390 золота · из прошлого патча
+11 390 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -123,7 +123,7 @@ D
 
 ### Роум · стандарт
 
-11 040 золота · из прошлого патча
+11 040 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -159,13 +159,13 @@ D
 
 ### Роум · против взрывного урона
 
-10 990 золота · из прошлого патча
+11 250 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
 3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
 4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
 
 #### Эмблема и таланты
@@ -341,7 +341,7 @@ D
 
 Какой процент побед у Дигги сейчас?
 
-55,73% в Мифической славе за последние 7 дней и 55,37% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+52,25% в Мифической славе за последние 7 дней и 55,41% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Дигги?
 
@@ -349,7 +349,7 @@ D
 
 Стоит ли брать Дигги в текущей мете?
 
-Тир D, 72-е место из 134 героев и 11-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 9,3% матчей (бан 6,6%) и выигрывает 55,7%.
+Тир B, 42-е место из 134 героев и 8-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 58,3% матчей (бан 54,5%) и выигрывает 52,3%.
 
 Какая сборка на Дигги лучшая?
 

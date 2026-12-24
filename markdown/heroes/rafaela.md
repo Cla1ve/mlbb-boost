@@ -1,6 +1,6 @@
 ---
 title: "Рафаэль MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,77% побед, тир B."
+description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 52,67% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/rafaela.html
 language: ru
 ---
@@ -17,21 +17,21 @@ B
 
 Победы
 
-53,8%
+52,7%
 
 Выбор
 
-0,7%
+1,5%
 
 Баны
 
-7,0%
+9,3%
 
 Мифическая слава, 7 дней
 
--   [**№42**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№9**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
--   [**№12**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№36**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№8**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№10**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,10 +61,10 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **55,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,4%**![](/images/ranks/Legend.webp)Легенда
+2.  **54,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **54,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **53,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Рафаэль[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,15 +80,15 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Сборка на Рафаэль
 
-Сборка 1контрольСборка 2БлагосклонностьСборка 3против лечения, вампиризм
+Сборка 1стандартСборка 2ПоощрениеСборка 3против лечения, живучесть
 
-### Роум · контроль
+### Роум · стандарт
 
-10 900 золота · из прошлого патча
+10 900 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -111,9 +111,9 @@ B
 
     Благословение природы
 
--   ![](/images/mlbb/talents/831.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Фокус-метка
+    Нечестивая ярость
 
 
 #### Заклинание
@@ -122,9 +122,9 @@ B
 
 Спринт
 
-### Роум · Благосклонность
+### Роум · Поощрение
 
-11 030 золота · из прошлого патча
+11 030 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -158,9 +158,9 @@ B
 
 Вспышка
 
-### Роум · против лечения, вампиризм
+### Роум · против лечения, живучесть
 
-10 650 золота · из прошлого патча
+10 650 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -331,7 +331,7 @@ B
 
 ### Кого контрит Рафаэль
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
 ### С кем Рафаэль выигрывает чаще
 
@@ -414,19 +414,19 @@ B
 
 Какой процент побед у Рафаэль сейчас?
 
-53,77% в Мифической славе за последние 7 дней и 54,21% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+52,67% в Мифической славе за последние 7 дней и 54,28% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Рафаэль?
 
-Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (35%) — доля от всех выходов героя за 60 дней.
+Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (36%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Рафаэль в текущей мете?
 
-Тир B, 42-е место из 134 героев и 6-е среди героев поддержки. В турнирах за последний месяц Рафаэль берут или банят в 16,4% игр; в Мифической славе за 7 дней герой попадает в драфт 14,3% матчей (бан 7,0%) и выигрывает 53,8%.
+Тир B, 36-е место из 134 героев и 5-е среди героев поддержки. В турнирах за последний месяц Рафаэль берут или банят в 16,7% игр; в Мифической славе за 7 дней герой попадает в драфт 24,4% матчей (бан 9,3%) и выигрывает 52,7%.
 
 Какая сборка на Рафаэль лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Зачарованный талисман», «Фляга Оазиса», «Жезл снежной королевы», «Кровавые крылья» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Фокус-метка»; заклинание «Спринт». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Крылья королевы» выигрывают 61,02% матчей.
+Полная сборка: «Сапоги-скороходы», «Зачарованный талисман», «Фляга Оазиса», «Жезл снежной королевы», «Кровавые крылья» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Спринт». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Крылья королевы» выигрывают 61,02% матчей.
 
 Когда последний раз меняли Рафаэль?
 

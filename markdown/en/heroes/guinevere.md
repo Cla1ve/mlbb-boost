@@ -1,6 +1,6 @@
 ---
 title: "Guinevere MLBB guide: build, combos and counters | MLBB Boost"
-description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.59% win rate, tier C."
+description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 48.94% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/guinevere.html
 language: en
 ---
@@ -17,20 +17,20 @@ C
 
 Win rate
 
-51.6%
+48.9%
 
 Pick rate
 
-1.4%
+1.9%
 
 Ban rate
 
-2.1%
+6.4%
 
 Mythical Glory, 7 days
 
--   [**#62**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#19**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#56**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **53.8%**![](/images/ranks/Epic.webp)Epic
 2.  **53.3%**![](/images/ranks/Legend.webp)Legend
-3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
+3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,15 +79,15 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Guinevere build
 
-Build 1burst, durabilityBuild 2pick-offBuild 3durability, pick-offBuild 4standard
+Build 1burst, durabilityBuild 2pick-offBuild 3durability, pick-off
 
 ### EXP · burst, durability
 
-10,940 gold · from a previous patch
+10,940 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Jungle · pick-off
 
-10,940 gold · from a previous patch
+10,940 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
@@ -138,9 +138,9 @@ Flicker
 
 Mage
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/112.webp)
 
-    Thrill
+    Swift
 
 -   ![](/images/mlbb/talents/122.webp)
 
@@ -159,7 +159,7 @@ Retribution
 
 ### Roam · durability, pick-off
 
-11,240 gold · from a previous patch
+11,240 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -185,42 +185,6 @@ Tank
 -   ![](/images/mlbb/talents/731.webp)
 
     Brave Smite
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### EXP · standard
-
-11,040 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
 
 
 #### Battle spell
@@ -380,7 +344,7 @@ Level "Energy Wave" first and take the ultimate whenever it is available. Strong
 
 What is Guinevere’s win rate right now?
 
-51.59% at Mythical Glory over the last 7 days and 52.03% across all ranks over 30 days, as of 23 December 2026.
+48.94% at Mythical Glory over the last 7 days and 52.12% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Guinevere play?
 
@@ -388,7 +352,7 @@ Fighter, played in the EXP Lane.
 
 Is Guinevere strong in the current meta?
 
-Tier C, #62 of 134 heroes and #19 among fighters. In professional games over the last month Guinevere is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 15.8% of matches (banned in 2.1%) and wins 51.6%.
+Tier C, #56 of 134 heroes and #16 among fighters. In professional games over the last month Guinevere is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 25.6% of matches (banned in 6.4%) and wins 48.9%.
 
 What is the best build for Guinevere?
 

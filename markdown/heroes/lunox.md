@@ -1,6 +1,6 @@
 ---
 title: "Люнокс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 51,91% побед, тир B."
+description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 52,00% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/lunox.html
 language: ru
 ---
@@ -11,28 +11,28 @@ language: ru
 
 # Люнокс
 
-B
+A
 
 ![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия![](/images/mlbb/filters/jungle.webp)Лесв турнирах
 
 Победы
 
-51,9%
+52,0%
 
 Выбор
 
-0,9%
+2,0%
 
 Баны
 
-2,2%
+3,9%
 
 Мифическая слава, 7 дней
 
--   [**№34**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№27**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№8**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№12**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№10**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№8**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№6**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -69,8 +69,8 @@ B
 
 ### Кто контрит Люнокс[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
@@ -81,15 +81,15 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Люнокс
 
-Сборка 1проникновениеСборка 2живучесть, вампиризмСборка 3вампиризм, перезарядкаСборка 4ранний темп, поздняя игра
+Сборка 1проникновениеСборка 2живучесть, вампиризмСборка 3вампиризм, перезарядка
 
 ### Мид · проникновение
 
-11 440 золота · из прошлого патча
+11 440 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
@@ -125,7 +125,7 @@ B
 
 ### Мид · живучесть, вампиризм
 
-10 350 золота · из прошлого патча
+10 350 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
@@ -161,7 +161,7 @@ B
 
 ### Лес · вампиризм, перезарядка
 
-11 780 золота · из прошлого патча
+11 780 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -194,42 +194,6 @@ B
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
-
-### Мид · ранний темп, поздняя игра
-
-11 520 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ## Как играть за Люнокс
 
@@ -364,11 +328,11 @@ B
 
 ### Кто контрит Люнокс
 
-[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ### Кого контрит Люнокс
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### С кем Люнокс выигрывает чаще
 
@@ -405,7 +369,7 @@ B
 
 Кто контрит Люнокс в MLBB?
 
-За последние 30 дней Люнокс чаще всего обыгрывают Ванван, Глу, Кайя, Карина и Эсмеральда.
+За последние 30 дней Люнокс чаще всего обыгрывают Глу, Ванван, Кайя, Карина и Эсмеральда.
 
 Как играть за Люнокс?
 
@@ -413,7 +377,7 @@ B
 
 Какой процент побед у Люнокс сейчас?
 
-51,91% в Мифической славе за последние 7 дней и 52,14% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+52,00% в Мифической славе за последние 7 дней и 52,13% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Люнокс?
 
@@ -421,7 +385,7 @@ B
 
 Стоит ли брать Люнокс в текущей мете?
 
-Тир B, 34-е место из 134 героев и 12-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 24,9% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 2,2%) и выигрывает 51,9%.
+Тир A, 27-е место из 134 героев и 8-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 27,6% игр; в Мифической славе за 7 дней герой попадает в драфт 23,9% матчей (бан 3,9%) и выигрывает 52,0%.
 
 Какая сборка на Люнокс лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Чонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,69% побед, тир B."
+description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 47,87% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yu-zhong.html
 language: ru
 ---
@@ -17,20 +17,20 @@ B
 
 Победы
 
-48,7%
+47,9%
 
 Выбор
 
-0,8%
+1,1%
 
 Баны
 
-0,4%
+1,3%
 
 Мифическая слава, 7 дней
 
 -   [**№47**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№12**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -79,15 +79,15 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
 ## Сборка на Чонга
 
-Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3уронСборка 4живучесть
+Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3урон
 
 ### Опыт · вампиризм
 
-11 010 золота · из прошлого патча
+11 010 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -123,7 +123,7 @@ B
 
 ### Опыт · против лечения, живучесть
 
-11 040 золота · из прошлого патча
+11 040 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -159,7 +159,7 @@ B
 
 ### Опыт · урон
 
-11 190 золота · из прошлого патча
+11 190 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -174,9 +174,9 @@ B
 
 Эмблема бойца
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Разрыв
+    Трепет
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -185,42 +185,6 @@ B
 -   ![](/images/mlbb/talents/133.webp)
 
     Боевой клич
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)
-
-Оцепенение
-
-### Опыт · живучесть
-
-10 820 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
 
 
 #### Заклинание
@@ -418,7 +382,7 @@ B
 
 Какой процент побед у Чонга сейчас?
 
-48,69% в Мифической славе за последние 7 дней и 49,20% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+47,87% в Мифической славе за последние 7 дней и 49,23% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Чонга?
 
@@ -426,7 +390,7 @@ B
 
 Стоит ли брать Чонга в текущей мете?
 
-Тир B, 47-е место из 134 героев и 15-е среди бойцов. В турнирах за последний месяц Чонга берут или банят в 14,2% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,4%) и выигрывает 48,7%.
+Тир B, 47-е место из 134 героев и 12-е среди бойцов. В турнирах за последний месяц Чонга берут или банят в 13,0% игр; в Мифической славе за 7 дней герой попадает в драфт 12,0% матчей (бан 1,3%) и выигрывает 47,9%.
 
 Какая сборка на Чонга лучшая?
 

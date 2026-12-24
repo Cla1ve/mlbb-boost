@@ -1,6 +1,6 @@
 ---
 title: "Лапу-Лапу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 47,27% побед, тир D."
+description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 45,94% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lapu-lapu.html
 language: ru
 ---
@@ -17,19 +17,19 @@ D
 
 Победы
 
-47,3%
+45,9%
 
 Выбор
 
-0,4%
+0,8%
 
 Баны
 
-0,1%
+0,3%
 
 Мифическая слава, 7 дней
 
--   [**№76**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№81**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№23**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -40,10 +40,10 @@ D
 
 1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-4.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-6.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+3.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 
 ![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
 
@@ -69,9 +69,9 @@ D
 
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
--   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,22 +79,22 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Лапу-Лапу
 
-Сборка 1вампиризмСборка 2живучестьСборка 3живучестьСборка 4стандарт
+Сборка 1вампиризмСборка 2живучестьСборка 3живучесть
 
 ### Опыт · вампиризм
 
-10 950 золота · из прошлого патча
+11 040 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 
 #### Эмблема и таланты
 
@@ -123,7 +123,7 @@ D
 
 ### Опыт · живучесть
 
-11 060 золота · из прошлого патча
+11 060 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -159,7 +159,7 @@ D
 
 ### Лес · живучесть
 
-11 260 золота · из прошлого патча
+11 260 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -192,42 +192,6 @@ D
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
-
-### Опыт · стандарт
-
-9 400 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2004.webp)Молот гнева](https://boostmlbb.ru/items/fury-hammer.html)
-2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ## Как играть за Лапу-Лапу
 
@@ -340,7 +304,7 @@ D
 
 ### Кто контрит Лапу-Лапу
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Кого контрит Лапу-Лапу
 
@@ -407,7 +371,7 @@ D
 
 Кто контрит Лапу-Лапу в MLBB?
 
-За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Зилонг, Аргус и Дори.
+За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Аргус, Тигрил и Зилонг.
 
 Как играть за Лапу-Лапу?
 
@@ -415,7 +379,7 @@ D
 
 Какой процент побед у Лапу-Лапу сейчас?
 
-47,27% в Мифической славе за последние 7 дней и 48,93% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+45,94% в Мифической славе за последние 7 дней и 49,05% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Лапу-Лапу?
 
@@ -423,11 +387,11 @@ D
 
 Стоит ли брать Лапу-Лапу в текущей мете?
 
-Тир D, 76-е место из 134 героев и 23-е среди бойцов. В турнирах за последний месяц Лапу-Лапу берут или банят в 2,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 0,1%) и выигрывает 47,3%.
+Тир D, 81-е место из 134 героев и 23-е среди бойцов. В турнирах за последний месяц Лапу-Лапу берут или банят в 2,8% игр; в Мифической славе за 7 дней герой попадает в драфт 8,5% матчей (бан 0,3%) и выигрывает 45,9%.
 
 Какая сборка на Лапу-Лапу лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Господство льда» и «Оракул»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Наплечник наказания» выигрывают 55,34% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Господство льда», «Оракул» и «Наплечник наказания»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Наплечник наказания» выигрывают 55,34% матчей.
 
 Когда последний раз меняли Лапу-Лапу?
 

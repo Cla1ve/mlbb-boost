@@ -1,6 +1,6 @@
 ---
 title: "Госсен MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,28% побед, тир D."
+description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 50,23% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gusion.html
 language: ru
 ---
@@ -17,22 +17,22 @@ D
 
 Победы
 
-48,3%
+50,2%
 
 Выбор
 
-1,3%
+0,8%
 
 Баны
 
-2,2%
+0,6%
 
 Мифическая слава, 7 дней
 
--   [**№71**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№17**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№15**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№16**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№87**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№21**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№20**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№21**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -84,15 +84,15 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
 
 ## Сборка на Госсена
 
-Сборка 1взрывной уронСборка 2взрывной уронСборка 3ранний темпСборка 4стандарт
+Сборка 1взрывной уронСборка 2взрывной уронСборка 3ранний темп
 
 ### Лес · взрывной урон
 
-11 850 золота · из прошлого патча
+11 850 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -128,7 +128,7 @@ D
 
 ### Мид · взрывной урон
 
-12 040 золота · из прошлого патча
+12 040 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -164,7 +164,7 @@ D
 
 ### Лес · ранний темп
 
-11 440 золота · из прошлого патча
+11 440 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -187,45 +187,9 @@ D
 
     Опытный охотник
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
-
-### Лес · стандарт
-
-12 040 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Фатальность
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
+    Нечестивая ярость
 
 
 #### Заклинание
@@ -418,7 +382,7 @@ D
 
 Какой процент побед у Госсена сейчас?
 
-48,28% в Мифической славе за последние 7 дней и 48,63% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+50,23% в Мифической славе за последние 7 дней и 48,62% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Госсена?
 
@@ -426,7 +390,7 @@ D
 
 Стоит ли брать Госсена в текущей мете?
 
-Тир D, 71-е место из 134 героев и 15-е среди убийц. В турнирах за последний месяц Госсена берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,9% матчей (бан 2,2%) и выигрывает 48,3%.
+Тир D, 87-е место из 134 героев и 20-е среди убийц. В турнирах за последний месяц Госсена берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,5% матчей (бан 0,6%) и выигрывает 50,2%.
 
 Какая сборка на Госсена лучшая?
 

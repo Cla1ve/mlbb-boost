@@ -54,10 +54,10 @@ Malefic Gun
 -   [![](/images/heroes/bruno.webp)Бруно62,9%](https://boostmlbb.ru/heroes/bruno.html#build)
 -   [![](/images/heroes/clint.webp)Клинт51,7%](https://boostmlbb.ru/heroes/clint.html#build)
 -   [![](/images/heroes/brody.webp)Броуди55,6%](https://boostmlbb.ru/heroes/brody.html#build)
--   [![](/images/heroes/lesley.webp)Лесли57,0%](https://boostmlbb.ru/heroes/lesley.html#build)
--   [![](/images/heroes/miya.webp)Мия56,3%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/beatrix.webp)Беатрис55,6%](https://boostmlbb.ru/heroes/beatrix.html#build)
+-   [![](/images/heroes/lesley.webp)Лесли57,0%](https://boostmlbb.ru/heroes/lesley.html#build)
 -   [![](/images/heroes/ixia.webp)Иксия56,1%](https://boostmlbb.ru/heroes/ixia.html#build)
+-   [![](/images/heroes/miya.webp)Мия56,3%](https://boostmlbb.ru/heroes/miya.html#build)
 
 ## История
 
@@ -83,4 +83,4 @@ Malefic Gun
 
 Каким героям собирать предмет «Губительный пулемет»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Бруно, Клинт, Броуди, Лесли, Мия и Беатрис.
+Предмет есть в популярных сборках 7 героев в рейтинге, среди них Бруно, Клинт, Броуди, Беатрис, Лесли и Иксия.

@@ -1,6 +1,6 @@
 ---
 title: "Хилос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 48,11% побед, тир D."
+description: "Хилос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хилоса. Танк, 45,21% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hylos.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-48,1%
+45,2%
 
 Выбор
 
-0,2%
+0,1%
 
 Баны
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№70**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№21**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№77**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№22**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,18 +61,18 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
+2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хилоса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
--   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+-   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,15 +80,15 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Сборка на Хилоса
 
-Сборка 1стандартСборка 2стандартСборка 3МаскировкаСборка 4стандарт
+Сборка 1стандартСборка 2стандартСборка 3Маскировка
 
 ### Лес · стандарт
 
-10 990 золота · из прошлого патча
+10 990 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -124,50 +124,14 @@ D
 
 ### Роум · стандарт
 
-10 830 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Прочность
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)
-
-Исцеление
-
-### Роум · Маскировка
-
-10 720 золота · из прошлого патча
+10 780 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
 3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
 
 #### Эмблема и таланты
 
@@ -194,16 +158,16 @@ D
 
 Исцеление
 
-### Опыт · стандарт
+### Роум · Маскировка
 
-11 070 золота · из прошлого патча
+10 720 золота · патч 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-3.  [_3_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-6.  [_6_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -211,9 +175,9 @@ D
 
 Эмблема танка
 
--   ![](/images/mlbb/talents/311.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Живучесть
+    Ловкость
 
 -   ![](/images/mlbb/talents/321.webp)
 
@@ -342,11 +306,11 @@ D
 
 ### Кто контрит Хилоса
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Кого контрит Хилос
 
-[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Хилос выигрывает чаще
 
@@ -381,7 +345,7 @@ D
 
 Кто контрит Хилоса в MLBB?
 
-За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Вэйл, Нана, Джонсон и Гатоткача.
+За последние 30 дней Хилоса чаще всего обыгрывают Лейла, Нана, Вэйл, Джонсон и Сильвана.
 
 Как играть за Хилоса?
 
@@ -389,7 +353,7 @@ D
 
 Какой процент побед у Хилоса сейчас?
 
-48,11% в Мифической славе за последние 7 дней и 48,83% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+45,21% в Мифической славе за последние 7 дней и 48,86% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Хилоса?
 
@@ -397,7 +361,7 @@ D
 
 Стоит ли брать Хилоса в текущей мете?
 
-Тир D, 70-е место из 134 героев и 14-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 48,1%.
+Тир D, 77-е место из 134 героев и 16-е среди танков. В турнирах за последний месяц Хилоса берут или банят в 4,4% игр; в Мифической славе за 7 дней герой попадает в драфт 1,1% матчей (бан 0,1%) и выигрывает 45,2%.
 
 Какая сборка на Хилоса лучшая?
 

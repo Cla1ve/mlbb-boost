@@ -1,6 +1,6 @@
 ---
 title: "Yve MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 50.06% win rate, tier B."
+description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 55.00% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/yve.html
 language: en
 ---
@@ -17,11 +17,11 @@ B
 
 Win rate
 
-50.1%
+55.0%
 
 Pick rate
 
-0.1%
+0.2%
 
 Ban rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#44**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#14**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#13**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#45**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#15**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#14**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -41,7 +41,7 @@ Mythical Glory, 7 days
 
 1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-3.  [![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+3.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 4.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 5.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 6.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.5%**![](/images/ranks/Epic.webp)Epic
-2.  **52.8%**![](/images/ranks/Legend.webp)Legend
-3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
+1.  **51.4%**![](/images/ranks/Epic.webp)Epic
+2.  **52.7%**![](/images/ranks/Legend.webp)Legend
+3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yve[All counters](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
--   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+-   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Yve build
 
@@ -88,11 +88,11 @@ Build 1controlBuild 2durabilityBuild 3anti burst, control
 
 ### Mid · control
 
-12,030 gold · from a previous patch
+12,090 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+3.  [_3_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · durability
 
-11,990 gold · from a previous patch
+11,990 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst, control
 
-10,810 gold · from a previous patch
+10,810 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -309,11 +309,11 @@ To align with the adjustments to Mage attributes, we have reduced the Slow Effec
 
 ### Who counters Yve
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Who Yve counters
 
-[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ### Best teammates for Yve
 
@@ -374,7 +374,7 @@ She knows that she and her destined nemesis will fight their final battle here.
 
 Who counters Yve in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Alice, X.Borg, Barats and Uranus.
+Over the last 30 days the toughest opponents are Lolita, Alice, X.Borg, Barats and Hylos.
 
 How do you play Yve?
 
@@ -382,7 +382,7 @@ Level "Void Blast" first and take the ultimate whenever it is available. Stronge
 
 What is Yve’s win rate right now?
 
-50.06% at Mythical Glory over the last 7 days and 51.39% across all ranks over 30 days, as of 23 December 2026.
+55.00% at Mythical Glory over the last 7 days and 51.39% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Yve play?
 
@@ -390,11 +390,11 @@ Mage, played in the Mid Lane.
 
 Is Yve strong in the current meta?
 
-Tier B, #44 of 134 heroes and #14 among mages. In professional games over the last month Yve is picked or banned in 14.5% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.0%) and wins 50.1%.
+Tier B, #45 of 134 heroes and #15 among mages. In professional games over the last month Yve is picked or banned in 13.4% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.0%) and wins 55.0%.
 
 What is the best build for Yve?
 
-A full build: Rapid Boots, Glowing Wand, Ice Queen Wand, Divine Glaive, Wishing Lantern and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Wishing Lantern and Divine Glaive first win 53.68% of matches.
+A full build: Rapid Boots, Glowing Wand, Blood Wings, Divine Glaive, Wishing Lantern and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Wishing Lantern and Divine Glaive first win 53.68% of matches.
 
 When was Yve last changed?
 

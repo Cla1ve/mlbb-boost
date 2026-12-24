@@ -1,6 +1,6 @@
 ---
 title: "Cyclops MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 51.19% win rate, tier D."
+description: "Cyclops in Mobile Legends: ranked build, skill combos, how to play and who counters Cyclops. Mage, 42.02% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/cyclops.html
 language: en
 ---
@@ -17,21 +17,21 @@ D
 
 Win rate
 
-51.2%
+42.0%
 
 Pick rate
 
-0.7%
+0.1%
 
 Ban rate
 
-0.5%
+0.0%
 
 Mythical Glory, 7 days
 
--   [**#91**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#22**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#21**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#130**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#32**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#30**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -42,7 +42,7 @@ Mythical Glory, 7 days
 1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 3.  [![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-4.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+4.  [![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
 5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 6.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
--   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -80,20 +80,20 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Cyclops build
 
-Build 1cooldownBuild 2standardBuild 3anti burst, controlBuild 4standard
+Build 1cooldownBuild 2standardBuild 3anti burst, control
 
 ### Mid · cooldown
 
-11,080 gold · from a previous patch
+10,860 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 3.  [_3_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 6.  [_6_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
 
@@ -107,9 +107,9 @@ Mage
 
     Inspire
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Seasoned Hunter
+    Festival of Blood
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -124,12 +124,12 @@ Flicker
 
 ### Jungle · standard
 
-12,030 gold · from a previous patch
+11,830 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 3.  [_3_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 
@@ -160,7 +160,7 @@ Retribution
 
 ### Mid · anti burst, control
 
-11,060 gold · from a previous patch
+11,060 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -179,9 +179,9 @@ Mage
 
     Inspire
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Wilderness Blessing
+    Festival of Blood
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -193,42 +193,6 @@ Mage
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Mid · standard
-
-11,830 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-4.  [_4_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
 
 ## How to play Cyclops
 
@@ -330,7 +294,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who counters Cyclops
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Who Cyclops counters
 
@@ -367,7 +331,7 @@ One day, during one of Cyclops's space travels, he arrived at the Land of Dawn a
 
 Who counters Cyclops in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, Wanwan, Marcel, Mathilda and Joy.
+Over the last 30 days the toughest opponents are Natalia, Wanwan, Mathilda, Marcel and Joy.
 
 How do you play Cyclops?
 
@@ -375,7 +339,7 @@ Level "Planets Attack" first and take the ultimate whenever it is available. Str
 
 What is Cyclops’s win rate right now?
 
-51.19% at Mythical Glory over the last 7 days and 51.73% across all ranks over 30 days, as of 23 December 2026.
+42.02% at Mythical Glory over the last 7 days and 51.73% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Cyclops play?
 
@@ -383,11 +347,11 @@ Mage, played in the Mid Lane.
 
 Is Cyclops strong in the current meta?
 
-Tier D, #91 of 134 heroes and #22 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 0.5%) and wins 51.2%.
+Tier D, #130 of 134 heroes and #32 among mages. In professional games over the last month Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.0%) and wins 42.0%.
 
 What is the best build for Cyclops?
 
-A full build: Magic Boots, Enchanted Talisman, Concentrated Energy, Wishing Lantern, Divine Glaive and Glowing Wand, the Mage emblem with Inspire, Seasoned Hunter and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Concentrated Energy and Glowing Wand first win 57.73% of matches.
+A full build: Magic Boots, Enchanted Talisman, Concentrated Energy, Clock of Destiny, Divine Glaive and Glowing Wand, the Mage emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Concentrated Energy and Glowing Wand first win 57.73% of matches.
 
 When was Cyclops last changed?
 

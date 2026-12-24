@@ -1,6 +1,6 @@
 ---
 title: "Balmond MLBB guide: build, combos and counters | MLBB Boost"
-description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 45.57% win rate, tier D."
+description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 31.48% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/balmond.html
 language: en
 ---
@@ -17,21 +17,21 @@ D
 
 Win rate
 
-45.6%
+31.5%
 
 Pick rate
 
-0.4%
+0.0%
 
 Ban rate
 
-0.2%
+0.1%
 
 Mythical Glory, 7 days
 
--   [**#127**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#36**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#43**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#125**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#34**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#40**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -43,7 +43,7 @@ Mythical Glory, 7 days
 2.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 3.  [![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
 4.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-5.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 ![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20190.webp)Vengeance
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **45.1%**![](/images/ranks/Epic.webp)Epic
-2.  **46.0%**![](/images/ranks/Legend.webp)Legend
-3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
+2.  **45.7%**![](/images/ranks/Legend.webp)Legend
+3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,21 +80,21 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Balmond build
 
-Build 1sustainBuild 2durabilityBuild 3anti healing, durabilityBuild 4standard
+Build 1sustainBuild 2durabilityBuild 3anti healing, durability
 
 ### EXP · sustain
 
-11,270 gold · from a previous patch
+11,060 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
 4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
@@ -124,14 +124,14 @@ Vengeance
 
 ### Jungle · durability
 
-11,340 gold · from a previous patch
+11,580 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
 3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
 5.  [_5_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
 
 #### Emblem and talents
 
@@ -143,9 +143,9 @@ Tank
 
     Vitality
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Festival of Blood
+    Seasoned Hunter
 
 -   ![](/images/mlbb/talents/331.webp)
 
@@ -160,7 +160,7 @@ Retribution
 
 ### EXP · anti healing, durability
 
-11,440 gold · from a previous patch
+11,440 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -193,42 +193,6 @@ Tank
 ![](/images/mlbb/spells/20190.webp)
 
 Vengeance
-
-### Jungle · standard
-
-11,440 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
 
 ## How to play Balmond
 
@@ -349,7 +313,7 @@ We aim to slightly raise Balmond's control ceiling in high-level matches.
 
 ### Who Balmond counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Best teammates for Balmond
 
@@ -432,7 +396,7 @@ Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stro
 
 What is Balmond’s win rate right now?
 
-45.57% at Mythical Glory over the last 7 days and 45.81% across all ranks over 30 days, as of 23 December 2026.
+31.48% at Mythical Glory over the last 7 days and 45.72% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Balmond play?
 
@@ -440,11 +404,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Balmond strong in the current meta?
 
-Tier D, #127 of 134 heroes and #43 among fighters. In professional games over the last month Balmond is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.2%) and wins 45.6%.
+Tier D, #125 of 134 heroes and #40 among fighters. In professional games over the last month Balmond is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 0.5% of matches (banned in 0.1%) and wins 31.5%.
 
 What is the best build for Balmond?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Cursed Helmet, Chastise Pauldron and Oracle first win 51.33% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Oracle and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Cursed Helmet, Chastise Pauldron and Oracle first win 51.33% of matches.
 
 When was Balmond last changed?
 

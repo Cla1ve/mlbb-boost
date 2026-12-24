@@ -1,6 +1,6 @@
 ---
 title: "Матильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 45,00% побед, тир C."
+description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 50,30% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
 ---
@@ -17,21 +17,21 @@ C
 
 Победы
 
-45,0%
+50,3%
 
 Выбор
 
-0,3%
+0,7%
 
 Баны
 
-1,3%
+3,6%
 
 Мифическая слава, 7 дней
 
--   [**№61**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№18**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№52**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№16**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -39,11 +39,11 @@ C
 
 ### Сборка на Матильду[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
 3.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 4.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-5.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 ![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20050.webp)Исцеление
@@ -62,8 +62,8 @@ C
 
 1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **45,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **46,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **46,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Матильду[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,21 +80,21 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ## Сборка на Матильду
 
-Сборка 1БлагосклонностьСборка 2против лечения, живучестьСборка 3Острый удар, взрывной уронСборка 4стандарт
+Сборка 1БлагосклонностьСборка 2против лечения, живучестьСборка 3Острый удар, взрывной урон
 
 ### Роум · Благосклонность
 
-10 720 золота · из прошлого патча
+11 860 золота · патч 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
 3.  [_3_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
@@ -111,9 +111,9 @@ C
 
     Благословение природы
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Квантовый заряд
+    Нечестивая ярость
 
 
 #### Заклинание
@@ -124,7 +124,7 @@ C
 
 ### Роум · против лечения, живучесть
 
-10 610 золота · из прошлого патча
+10 610 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -160,7 +160,7 @@ C
 
 ### Роум · Острый удар, взрывной урон
 
-11 710 золота · из прошлого патча
+11 710 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -168,36 +168,6 @@ C
 4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-### Роум · стандарт
-
-11 350 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
 #### Эмблема и таланты
 
@@ -213,16 +183,10 @@ C
 
     Благословение природы
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Квантовый заряд
+    Нечестивая ярость
 
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)
-
-Исцеление
 
 ## Как играть за Матильду
 
@@ -342,7 +306,7 @@ C
 
 ### Кого контрит Матильда
 
-[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
 
 ### С кем Матильда выигрывает чаще
 
@@ -413,7 +377,7 @@ C
 
 Какой процент побед у Матильды сейчас?
 
-45,00% в Мифической славе за последние 7 дней и 45,80% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+50,30% в Мифической славе за последние 7 дней и 45,91% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Матильды?
 
@@ -421,11 +385,11 @@ C
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир C, 61-е место из 134 героев и 12-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 7,3% игр; в Мифической славе за 7 дней герой попадает в драфт 4,3% матчей (бан 1,3%) и выигрывает 45,0%.
+Тир C, 52-е место из 134 героев и 9-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 10,6% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 3,6%) и выигрывает 50,3%.
 
 Какая сборка на Матильду лучшая?
 
-Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Зачарованный талисман», «Кровавые крылья», «Оракул» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья» выигрывают 53,68% матчей.
+Полная сборка: «Магические ботинки», «Фляга Оазиса», «Зачарованный талисман», «Кровавые крылья», «Священный кристалл» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Нечестивая ярость»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья» выигрывают 53,68% матчей.
 
 Когда последний раз меняли Матильду?
 

@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 49.02% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 47.05% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -17,22 +17,22 @@ D
 
 Win rate
 
-49.0%
+47.0%
 
 Pick rate
 
-0.6%
+0.2%
 
 Ban rate
 
-0.4%
+0.1%
 
 Mythical Glory, 7 days
 
--   [**#99**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#26**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#32**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#23**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#105**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#29**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#26**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.4%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+2.  **49.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,15 +84,15 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Julian build
 
-Build 1burstBuild 2standardBuild 3pick-offBuild 4sustain
+Build 1burstBuild 2standardBuild 3pick-off
 
 ### EXP · burst
 
-11,780 gold · from a previous patch
+11,780 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -122,7 +122,7 @@ Mage
 
 ### Jungle · standard
 
-11,620 gold · from a previous patch
+11,620 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -158,7 +158,7 @@ Retribution
 
 ### Mid · pick-off
 
-11,070 gold · from a previous patch
+11,070 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -191,42 +191,6 @@ Mage
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### EXP · sustain
-
-10,850 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-3.  [_3_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20190.webp)
-
-Vengeance
 
 ## How to play Julian
 
@@ -449,7 +413,7 @@ Level "Scythe" first and take the ultimate whenever it is available. Even throug
 
 What is Julian’s win rate right now?
 
-49.02% at Mythical Glory over the last 7 days and 49.46% across all ranks over 30 days, as of 23 December 2026.
+47.05% at Mythical Glory over the last 7 days and 49.43% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Julian play?
 
@@ -457,7 +421,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Julian strong in the current meta?
 
-Tier D, #99 of 134 heroes and #32 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 0.4%) and wins 49.0%.
+Tier D, #105 of 134 heroes and #33 among fighters. In professional games over the last month Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.2% of matches (banned in 0.1%) and wins 47.0%.
 
 What is the best build for Julian?
 

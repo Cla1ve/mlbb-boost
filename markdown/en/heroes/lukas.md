@@ -1,6 +1,6 @@
 ---
 title: "Lukas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 51.91% win rate, tier B."
+description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 49.66% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lukas.html
 language: en
 ---
@@ -11,27 +11,27 @@ language: en
 
 # Lukas
 
-B
+A
 
 ![](/images/mlbb/filters/fighter.webp)Fighter![](/images/mlbb/filters/exp.webp)EXP Lane![](/images/mlbb/filters/jungle.webp)Jungle
 
 Win rate
 
-51.9%
+49.7%
 
 Pick rate
 
-0.7%
+1.6%
 
 Ban rate
 
-12.6%
+23.2%
 
 Mythical Glory, 7 days
 
--   [**#31**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#11**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#8**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#24**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#7**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.6%**![](/images/ranks/Epic.webp)Epic
-2.  **52.1%**![](/images/ranks/Legend.webp)Legend
-3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
+2.  **52.2%**![](/images/ranks/Legend.webp)Legend
+3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Lukas build
 
-Build 1sustainBuild 2anti healing, durabilityBuild 3standardBuild 4standard
+Build 1sustainBuild 2anti healing, durabilityBuild 3standard
 
 ### EXP · sustain
 
-11,150 gold · from a previous patch
+11,150 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Vengeance
 
 ### EXP · anti healing, durability
 
-11,210 gold · from a previous patch
+11,210 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -160,7 +160,7 @@ Vengeance
 
 ### Jungle · standard
 
-11,170 gold · from a previous patch
+11,170 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -193,42 +193,6 @@ Assassin
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### EXP · standard
-
-10,950 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Temporal Reign
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20190.webp)
-
-Vengeance
 
 ## How to play Lukas
 
@@ -485,7 +449,7 @@ Level "Flash Combo" first and take the ultimate whenever it is available. Strong
 
 What is Lukas’s win rate right now?
 
-51.91% at Mythical Glory over the last 7 days and 51.48% across all ranks over 30 days, as of 23 December 2026.
+49.66% at Mythical Glory over the last 7 days and 51.55% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Lukas play?
 
@@ -493,7 +457,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Lukas strong in the current meta?
 
-Tier B, #31 of 134 heroes and #8 among fighters. In professional games over the last month Lukas is picked or banned in 25.4% of them; at Mythical Glory over 7 days the hero is in the draft of 19.5% of matches (banned in 12.6%) and wins 51.9%.
+Tier A, #24 of 134 heroes and #7 among fighters. In professional games over the last month Lukas is picked or banned in 27.1% of them; at Mythical Glory over 7 days the hero is in the draft of 39.0% of matches (banned in 23.2%) and wins 49.7%.
 
 What is the best build for Lukas?
 

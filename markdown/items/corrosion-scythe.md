@@ -59,19 +59,19 @@ Corrosion Scythe
 -   [![](/images/heroes/obsidia.webp)Обсидия56,3%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса63,0%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/claude.webp)Клауд53,7%](https://boostmlbb.ru/heroes/claude.html#build)
--   [![](/images/heroes/sun.webp)Сан56,0%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/hanabi.webp)Ханаби58,7%](https://boostmlbb.ru/heroes/hanabi.html#build)
--   [![](/images/heroes/moskov.webp)Москов56,8%](https://boostmlbb.ru/heroes/moskov.html#build)
--   [![](/images/heroes/miya.webp)Мия56,3%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/argus.webp)Аргус63,0%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/moskov.webp)Москов56,8%](https://boostmlbb.ru/heroes/moskov.html#build)
+-   [![](/images/heroes/hanabi.webp)Ханаби58,7%](https://boostmlbb.ru/heroes/hanabi.html#build)
 -   [![](/images/heroes/ixia.webp)Иксия53,1%](https://boostmlbb.ru/heroes/ixia.html#build)
--   [![](/images/heroes/karrie.webp)Кэрри56,0%](https://boostmlbb.ru/heroes/karrie.html#build)
--   [![](/images/heroes/minsitthar.webp)Минситтар59,0%](https://boostmlbb.ru/heroes/minsitthar.html#build)
--   [![](/images/heroes/thamuz.webp)Тамуз55,5%](https://boostmlbb.ru/heroes/thamuz.html#build)
--   [![](/images/heroes/hanzo.webp)Ханзо57,1%](https://boostmlbb.ru/heroes/hanzo.html#build)
--   [![](/images/heroes/helcurt.webp)Хелкарт53,7%](https://boostmlbb.ru/heroes/helcurt.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван53,2%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/miya.webp)Мия56,3%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа54,3%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван53,2%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/helcurt.webp)Хелкарт53,7%](https://boostmlbb.ru/heroes/helcurt.html#build)
+-   [![](/images/heroes/hanzo.webp)Ханзо57,1%](https://boostmlbb.ru/heroes/hanzo.html#build)
+-   [![](/images/heroes/karrie.webp)Кэрри56,0%](https://boostmlbb.ru/heroes/karrie.html#build)
+-   [![](/images/heroes/thamuz.webp)Тамуз55,5%](https://boostmlbb.ru/heroes/thamuz.html#build)
+-   [![](/images/heroes/sun.webp)Сан56,0%](https://boostmlbb.ru/heroes/sun.html#build)
+-   [![](/images/heroes/minsitthar.webp)Минситтар59,0%](https://boostmlbb.ru/heroes/minsitthar.html#build)
 -   [![](/images/heroes/zilong.webp)Зилонг50,0%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## История
@@ -98,4 +98,4 @@ Corrosion Scythe
 
 Каким героям собирать предмет «Коса коррозии»?
 
-Предмет есть в популярных сборках 19 героев в рейтинге, среди них Фрейя, Маша, Обсидия, Мелисса, Клауд и Сан.
+Предмет есть в популярных сборках 19 героев в рейтинге, среди них Фрейя, Маша, Обсидия, Мелисса, Клауд и Аргус.

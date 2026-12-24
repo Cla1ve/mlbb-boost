@@ -1,6 +1,6 @@
 ---
 title: "Пополь и Купа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 51,58% побед, тир D."
+description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 57,72% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/popol-and-kupa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,6%
+57,7%
 
 Выбор
 
@@ -25,13 +25,13 @@ D
 
 Баны
 
-0,4%
+0,2%
 
 Мифическая слава, 7 дней
 
--   [**№117**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№33**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№20**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№80**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№17**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -39,12 +39,12 @@ D
 
 ### Сборка на Пополя и Купу[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
-2.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-3.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
 4.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-5.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-6.  [![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+5.  [![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
 
 ![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20020.webp)Возмездие
 
@@ -60,11 +60,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+1.  **53,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Пополя и Купу[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ## Сборка на Пополя и Купу
 
@@ -88,14 +88,14 @@ D
 
 ### Лес · ловля
 
-11 830 золота · из прошлого патча
+10 940 золота · патч 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
-2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-3.  [_3_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
 4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-6.  [_6_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
 
 #### Эмблема и таланты
 
@@ -124,14 +124,14 @@ D
 
 ### Золото · ловля
 
-11 780 золота · из прошлого патча
+11 300 золота · патч 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
-2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-3.  [_3_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-4.  [_4_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
 
 #### Эмблема и таланты
 
@@ -160,7 +160,7 @@ D
 
 ### Золото · живучесть
 
-11 900 золота · из прошлого патча
+11 900 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -369,7 +369,7 @@ D
 
 ### Кого контрит Пополь и Купа
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Пополь и Купа выигрывает чаще
 
@@ -440,7 +440,7 @@ D
 
 Какой процент побед у Пополя и Купы сейчас?
 
-51,58% в Мифической славе за последние 7 дней и 51,90% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+57,72% в Мифической славе за последние 7 дней и 52,07% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Пополя и Купы?
 
@@ -448,11 +448,11 @@ D
 
 Стоит ли брать Пополя и Купу в текущей мете?
 
-Тир D, 117-е место из 134 героев и 20-е среди стрелков. В турнирах за последний месяц Пополя и Купу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,4%) и выигрывает 51,6%.
+Тир D, 80-е место из 134 героев и 16-е среди стрелков. В турнирах за последний месяц Пополя и Купу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,2%) и выигрывает 57,7%.
 
 Какая сборка на Пополя и Купу лучшая?
 
-Полная сборка: «Сапоги спешки», «Говорящий с ветром», «Трезубец», «Золотой метеор», «Клинок отчаяния» и «Копье Великого дракона»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Квантовый заряд»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Говорящий с ветром», «Клинок отчаяния» и «Ярость берсерка» выигрывают 55,87% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Золотой метеор», «Копье Великого дракона» и «Губительный пулемет»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Квантовый заряд»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Говорящий с ветром», «Клинок отчаяния» и «Ярость берсерка» выигрывают 55,87% матчей.
 
 Когда последний раз меняли Пополя и Купу?
 

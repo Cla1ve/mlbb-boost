@@ -1,6 +1,6 @@
 ---
 title: "Yin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 49.42% win rate, tier D."
+description: "Yin in Mobile Legends: ranked build, skill combos, how to play and who counters Yin. Fighter and assassin, 50.35% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/yin.html
 language: en
 ---
@@ -17,21 +17,21 @@ D
 
 Win rate
 
-49.4%
+50.4%
 
 Pick rate
 
-0.4%
+0.3%
 
 Ban rate
 
-0.7%
+0.3%
 
 Mythical Glory, 7 days
 
--   [**#106**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#28**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#36**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#99**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#31**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
-2.  **49.0%**![](/images/ranks/Legend.webp)Legend
+2.  **48.9%**![](/images/ranks/Legend.webp)Legend
 3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -81,15 +81,15 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Yin build
 
-Build 1pick-offBuild 2burst, late gameBuild 3durabilityBuild 4sustain
+Build 1pick-offBuild 2burst, late gameBuild 3durability
 
 ### Jungle · pick-off
 
-11,950 gold · from a previous patch
+11,950 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### EXP · burst, late game
 
-12,060 gold · from a previous patch
+12,060 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -161,7 +161,7 @@ Petrify
 
 ### Jungle · durability
 
-11,170 gold · from a previous patch
+11,170 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -180,9 +180,9 @@ Fighter
 
     Thrill
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Master Assassin
+    Weapons Master
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -194,42 +194,6 @@ Fighter
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### EXP · sustain
-
-11,170 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-4.  [_4_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
-5.  [_5_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Temporal Reign
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20190.webp)
-
-Vengeance
 
 ## How to play Yin
 
@@ -339,11 +303,11 @@ We're optimizing Yin's Ultimate experience by enhancing interaction within his d
 
 ### Who counters Yin
 
-[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Who Yin counters
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ### Best teammates for Yin
 
@@ -446,7 +410,7 @@ As so, the youngster left Floral Falls alone in seeking a way to rid himself of 
 
 Who counters Yin in MLBB?
 
-Over the last 30 days the toughest opponents are Minsitthar, Diggie, Ixia, Estes and Floryn.
+Over the last 30 days the toughest opponents are Minsitthar, Diggie, Estes, Ixia and Floryn.
 
 How do you play Yin?
 
@@ -454,7 +418,7 @@ Level "Charged Punch" first and take the ultimate whenever it is available. Stro
 
 What is Yin’s win rate right now?
 
-49.42% at Mythical Glory over the last 7 days and 49.27% across all ranks over 30 days, as of 23 December 2026.
+50.35% at Mythical Glory over the last 7 days and 49.21% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Yin play?
 
@@ -462,7 +426,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Yin strong in the current meta?
 
-Tier D, #106 of 134 heroes and #36 among fighters. In professional games over the last month Yin is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.0% of matches (banned in 0.7%) and wins 49.4%.
+Tier D, #99 of 134 heroes and #31 among fighters. In professional games over the last month Yin is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 0.3%) and wins 50.4%.
 
 What is the best build for Yin?
 

@@ -1,6 +1,6 @@
 ---
 title: "Cecilion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 50.74% win rate, tier C."
+description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 46.87% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/cecilion.html
 language: en
 ---
@@ -17,21 +17,21 @@ C
 
 Win rate
 
-50.7%
+46.9%
 
 Pick rate
 
-0.7%
+0.6%
 
 Ban rate
 
-0.2%
+0.1%
 
 Mythical Glory, 7 days
 
--   [**#63**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#17**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#15**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#68**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#19**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#17**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Cecilion build
 
-Build 1standardBuild 2durabilityBuild 3standardBuild 4damage
+Build 1standardBuild 2durabilityBuild 3standard
 
 ### Mid · standard
 
-11,060 gold · from a previous patch
+11,060 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -124,7 +124,7 @@ Purify
 
 ### Mid · durability
 
-11,020 gold · from a previous patch
+11,020 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -143,9 +143,9 @@ Mage
 
     Inspire
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Weapons Master
+    Wilderness Blessing
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -160,7 +160,7 @@ Flicker
 
 ### Gold · standard
 
-12,100 gold · from a previous patch
+12,100 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -193,42 +193,6 @@ Mage
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### Mid · damage
-
-11,120 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20001.webp)
-
-Common
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Pull Yourself Together
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20040.webp)
-
-Sprint
 
 ## How to play Cecilion
 
@@ -423,7 +387,7 @@ Level "Bats Feast" first and take the ultimate whenever it is available. Even th
 
 What is Cecilion’s win rate right now?
 
-50.74% at Mythical Glory over the last 7 days and 50.37% across all ranks over 30 days, as of 23 December 2026.
+46.87% at Mythical Glory over the last 7 days and 50.35% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Cecilion play?
 
@@ -431,7 +395,7 @@ Mage, played in the Mid Lane.
 
 Is Cecilion strong in the current meta?
 
-Tier C, #63 of 134 heroes and #17 among mages. In professional games over the last month Cecilion is picked or banned in 5.2% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.2%) and wins 50.7%.
+Tier C, #68 of 134 heroes and #19 among mages. In professional games over the last month Cecilion is picked or banned in 5.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.1%) and wins 46.9%.
 
 What is the best build for Cecilion?
 

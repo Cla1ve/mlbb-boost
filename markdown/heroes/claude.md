@@ -1,6 +1,6 @@
 ---
 title: "Клауд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 47,83% побед, тир B."
+description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 46,09% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/claude.html
 language: ru
 ---
@@ -17,19 +17,19 @@ B
 
 Победы
 
-47,8%
+46,1%
 
 Выбор
 
-0,9%
+0,6%
 
 Баны
 
-0,2%
+0,1%
 
 Мифическая слава, 7 дней
 
--   [**№37**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№35**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№6**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ B
 1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **48,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Клауда[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ B
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Клауда
 
@@ -87,7 +87,7 @@ B
 
 ### Золото · стандарт
 
-10 980 золота · из прошлого патча
+10 980 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -123,7 +123,7 @@ B
 
 ### Золото · живучесть
 
-11 060 золота · из прошлого патча
+11 060 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -153,13 +153,13 @@ B
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20080.webp)
 
-Вспышка
+Очищение
 
 ### Золото · контроль
 
-11 100 золота · из прошлого патча
+11 100 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -394,7 +394,7 @@ B
 
 Какой процент побед у Клауда сейчас?
 
-47,83% в Мифической славе за последние 7 дней и 48,53% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+46,09% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Клауда?
 
@@ -402,7 +402,7 @@ B
 
 Стоит ли брать Клауда в текущей мете?
 
-Тир B, 37-е место из 134 героев и 6-е среди стрелков. В турнирах за последний месяц Клауда берут или банят в 23,7% игр; в Мифической славе за 7 дней герой попадает в драфт 9,1% матчей (бан 0,2%) и выигрывает 47,8%.
+Тир B, 35-е место из 134 героев и 6-е среди стрелков. В турнирах за последний месяц Клауда берут или банят в 23,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,1% матчей (бан 0,1%) и выигрывает 46,1%.
 
 Какая сборка на Клауда лучшая?
 

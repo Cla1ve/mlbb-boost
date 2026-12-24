@@ -1,6 +1,6 @@
 ---
 title: "Валентина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 43,60% побед, тир B."
+description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 52,46% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valentina.html
 language: ru
 ---
@@ -17,19 +17,19 @@ B
 
 Победы
 
-43,6%
+52,5%
 
 Выбор
 
-0,2%
+0,5%
 
 Баны
 
-0,1%
+0,3%
 
 Мифическая слава, 7 дней
 
--   [**№26**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№29**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№9**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№7**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -62,8 +62,8 @@ B
 
 1.  **44,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **44,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **43,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **43,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **43,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Валентину[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,15 +80,15 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Валентину
 
-Сборка 1стандартСборка 2стандартСборка 3контроль, поздняя играСборка 4стандарт
+Сборка 1стандартСборка 2стандартСборка 3контроль, поздняя игра
 
 ### Мид · стандарт
 
-12 090 золота · из прошлого патча
+12 090 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -124,14 +124,14 @@ B
 
 ### Мид · стандарт
 
-11 900 золота · из прошлого патча
+12 040 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
 3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
 4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+6.  [_6_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 
 #### Эмблема и таланты
 
@@ -160,14 +160,14 @@ B
 
 ### Мид · контроль, поздняя игра
 
-11 960 золота · из прошлого патча
+12 070 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
 3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
 4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 
 #### Эмблема и таланты
 
@@ -193,42 +193,6 @@ B
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Опыт · стандарт
-
-10 980 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20001.webp)
-
-Обычная эмблема
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ## Как играть за Валентину
 
@@ -432,7 +396,7 @@ B
 
 Какой процент побед у Валентины сейчас?
 
-43,60% в Мифической славе за последние 7 дней и 44,24% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+52,46% в Мифической славе за последние 7 дней и 44,25% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Валентины?
 
@@ -440,7 +404,7 @@ B
 
 Стоит ли брать Валентину в текущей мете?
 
-Тир B, 26-е место из 134 героев и 9-е среди магов. В турнирах за последний месяц Валентину берут или банят в 34,2% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,1%) и выигрывает 43,6%.
+Тир B, 29-е место из 134 героев и 9-е среди магов. В турнирах за последний месяц Валентину берут или банят в 34,4% игр; в Мифической славе за 7 дней герой попадает в драфт 5,1% матчей (бан 0,3%) и выигрывает 52,5%.
 
 Какая сборка на Валентину лучшая?
 

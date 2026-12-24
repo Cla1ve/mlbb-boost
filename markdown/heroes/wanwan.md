@@ -1,6 +1,6 @@
 ---
 title: "Ванван MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 45,79% побед, тир D."
+description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 44,21% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/wanwan.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-45,8%
+44,2%
 
 Выбор
 
-0,2%
+0,1%
 
 Баны
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№116**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№19**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№101**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№17**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -43,7 +43,7 @@ D
 3.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
 4.  [![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
 5.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-6.  [![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
+6.  [![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
 
 ![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20030.webp)Вдохновение
 
@@ -60,9 +60,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **47,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ванван[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ## Сборка на Ванван
 
@@ -87,14 +87,14 @@ D
 
 ### Золото · стандарт
 
-12 010 золота · из прошлого патча
+12 490 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
 3.  [_3_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
 4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
 5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
+6.  [_6_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
 
 #### Эмблема и таланты
 
@@ -123,12 +123,12 @@ D
 
 ### Золото · живучесть
 
-12 240 золота · из прошлого патча
+12 300 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
 3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
 5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
 6.  [_6_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
 
@@ -159,7 +159,7 @@ D
 
 ### Золото · взрывной урон
 
-10 820 золота · из прошлого патча
+10 820 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -350,7 +350,7 @@ D
 
 Какой процент побед у Ванван сейчас?
 
-45,79% в Мифической славе за последние 7 дней и 48,60% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+44,21% в Мифической славе за последние 7 дней и 48,72% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Ванван?
 
@@ -358,11 +358,11 @@ D
 
 Стоит ли брать Ванван в текущей мете?
 
-Тир D, 116-е место из 134 героев и 19-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,1%) и выигрывает 45,8%.
+Тир D, 101-е место из 134 героев и 17-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 1,4% матчей (бан 0,1%) и выигрывает 44,2%.
 
 Какая сборка на Ванван лучшая?
 
-Полная сборка: «Коса коррозии», «Говорящий с ветром», «Губительный пулемет», «Когти Хааса», «Золотой метеор» и «Ветер природы»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 53,22% матчей.
+Полная сборка: «Коса коррозии», «Говорящий с ветром», «Губительный пулемет», «Когти Хааса», «Золотой метеор» и «Ярость берсерка»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 53,22% матчей.
 
 Когда последний раз меняли Ванван?
 

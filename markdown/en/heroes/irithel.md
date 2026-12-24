@@ -1,6 +1,6 @@
 ---
 title: "Irithel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 53.55% win rate, tier D."
+description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 42.75% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/irithel.html
 language: en
 ---
@@ -17,20 +17,20 @@ D
 
 Win rate
 
-53.5%
+42.8%
 
 Pick rate
 
-0.5%
+0.2%
 
 Ban rate
 
-0.2%
+0.0%
 
 Mythical Glory, 7 days
 
--   [**#101**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#17**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#129**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.3%**![](/images/ranks/Epic.webp)Epic
-2.  **52.5%**![](/images/ranks/Legend.webp)Legend
-3.  **53.1%**![](/images/ranks/Mythic.webp)Mythic
+2.  **52.7%**![](/images/ranks/Legend.webp)Legend
+3.  **53.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ## Irithel build
 
@@ -87,7 +87,7 @@ Build 1critBuild 2anti burstBuild 3control
 
 ### Gold · crit
 
-11,270 gold · from a previous patch
+11,270 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -123,7 +123,7 @@ Sprint
 
 ### Gold · anti burst
 
-11,040 gold · from a previous patch
+11,040 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Gold · control
 
-11,160 gold · from a previous patch
+11,160 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -402,7 +402,7 @@ Level "Strafe" first and take the ultimate whenever it is available. Stronger ea
 
 What is Irithel’s win rate right now?
 
-53.55% at Mythical Glory over the last 7 days and 53.10% across all ranks over 30 days, as of 23 December 2026.
+42.75% at Mythical Glory over the last 7 days and 53.08% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Irithel play?
 
@@ -410,7 +410,7 @@ Marksman, played in the Gold Lane.
 
 Is Irithel strong in the current meta?
 
-Tier D, #101 of 134 heroes and #17 among marksmen. In professional games over the last month Irithel is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.9% of matches (banned in 0.2%) and wins 53.5%.
+Tier D, #129 of 134 heroes and #23 among marksmen. In professional games over the last month Irithel is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.0%) and wins 42.8%.
 
 What is the best build for Irithel?
 

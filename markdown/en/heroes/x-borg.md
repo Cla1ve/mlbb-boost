@@ -1,6 +1,6 @@
 ---
 title: "X.Borg MLBB guide: build, combos and counters | MLBB Boost"
-description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 49.07% win rate, tier D."
+description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 43.19% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/x-borg.html
 language: en
 ---
@@ -17,20 +17,20 @@ D
 
 Win rate
 
-49.1%
+43.2%
 
 Pick rate
 
-0.5%
+0.2%
 
 Ban rate
 
-1.1%
+0.1%
 
 Mythical Glory, 7 days
 
--   [**#87**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#26**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#36**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -45,7 +45,7 @@ Mythical Glory, 7 days
 5.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 6.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
 
-![](/images/mlbb/emblems/20007.webp)Fighter![](/images/mlbb/spells/20100.webp)Flicker
+![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **50.4%**![](/images/ranks/Legend.webp)Legend
-3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.3%**![](/images/ranks/Legend.webp)Legend
+3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,15 +79,15 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## X.Borg build
 
-Build 1controlBuild 2durabilityBuild 3standardBuild 4sustain, damage
+Build 1controlBuild 2durabilityBuild 3standard
 
 ### EXP · control
 
-10,800 gold · from a previous patch
+10,800 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -98,13 +98,13 @@ Build 1controlBuild 2durabilityBuild 3standardBuild 4sustain, damage
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Fighter
+Tank
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Thrill
+    Agility
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -123,7 +123,7 @@ Flicker
 
 ### EXP · durability
 
-11,220 gold · from a previous patch
+11,220 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -138,9 +138,9 @@ Flicker
 
 Tank
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Thrill
+    Agility
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -159,7 +159,7 @@ Flicker
 
 ### Jungle · standard
 
-10,550 gold · from a previous patch
+10,550 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -167,42 +167,6 @@ Flicker
 4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
 5.  [_5_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-### EXP · sustain, damage
-
-10,560 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-6.  [_6_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
 
 #### Emblem and talents
 
@@ -424,7 +388,7 @@ Level "Fire Missiles" first and take the ultimate whenever it is available. Stro
 
 What is X.Borg’s win rate right now?
 
-49.07% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 23 December 2026.
+43.19% at Mythical Glory over the last 7 days and 49.97% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does X.Borg play?
 
@@ -432,11 +396,11 @@ Fighter, played in the EXP Lane.
 
 Is X.Borg strong in the current meta?
 
-Tier D, #87 of 134 heroes and #26 among fighters. In professional games over the last month X.Borg is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 5.9% of matches (banned in 1.1%) and wins 49.1%.
+Tier D, #114 of 134 heroes and #36 among fighters. In professional games over the last month X.Borg is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.1%) and wins 43.2%.
 
 What is the best build for X.Borg?
 
-A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Fighter emblem with Thrill, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.57% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Tank emblem with Agility, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.57% of matches.
 
 When was X.Borg last changed?
 

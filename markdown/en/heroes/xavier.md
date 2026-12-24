@@ -1,6 +1,6 @@
 ---
 title: "Xavier MLBB guide: build, combos and counters | MLBB Boost"
-description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.63% win rate, tier B."
+description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 52.70% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/xavier.html
 language: en
 ---
@@ -11,27 +11,27 @@ language: en
 
 # Xavier
 
-B
+A
 
 ![](/images/mlbb/filters/mage.webp)Mage![](/images/mlbb/filters/mid.webp)Mid Lane
 
 Win rate
 
-52.6%
+52.7%
 
 Pick rate
 
-2.4%
+4.0%
 
 Ban rate
 
-3.7%
+10.9%
 
 Mythical Glory, 7 days
 
--   [**#30**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#10**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#8**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#18**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#4**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#2**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.4%**![](/images/ranks/Epic.webp)Epic
-2.  **53.3%**![](/images/ranks/Legend.webp)Legend
-3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
+1.  **52.3%**![](/images/ranks/Epic.webp)Epic
+2.  **53.4%**![](/images/ranks/Legend.webp)Legend
+3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Xavier build
 
@@ -88,7 +88,7 @@ Build 1poke, cooldownBuild 2burstBuild 3anti burst
 
 ### Mid · poke, cooldown
 
-12,060 gold · from a previous patch
+12,060 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · burst
 
-12,060 gold · from a previous patch
+12,060 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -139,9 +139,9 @@ Flicker
 
 Mage
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Rupture
+    Inspire
 
 -   ![](/images/mlbb/talents/621.webp)
 
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst
 
-10,820 gold · from a previous patch
+10,820 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -175,9 +175,9 @@ Flicker
 
 Mage
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Rupture
+    Inspire
 
 -   ![](/images/mlbb/talents/621.webp)
 
@@ -344,7 +344,7 @@ Xavier relies on continuously hitting enemies with Skills 1 and 2 to enhance and
 
 ### Who counters Xavier
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
 ### Who Xavier counters
 
@@ -423,7 +423,7 @@ Xavier said to himself, "This time, the choice is mine."
 
 Who counters Xavier in MLBB?
 
-Over the last 30 days the toughest opponents are Belerick, Uranus, Atlas, Barats and Phoveus.
+Over the last 30 days the toughest opponents are Belerick, Uranus, Atlas, Phoveus and Barats.
 
 How do you play Xavier?
 
@@ -431,7 +431,7 @@ Level "Infinite Extension" first and take the ultimate whenever it is available.
 
 What is Xavier’s win rate right now?
 
-52.63% at Mythical Glory over the last 7 days and 52.58% across all ranks over 30 days, as of 23 December 2026.
+52.70% at Mythical Glory over the last 7 days and 52.61% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Xavier play?
 
@@ -439,7 +439,7 @@ Mage, played in the Mid Lane.
 
 Is Xavier strong in the current meta?
 
-Tier B, #30 of 134 heroes and #10 among mages. In professional games over the last month Xavier is picked or banned in 23.9% of them; at Mythical Glory over 7 days the hero is in the draft of 28.0% of matches (banned in 3.7%) and wins 52.6%.
+Tier A, #18 of 134 heroes and #4 among mages. In professional games over the last month Xavier is picked or banned in 28.3% of them; at Mythical Glory over 7 days the hero is in the draft of 50.4% of matches (banned in 10.9%) and wins 52.7%.
 
 What is the best build for Xavier?
 

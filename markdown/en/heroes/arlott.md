@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 47.43% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 54.00% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -17,21 +17,21 @@ C
 
 Win rate
 
-47.4%
+54.0%
 
 Pick rate
 
-0.7%
+1.1%
 
 Ban rate
 
-1.1%
+1.9%
 
 Mythical Glory, 7 days
 
--   [**#59**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#18**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#11**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#10**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.6%**![](/images/ranks/Epic.webp)Epic
-2.  **48.4%**![](/images/ranks/Legend.webp)Legend
-3.  **46.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **47.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Arlott[All counters](https://boostmlbb.ru/#draft)
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Arlott build
 
-Build 1standardBuild 2burst, pick-offBuild 3durabilityBuild 4standard
+Build 1standardBuild 2burst, pick-offBuild 3durability
 
 ### EXP · standard
 
-11,040 gold · from a previous patch
+11,040 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Petrify
 
 ### EXP · burst, pick-off
 
-10,400 gold · from a previous patch
+10,400 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
@@ -139,17 +139,17 @@ Petrify
 
 Assassin
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/511.webp)
 
-    Thrill
+    Rupture
 
 -   ![](/images/mlbb/talents/521.webp)
 
     Master Assassin
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    War Cry
+    Lethal Ignition
 
 
 #### Battle spell
@@ -160,7 +160,7 @@ Petrify
 
 ### EXP · durability
 
-11,270 gold · from a previous patch
+11,270 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -186,42 +186,6 @@ Tank
 -   ![](/images/mlbb/talents/731.webp)
 
     Brave Smite
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20070.webp)
-
-Petrify
-
-### EXP · standard
-
-11,120 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-3.  [_3_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
 
 
 #### Battle spell
@@ -451,7 +415,7 @@ Level "Vengeance" first and take the ultimate whenever it is available. Stronger
 
 What is Arlott’s win rate right now?
 
-47.43% at Mythical Glory over the last 7 days and 47.88% across all ranks over 30 days, as of 23 December 2026.
+54.00% at Mythical Glory over the last 7 days and 47.92% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Arlott play?
 
@@ -459,7 +423,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Arlott strong in the current meta?
 
-Tier C, #59 of 134 heroes and #18 among fighters. In professional games over the last month Arlott is picked or banned in 7.5% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 1.1%) and wins 47.4%.
+Tier C, #55 of 134 heroes and #15 among fighters. In professional games over the last month Arlott is picked or banned in 7.6% of them; at Mythical Glory over 7 days the hero is in the draft of 12.9% of matches (banned in 1.9%) and wins 54.0%.
 
 What is the best build for Arlott?
 

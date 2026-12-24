@@ -1,6 +1,6 @@
 ---
 title: "Одетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 50,74% побед, тир D."
+description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 56,34% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/odette.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-50,7%
+56,3%
 
 Выбор
 
-0,5%
+0,7%
 
 Баны
 
-0,1%
+0,6%
 
 Мифическая слава, 7 дней
 
--   [**№109**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№25**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№24**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№72**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№18**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -63,15 +63,15 @@ D
 1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Одетту[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Одетту
 
@@ -88,7 +88,7 @@ D
 
 ### Мид · вампиризм, урон
 
-11 850 золота · из прошлого патча
+11 850 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -124,14 +124,14 @@ D
 
 ### Мид · живучесть
 
-11 090 золота · из прошлого патча
+11 990 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
 3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
 #### Эмблема и таланты
 
@@ -147,9 +147,9 @@ D
 
     Благословение природы
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Смертельное воспламенение
+    Нечестивая ярость
 
 
 #### Заклинание
@@ -160,7 +160,7 @@ D
 
 ### Мид · контроль
 
-10 980 золота · из прошлого патча
+10 980 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -315,7 +315,7 @@ D
 
 ### Кто контрит Одетту
 
-[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Одетта
 
@@ -384,7 +384,7 @@ D
 
 Кто контрит Одетту в MLBB?
 
-За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Фарамис, Чип и Рафаэль.
+За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Чип, Фарамис и Рафаэль.
 
 Как играть за Одетту?
 
@@ -392,7 +392,7 @@ D
 
 Какой процент побед у Одетты сейчас?
 
-50,74% в Мифической славе за последние 7 дней и 49,67% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+56,34% в Мифической славе за последние 7 дней и 49,63% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Одетты?
 
@@ -400,7 +400,7 @@ D
 
 Стоит ли брать Одетту в текущей мете?
 
-Тир D, 109-е место из 134 героев и 25-е среди магов. В турнирах за последний месяц Одетту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,7% матчей (бан 0,1%) и выигрывает 50,7%.
+Тир D, 72-е место из 134 героев и 20-е среди магов. В турнирах за последний месяц Одетту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 0,6%) и выигрывает 56,3%.
 
 Какая сборка на Одетту лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Lunox MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 51.91% win rate, tier B."
+description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 52.00% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lunox.html
 language: en
 ---
@@ -11,28 +11,28 @@ language: en
 
 # Lunox
 
-B
+A
 
 ![](/images/mlbb/filters/mage.webp)Mage![](/images/mlbb/filters/mid.webp)Mid Lane![](/images/mlbb/filters/jungle.webp)Junglepro
 
 Win rate
 
-51.9%
+52.0%
 
 Pick rate
 
-0.9%
+2.0%
 
 Ban rate
 
-2.2%
+3.9%
 
 Mythical Glory, 7 days
 
--   [**#34**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#8**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#12**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#10**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#8**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#6**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.5%**![](/images/ranks/Epic.webp)Epic
+1.  **52.4%**![](/images/ranks/Epic.webp)Epic
 2.  **52.5%**![](/images/ranks/Legend.webp)Legend
 3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 
 ### Who counters Lunox[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
@@ -81,15 +81,15 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Lunox build
 
-Build 1penetrationBuild 2durability, sustainBuild 3sustain, cooldownBuild 4early game, late game
+Build 1penetrationBuild 2durability, sustainBuild 3sustain, cooldown
 
 ### Mid · penetration
 
-11,440 gold · from a previous patch
+11,440 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
@@ -125,7 +125,7 @@ Flicker
 
 ### Mid · durability, sustain
 
-10,350 gold · from a previous patch
+10,350 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
@@ -161,7 +161,7 @@ Purify
 
 ### Jungle · sustain, cooldown
 
-11,780 gold · from a previous patch
+11,780 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -194,42 +194,6 @@ Common
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### Mid · early game, late game
-
-11,520 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
 
 ## How to play Lunox
 
@@ -364,11 +328,11 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Lunox
 
-[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ### Who Lunox counters
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Best teammates for Lunox
 
@@ -405,7 +369,7 @@ One day, a sound whispered to her and told her to balance the two powers with he
 
 Who counters Lunox in MLBB?
 
-Over the last 30 days the toughest opponents are Wanwan, Gloo, Kaja, Karina and Esmeralda.
+Over the last 30 days the toughest opponents are Gloo, Wanwan, Kaja, Karina and Esmeralda.
 
 How do you play Lunox?
 
@@ -413,7 +377,7 @@ Level "Starlight Pulse" first and take the ultimate whenever it is available. St
 
 What is Lunox’s win rate right now?
 
-51.91% at Mythical Glory over the last 7 days and 52.14% across all ranks over 30 days, as of 23 December 2026.
+52.00% at Mythical Glory over the last 7 days and 52.13% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Lunox play?
 
@@ -421,7 +385,7 @@ Mage, played in the Mid Lane. In professional games the hero also goes in the ju
 
 Is Lunox strong in the current meta?
 
-Tier B, #34 of 134 heroes and #12 among mages. In professional games over the last month Lunox is picked or banned in 24.9% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 2.2%) and wins 51.9%.
+Tier A, #27 of 134 heroes and #8 among mages. In professional games over the last month Lunox is picked or banned in 27.6% of them; at Mythical Glory over 7 days the hero is in the draft of 23.9% of matches (banned in 3.9%) and wins 52.0%.
 
 What is the best build for Lunox?
 

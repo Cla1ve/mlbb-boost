@@ -1,6 +1,6 @@
 ---
 title: "Hanabi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 52.00% win rate, tier C."
+description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 47.07% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hanabi.html
 language: en
 ---
@@ -17,20 +17,20 @@ C
 
 Win rate
 
-52.0%
+47.1%
 
 Pick rate
 
-1.7%
+0.3%
 
 Ban rate
 
-2.0%
+0.1%
 
 Mythical Glory, 7 days
 
--   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#75**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -38,7 +38,7 @@ Mythical Glory, 7 days
 
 ### Hanabi build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 3.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
 4.  [![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.7%**![](/images/ranks/Epic.webp)Epic
-2.  **52.8%**![](/images/ranks/Legend.webp)Legend
-3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
+1.  **52.8%**![](/images/ranks/Epic.webp)Epic
+2.  **52.5%**![](/images/ranks/Legend.webp)Legend
+3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,17 +79,17 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ## Hanabi build
 
-Build 1damageBuild 2durabilityBuild 3standardBuild 4standard
+Build 1damageBuild 2durabilityBuild 3standard
 
 ### Gold · damage
 
-11,100 gold · from a previous patch
+11,100 gold · patch 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
 4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
@@ -123,9 +123,9 @@ Aegis
 
 ### Gold · durability
 
-11,060 gold · from a previous patch
+11,060 gold · patch 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
 4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
@@ -159,7 +159,7 @@ Aegis
 
 ### Gold · standard
 
-11,100 gold · from a previous patch
+11,100 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -185,42 +185,6 @@ Fighter
 -   ![](/images/mlbb/talents/132.webp)
 
     Quantum Charge
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20060.webp)
-
-Aegis
-
-### Gold · standard
-
-11,460 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-2.  [_2_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
-3.  [_3_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
-4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20012.webp)
-
-Marksman
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Swift
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/1231.webp)
-
-    Weakness Finder
 
 
 #### Battle spell
@@ -436,7 +400,7 @@ Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is availab
 
 What is Hanabi’s win rate right now?
 
-52.00% at Mythical Glory over the last 7 days and 52.62% across all ranks over 30 days, as of 23 December 2026.
+47.07% at Mythical Glory over the last 7 days and 52.57% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -444,11 +408,11 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier C, #57 of 134 heroes and #9 among marksmen. In professional games over the last month Hanabi is picked or banned in 4.0% of them; at Mythical Glory over 7 days the hero is in the draft of 19.3% of matches (banned in 2.0%) and wins 52.0%.
+Tier C, #75 of 134 heroes and #13 among marksmen. In professional games over the last month Hanabi is picked or banned in 4.5% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.1%) and wins 47.1%.
 
 What is the best build for Hanabi?
 
-A full build: Swift Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 58.67% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 58.67% of matches.
 
 When was Hanabi last changed?
 

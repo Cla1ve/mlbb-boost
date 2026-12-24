@@ -1,6 +1,6 @@
 ---
 title: "Кэрри MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 49,75% побед, тир D."
+description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 40,41% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karrie.html
 language: ru
 ---
@@ -17,20 +17,20 @@ D
 
 Победы
 
-49,8%
+40,4%
 
 Выбор
 
-0,6%
+0,3%
 
 Баны
 
-0,8%
+0,2%
 
 Мифическая слава, 7 дней
 
--   [**№83**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№15**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№119**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№21**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -38,7 +38,7 @@ D
 
 ### Сборка на Кэрри[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 3.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 4.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
@@ -60,7 +60,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,17 +79,17 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ## Сборка на Кэрри
 
-Сборка 1стандартСборка 2живучестьСборка 3поздняя играСборка 4скорость атаки, урон
+Сборка 1стандартСборка 2живучестьСборка 3поздняя игра
 
 ### Золото · стандарт
 
-11 100 золота · из прошлого патча
+11 100 золота · патч 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 3.  [_3_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
@@ -123,7 +123,7 @@ D
 
 ### Золото · живучесть
 
-11 060 золота · из прошлого патча
+11 060 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -159,7 +159,7 @@ D
 
 ### Золото · поздняя игра
 
-11 100 золота · из прошлого патча
+11 100 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -192,42 +192,6 @@ D
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Золото · скорость атаки, урон
-
-11 120 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-2.  [_2_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
-3.  [_3_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20012.webp)
-
-Эмблема стрелка
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/133.webp)
-
-    Боевой клич
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20060.webp)
-
-Эгида
 
 ## Как играть за Кэрри
 
@@ -400,7 +364,7 @@ D
 
 Какой процент побед у Кэрри сейчас?
 
-49,75% в Мифической славе за последние 7 дней и 49,40% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+40,41% в Мифической славе за последние 7 дней и 49,40% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Кэрри?
 
@@ -408,11 +372,11 @@ D
 
 Стоит ли брать Кэрри в текущей мете?
 
-Тир D, 83-е место из 134 героев и 15-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,1% матчей (бан 0,8%) и выигрывает 49,8%.
+Тир D, 119-е место из 134 героев и 21-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,2%) и выигрывает 40,4%.
 
 Какая сборка на Кэрри лучшая?
 
-Полная сборка: «Прочные сапоги», «Меч охотника на демонов», «Коса коррозии», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Кровавое пиршество» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Золотой посох» и «Меч охотника на демонов» выигрывают 56,02% матчей.
+Полная сборка: «Сапоги воина», «Меч охотника на демонов», «Коса коррозии», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Кровавое пиршество» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Золотой посох» и «Меч охотника на демонов» выигрывают 56,02% матчей.
 
 Когда последний раз меняли Кэрри?
 

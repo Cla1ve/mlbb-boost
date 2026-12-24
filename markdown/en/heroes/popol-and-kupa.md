@@ -1,6 +1,6 @@
 ---
 title: "Popol and Kupa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 51.58% win rate, tier D."
+description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 57.72% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/popol-and-kupa.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.6%
+57.7%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.4%
+0.2%
 
 Mythical Glory, 7 days
 
--   [**#117**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#33**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#20**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#80**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#16**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -39,12 +39,12 @@ Mythical Glory, 7 days
 
 ### Popol and Kupa build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
-2.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-3.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
 4.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-5.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-6.  [![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+5.  [![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
 
 ![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20020.webp)Retribution
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.5%**![](/images/ranks/Epic.webp)Epic
-2.  **52.5%**![](/images/ranks/Legend.webp)Legend
-3.  **52.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **53.6%**![](/images/ranks/Epic.webp)Epic
+2.  **52.7%**![](/images/ranks/Legend.webp)Legend
+3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Popol and Kupa[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ## Popol and Kupa build
 
@@ -88,14 +88,14 @@ Build 1pick-offBuild 2pick-offBuild 3durability
 
 ### Jungle · pick-off
 
-11,830 gold · from a previous patch
+10,940 gold · patch 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
-2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-3.  [_3_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
 4.  [_4_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-6.  [_6_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
 
 #### Emblem and talents
 
@@ -124,14 +124,14 @@ Retribution
 
 ### Gold · pick-off
 
-11,780 gold · from a previous patch
+11,300 gold · patch 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
-2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-3.  [_3_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-4.  [_4_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
 
 #### Emblem and talents
 
@@ -160,7 +160,7 @@ Flicker
 
 ### Gold · durability
 
-11,900 gold · from a previous patch
+11,900 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -369,7 +369,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who Popol and Kupa counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Popol and Kupa
 
@@ -440,7 +440,7 @@ Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. St
 
 What is Popol and Kupa’s win rate right now?
 
-51.58% at Mythical Glory over the last 7 days and 51.90% across all ranks over 30 days, as of 23 December 2026.
+57.72% at Mythical Glory over the last 7 days and 52.07% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Popol and Kupa play?
 
@@ -448,11 +448,11 @@ Marksman, played in the Gold Lane or in the jungle.
 
 Is Popol and Kupa strong in the current meta?
 
-Tier D, #117 of 134 heroes and #20 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.4%) and wins 51.6%.
+Tier D, #80 of 134 heroes and #16 among marksmen. In professional games over the last month Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.2%) and wins 57.7%.
 
 What is the best build for Popol and Kupa?
 
-A full build: Swift Boots, Windtalker, Sea Halberd, Rose Gold Meteor, Blade of Despair and Great Dragon Spear, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Windtalker, Blade of Despair and Berserker's Fury first win 55.87% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Rose Gold Meteor, Great Dragon Spear and Malefic Gun, the Marksman emblem with Thrill, Weapons Master and Quantum Charge and Retribution. Ranked players who build Windtalker, Blade of Despair and Berserker's Fury first win 55.87% of matches.
 
 When was Popol and Kupa last changed?
 

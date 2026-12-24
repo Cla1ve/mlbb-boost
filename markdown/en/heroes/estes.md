@@ -1,6 +1,6 @@
 ---
 title: "Estes MLBB guide: build, combos and counters | MLBB Boost"
-description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 52.70% win rate, tier B."
+description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 50.36% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/estes.html
 language: en
 ---
@@ -17,21 +17,21 @@ B
 
 Win rate
 
-52.7%
+50.4%
 
 Pick rate
 
-0.6%
+0.7%
 
 Ban rate
 
-36.2%
+41.9%
 
 Mythical Glory, 7 days
 
--   [**#40**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#10**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
--   [**#11**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#38**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#12**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -42,9 +42,9 @@ Mythical Glory, 7 days
 1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
 3.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-4.  [![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-5.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
-6.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+4.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+6.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 
 ![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20080.webp)Purify
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.1%**![](/images/ranks/Epic.webp)Epic
-2.  **52.1%**![](/images/ranks/Legend.webp)Legend
-3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
+1.  **52.2%**![](/images/ranks/Epic.webp)Epic
+2.  **52.0%**![](/images/ranks/Legend.webp)Legend
+3.  **53.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,22 +80,22 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Estes build
 
-Build 1FavorBuild 2anti healing, sustainBuild 3standardBuild 4durability, late game
+Build 1FavorBuild 2anti healing, sustainBuild 3standard
 
 ### Roam · Favor
 
-10,700 gold · from a previous patch
+11,600 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
 3.  [_3_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-4.  [_4_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-5.  [_5_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
-6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 
 #### Emblem and talents
 
@@ -107,9 +107,9 @@ Support
 
     Inspire
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Bargain Hunter
+    Tenacity
 
 -   ![](/images/mlbb/talents/831.webp)
 
@@ -124,7 +124,7 @@ Purify
 
 ### Roam · anti healing, sustain
 
-10,820 gold · from a previous patch
+10,820 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -160,7 +160,7 @@ Purify
 
 ### Roam · standard
 
-11,810 gold · from a previous patch
+11,810 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -193,42 +193,6 @@ Support
 ![](/images/mlbb/spells/20050.webp)
 
 Revitalize
-
-### Roam · durability, late game
-
-11,010 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Focusing Mark
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
 
 ## How to play Estes
 
@@ -403,7 +367,7 @@ Level "Moonlight Immersion" first and take the ultimate whenever it is available
 
 What is Estes’s win rate right now?
 
-52.70% at Mythical Glory over the last 7 days and 52.45% across all ranks over 30 days, as of 23 December 2026.
+50.36% at Mythical Glory over the last 7 days and 52.41% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Estes play?
 
@@ -411,11 +375,11 @@ Support, played on roam. In professional games the hero also goes in the Mid Lan
 
 Is Estes strong in the current meta?
 
-Tier B, #40 of 134 heroes and #5 among supports. In professional games over the last month Estes is picked or banned in 7.0% of them; at Mythical Glory over 7 days the hero is in the draft of 42.1% of matches (banned in 36.2%) and wins 52.7%.
+Tier B, #38 of 134 heroes and #6 among supports. In professional games over the last month Estes is picked or banned in 6.5% of them; at Mythical Glory over 7 days the hero is in the draft of 48.6% of matches (banned in 41.9%) and wins 50.4%.
 
 What is the best build for Estes?
 
-A full build: Rapid Boots, Flask of the Oasis, Enchanted Talisman, Fleeting Time, Winter Crown and Chastise Pauldron, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 57.77% of matches.
+A full build: Rapid Boots, Flask of the Oasis, Enchanted Talisman, Holy Crystal, Fleeting Time and Winter Crown, the Support emblem with Inspire, Tenacity and Focusing Mark and Purify. Ranked players who build Flask of the Oasis, Enchanted Talisman and Fleeting Time first win 57.77% of matches.
 
 When was Estes last changed?
 

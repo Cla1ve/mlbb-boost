@@ -1,6 +1,6 @@
 ---
 title: "Уранус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 49,25% побед, тир A."
+description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 55,88% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/uranus.html
 language: ru
 ---
@@ -17,20 +17,20 @@ A
 
 Победы
 
-49,3%
+55,9%
 
 Выбор
 
-0,3%
+0,8%
 
 Баны
 
-0,2%
+1,3%
 
 Мифическая слава, 7 дней
 
--   [**№15**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№6**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№9**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№4**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -67,8 +67,8 @@ A
 ### Кто контрит Урануса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
--   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
+-   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 
@@ -78,7 +78,7 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ## Сборка на Урануса
 
@@ -86,7 +86,7 @@ A
 
 ### Опыт · стандарт
 
-11 140 золота · из прошлого патча
+11 140 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -122,12 +122,12 @@ A
 
 ### Опыт · вампиризм
 
-10 390 золота · из прошлого патча
+10 740 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
 3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-4.  [_4_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
 5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
 
@@ -158,14 +158,14 @@ A
 
 ### Опыт · против физического урона, живучесть
 
-10 490 золота · из прошлого патча
+10 770 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
 3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 4.  [_4_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
 5.  [_5_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
-6.  [_6_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 
 #### Эмблема и таланты
 
@@ -296,11 +296,11 @@ A
 
 ### Кто контрит Урануса
 
-[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 
 ### Кого контрит Уранус
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 ### С кем Уранус выигрывает чаще
 
@@ -331,7 +331,7 @@ A
 
 Кто контрит Урануса в MLBB?
 
-За последние 30 дней Урануса чаще всего обыгрывают Гатоткача, Аргус, Инь, Заск и Грейнджер.
+За последние 30 дней Урануса чаще всего обыгрывают Гатоткача, Инь, Аргус, Заск и Грейнджер.
 
 Как играть за Урануса?
 
@@ -339,7 +339,7 @@ A
 
 Какой процент побед у Урануса сейчас?
 
-49,25% в Мифической славе за последние 7 дней и 50,30% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+55,88% в Мифической славе за последние 7 дней и 50,39% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Урануса?
 
@@ -347,7 +347,7 @@ A
 
 Стоит ли брать Урануса в текущей мете?
 
-Тир A, 15-е место из 134 героев и 6-е среди танков. В турнирах за последний месяц Урануса берут или банят в 62,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,2%) и выигрывает 49,3%.
+Тир A, 9-е место из 134 героев и 4-е среди танков. В турнирах за последний месяц Урануса берут или банят в 66,9% игр; в Мифической славе за 7 дней герой попадает в драфт 9,4% матчей (бан 1,3%) и выигрывает 55,9%.
 
 Какая сборка на Урануса лучшая?
 

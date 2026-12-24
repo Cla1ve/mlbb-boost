@@ -1,6 +1,6 @@
 ---
 title: "Хелкарт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хелкарт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хелкарта. Убийца, 46,23% побед, тир D."
+description: "Хелкарт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хелкарта. Убийца, 54,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/helcurt.html
 language: ru
 ---
@@ -17,22 +17,22 @@ D
 
 Победы
 
-46,2%
+54,7%
 
 Выбор
 
-0,6%
+0,2%
 
 Баны
 
-3,2%
+0,4%
 
 Мифическая слава, 7 дней
 
--   [**№107**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№29**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№102**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№28**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№25**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№28**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№29**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **47,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
+2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,15 +84,15 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
 
 ## Сборка на Хелкарта
 
-Сборка 1ловляСборка 2живучесть, уронСборка 3Острый удар, взрывной уронСборка 4живучесть
+Сборка 1ловляСборка 2живучесть, уронСборка 3Острый удар, взрывной урон
 
 ### Лес · ловля
 
-11 040 золота · из прошлого патча
+11 040 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -128,7 +128,7 @@ D
 
 ### Лес · живучесть, урон
 
-11 010 золота · из прошлого патча
+11 010 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -164,14 +164,14 @@ D
 
 ### Роум · Острый удар, взрывной урон
 
-10 420 золота · из прошлого патча
+10 970 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
 3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 4.  [_4_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
 5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 
 #### Эмблема и таланты
 
@@ -179,9 +179,9 @@ D
 
 Эмблема убийцы
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Разрыв
+    Трепет
 
 -   ![](/images/mlbb/talents/521.webp)
 
@@ -197,42 +197,6 @@ D
 ![](/images/mlbb/spells/20070.webp)
 
 Оцепенение
-
-### Лес · живучесть
-
-11 160 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20012.webp)
-
-Эмблема стрелка
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
 
 ## Как играть за Хелкарта
 
@@ -332,7 +296,7 @@ D
 
 ### Кого контрит Хелкарт
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 
 ### С кем Хелкарт выигрывает чаще
 
@@ -425,7 +389,7 @@ D
 
 Какой процент побед у Хелкарта сейчас?
 
-46,23% в Мифической славе за последние 7 дней и 47,41% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+54,74% в Мифической славе за последние 7 дней и 47,37% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Хелкарта?
 
@@ -433,7 +397,7 @@ D
 
 Стоит ли брать Хелкарта в текущей мете?
 
-Тир D, 107-е место из 134 героев и 25-е среди убийц. В турнирах за последний месяц Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 3,2%) и выигрывает 46,2%.
+Тир D, 102-е место из 134 героев и 25-е среди убийц. В турнирах за последний месяц Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,4%) и выигрывает 54,7%.
 
 Какая сборка на Хелкарта лучшая?
 

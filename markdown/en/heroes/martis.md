@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 48.07% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 43.33% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -17,21 +17,21 @@ D
 
 Win rate
 
-48.1%
+43.3%
 
 Pick rate
 
-0.4%
+0.2%
 
 Ban rate
 
-0.2%
+0.1%
 
 Mythical Glory, 7 days
 
--   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#32**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#39**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#132**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#37**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#43**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **46.6%**![](/images/ranks/Epic.webp)Epic
-2.  **46.5%**![](/images/ranks/Legend.webp)Legend
-3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
+2.  **46.6%**![](/images/ranks/Legend.webp)Legend
+3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Martis build
 
-Build 1standardBuild 2durabilityBuild 3early gameBuild 4standard
+Build 1standardBuild 2durabilityBuild 3early gameBuild 4sustain
 
 ### Jungle · standard
 
-10,740 gold · from a previous patch
+10,740 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### EXP · durability
 
-10,650 gold · from a previous patch
+10,650 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### EXP · early game
 
-11,500 gold · from a previous patch
+11,500 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -188,16 +188,16 @@ Fighter
     Killing Spree
 
 
-### EXP · standard
+### EXP · sustain
 
-11,630 gold · from a previous patch
+11,120 gold · patch 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-4.  [_4_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
 5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
@@ -205,18 +205,24 @@ Fighter
 
 Fighter
 
--   ![](/images/mlbb/talents/112.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Swift
+    Agility
 
 -   ![](/images/mlbb/talents/721.webp)
 
     Festival of Blood
 
--   ![](/images/mlbb/talents/731.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Brave Smite
+    Concussive Blast
 
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## How to play Martis
 
@@ -366,7 +372,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Even th
 
 What is Martis’s win rate right now?
 
-48.07% at Mythical Glory over the last 7 days and 47.06% across all ranks over 30 days, as of 23 December 2026.
+43.33% at Mythical Glory over the last 7 days and 47.04% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Martis play?
 
@@ -374,7 +380,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #114 of 134 heroes and #39 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 48.1%.
+Tier D, #132 of 134 heroes and #43 among fighters. In professional games over the last month Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.1%) and wins 43.3%.
 
 What is the best build for Martis?
 

@@ -1,6 +1,6 @@
 ---
 title: "Иксия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 50,49% побед, тир D."
+description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 49,30% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ixia.html
 language: ru
 ---
@@ -17,15 +17,15 @@ D
 
 Победы
 
-50,5%
+49,3%
 
 Выбор
 
-0,7%
+0,8%
 
 Баны
 
-0,6%
+2,1%
 
 Мифическая слава, 7 дней
 
@@ -60,7 +60,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,15 +79,15 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ## Сборка на Иксию
 
-Сборка 1стандартСборка 2поздняя играСборка 3живучестьСборка 4стандарт
+Сборка 1стандартСборка 2поздняя играСборка 3живучесть
 
 ### Золото · стандарт
 
-10 620 золота · из прошлого патча
+10 620 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ D
 
 ### Золото · поздняя игра
 
-11 100 золота · из прошлого патча
+11 100 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ D
 
 ### Золото · живучесть
 
-11 030 золота · из прошлого патча
+11 030 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -177,42 +177,6 @@ D
 -   ![](/images/mlbb/talents/111.webp)
 
     Трепет
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/133.webp)
-
-    Боевой клич
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Золото · стандарт
-
-11 160 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
-2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
-3.  [_3_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-4.  [_4_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20012.webp)
-
-Эмблема стрелка
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
 
 -   ![](/images/mlbb/talents/1221.webp)
 
@@ -456,7 +420,7 @@ D
 
 Какой процент побед у Иксии сейчас?
 
-50,49% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+49,30% в Мифической славе за последние 7 дней и 49,86% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Иксии?
 
@@ -464,7 +428,7 @@ D
 
 Стоит ли брать Иксию в текущей мете?
 
-Тир D, 78-е место из 134 героев и 14-е среди стрелков. В турнирах за последний месяц Иксию берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,0% матчей (бан 0,6%) и выигрывает 50,5%.
+Тир D, 78-е место из 134 героев и 14-е среди стрелков. В турнирах за последний месяц Иксию берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 2,1%) и выигрывает 49,3%.
 
 Какая сборка на Иксию лучшая?
 

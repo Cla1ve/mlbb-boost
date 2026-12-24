@@ -1,6 +1,6 @@
 ---
 title: "Zhuxin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 49.94% win rate, tier A."
+description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 53.32% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zhuxin.html
 language: en
 ---
@@ -17,19 +17,19 @@ A
 
 Win rate
 
-49.9%
+53.3%
 
 Pick rate
 
-0.2%
+1.1%
 
 Ban rate
 
-0.4%
+3.0%
 
 Mythical Glory, 7 days
 
--   [**#14**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#12**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#2**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#1**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -41,10 +41,10 @@ Mythical Glory, 7 days
 
 1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
-3.  [![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-4.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-6.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+3.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+5.  [![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
 
 ![](/images/mlbb/emblems/20001.webp)Common![](/images/mlbb/spells/20080.webp)Purify
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.3%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **50.2%**![](/images/ranks/Epic.webp)Epic
+2.  **50.7%**![](/images/ranks/Legend.webp)Legend
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhuxin[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Zhuxin build
 
@@ -88,14 +88,14 @@ Build 1controlBuild 2durability, damageBuild 3anti burst, utility
 
 ### Mid · control
 
-11,590 gold · from a previous patch
+11,010 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
-3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
 
 #### Emblem and talents
 
@@ -124,7 +124,7 @@ Purify
 
 ### Mid · durability, damage
 
-12,090 gold · from a previous patch
+12,090 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -154,20 +154,20 @@ Common
 
 #### Battle spell
 
-![](/images/mlbb/spells/20040.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Sprint
+Flicker
 
 ### Mid · anti burst, utility
 
-10,750 gold · from a previous patch
+10,880 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
 3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
 4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
 5.  [_5_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
 
 #### Emblem and talents
 
@@ -436,7 +436,7 @@ Level "Lantern Flare" first and take the ultimate whenever it is available. Stro
 
 What is Zhuxin’s win rate right now?
 
-49.94% at Mythical Glory over the last 7 days and 49.88% across all ranks over 30 days, as of 23 December 2026.
+53.32% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Zhuxin play?
 
@@ -444,11 +444,11 @@ Mage, played in the Mid Lane.
 
 Is Zhuxin strong in the current meta?
 
-Tier A, #14 of 134 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 64.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.4%) and wins 49.9%.
+Tier A, #12 of 134 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 60.8% of them; at Mythical Glory over 7 days the hero is in the draft of 14.2% of matches (banned in 3.0%) and wins 53.3%.
 
 What is the best build for Zhuxin?
 
-A full build: Rapid Boots, Clock of Destiny, Ice Queen Wand, Glowing Wand, Wishing Lantern and Guardian Helmet, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.70% of matches.
+A full build: Rapid Boots, Clock of Destiny, Glowing Wand, Ice Queen Wand, Brute Force Breastplate and Chastise Pauldron, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.70% of matches.
 
 When was Zhuxin last changed?
 

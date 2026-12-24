@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 55.73% win rate, tier D."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 52.25% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -11,26 +11,26 @@ language: en
 
 # Diggie
 
-D
+B
 
 ![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
 
 Win rate
 
-55.7%
+52.3%
 
 Pick rate
 
-0.3%
+0.4%
 
 Ban rate
 
-6.6%
+54.5%
 
 Mythical Glory, 7 days
 
--   [**#72**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#22**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **53.5%**![](/images/ranks/Epic.webp)Epic
 2.  **56.6%**![](/images/ranks/Legend.webp)Legend
-3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **53.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Diggie[All counters](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Diggie build
 
@@ -87,7 +87,7 @@ Build 1sustainBuild 2standardBuild 3anti burst
 
 ### Roam · sustain
 
-11,390 gold · from a previous patch
+11,390 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -123,7 +123,7 @@ Revitalize
 
 ### Roam · standard
 
-11,040 gold · from a previous patch
+11,040 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -159,13 +159,13 @@ Revitalize
 
 ### Roam · anti burst
 
-10,990 gold · from a previous patch
+11,250 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
 3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
 4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
 
 #### Emblem and talents
@@ -341,7 +341,7 @@ Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. St
 
 What is Diggie’s win rate right now?
 
-55.73% at Mythical Glory over the last 7 days and 55.37% across all ranks over 30 days, as of 23 December 2026.
+52.25% at Mythical Glory over the last 7 days and 55.41% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Diggie play?
 
@@ -349,7 +349,7 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier D, #72 of 134 heroes and #11 among supports. In professional games over the last month Diggie is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 9.3% of matches (banned in 6.6%) and wins 55.7%.
+Tier B, #42 of 134 heroes and #8 among supports. In professional games over the last month Diggie is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 58.3% of matches (banned in 54.5%) and wins 52.3%.
 
 What is the best build for Diggie?
 

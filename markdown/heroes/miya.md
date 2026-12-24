@@ -1,6 +1,6 @@
 ---
 title: "Мия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 50,02% побед, тир C."
+description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 44,91% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/miya.html
 language: ru
 ---
@@ -17,20 +17,20 @@ C
 
 Победы
 
-50,0%
+44,9%
 
 Выбор
 
-1,4%
+0,4%
 
 Баны
 
-1,7%
+0,2%
 
 Мифическая слава, 7 дней
 
--   [**№60**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№11**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№79**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№15**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -79,15 +79,15 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ## Сборка на Мию
 
-Сборка 1стандартСборка 2критСборка 3поздняя играСборка 4крит
+Сборка 1стандартСборка 2критСборка 3поздняя игра
 
 ### Золото · стандарт
 
-11 060 золота · из прошлого патча
+11 060 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ C
 
 ### Золото · крит
 
-11 180 золота · из прошлого патча
+11 180 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
@@ -159,7 +159,7 @@ C
 
 ### Золото · поздняя игра
 
-11 160 золота · из прошлого патча
+11 160 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
@@ -185,42 +185,6 @@ C
 -   ![](/images/mlbb/talents/132.webp)
 
     Квантовый заряд
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20030.webp)
-
-Вдохновение
-
-### Золото · крит
-
-11 270 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-2.  [_2_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
-3.  [_3_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
-4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
-5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
-6.  [_6_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Фатальность
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/133.webp)
-
-    Боевой клич
 
 
 #### Заклинание
@@ -470,7 +434,7 @@ C
 
 Какой процент побед у Мии сейчас?
 
-50,02% в Мифической славе за последние 7 дней и 49,19% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+44,91% в Мифической славе за последние 7 дней и 49,16% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Мии?
 
@@ -478,7 +442,7 @@ C
 
 Стоит ли брать Мию в текущей мете?
 
-Тир C, 60-е место из 134 героев и 11-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 15,6% матчей (бан 1,7%) и выигрывает 50,0%.
+Тир C, 79-е место из 134 героев и 15-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 3,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,9% матчей (бан 0,2%) и выигрывает 44,9%.
 
 Какая сборка на Мию лучшая?
 

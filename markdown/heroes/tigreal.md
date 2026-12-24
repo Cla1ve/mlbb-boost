@@ -1,6 +1,6 @@
 ---
 title: "Тигрил MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тигрил, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тигрила. Танк, 45,67% побед, тир D."
+description: "Тигрил, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тигрила. Танк, 45,25% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/tigreal.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-45,7%
+45,3%
 
 Выбор
 
-1,7%
+0,6%
 
 Баны
 
-6,4%
+0,5%
 
 Мифическая слава, 7 дней
 
--   [**№81**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№15**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№23**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№121**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№25**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№34**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,16 +60,16 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **45,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **44,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,3%**![](/images/ranks/Mythic.webp)Мифик
+2.  **44,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Тигрила[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Сборка на Тигрила
 
@@ -87,7 +87,7 @@ D
 
 ### Роум · Поощрение, живучесть
 
-11 270 золота · из прошлого патча
+11 270 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -123,14 +123,14 @@ D
 
 ### Роум · Маскировка, ловля
 
-11 220 золота · из прошлого патча
+11 200 золота · патч 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
 3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
 4.  [_4_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
 5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 
 #### Эмблема и таланты
 
@@ -159,7 +159,7 @@ D
 
 ### Роум · против физического урона, помощь команде
 
-11 080 золота · из прошлого патча
+11 080 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -310,11 +310,11 @@ D
 
 ### Кто контрит Тигрила
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
 
 ### Кого контрит Тигрил
 
-[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ### С кем Тигрил выигрывает чаще
 
@@ -361,7 +361,7 @@ D
 
 Кто контрит Тигрила в MLBB?
 
-За последние 30 дней Тигрила чаще всего обыгрывают Эстес, Зилонг, Франко, Алукард и Лесли.
+За последние 30 дней Тигрила чаще всего обыгрывают Эстес, Франко, Зилонг, Алукард и Лесли.
 
 Как играть за Тигрила?
 
@@ -369,7 +369,7 @@ D
 
 Какой процент побед у Тигрила сейчас?
 
-45,67% в Мифической славе за последние 7 дней и 45,32% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+45,25% в Мифической славе за последние 7 дней и 45,28% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Тигрила?
 
@@ -377,7 +377,7 @@ D
 
 Стоит ли брать Тигрила в текущей мете?
 
-Тир D, 81-е место из 134 героев и 15-е среди танков. В турнирах за последний месяц Тигрила берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 23,7% матчей (бан 6,4%) и выигрывает 45,7%.
+Тир D, 121-е место из 134 героев и 25-е среди танков. В турнирах за последний месяц Тигрила берут или банят в 0,8% игр; в Мифической славе за 7 дней герой попадает в драфт 6,1% матчей (бан 0,5%) и выигрывает 45,3%.
 
 Какая сборка на Тигрила лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ланселот MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 41,52% побед, тир D."
+description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 47,55% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lancelot.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-41,5%
+47,5%
 
 Выбор
 
-0,6%
+0,7%
 
 Баны
 
-0,2%
+2,2%
 
 Мифическая слава, 7 дней
 
--   [**№131**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№37**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№28**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№73**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -44,7 +44,7 @@ D
 3.  [![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
 4.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
 5.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-6.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 ![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **43,2%**![](/images/ranks/Mythic.webp)Мифик
+2.  **46,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **43,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
--   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ## Сборка на Ланселота
 
@@ -88,14 +88,14 @@ D
 
 ### Лес · ловля
 
-12 480 золота · из прошлого патча
+12 290 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
 3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
 4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
 5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -124,7 +124,7 @@ D
 
 ### Лес · ранний темп
 
-11 720 золота · из прошлого патча
+11 720 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · живучесть
 
-11 530 золота · из прошлого патча
+11 530 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -300,7 +300,7 @@ D
 
 ### Кто контрит Ланселота
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ### С кем Ланселот выигрывает чаще
 
@@ -377,7 +377,7 @@ D
 
 Кто контрит Ланселота в MLBB?
 
-За последние 30 дней Ланселота чаще всего обыгрывают Инь, Атлас, Альфа, Дори и Джонсон.
+За последние 30 дней Ланселота чаще всего обыгрывают Инь, Атлас, Альфа, Джонсон и Дори.
 
 Как играть за Ланселота?
 
@@ -385,7 +385,7 @@ D
 
 Какой процент побед у Ланселота сейчас?
 
-41,52% в Мифической славе за последние 7 дней и 44,77% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+47,55% в Мифической славе за последние 7 дней и 44,94% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Ланселота?
 
@@ -393,11 +393,11 @@ D
 
 Стоит ли брать Ланселота в текущей мете?
 
-Тир D, 131-е место из 134 героев и 28-е среди убийц. В турнирах за последний месяц Ланселота берут или банят в 2,5% игр; в Мифической славе за 7 дней герой попадает в драфт 5,7% матчей (бан 0,2%) и выигрывает 41,5%.
+Тир D, 73-е место из 134 героев и 14-е среди убийц. В турнирах за последний месяц Ланселота берут или банят в 3,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 2,2%) и выигрывает 47,5%.
 
 Какая сборка на Ланселота лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Бесконечная битва», «Кираса грубой силы», «Клинок отчаяния» и «Крылья королевы»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 49,66% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Бесконечная битва», «Кираса грубой силы», «Клинок отчаяния» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 49,66% матчей.
 
 Когда последний раз меняли Ланселота?
 

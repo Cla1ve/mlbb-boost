@@ -1,6 +1,6 @@
 ---
 title: "Aamon MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 49.39% win rate, tier D."
+description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 52.83% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aamon.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.4%
+52.8%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-1.5%
+0.5%
 
 Mythical Glory, 7 days
 
--   [**#93**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#90**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#23**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#20**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#22**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.4%**![](/images/ranks/Epic.webp)Epic
-2.  **48.7%**![](/images/ranks/Legend.webp)Legend
+2.  **48.6%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aamon[All counters](https://boostmlbb.ru/#draft)
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ## Aamon build
 
-Build 1burstBuild 2damageBuild 3early gameBuild 4standard
+Build 1burstBuild 2standardBuild 3early game
 
 ### Jungle · burst
 
-11,820 gold · from a previous patch
+11,820 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -107,9 +107,9 @@ Mage
 
     Thrill
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Seasoned Hunter
+    Weapons Master
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -122,9 +122,9 @@ Mage
 
 Retribution
 
-### Jungle · damage
+### Jungle · standard
 
-11,840 gold · from a previous patch
+11,840 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -143,9 +143,9 @@ Mage
 
     Thrill
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Seasoned Hunter
+    Weapons Master
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -160,7 +160,7 @@ Retribution
 
 ### Jungle · early game
 
-11,220 gold · from a previous patch
+11,220 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -182,42 +182,6 @@ Mage
 -   ![](/images/mlbb/talents/122.webp)
 
     Seasoned Hunter
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-### Jungle · standard
-
-11,970 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
-5.  [_5_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -399,7 +363,7 @@ Level "Soul Shards" first and take the ultimate whenever it is available. Strong
 
 What is Aamon’s win rate right now?
 
-49.39% at Mythical Glory over the last 7 days and 48.90% across all ranks over 30 days, as of 23 December 2026.
+52.83% at Mythical Glory over the last 7 days and 48.87% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Aamon play?
 
@@ -407,11 +371,11 @@ Assassin, played in the jungle.
 
 Is Aamon strong in the current meta?
 
-Tier D, #93 of 134 heroes and #20 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 1.5%) and wins 49.4%.
+Tier D, #90 of 134 heroes and #22 among assassins. In professional games over the last month Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 0.5%) and wins 52.8%.
 
 What is the best build for Aamon?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Feather of Heaven, Divine Glaive and Blood Wings, the Mage emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, Genius Wand and Holy Crystal first win 53.65% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Feather of Heaven, Divine Glaive and Blood Wings, the Mage emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Sky Piercer, Genius Wand and Holy Crystal first win 53.65% of matches.
 
 When was Aamon last changed?
 

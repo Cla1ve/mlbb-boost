@@ -1,6 +1,6 @@
 ---
 title: "Фовиус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,98% побед, тир B."
+description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,70% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/phoveus.html
 language: ru
 ---
@@ -17,20 +17,20 @@ B
 
 Победы
 
-49,0%
+48,7%
 
 Выбор
 
-0,3%
+0,5%
 
 Баны
 
-0,6%
+1,8%
 
 Мифическая слава, 7 дней
 
 -   [**№41**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ B
 
 1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,4%**![](/images/ranks/Mythic.webp)Мифик
+3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,15 +79,15 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
 ## Сборка на Фовиуса
 
-Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3ловля, помощь командеСборка 4Стандарт
+Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3ловля, помощь команде
 
 ### Опыт · вампиризм
 
-11 250 золота · из прошлого патча
+11 250 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -123,7 +123,7 @@ B
 
 ### Опыт · против лечения, живучесть
 
-10 850 золота · из прошлого патча
+10 850 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -153,13 +153,13 @@ B
 
 #### Заклинание
 
-![](/images/mlbb/spells/20190.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Месть
+Вспышка
 
 ### Опыт · ловля, помощь команде
 
-10 850 золота · из прошлого патча
+10 850 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -185,42 +185,6 @@ B
 -   ![](/images/mlbb/talents/731.webp)
 
     Отвага
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Стандарт
-
-10 690 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-5.  [_5_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Прочность
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
 
 
 #### Заклинание
@@ -450,7 +414,7 @@ B
 
 Какой процент побед у Фовиуса сейчас?
 
-48,98% в Мифической славе за последние 7 дней и 49,24% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+48,70% в Мифической славе за последние 7 дней и 49,32% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Фовиуса?
 
@@ -458,7 +422,7 @@ B
 
 Стоит ли брать Фовиуса в текущей мете?
 
-Тир B, 41-е место из 134 героев и 12-е среди бойцов. В турнирах за последний месяц Фовиуса берут или банят в 20,4% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,6%) и выигрывает 49,0%.
+Тир B, 41-е место из 134 героев и 11-е среди бойцов. В турнирах за последний месяц Фовиуса берут или банят в 20,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,9% матчей (бан 1,8%) и выигрывает 48,7%.
 
 Какая сборка на Фовиуса лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Циклоп MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Циклоп, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Циклопа. Маг, 51,19% побед, тир D."
+description: "Циклоп, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Циклопа. Маг, 42,02% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/cyclops.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-51,2%
+42,0%
 
 Выбор
 
-0,7%
+0,1%
 
 Баны
 
-0,5%
+0,0%
 
 Мифическая слава, 7 дней
 
--   [**№91**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№22**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№21**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№130**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№32**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№30**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -42,7 +42,7 @@ D
 1.  [![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 3.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-4.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
 5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 6.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 
@@ -70,8 +70,8 @@ D
 
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
--   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,20 +80,20 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Циклопа
 
-Сборка 1перезарядкаСборка 2стандартСборка 3против взрывного урона, контрольСборка 4стандарт
+Сборка 1перезарядкаСборка 2стандартСборка 3против взрывного урона, контроль
 
 ### Мид · перезарядка
 
-11 080 золота · из прошлого патча
+10 860 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 6.  [_6_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 
@@ -107,9 +107,9 @@ D
 
     Вдохновение
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Опытный охотник
+    Кровавое пиршество
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -124,12 +124,12 @@ D
 
 ### Лес · стандарт
 
-12 030 золота · из прошлого патча
+11 830 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона, контроль
 
-11 060 золота · из прошлого патча
+11 060 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -179,9 +179,9 @@ D
 
     Вдохновение
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Благословение природы
+    Кровавое пиршество
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -193,42 +193,6 @@ D
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Мид · стандарт
-
-11 830 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-4.  [_4_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ## Как играть за Циклопа
 
@@ -330,7 +294,7 @@ D
 
 ### Кто контрит Циклопа
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### Кого контрит Циклоп
 
@@ -367,7 +331,7 @@ D
 
 Кто контрит Циклопа в MLBB?
 
-За последние 30 дней Циклопа чаще всего обыгрывают Наталья, Ванван, Марсель, Матильда и Джой.
+За последние 30 дней Циклопа чаще всего обыгрывают Наталья, Ванван, Матильда, Марсель и Джой.
 
 Как играть за Циклопа?
 
@@ -375,7 +339,7 @@ D
 
 Какой процент побед у Циклопа сейчас?
 
-51,19% в Мифической славе за последние 7 дней и 51,73% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+42,02% в Мифической славе за последние 7 дней и 51,73% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Циклопа?
 
@@ -383,11 +347,11 @@ D
 
 Стоит ли брать Циклопа в текущей мете?
 
-Тир D, 91-е место из 134 героев и 22-е среди магов. В турнирах за последний месяц Циклопа берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 0,5%) и выигрывает 51,2%.
+Тир D, 130-е место из 134 героев и 32-е среди магов. В турнирах за последний месяц Циклопа берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,0%) и выигрывает 42,0%.
 
 Какая сборка на Циклопа лучшая?
 
-Полная сборка: «Магические ботинки», «Зачарованный талисман», «Концентрированная энергия», «Фонарь желаний», «Божественный меч» и «Пылающий жезл»; эмблема мага с талантами «Вдохновение», «Опытный охотник» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Концентрированная энергия» и «Пылающий жезл» выигрывают 57,73% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Концентрированная энергия», «Часы судьбы», «Божественный меч» и «Пылающий жезл»; эмблема мага с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Концентрированная энергия» и «Пылающий жезл» выигрывают 57,73% матчей.
 
 Когда последний раз меняли Циклопа?
 

@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 54.19% win rate, tier B."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 51.29% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -11,27 +11,27 @@ language: en
 
 # Minotaur
 
-B
+A
 
-![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam![](/images/mlbb/filters/exp.webp)EXP Lanepro
+![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
 
 Win rate
 
-54.2%
+51.3%
 
 Pick rate
 
-1.1%
+1.8%
 
 Ban rate
 
-10.3%
+27.4%
 
 Mythical Glory, 7 days
 
--   [**#28**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#10**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#8**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#19**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#8**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#7**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -68,8 +68,8 @@ Mythical Glory, 7 days
 ### Who counters Minotaur[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
@@ -79,15 +79,15 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Minotaur build
 
-Build 1Favor, sustainBuild 2Conceal, pick-offBuild 3Encourage, anti physicalBuild 4late game, utility
+Build 1Favor, sustainBuild 2Conceal, pick-offBuild 3Encourage, anti physical
 
 ### Roam · Favor, sustain
 
-10,710 gold · from a previous patch
+10,710 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -102,9 +102,9 @@ Build 1Favor, sustainBuild 2Conceal, pick-offBuild 3Encourage, anti physicalBuil
 
 Support
 
--   ![](/images/mlbb/talents/711.webp)
+-   ![](/images/mlbb/talents/311.webp)
 
-    Firmness
+    Vitality
 
 -   ![](/images/mlbb/talents/821.webp)
 
@@ -123,7 +123,7 @@ Revitalize
 
 ### Roam · Conceal, pick-off
 
-11,200 gold · from a previous patch
+11,200 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · Encourage, anti physical
 
-10,770 gold · from a previous patch
+10,770 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -177,42 +177,6 @@ Tank
 -   ![](/images/mlbb/talents/311.webp)
 
     Vitality
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20050.webp)
-
-Revitalize
-
-### Roam · late game, utility
-
-10,490 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
-3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-6.  [_6_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
 
 -   ![](/images/mlbb/talents/321.webp)
 
@@ -348,7 +312,7 @@ As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his t
 
 ### Who counters Minotaur
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Who Minotaur counters
 
@@ -419,7 +383,7 @@ In the boundless sands, a set of hoof-prints extended into the horizon...
 
 Who counters Minotaur in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Khufra, Silvanna, Cyclops and Odette.
+Over the last 30 days the toughest opponents are Lolita, Silvanna, Khufra, Cyclops and Odette.
 
 How do you play Minotaur?
 
@@ -427,19 +391,19 @@ Level "Despair Stomp" first and take the ultimate whenever it is available. Stro
 
 What is Minotaur’s win rate right now?
 
-54.19% at Mythical Glory over the last 7 days and 54.47% across all ranks over 30 days, as of 23 December 2026.
+51.29% at Mythical Glory over the last 7 days and 54.51% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Minotaur play?
 
-Tank and support, played on roam. In professional games the hero also goes in the EXP Lane (28%) of the hero's picks over 60 days.
+Tank and support, played on roam.
 
 Is Minotaur strong in the current meta?
 
-Tier B, #28 of 134 heroes and #10 among tanks. In professional games over the last month Minotaur is picked or banned in 26.1% of them; at Mythical Glory over 7 days the hero is in the draft of 21.6% of matches (banned in 10.3%) and wins 54.2%.
+Tier A, #19 of 134 heroes and #8 among tanks. In professional games over the last month Minotaur is picked or banned in 28.3% of them; at Mythical Glory over 7 days the hero is in the draft of 45.3% of matches (banned in 27.4%) and wins 51.3%.
 
 What is the best build for Minotaur?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Chastise Pauldron, Oracle and Antique Cuirass, the Support emblem with Firmness, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Dominance Ice and Athena's Shield first win 60.26% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Chastise Pauldron, Oracle and Antique Cuirass, the Support emblem with Vitality, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Dominance Ice and Athena's Shield first win 60.26% of matches.
 
 When was Minotaur last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Лейла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 48,42% побед, тир D."
+description: "Лейла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лейлу. Стрелок, 44,18% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/layla.html
 language: ru
 ---
@@ -17,20 +17,20 @@ D
 
 Победы
 
-48,4%
+44,2%
 
 Выбор
 
-0,9%
+0,1%
 
 Баны
 
-0,7%
+0,3%
 
 Мифическая слава, 7 дней
 
--   [**№84**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№110**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№19**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,15 +79,15 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ## Сборка на Лейлу
 
-Сборка 1крит, урон издалекаСборка 2живучестьСборка 3против взрывного уронаСборка 4стандарт
+Сборка 1крит, урон издалекаСборка 2живучестьСборка 3против взрывного урона
 
 ### Золото · крит, урон издалека
 
-11 180 золота · из прошлого патча
+11 180 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
@@ -123,7 +123,7 @@ D
 
 ### Золото · живучесть
 
-11 120 золота · из прошлого патча
+11 120 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
@@ -159,14 +159,14 @@ D
 
 ### Золото · против взрывного урона
 
-11 040 золота · из прошлого патча
+11 040 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
 3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
 4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
-5.  [_5_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/2011.webp)Ветер природы](https://boostmlbb.ru/items/wind-of-nature.html)
 
 #### Эмблема и таланты
 
@@ -192,42 +192,6 @@ D
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Золото · стандарт
-
-11 460 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/1007.webp)Быстрый арбалет](https://boostmlbb.ru/items/swift-crossbow.html)
-2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Фатальность
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ## Как играть за Лейлу
 
@@ -422,7 +386,7 @@ D
 
 Какой процент побед у Лейлы сейчас?
 
-48,42% в Мифической славе за последние 7 дней и 49,01% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+44,18% в Мифической славе за последние 7 дней и 48,97% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Лейлы?
 
@@ -430,7 +394,7 @@ D
 
 Стоит ли брать Лейлу в текущей мете?
 
-Тир D, 84-е место из 134 героев и 16-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 0,7%) и выигрывает 48,4%.
+Тир D, 110-е место из 134 героев и 19-е среди стрелков. В турнирах за последний месяц Лейлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,6% матчей (бан 0,3%) и выигрывает 44,2%.
 
 Какая сборка на Лейлу лучшая?
 

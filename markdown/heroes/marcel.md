@@ -1,6 +1,6 @@
 ---
 title: "Марсель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 56,75% побед, тир S."
+description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 51,03% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/marcel.html
 language: ru
 ---
@@ -17,15 +17,15 @@ S
 
 Победы
 
-56,8%
+51,0%
 
 Выбор
 
-0,3%
+0,5%
 
 Баны
 
-66,4%
+80,8%
 
 Мифическая слава, 7 дней
 
@@ -60,10 +60,10 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **58,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **59,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **57,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **57,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **56,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **59,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **57,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **57,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **56,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Марселя[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ S
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Сборка на Марселя
 
@@ -87,7 +87,7 @@ S
 
 ### Роум · Поощрение
 
-10 380 золота · из прошлого патча
+10 380 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -123,7 +123,7 @@ S
 
 ### Роум · Маскировка, ловля
 
-10 310 золота · из прошлого патча
+10 310 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -159,7 +159,7 @@ S
 
 ### Роум · против базовых атак, живучесть
 
-10 680 золота · из прошлого патча
+10 680 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -486,7 +486,7 @@ S
 
 Какой процент побед у Марселя сейчас?
 
-56,75% в Мифической славе за последние 7 дней и 57,67% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+51,03% в Мифической славе за последние 7 дней и 57,77% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Марселя?
 
@@ -494,7 +494,7 @@ S
 
 Стоит ли брать Марселя в текущей мете?
 
-Тир S, 1-е место из 134 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 87,6% игр; в Мифической славе за 7 дней герой попадает в драфт 69,6% матчей (бан 66,4%) и выигрывает 56,8%.
+Тир S, 1-е место из 134 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 88,4% игр; в Мифической славе за 7 дней герой попадает в драфт 85,9% матчей (бан 80,8%) и выигрывает 51,0%.
 
 Какая сборка на Марселя лучшая?
 

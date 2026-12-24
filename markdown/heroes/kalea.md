@@ -1,6 +1,6 @@
 ---
 title: "Калеа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 52,84% побед, тир S."
+description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 59,28% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/kalea.html
 language: ru
 ---
@@ -17,21 +17,21 @@ S
 
 Победы
 
-52,8%
+59,3%
 
 Выбор
 
-0,8%
+1,4%
 
 Баны
 
-15,4%
+50,5%
 
 Мифическая слава, 7 дней
 
--   [**№5**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№3**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№3**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№3**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№2**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№2**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,16 +62,16 @@ S
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **50,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Калеа[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -84,11 +84,11 @@ S
 
 ## Сборка на Калеа
 
-Сборка 1Поощрение, вампиризмСборка 2Маскировка, ловляСборка 3живучестьСборка 4живучесть, помощь команде
+Сборка 1Поощрение, вампиризмСборка 2Маскировка, ловляСборка 3живучестьСборка 4помощь команде
 
 ### Роум · Поощрение, вампиризм
 
-11 240 золота · из прошлого патча
+11 240 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -124,9 +124,9 @@ S
 
 ### Роум · Маскировка, ловля
 
-10 860 золота · из прошлого патча
+10 860 золота · патч 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
 3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 4.  [_4_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
@@ -160,7 +160,7 @@ S
 
 ### Опыт · живучесть
 
-10 870 золота · из прошлого патча
+10 870 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -194,22 +194,22 @@ S
 
 Месть
 
-### Роум · живучесть, помощь команде
+### Роум · помощь команде
 
-10 660 золота · из прошлого патча
+10 690 золота · патч 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20008.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Эмблема поддержки
+Эмблема танка
 
 -   ![](/images/mlbb/talents/311.webp)
 
@@ -219,9 +219,9 @@ S
 
     Второе дыхание
 
--   ![](/images/mlbb/talents/831.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Фокус-метка
+    Ударная волна
 
 
 #### Заклинание
@@ -378,7 +378,7 @@ S
 
 ### Кто контрит Калеа
 
-[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Кого контрит Калеа
 
@@ -459,7 +459,7 @@ S
 
 Кто контрит Калеа в MLBB?
 
-За последние 30 дней Калеа чаще всего обыгрывают Ив, Фанни, Матильда, Хуфра и Валентина.
+За последние 30 дней Калеа чаще всего обыгрывают Ив, Фанни, Хуфра, Матильда и Валентина.
 
 Как играть за Калеа?
 
@@ -467,7 +467,7 @@ S
 
 Какой процент побед у Калеа сейчас?
 
-52,84% в Мифической славе за последние 7 дней и 51,52% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+59,28% в Мифической славе за последние 7 дней и 51,53% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Калеа?
 
@@ -475,7 +475,7 @@ S
 
 Стоит ли брать Калеа в текущей мете?
 
-Тир S, 5-е место из 134 героев и 3-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 81,7% игр; в Мифической славе за 7 дней герой попадает в драфт 23,7% матчей (бан 15,4%) и выигрывает 52,8%.
+Тир S, 3-е место из 134 героев и 2-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 82,3% игр; в Мифической славе за 7 дней герой попадает в драфт 64,7% матчей (бан 50,5%) и выигрывает 59,3%.
 
 Какая сборка на Калеа лучшая?
 

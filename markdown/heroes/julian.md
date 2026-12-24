@@ -1,6 +1,6 @@
 ---
 title: "Джулиан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 49,02% побед, тир D."
+description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 47,05% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/julian.html
 language: ru
 ---
@@ -17,22 +17,22 @@ D
 
 Победы
 
-49,0%
+47,0%
 
 Выбор
 
-0,6%
+0,2%
 
 Баны
 
-0,4%
+0,1%
 
 Мифическая слава, 7 дней
 
--   [**№99**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№26**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№32**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№105**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№29**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№26**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,15 +84,15 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Джулиана
 
-Сборка 1взрывной уронСборка 2стандартСборка 3ловляСборка 4вампиризм
+Сборка 1взрывной уронСборка 2стандартСборка 3ловля
 
 ### Опыт · взрывной урон
 
-11 780 золота · из прошлого патча
+11 780 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -122,7 +122,7 @@ D
 
 ### Лес · стандарт
 
-11 620 золота · из прошлого патча
+11 620 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -158,7 +158,7 @@ D
 
 ### Мид · ловля
 
-11 070 золота · из прошлого патча
+11 070 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -191,42 +191,6 @@ D
 ![](/images/mlbb/spells/20100.webp)
 
 Вспышка
-
-### Опыт · вампиризм
-
-10 850 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-3.  [_3_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)
-
-Месть
 
 ## Как играть за Джулиана
 
@@ -449,7 +413,7 @@ D
 
 Какой процент побед у Джулиана сейчас?
 
-49,02% в Мифической славе за последние 7 дней и 49,46% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+47,05% в Мифической славе за последние 7 дней и 49,43% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Джулиана?
 
@@ -457,7 +421,7 @@ D
 
 Стоит ли брать Джулиана в текущей мете?
 
-Тир D, 99-е место из 134 героев и 32-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,3% матчей (бан 0,4%) и выигрывает 49,0%.
+Тир D, 105-е место из 134 героев и 33-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,2% матчей (бан 0,1%) и выигрывает 47,0%.
 
 Какая сборка на Джулиана лучшая?
 

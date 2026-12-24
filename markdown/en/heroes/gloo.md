@@ -1,6 +1,6 @@
 ---
 title: "Gloo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.89% win rate, tier B."
+description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 51.26% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gloo.html
 language: en
 ---
@@ -17,21 +17,21 @@ B
 
 Win rate
 
-50.9%
+51.3%
 
 Pick rate
 
-0.7%
+0.6%
 
 Ban rate
 
-30.0%
+3.3%
 
 Mythical Glory, 7 days
 
--   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#9**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#7**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#39**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#9**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.4%**![](/images/ranks/Epic.webp)Epic
-2.  **51.9%**![](/images/ranks/Legend.webp)Legend
-3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
+1.  **53.5%**![](/images/ranks/Epic.webp)Epic
+2.  **51.8%**![](/images/ranks/Legend.webp)Legend
+3.  **53.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## Gloo build
 
@@ -88,7 +88,7 @@ Build 1standardBuild 2Encourage, durabilityBuild 3anti physical
 
 ### EXP · standard
 
-10,830 gold · from a previous patch
+10,830 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · Encourage, durability
 
-11,140 gold · from a previous patch
+11,140 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -147,9 +147,9 @@ Common
 
     Wilderness Blessing
 
--   ![](/images/mlbb/talents/731.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Brave Smite
+    Impure Rage
 
 
 #### Battle spell
@@ -160,7 +160,7 @@ Flameshot
 
 ### EXP · anti physical
 
-11,070 gold · from a previous patch
+11,070 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -328,7 +328,7 @@ Gloo was exceptionally durable given his high damage, making him frustrating to 
 
 ### Who Gloo counters
 
-[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Best teammates for Gloo
 
@@ -415,7 +415,7 @@ Level "Slam, Slam" first and take the ultimate whenever it is available. Even th
 
 What is Gloo’s win rate right now?
 
-50.89% at Mythical Glory over the last 7 days and 51.83% across all ranks over 30 days, as of 23 December 2026.
+51.26% at Mythical Glory over the last 7 days and 51.84% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Gloo play?
 
@@ -423,7 +423,7 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier B, #27 of 134 heroes and #9 among tanks. In professional games over the last month Gloo is picked or banned in 22.6% of them; at Mythical Glory over 7 days the hero is in the draft of 36.6% of matches (banned in 30.0%) and wins 50.9%.
+Tier B, #39 of 134 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 21.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.5% of matches (banned in 3.3%) and wins 51.3%.
 
 What is the best build for Gloo?
 

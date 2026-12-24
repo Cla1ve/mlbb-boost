@@ -1,6 +1,6 @@
 ---
 title: "Эсмеральда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 46,90% побед, тир S."
+description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 49,08% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/esmeralda.html
 language: ru
 ---
@@ -17,21 +17,21 @@ S
 
 Победы
 
-46,9%
+49,1%
 
 Выбор
 
-0,8%
+1,0%
 
 Баны
 
-1,6%
+2,7%
 
 Мифическая слава, 7 дней
 
--   [**№11**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№8**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№1**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№5**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№3**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -43,8 +43,8 @@ S
 2.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 3.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 4.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-5.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-6.  [![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
 
 ![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20100.webp)Вспышка
 
@@ -60,9 +60,9 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
+1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,22 +80,22 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ## Сборка на Эсмеральду
 
-Сборка 1живучесть, вампиризмСборка 2живучесть, уронСборка 3стандартСборка 4стандарт
+Сборка 1живучесть, вампиризмСборка 2живучесть, уронСборка 3стандарт
 
 ### Опыт · живучесть, вампиризм
 
-10 830 золота · из прошлого патча
+10 640 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
 3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-6.  [_6_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
 
 #### Эмблема и таланты
 
@@ -124,7 +124,7 @@ S
 
 ### Опыт · живучесть, урон
 
-11 870 золота · из прошлого патча
+11 870 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ S
 
 ### Лес · стандарт
 
-11 470 золота · из прошлого патча
+11 470 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -193,42 +193,6 @@ S
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
-
-### Опыт · стандарт
-
-10 850 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20001.webp)
-
-Обычная эмблема
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)
-
-Месть
 
 ## Как играть за Эсмеральду
 
@@ -395,7 +359,7 @@ S
 
 Какой процент побед у Эсмеральды сейчас?
 
-46,90% в Мифической славе за последние 7 дней и 47,55% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+49,08% в Мифической славе за последние 7 дней и 47,61% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Эсмеральды?
 
@@ -403,11 +367,11 @@ S
 
 Стоит ли брать Эсмеральду в текущей мете?
 
-Тир S, 11-е место из 134 героев и 5-е среди танков. В турнирах за последний месяц Эсмеральду берут или банят в 69,9% игр; в Мифической славе за 7 дней герой попадает в драфт 10,0% матчей (бан 1,6%) и выигрывает 46,9%.
+Тир S, 8-е место из 134 героев и 3-е среди танков. В турнирах за последний месяц Эсмеральду берут или банят в 70,0% игр; в Мифической славе за 7 дней герой попадает в драфт 13,1% матчей (бан 2,7%) и выигрывает 49,1%.
 
 Какая сборка на Эсмеральду лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Зачарованный талисман», «Оракул», «Господство льда», «Кровавые крылья» и «Кираса грубой силы»; эмблема поддержки с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Оракул» и «Господство льда» выигрывают 55,10% матчей.
+Полная сборка: «Сапоги-скороходы», «Зачарованный талисман», «Оракул», «Господство льда», «Наплечник наказания» и «Сияющая броня»; эмблема поддержки с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Оракул» и «Господство льда» выигрывают 55,10% матчей.
 
 Когда последний раз меняли Эсмеральду?
 

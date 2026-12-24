@@ -1,6 +1,6 @@
 ---
 title: "Пакито MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 50,15% побед, тир A."
+description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 48,31% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/paquito.html
 language: ru
 ---
@@ -17,19 +17,19 @@ A
 
 Победы
 
-50,1%
+48,3%
 
 Выбор
 
-1,3%
+1,2%
 
 Баны
 
-7,9%
+1,7%
 
 Мифическая слава, 7 дней
 
--   [**№12**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№15**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№4**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№5**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№3**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
@@ -45,7 +45,7 @@ A
 3.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 4.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 ![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
@@ -62,7 +62,7 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
+2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -81,22 +81,22 @@ A
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Пакито
 
-Сборка 1стандартСборка 2вампиризмСборка 3взрывной урон, ловляСборка 4вампиризм
+Сборка 1стандартСборка 2вампиризмСборка 3взрывной урон, ловля
 
 ### Лес · стандарт
 
-10 590 золота · из прошлого патча
+10 570 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
 3.  [_3_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 4.  [_4_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Эмблема и таланты
 
@@ -125,14 +125,14 @@ A
 
 ### Опыт · вампиризм
 
-11 260 золота · из прошлого патча
+11 210 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
 3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
 4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
 5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
 
 #### Эмблема и таланты
 
@@ -161,7 +161,7 @@ A
 
 ### Опыт · взрывной урон, ловля
 
-11 250 золота · из прошлого патча
+11 250 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -187,42 +187,6 @@ A
 -   ![](/images/mlbb/talents/631.webp)
 
     Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Опыт · вампиризм
-
-11 910 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-3.  [_3_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Убийственный пир
 
 
 #### Заклинание
@@ -457,19 +421,19 @@ A
 
 Какой процент побед у Пакито сейчас?
 
-50,15% в Мифической славе за последние 7 дней и 50,06% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+48,31% в Мифической славе за последние 7 дней и 50,08% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Пакито?
 
-Боец и убийца, играет на линии опыта или в лесу. В турнирах героя ставят ещё и на линии золота (44%) — доля от всех выходов героя за 60 дней.
+Боец и убийца, играет на линии опыта или в лесу. В турнирах героя ставят ещё и на линии золота (43%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Пакито в текущей мете?
 
-Тир A, 12-е место из 134 героев и 5-е среди бойцов. В турнирах за последний месяц Пакито берут или банят в 59,4% игр; в Мифической славе за 7 дней герой попадает в драфт 20,6% матчей (бан 7,9%) и выигрывает 50,1%.
+Тир A, 15-е место из 134 героев и 5-е среди бойцов. В турнирах за последний месяц Пакито берут или банят в 57,0% игр; в Мифической славе за 7 дней герой попадает в драфт 13,9% матчей (бан 1,7%) и выигрывает 48,3%.
 
 Какая сборка на Пакито лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Удар охотника», «Злобный рык», «Пронзающий небеса», «Крылья королевы» и «Трезубец»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 55,83% матчей.
+Полная сборка: «Сапоги-скороходы», «Удар охотника», «Злобный рык», «Пронзающий небеса», «Крылья королевы» и «Золотой метеор»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 55,83% матчей.
 
 Когда последний раз меняли Пакито?
 

@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 57.15% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 54.43% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -17,20 +17,20 @@ C
 
 Win rate
 
-57.1%
+54.4%
 
 Pick rate
 
-0.6%
+1.0%
 
 Ban rate
 
-1.1%
+12.8%
 
 Mythical Glory, 7 days
 
--   [**#65**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#21**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#61**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **56.6%**![](/images/ranks/Epic.webp)Epic
-2.  **57.0%**![](/images/ranks/Legend.webp)Legend
+1.  **56.7%**![](/images/ranks/Epic.webp)Epic
+2.  **57.2%**![](/images/ranks/Legend.webp)Legend
 3.  **57.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **57.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **57.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -79,15 +79,15 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Argus build
 
-Build 1crit, pushBuild 2critBuild 3burst, controlBuild 4Teamfights
+Build 1crit, pushBuild 2critBuild 3burst, control
 
 ### EXP · crit, push
 
-11,120 gold · from a previous patch
+11,120 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ Petrify
 
 ### EXP · crit
 
-11,270 gold · from a previous patch
+11,270 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -142,9 +142,9 @@ Marksman
 
     Fatal
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Master Assassin
+    Bargain Hunter
 
 -   ![](/images/mlbb/talents/133.webp)
 
@@ -159,7 +159,7 @@ Petrify
 
 ### EXP · burst, control
 
-10,980 gold · from a previous patch
+10,980 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -192,42 +192,6 @@ Fighter
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### Teamfights
-
-11,170 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
-4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-6.  [_6_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20070.webp)
-
-Petrify
 
 ## How to play Argus
 
@@ -509,7 +473,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-57.15% at Mythical Glory over the last 7 days and 57.18% across all ranks over 30 days, as of 23 December 2026.
+54.43% at Mythical Glory over the last 7 days and 57.20% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Argus play?
 
@@ -517,7 +481,7 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #65 of 134 heroes and #21 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 1.1%) and wins 57.1%.
+Tier C, #61 of 134 heroes and #17 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 22.6% of matches (banned in 12.8%) and wins 54.4%.
 
 What is the best build for Argus?
 

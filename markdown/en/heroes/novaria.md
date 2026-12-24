@@ -1,6 +1,6 @@
 ---
 title: "Novaria MLBB guide: build, combos and counters | MLBB Boost"
-description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 47.45% win rate, tier C."
+description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 48.30% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/novaria.html
 language: en
 ---
@@ -17,21 +17,21 @@ C
 
 Win rate
 
-47.5%
+48.3%
 
 Pick rate
 
-1.3%
+0.7%
 
 Ban rate
 
-2.5%
+0.2%
 
 Mythical Glory, 7 days
 
--   [**#49**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#15**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#14**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#15**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -46,7 +46,7 @@ Mythical Glory, 7 days
 5.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 6.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
 
-![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Novaria build
 
-Build 1standardBuild 2durability, controlBuild 3standardBuild 4anti healing, utility
+Build 1standardBuild 2durability, controlBuild 3standard
 
 ### Mid · standard
 
-12,240 gold · from a previous patch
+12,240 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -99,17 +99,17 @@ Build 1standardBuild 2durability, controlBuild 3standardBuild 4anti healing, uti
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Mage
+Assassin
 
 -   ![](/images/mlbb/talents/511.webp)
 
     Rupture
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Bargain Hunter
+    Weapons Master
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · durability, control
 
-11,990 gold · from a previous patch
+11,990 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -160,7 +160,7 @@ Flameshot
 
 ### Roam · standard
 
-11,440 gold · from a previous patch
+11,440 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -182,42 +182,6 @@ Assassin
 -   ![](/images/mlbb/talents/1221.webp)
 
     Weapons Master
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20140.webp)
-
-Flameshot
-
-### Mid · anti healing, utility
-
-12,240 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -439,7 +403,7 @@ Level "Astral Recall" first and take the ultimate whenever it is available. Stro
 
 What is Novaria’s win rate right now?
 
-47.45% at Mythical Glory over the last 7 days and 48.83% across all ranks over 30 days, as of 23 December 2026.
+48.30% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Novaria play?
 
@@ -447,11 +411,11 @@ Mage, played in the Mid Lane.
 
 Is Novaria strong in the current meta?
 
-Tier C, #49 of 134 heroes and #15 among mages. In professional games over the last month Novaria is picked or banned in 8.4% of them; at Mythical Glory over 7 days the hero is in the draft of 15.2% of matches (banned in 2.5%) and wins 47.5%.
+Tier C, #57 of 134 heroes and #17 among mages. In professional games over the last month Novaria is picked or banned in 8.4% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 0.2%) and wins 48.3%.
 
 What is the best build for Novaria?
 
-A full build: Arcane Boots, Lightning Truncheon, Holy Crystal, Glowing Wand, Wishing Lantern and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Lightning Truncheon and Holy Crystal first win 53.45% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Holy Crystal, Glowing Wand, Wishing Lantern and Divine Glaive, the Assassin emblem with Rupture, Weapons Master and Impure Rage and Flicker. Ranked players who build Sky Piercer, Lightning Truncheon and Holy Crystal first win 53.45% of matches.
 
 When was Novaria last changed?
 

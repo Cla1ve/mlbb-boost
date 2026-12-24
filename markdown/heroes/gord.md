@@ -1,6 +1,6 @@
 ---
 title: "Горд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 51,77% побед, тир D."
+description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 50,67% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gord.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-51,8%
+50,7%
 
 Выбор
 
-0,4%
+0,2%
 
 Баны
 
-0,2%
+0,0%
 
 Мифическая слава, 7 дней
 
--   [**№100**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№24**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№23**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№96**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№23**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№22**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,15 +80,15 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Горда
 
-Сборка 1живучестьСборка 2контрольСборка 3против взрывного уронаСборка 4контроль
+Сборка 1живучестьСборка 2контрольСборка 3против взрывного урона
 
 ### Мид · живучесть
 
-10 490 золота · из прошлого патча
+10 490 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · контроль
 
-10 530 золота · из прошлого патча
+10 530 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона
 
-10 320 золота · из прошлого патча
+10 320 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -193,42 +193,6 @@ D
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Мид · контроль
-
-11 100 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
-5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ## Как играть за Горда
 
@@ -395,7 +359,7 @@ D
 
 Какой процент побед у Горда сейчас?
 
-51,77% в Мифической славе за последние 7 дней и 52,08% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+50,67% в Мифической славе за последние 7 дней и 52,07% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Горда?
 
@@ -403,7 +367,7 @@ D
 
 Стоит ли брать Горда в текущей мете?
 
-Тир D, 100-е место из 134 героев и 24-е среди магов. В турнирах за последний месяц Горда берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 4,6% матчей (бан 0,2%) и выигрывает 51,8%.
+Тир D, 96-е место из 134 героев и 23-е среди магов. В турнирах за последний месяц Горда берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,4% матчей (бан 0,0%) и выигрывает 50,7%.
 
 Какая сборка на Горда лучшая?
 

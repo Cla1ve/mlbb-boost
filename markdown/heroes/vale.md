@@ -1,6 +1,6 @@
 ---
 title: "Вэйл MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 49,34% побед, тир D."
+description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 45,51% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/vale.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-49,3%
+45,5%
 
 Выбор
 
-0,3%
+0,1%
 
 Баны
 
-0,1%
+0,0%
 
 Мифическая слава, 7 дней
 
--   [**№120**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№28**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№26**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№117**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№29**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№27**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -46,7 +46,7 @@ D
 5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
-![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,15 +80,15 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Вэйла
 
-Сборка 1взрывной урон, ловляСборка 2контрольСборка 3против взрывного урона
+Сборка 1взрывной урон, ловляСборка 2контроль, перезарядкаСборка 3против взрывного урона
 
 ### Мид · взрывной урон, ловля
 
-11 990 золота · из прошлого патча
+11 990 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -99,9 +99,9 @@ D
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Эмблема мага
+Эмблема убийцы
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -122,9 +122,9 @@ D
 
 Вспышка
 
-### Мид · контроль
+### Мид · контроль, перезарядка
 
-11 990 золота · из прошлого патча
+11 990 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -135,9 +135,9 @@ D
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Эмблема мага
+Эмблема убийцы
 
 -   ![](/images/mlbb/talents/611.webp)
 
@@ -160,10 +160,10 @@ D
 
 ### Мид · против взрывного урона
 
-11 970 золота · из прошлого патча
+11 720 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
 3.  [_3_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
@@ -171,9 +171,9 @@ D
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Эмблема мага
+Эмблема убийцы
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -348,7 +348,7 @@ D
 
 Какой процент побед у Вэйла сейчас?
 
-49,34% в Мифической славе за последние 7 дней и 50,07% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+45,51% в Мифической славе за последние 7 дней и 50,05% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Вэйла?
 
@@ -356,11 +356,11 @@ D
 
 Стоит ли брать Вэйла в текущей мете?
 
-Тир D, 120-е место из 134 героев и 28-е среди магов. В турнирах за последний месяц Вэйла берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,1%) и выигрывает 49,3%.
+Тир D, 117-е место из 134 героев и 29-е среди магов. В турнирах за последний месяц Вэйла берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,0%) и выигрывает 45,5%.
 
 Какая сборка на Вэйла лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Палочка гения», «Пылающий жезл», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Пылающий жезл» и «Божественный меч» выигрывают 55,24% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Палочка гения», «Пылающий жезл», «Божественный меч» и «Священный кристалл»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Пылающий жезл» и «Божественный меч» выигрывают 55,24% матчей.
 
 Когда последний раз меняли Вэйла?
 

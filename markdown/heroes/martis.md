@@ -1,6 +1,6 @@
 ---
 title: "Мартис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 48,07% побед, тир D."
+description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 43,33% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/martis.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-48,1%
+43,3%
 
 Выбор
 
-0,4%
+0,2%
 
 Баны
 
-0,2%
+0,1%
 
 Мифическая слава, 7 дней
 
--   [**№114**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№32**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№39**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№132**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№37**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№43**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **46,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,2%**![](/images/ranks/Mythic.webp)Мифик
+2.  **46,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,15 +80,15 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Мартиса
 
-Сборка 1стандартСборка 2живучестьСборка 3ранний темпСборка 4стандарт
+Сборка 1стандартСборка 2живучестьСборка 3ранний темпСборка 4вампиризм
 
 ### Лес · стандарт
 
-10 740 золота · из прошлого патча
+10 740 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -124,7 +124,7 @@ D
 
 ### Опыт · живучесть
 
-10 650 золота · из прошлого патча
+10 650 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -160,7 +160,7 @@ D
 
 ### Опыт · ранний темп
 
-11 500 золота · из прошлого патча
+11 500 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -188,16 +188,16 @@ D
     Убийственный пир
 
 
-### Опыт · стандарт
+### Опыт · вампиризм
 
-11 630 золота · из прошлого патча
+11 120 золота · патч 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-4.  [_4_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
 5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
 
@@ -205,18 +205,24 @@ D
 
 Эмблема бойца
 
--   ![](/images/mlbb/talents/112.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Проворность
+    Ловкость
 
 -   ![](/images/mlbb/talents/721.webp)
 
     Кровавое пиршество
 
--   ![](/images/mlbb/talents/731.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Отвага
+    Ударная волна
 
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 ## Как играть за Мартиса
 
@@ -366,7 +372,7 @@ D
 
 Какой процент побед у Мартиса сейчас?
 
-48,07% в Мифической славе за последние 7 дней и 47,06% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+43,33% в Мифической славе за последние 7 дней и 47,04% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Мартиса?
 
@@ -374,7 +380,7 @@ D
 
 Стоит ли брать Мартиса в текущей мете?
 
-Тир D, 114-е место из 134 героев и 39-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,2%) и выигрывает 48,1%.
+Тир D, 132-е место из 134 героев и 43-е среди бойцов. В турнирах за последний месяц Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,1%) и выигрывает 43,3%.
 
 Какая сборка на Мартиса лучшая?
 

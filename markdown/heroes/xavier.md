@@ -1,6 +1,6 @@
 ---
 title: "Ксавьер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ксавьер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ксавьера. Маг, 52,63% побед, тир B."
+description: "Ксавьер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ксавьера. Маг, 52,70% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/xavier.html
 language: ru
 ---
@@ -11,27 +11,27 @@ language: ru
 
 # Ксавьер
 
-B
+A
 
 ![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Победы
 
-52,6%
+52,7%
 
 Выбор
 
-2,4%
+4,0%
 
 Баны
 
-3,7%
+10,9%
 
 Мифическая слава, 7 дней
 
--   [**№30**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№10**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№8**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№18**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№4**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№2**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
+1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ B
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Ксавьера
 
@@ -88,7 +88,7 @@ B
 
 ### Мид · урон издалека, перезарядка
 
-12 060 золота · из прошлого патча
+12 060 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ B
 
 ### Мид · взрывной урон
 
-12 060 золота · из прошлого патча
+12 060 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -139,9 +139,9 @@ B
 
 Эмблема мага
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Разрыв
+    Вдохновение
 
 -   ![](/images/mlbb/talents/621.webp)
 
@@ -160,7 +160,7 @@ B
 
 ### Мид · против взрывного урона
 
-10 820 золота · из прошлого патча
+10 820 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -175,9 +175,9 @@ B
 
 Эмблема мага
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Разрыв
+    Вдохновение
 
 -   ![](/images/mlbb/talents/621.webp)
 
@@ -344,7 +344,7 @@ B
 
 ### Кто контрит Ксавьера
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ### Кого контрит Ксавьер
 
@@ -423,7 +423,7 @@ B
 
 Кто контрит Ксавьера в MLBB?
 
-За последние 30 дней Ксавьера чаще всего обыгрывают Белерик, Уранус, Атлас, Бартс и Фовиус.
+За последние 30 дней Ксавьера чаще всего обыгрывают Белерик, Уранус, Атлас, Фовиус и Бартс.
 
 Как играть за Ксавьера?
 
@@ -431,7 +431,7 @@ B
 
 Какой процент побед у Ксавьера сейчас?
 
-52,63% в Мифической славе за последние 7 дней и 52,58% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+52,70% в Мифической славе за последние 7 дней и 52,61% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Ксавьера?
 
@@ -439,7 +439,7 @@ B
 
 Стоит ли брать Ксавьера в текущей мете?
 
-Тир B, 30-е место из 134 героев и 10-е среди магов. В турнирах за последний месяц Ксавьера берут или банят в 23,9% игр; в Мифической славе за 7 дней герой попадает в драфт 28,0% матчей (бан 3,7%) и выигрывает 52,6%.
+Тир A, 18-е место из 134 героев и 4-е среди магов. В турнирах за последний месяц Ксавьера берут или банят в 28,3% игр; в Мифической славе за 7 дней герой попадает в драфт 50,4% матчей (бан 10,9%) и выигрывает 52,7%.
 
 Какая сборка на Ксавьера лучшая?
 

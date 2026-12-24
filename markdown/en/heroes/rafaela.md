@@ -1,6 +1,6 @@
 ---
 title: "Rafaela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.77% win rate, tier B."
+description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 52.67% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/rafaela.html
 language: en
 ---
@@ -17,21 +17,21 @@ B
 
 Win rate
 
-53.8%
+52.7%
 
 Pick rate
 
-0.7%
+1.5%
 
 Ban rate
 
-7.0%
+9.3%
 
 Mythical Glory, 7 days
 
--   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#9**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
--   [**#12**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#36**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#8**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#10**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **55.6%**![](/images/ranks/Epic.webp)Epic
-2.  **54.4%**![](/images/ranks/Legend.webp)Legend
+2.  **54.5%**![](/images/ranks/Legend.webp)Legend
 3.  **54.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Rafaela[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Rafaela build
 
-Build 1controlBuild 2FavorBuild 3anti healing, sustain
+Build 1standardBuild 2EncourageBuild 3anti healing, durability
 
-### Roam · control
+### Roam · standard
 
-10,900 gold · from a previous patch
+10,900 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -111,9 +111,9 @@ Support
 
     Wilderness Blessing
 
--   ![](/images/mlbb/talents/831.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Focusing Mark
+    Impure Rage
 
 
 #### Battle spell
@@ -122,9 +122,9 @@ Support
 
 Sprint
 
-### Roam · Favor
+### Roam · Encourage
 
-11,030 gold · from a previous patch
+11,030 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -158,9 +158,9 @@ Support
 
 Flicker
 
-### Roam · anti healing, sustain
+### Roam · anti healing, durability
 
-10,650 gold · from a previous patch
+10,650 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -331,7 +331,7 @@ Increased Rafaela's healing and speed-up effects as a Support.
 
 ### Who Rafaela counters
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### Best teammates for Rafaela
 
@@ -414,19 +414,19 @@ Level "Light of Retribution" first and take the ultimate whenever it is availabl
 
 What is Rafaela’s win rate right now?
 
-53.77% at Mythical Glory over the last 7 days and 54.21% across all ranks over 30 days, as of 23 December 2026.
+52.67% at Mythical Glory over the last 7 days and 54.28% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Rafaela play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (35%) of the hero's picks over 60 days.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (36%) of the hero's picks over 60 days.
 
 Is Rafaela strong in the current meta?
 
-Tier B, #42 of 134 heroes and #6 among supports. In professional games over the last month Rafaela is picked or banned in 16.4% of them; at Mythical Glory over 7 days the hero is in the draft of 14.3% of matches (banned in 7.0%) and wins 53.8%.
+Tier B, #36 of 134 heroes and #5 among supports. In professional games over the last month Rafaela is picked or banned in 16.7% of them; at Mythical Glory over 7 days the hero is in the draft of 24.4% of matches (banned in 9.3%) and wins 52.7%.
 
 What is the best build for Rafaela?
 
-A full build: Rapid Boots, Enchanted Talisman, Flask of the Oasis, Ice Queen Wand, Blood Wings and Immortality, the Support emblem with Inspire, Wilderness Blessing and Focusing Mark and Sprint. Ranked players who build Flask of the Oasis, Enchanted Talisman and Queen's Wings first win 61.02% of matches.
+A full build: Rapid Boots, Enchanted Talisman, Flask of the Oasis, Ice Queen Wand, Blood Wings and Immortality, the Support emblem with Inspire, Wilderness Blessing and Impure Rage and Sprint. Ranked players who build Flask of the Oasis, Enchanted Talisman and Queen's Wings first win 61.02% of matches.
 
 When was Rafaela last changed?
 

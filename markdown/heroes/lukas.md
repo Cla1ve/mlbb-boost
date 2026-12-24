@@ -1,6 +1,6 @@
 ---
 title: "Лукас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 51,91% побед, тир B."
+description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 49,66% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/lukas.html
 language: ru
 ---
@@ -11,27 +11,27 @@ language: ru
 
 # Лукас
 
-B
+A
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/jungle.webp)Лес
 
 Победы
 
-51,9%
+49,7%
 
 Выбор
 
-0,7%
+1,6%
 
 Баны
 
-12,6%
+23,2%
 
 Мифическая слава, 7 дней
 
--   [**№31**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№11**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№24**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№7**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
+2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,15 +80,15 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Лукаса
 
-Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3стандартСборка 4стандарт
+Сборка 1вампиризмСборка 2против лечения, живучестьСборка 3стандарт
 
 ### Опыт · вампиризм
 
-11 150 золота · из прошлого патча
+11 150 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -124,7 +124,7 @@ B
 
 ### Опыт · против лечения, живучесть
 
-11 210 золота · из прошлого патча
+11 210 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -160,7 +160,7 @@ B
 
 ### Лес · стандарт
 
-11 170 золота · из прошлого патча
+11 170 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -193,42 +193,6 @@ B
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
-
-### Опыт · стандарт
-
-10 950 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Временное правление
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)
-
-Месть
 
 ## Как играть за Лукаса
 
@@ -485,7 +449,7 @@ B
 
 Какой процент побед у Лукаса сейчас?
 
-51,91% в Мифической славе за последние 7 дней и 51,48% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+49,66% в Мифической славе за последние 7 дней и 51,55% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Лукаса?
 
@@ -493,7 +457,7 @@ B
 
 Стоит ли брать Лукаса в текущей мете?
 
-Тир B, 31-е место из 134 героев и 8-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 25,4% игр; в Мифической славе за 7 дней герой попадает в драфт 19,5% матчей (бан 12,6%) и выигрывает 51,9%.
+Тир A, 24-е место из 134 героев и 7-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 27,1% игр; в Мифической славе за 7 дней герой попадает в драфт 39,0% матчей (бан 23,2%) и выигрывает 49,7%.
 
 Какая сборка на Лукаса лучшая?
 

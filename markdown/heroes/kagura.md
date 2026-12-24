@@ -1,6 +1,6 @@
 ---
 title: "Кагура MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 50,76% побед, тир D."
+description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 52,40% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/kagura.html
 language: ru
 ---
@@ -11,27 +11,27 @@ language: ru
 
 # Кагура
 
-D
+C
 
 ![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Победы
 
-50,8%
+52,4%
 
 Выбор
 
-0,9%
+1,8%
 
 Баны
 
-1,4%
+3,0%
 
 Мифическая слава, 7 дней
 
--   [**№82**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№20**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№19**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№65**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№18**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№16**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,15 +80,15 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Кагуру
 
-Сборка 1взрывной уронСборка 2против лечения, вампиризмСборка 3против взрывного уронаСборка 4перезарядка
+Сборка 1взрывной уронСборка 2против лечения, вампиризмСборка 3против взрывного урона
 
 ### Мид · взрывной урон
 
-12 190 золота · из прошлого патча
+12 190 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -111,9 +111,9 @@ D
 
     Мастер оружий
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Нечестивая ярость
+    Смертельное воспламенение
 
 
 #### Заклинание
@@ -124,7 +124,7 @@ D
 
 ### Мид · против лечения, вампиризм
 
-11 990 золота · из прошлого патча
+11 990 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона
 
-10 980 золота · из прошлого патча
+10 980 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -182,42 +182,6 @@ D
 -   ![](/images/mlbb/talents/621.webp)
 
     Охотник за скидками
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20140.webp)
-
-Огненный выстрел
-
-### Мид · перезарядка
-
-11 310 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-4.  [_4_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -434,7 +398,7 @@ D
 
 Какой процент побед у Кагуры сейчас?
 
-50,76% в Мифической славе за последние 7 дней и 51,09% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+52,40% в Мифической славе за последние 7 дней и 51,13% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Кагуры?
 
@@ -442,11 +406,11 @@ D
 
 Стоит ли брать Кагуру в текущей мете?
 
-Тир D, 82-е место из 134 героев и 20-е среди магов. В турнирах за последний месяц Кагуру берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 10,5% матчей (бан 1,4%) и выигрывает 50,8%.
+Тир C, 65-е место из 134 героев и 18-е среди магов. В турнирах за последний месяц Кагуру берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 21,4% матчей (бан 3,0%) и выигрывает 52,4%.
 
 Какая сборка на Кагуру лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Жезл молний» выигрывают 55,39% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Жезл молний» выигрывают 55,39% матчей.
 
 Когда последний раз меняли Кагуру?
 

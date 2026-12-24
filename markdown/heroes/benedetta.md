@@ -1,6 +1,6 @@
 ---
 title: "Бенедетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 50,55% побед, тир D."
+description: "Бенедетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бенедетту. Боец и убийца, 53,84% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/benedetta.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-50,5%
+53,8%
 
 Выбор
 
-0,5%
+0,8%
 
 Баны
 
-0,4%
+0,9%
 
 Мифическая слава, 7 дней
 
--   [**№86**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№25**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№74**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№22**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№15**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **53,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
+1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,4%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,15 +80,15 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Бенедетту
 
-Сборка 1стандартСборка 2против физического уронаСборка 3стандартСборка 4стандарт
+Сборка 1стандартСборка 2против физического уронаСборка 3стандарт
 
 ### Опыт · стандарт
 
-11 800 золота · из прошлого патча
+11 800 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -103,13 +103,13 @@ D
 
 Эмблема бойца
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Разрыв
+    Трепет
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Мастер оружий
+    Кровавое пиршество
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -124,7 +124,7 @@ D
 
 ### Опыт · против физического урона
 
-11 140 золота · из прошлого патча
+11 140 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · стандарт
 
-11 090 золота · из прошлого патча
+11 090 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -193,42 +193,6 @@ D
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
-
-### Опыт · стандарт
-
-11 060 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-3.  [_3_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)
-
-Оцепенение
 
 ## Как играть за Бенедетту
 
@@ -416,7 +380,7 @@ D
 
 Какой процент побед у Бенедетты сейчас?
 
-50,55% в Мифической славе за последние 7 дней и 52,05% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+53,84% в Мифической славе за последние 7 дней и 52,06% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Бенедетты?
 
@@ -424,11 +388,11 @@ D
 
 Стоит ли брать Бенедетту в текущей мете?
 
-Тир D, 86-е место из 134 героев и 25-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,5% матчей (бан 0,4%) и выигрывает 50,5%.
+Тир D, 74-е место из 134 героев и 22-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 9,1% матчей (бан 0,9%) и выигрывает 53,8%.
 
 Какая сборка на Бенедетту лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема бойца с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 55,34% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Удар охотника», «Злобный рык», «Клинок отчаяния» и «Трезубец»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Клинок семи морей», «Злобный рык» и «Удар охотника» выигрывают 55,34% матчей.
 
 Когда последний раз меняли Бенедетту?
 

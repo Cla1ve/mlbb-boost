@@ -54,20 +54,20 @@ Sea Halberd
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/paquito.webp)Пакито54,1%](https://boostmlbb.ru/heroes/paquito.html#build)
--   [![](/images/heroes/sun.webp)Сан59,8%](https://boostmlbb.ru/heroes/sun.html#build)
+-   [![](/images/heroes/granger.webp)Грейнджер40,8%](https://boostmlbb.ru/heroes/granger.html#build)
+-   [![](/images/heroes/arlott.webp)Арлотт53,3%](https://boostmlbb.ru/heroes/arlott.html#build)
+-   [![](/images/heroes/beatrix.webp)Беатрис55,6%](https://boostmlbb.ru/heroes/beatrix.html#build)
+-   [![](/images/heroes/argus.webp)Аргус63,0%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/lesley.webp)Лесли52,4%](https://boostmlbb.ru/heroes/lesley.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус58,1%](https://boostmlbb.ru/heroes/dyrroth.html#build)
--   [![](/images/heroes/arlott.webp)Арлотт53,3%](https://boostmlbb.ru/heroes/arlott.html#build)
--   [![](/images/heroes/argus.webp)Аргус63,0%](https://boostmlbb.ru/heroes/argus.html#build)
--   [![](/images/heroes/beatrix.webp)Беатрис55,6%](https://boostmlbb.ru/heroes/beatrix.html#build)
--   [![](/images/heroes/ixia.webp)Иксия53,1%](https://boostmlbb.ru/heroes/ixia.html#build)
 -   [![](/images/heroes/benedetta.webp)Бенедетта52,1%](https://boostmlbb.ru/heroes/benedetta.html#build)
+-   [![](/images/heroes/ixia.webp)Иксия53,1%](https://boostmlbb.ru/heroes/ixia.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья56,0%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Инь52,6%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/bane.webp)Бэйн54,2%](https://boostmlbb.ru/heroes/bane.html#build)
--   [![](/images/heroes/natalia.webp)Наталья56,0%](https://boostmlbb.ru/heroes/natalia.html#build)
--   [![](/images/heroes/martis.webp)Мартис50,7%](https://boostmlbb.ru/heroes/martis.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака51,0%](https://boostmlbb.ru/heroes/jawhead.html#build)
--   [![](/images/heroes/granger.webp)Грейнджер40,8%](https://boostmlbb.ru/heroes/granger.html#build)
+-   [![](/images/heroes/sun.webp)Сан59,8%](https://boostmlbb.ru/heroes/sun.html#build)
+-   [![](/images/heroes/martis.webp)Мартис50,7%](https://boostmlbb.ru/heroes/martis.html#build)
 
 ## История
 
@@ -93,4 +93,4 @@ Sea Halberd
 
 Каким героям собирать предмет «Трезубец»?
 
-Предмет есть в популярных сборках 15 героев в рейтинге, среди них Пакито, Сан, Лесли, Дариус, Арлотт и Аргус.
+Предмет есть в популярных сборках 15 героев в рейтинге, среди них Пакито, Грейнджер, Арлотт, Беатрис, Аргус и Лесли.

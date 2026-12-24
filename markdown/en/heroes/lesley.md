@@ -1,6 +1,6 @@
 ---
 title: "Lesley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 48.47% win rate, tier C."
+description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 50.47% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lesley.html
 language: en
 ---
@@ -17,21 +17,21 @@ C
 
 Win rate
 
-48.5%
+50.5%
 
 Pick rate
 
-2.2%
+1.2%
 
 Ban rate
 
-8.4%
+3.9%
 
 Mythical Glory, 7 days
 
--   [**#50**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#8**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#10**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.2%**![](/images/ranks/Epic.webp)Epic
-2.  **48.1%**![](/images/ranks/Legend.webp)Legend
+1.  **48.3%**![](/images/ranks/Epic.webp)Epic
+2.  **48.2%**![](/images/ranks/Legend.webp)Legend
 3.  **48.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lesley[All counters](https://boostmlbb.ru/#draft)
@@ -80,11 +80,11 @@ Mythical Glory, 7 days
 
 ## Lesley build
 
-Build 1burstBuild 2pokeBuild 3anti burst, durabilityBuild 4poke, damage
+Build 1burstBuild 2pokeBuild 3anti burst, durability
 
 ### Gold · burst
 
-12,620 gold · from a previous patch
+12,620 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -107,9 +107,9 @@ Marksman
 
     Weapons Master
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Quantum Charge
+    Lethal Ignition
 
 
 #### Battle spell
@@ -120,7 +120,7 @@ Flicker
 
 ### Gold · poke
 
-12,520 gold · from a previous patch
+12,520 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -156,7 +156,7 @@ Flicker
 
 ### Gold · anti burst, durability
 
-11,590 gold · from a previous patch
+11,590 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -189,42 +189,6 @@ Marksman
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Roam · poke, damage
-
-12,070 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
-4.  [_4_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-5.  [_5_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
-6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Fatal
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/134.webp)
-
-    Temporal Reign
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
 
 ## How to play Lesley
 
@@ -378,7 +342,7 @@ Level "Master of Camouflage" first and take the ultimate whenever it is availabl
 
 What is Lesley’s win rate right now?
 
-48.47% at Mythical Glory over the last 7 days and 48.33% across all ranks over 30 days, as of 23 December 2026.
+50.47% at Mythical Glory over the last 7 days and 48.34% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Lesley play?
 
@@ -386,11 +350,11 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier C, #50 of 134 heroes and #10 among assassins. In professional games over the last month Lesley is picked or banned in 3.3% of them; at Mythical Glory over 7 days the hero is in the draft of 30.4% of matches (banned in 8.4%) and wins 48.5%.
+Tier C, #64 of 134 heroes and #12 among assassins. In professional games over the last month Lesley is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.8% of matches (banned in 3.9%) and wins 50.5%.
 
 What is the best build for Lesley?
 
-A full build: Rapid Boots, Berserker's Fury, Endless Battle, Blade of Despair, Malefic Gun and Sea Halberd, the Marksman emblem with Fatal, Weapons Master and Quantum Charge and Flicker. Ranked players who build Berserker's Fury, Malefic Gun and Blade of Despair first win 57.02% of matches.
+A full build: Rapid Boots, Berserker's Fury, Endless Battle, Blade of Despair, Malefic Gun and Sea Halberd, the Marksman emblem with Fatal, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Berserker's Fury, Malefic Gun and Blade of Despair first win 57.02% of matches.
 
 When was Lesley last changed?
 

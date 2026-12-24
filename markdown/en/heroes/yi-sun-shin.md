@@ -1,6 +1,6 @@
 ---
 title: "Yi Sun-shin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 48.58% win rate, tier C."
+description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 52.55% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/yi-sun-shin.html
 language: en
 ---
@@ -17,22 +17,22 @@ C
 
 Win rate
 
-48.6%
+52.5%
 
 Pick rate
 
-1.1%
+1.9%
 
 Ban rate
 
-1.5%
+2.8%
 
 Mythical Glory, 7 days
 
--   [**#75**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#18**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#13**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#17**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#69**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#12**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#13**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -40,7 +40,7 @@ Mythical Glory, 7 days
 
 ### Yi Sun-shin build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
 3.  [![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 4.  [![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **51.3%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
-3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yi Sun-shin[All counters](https://boostmlbb.ru/#draft)
@@ -81,17 +81,17 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Yi Sun-shin build
 
-Build 1standardBuild 2pick-off, early gameBuild 3late gameBuild 4standard
+Build 1standardBuild 2pick-off, early gameBuild 3late game
 
 ### Jungle · standard
 
-12,230 gold · from a previous patch
+12,230 gold · patch 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
 3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
 4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### Jungle · pick-off, early game
 
-10,720 gold · from a previous patch
+10,720 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -161,7 +161,7 @@ Retribution
 
 ### Jungle · late game
 
-11,360 gold · from a previous patch
+11,360 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -183,42 +183,6 @@ Assassin
 -   ![](/images/mlbb/talents/1221.webp)
 
     Weapons Master
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-### Jungle · standard
-
-12,020 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -425,7 +389,7 @@ Level "Traceless" first and take the ultimate whenever it is available. Stronger
 
 What is Yi Sun-shin’s win rate right now?
 
-48.58% at Mythical Glory over the last 7 days and 49.28% across all ranks over 30 days, as of 23 December 2026.
+52.55% at Mythical Glory over the last 7 days and 49.37% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Yi Sun-shin play?
 
@@ -433,11 +397,11 @@ Assassin and marksman, played in the jungle.
 
 Is Yi Sun-shin strong in the current meta?
 
-Tier C, #75 of 134 heroes and #17 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.6% of them; at Mythical Glory over 7 days the hero is in the draft of 12.7% of matches (banned in 1.5%) and wins 48.6%.
+Tier C, #69 of 134 heroes and #13 among assassins. In professional games over the last month Yi Sun-shin is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 21.4% of matches (banned in 2.8%) and wins 52.5%.
 
 What is the best build for Yi Sun-shin?
 
-A full build: Tough Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Endless Battle first win 55.14% of matches.
+A full build: Magic Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Hunter Strike, Sky Piercer and Endless Battle first win 55.14% of matches.
 
 When was Yi Sun-shin last changed?
 

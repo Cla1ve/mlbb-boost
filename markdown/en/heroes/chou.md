@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 44.04% win rate, tier B."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 49.44% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -17,21 +17,21 @@ B
 
 Win rate
 
-44.0%
+49.4%
 
 Pick rate
 
-1.1%
+0.6%
 
 Ban rate
 
-2.1%
+0.3%
 
 Mythical Glory, 7 days
 
--   [**#43**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#48**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#13**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#11**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#13**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **45.2%**![](/images/ranks/Epic.webp)Epic
-2.  **45.2%**![](/images/ranks/Legend.webp)Legend
+2.  **45.1%**![](/images/ranks/Legend.webp)Legend
 3.  **44.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ## Chou build
 
-Build 1burstBuild 2Encourage, durabilityBuild 3durabilityBuild 4Damage
+Build 1burstBuild 2Encourage, durabilityBuild 3durability
 
 ### EXP · burst
 
-12,120 gold · from a previous patch
+12,120 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -103,13 +103,13 @@ Build 1burstBuild 2Encourage, durabilityBuild 3durabilityBuild 4Damage
 
 Assassin
 
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
-
 -   ![](/images/mlbb/talents/111.webp)
 
     Thrill
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · Encourage, durability
 
-11,000 gold · from a previous patch
+11,000 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### EXP · durability
 
-11,390 gold · from a previous patch
+11,390 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -186,42 +186,6 @@ Fighter
 -   ![](/images/mlbb/talents/331.webp)
 
     Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### Damage
-
-12,080 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
 
 
 #### Battle spell
@@ -393,19 +357,19 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-44.04% at Mythical Glory over the last 7 days and 44.84% across all ranks over 30 days, as of 23 December 2026.
+49.44% at Mythical Glory over the last 7 days and 44.85% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Chou play?
 
-Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (65%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (67%) of the hero's picks over 60 days.
 
 Is Chou strong in the current meta?
 
-Tier B, #43 of 134 heroes and #13 among fighters. In professional games over the last month Chou is picked or banned in 16.3% of them; at Mythical Glory over 7 days the hero is in the draft of 13.1% of matches (banned in 2.1%) and wins 44.0%.
+Tier B, #48 of 134 heroes and #13 among fighters. In professional games over the last month Chou is picked or banned in 15.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.3%) and wins 49.4%.
 
 What is the best build for Chou?
 
-A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Master Assassin, Thrill and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Endless Battle first win 51.01% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Blade of Despair, Endless Battle, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Master Assassin and Lethal Ignition and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Endless Battle first win 51.01% of matches.
 
 When was Chou last changed?
 

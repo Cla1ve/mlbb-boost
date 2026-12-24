@@ -1,6 +1,6 @@
 ---
 title: "Обсидия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 52,74% побед, тир A."
+description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 40,32% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/obsidia.html
 language: ru
 ---
@@ -17,20 +17,20 @@ A
 
 Победы
 
-52,7%
+40,3%
 
 Выбор
 
-2,1%
+1,3%
 
 Баны
 
-65,7%
+9,8%
 
 Мифическая слава, 7 дней
 
--   [**№13**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№1**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№20**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№2**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Обсидию[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,15 +79,15 @@ A
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Обсидию
 
-Сборка 1стандартСборка 2живучестьСборка 3живучесть, вампиризмСборка 4поздняя игра
+Сборка 1стандартСборка 2живучестьСборка 3живучесть, вампиризм
 
 ### Золото · стандарт
 
-10 570 золота · из прошлого патча
+10 570 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ A
 
 ### Золото · живучесть
 
-11 120 золота · из прошлого патча
+11 120 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ A
 
 ### Золото · живучесть, вампиризм
 
-11 040 золота · из прошлого патча
+11 040 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
@@ -192,42 +192,6 @@ A
 ![](/images/mlbb/spells/20060.webp)
 
 Эгида
-
-### Золото · поздняя игра
-
-12 190 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-2.  [_2_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
-3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/1231.webp)
-
-    Точно в цель
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ## Как играть за Обсидию
 
@@ -493,7 +457,7 @@ A
 
 Какой процент побед у Обсидии сейчас?
 
-52,74% в Мифической славе за последние 7 дней и 52,41% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+40,32% в Мифической славе за последние 7 дней и 52,35% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Обсидии?
 
@@ -501,7 +465,7 @@ A
 
 Стоит ли брать Обсидию в текущей мете?
 
-Тир A, 13-е место из 134 героев и 1-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 36,4% игр; в Мифической славе за 7 дней герой попадает в драфт 86,4% матчей (бан 65,7%) и выигрывает 52,7%.
+Тир A, 20-е место из 134 героев и 2-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 34,2% игр; в Мифической славе за 7 дней герой попадает в драфт 22,5% матчей (бан 9,8%) и выигрывает 40,3%.
 
 Какая сборка на Обсидию лучшая?
 

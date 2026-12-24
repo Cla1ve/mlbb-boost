@@ -1,6 +1,6 @@
 ---
 title: "Флорин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Флорин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Флорин. Поддержка, 54,38% побед, тир C."
+description: "Флорин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Флорин. Поддержка, 49,96% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/floryn.html
 language: ru
 ---
@@ -11,26 +11,26 @@ language: ru
 
 # Флорин
 
-C
+B
 
 ![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
 
 Победы
 
-54,4%
+50,0%
 
 Выбор
 
-1,3%
+1,6%
 
 Баны
 
-17,5%
+50,9%
 
 Мифическая слава, 7 дней
 
--   [**№52**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№15**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№40**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ C
 
 1.  **56,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **54,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **54,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **54,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **54,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Флорин[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,15 +79,15 @@ C
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Сборка на Флорин
 
-Сборка 1БлагосклонностьСборка 2против лечения, живучестьСборка 3поздняя игра, помощь командеСборка 4помощь команде
+Сборка 1БлагосклонностьСборка 2против лечения, живучестьСборка 3поздняя игра, помощь команде
 
 ### Роум · Благосклонность
 
-9 740 золота · из прошлого патча
+9 740 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/10001.webp)Фонарь надежды](https://boostmlbb.ru/items/lantern-of-hope.html)
 2.  [_2_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
@@ -123,7 +123,7 @@ C
 
 ### Роум · против лечения, живучесть
 
-8 490 золота · из прошлого патча
+8 490 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/10001.webp)Фонарь надежды](https://boostmlbb.ru/items/lantern-of-hope.html)
 2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
@@ -159,7 +159,7 @@ C
 
 ### Роум · поздняя игра, помощь команде
 
-9 720 золота · из прошлого патча
+9 720 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/10001.webp)Фонарь надежды](https://boostmlbb.ru/items/lantern-of-hope.html)
 2.  [_2_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
@@ -192,42 +192,6 @@ C
 ![](/images/mlbb/spells/20050.webp)
 
 Исцеление
-
-### Роум · помощь команде
-
-11 580 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
-2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Фокус-метка
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ## Как играть за Флорин
 
@@ -336,7 +300,7 @@ C
 
 ### Кого контрит Флорин
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### С кем Флорин выигрывает чаще
 
@@ -421,7 +385,7 @@ C
 
 Какой процент побед у Флорин сейчас?
 
-54,38% в Мифической славе за последние 7 дней и 54,80% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+49,96% в Мифической славе за последние 7 дней и 54,89% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Флорин?
 
@@ -429,7 +393,7 @@ C
 
 Стоит ли брать Флорин в текущей мете?
 
-Тир C, 52-е место из 134 героев и 8-е среди героев поддержки. В турнирах за последний месяц Флорин берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 30,2% матчей (бан 17,5%) и выигрывает 54,4%.
+Тир B, 40-е место из 134 героев и 7-е среди героев поддержки. В турнирах за последний месяц Флорин берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 66,7% матчей (бан 50,9%) и выигрывает 50,0%.
 
 Какая сборка на Флорин лучшая?
 

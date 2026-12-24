@@ -1,6 +1,6 @@
 ---
 title: "Чан'Э MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 46,21% побед, тир D."
+description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 45,72% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/change.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-46,2%
+45,7%
 
 Выбор
 
-0,4%
+0,1%
 
 Баны
 
-0,1%
+0,0%
 
 Мифическая слава, 7 дней
 
--   [**№123**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№30**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№28**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№113**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№27**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№25**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -44,7 +44,7 @@ D
 3.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 4.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 5.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-6.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 
 ![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,22 +80,22 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Чан'Э
 
-Сборка 1стандартСборка 2скорость атаки, пушСборка 3против взрывного урона, контрольСборка 4стандарт
+Сборка 1взрывной урон, урон издалекаСборка 2скорость атаки, пушСборка 3против взрывного урона, контроль
 
-### Мид · стандарт
+### Мид · взрывной урон, урон издалека
 
-12 240 золота · из прошлого патча
+11 490 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
 3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-6.  [_6_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 
 #### Эмблема и таланты
 
@@ -124,7 +124,7 @@ D
 
 ### Мид · скорость атаки, пуш
 
-11 820 золота · из прошлого патча
+11 820 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона, контроль
 
-11 740 золота · из прошлого патча
+11 740 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
@@ -178,42 +178,6 @@ D
 -   ![](/images/mlbb/talents/111.webp)
 
     Трепет
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)
-
-Очищение
-
-### Мид · стандарт
-
-12 060 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
-6.  [_6_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Ловкость
 
 -   ![](/images/mlbb/talents/621.webp)
 
@@ -407,7 +371,7 @@ D
 
 Какой процент побед у Чан'Э сейчас?
 
-46,21% в Мифической славе за последние 7 дней и 47,98% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+45,72% в Мифической славе за последние 7 дней и 47,96% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Чан'Э?
 
@@ -415,11 +379,11 @@ D
 
 Стоит ли брать Чан'Э в текущей мете?
 
-Тир D, 123-е место из 134 героев и 30-е среди магов. В турнирах за последний месяц Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,3% матчей (бан 0,1%) и выигрывает 46,2%.
+Тир D, 113-е место из 134 героев и 27-е среди магов. В турнирах за последний месяц Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,0% матчей (бан 0,0%) и выигрывает 45,7%.
 
 Какая сборка на Чан'Э лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Фонарь желаний»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Божественный меч» выигрывают 52,18% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Пронзающий небеса»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Божественный меч» выигрывают 52,18% матчей.
 
 Когда последний раз меняли Чан'Э?
 

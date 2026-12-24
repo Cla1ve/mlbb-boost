@@ -1,6 +1,6 @@
 ---
 title: "Чичи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 48,26% побед, тир B."
+description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 46,05% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/cici.html
 language: ru
 ---
@@ -17,20 +17,20 @@ B
 
 Победы
 
-48,3%
+46,0%
 
 Выбор
 
-0,5%
+0,3%
 
 Баны
 
-0,7%
+0,1%
 
 Мифическая слава, 7 дней
 
--   [**№33**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№9**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№34**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,9 +59,9 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **48,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,15 +79,15 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)
 
 ## Сборка на Чичи
 
-Сборка 1живучестьСборка 2стандартСборка 3против лечения, вампиризмСборка 4стандарт
+Сборка 1живучестьСборка 2стандартСборка 3против лечения, вампиризм
 
 ### Опыт · живучесть
 
-10 820 золота · из прошлого патча
+10 820 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -123,7 +123,7 @@ B
 
 ### Опыт · стандарт
 
-11 270 золота · из прошлого патча
+11 270 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -159,7 +159,7 @@ B
 
 ### Опыт · против лечения, вампиризм
 
-11 170 золота · из прошлого патча
+11 170 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -192,36 +192,6 @@ B
 ![](/images/mlbb/spells/20190.webp)
 
 Месть
-
-### Золото · стандарт
-
-11 250 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Прочность
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
 
 ## Как играть за Чичи
 
@@ -500,15 +470,15 @@ B
 
 Какой процент побед у Чичи сейчас?
 
-48,26% в Мифической славе за последние 7 дней и 48,61% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+46,05% в Мифической славе за последние 7 дней и 48,58% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Чичи?
 
-Боец, играет на линии опыта. В турнирах героя ставят ещё и на линии золота (56%) — доля от всех выходов героя за 60 дней.
+Боец, играет на линии опыта. В турнирах героя ставят ещё и на линии золота (53%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Чичи в текущей мете?
 
-Тир B, 33-е место из 134 героев и 9-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 28,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,1% матчей (бан 0,7%) и выигрывает 48,3%.
+Тир B, 34-е место из 134 героев и 10-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 28,5% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,1%) и выигрывает 46,0%.
 
 Какая сборка на Чичи лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Говорящий с ветром в MLBB: цена 1880, сборка и эффект | MLBB Boost"
-description: "Говорящий с ветром (Windtalker) в Mobile Legends: 1 880 золота, +35% скорость атаки, +20% шанс крит. удара, +20 скорость передвижения. Собирают Маша, Мелисса и Сан."
+description: "Говорящий с ветром (Windtalker) в Mobile Legends: 1 880 золота, +35% скорость атаки, +20% шанс крит. удара, +20 скорость передвижения. Собирают Маша, Мелисса и Аргус."
 canonical: https://boostmlbb.ru/items/windtalker.html
 language: ru
 ---
@@ -48,16 +48,16 @@ Windtalker
 
 -   [![](/images/heroes/masha.webp)Маша62,3%](https://boostmlbb.ru/heroes/masha.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса63,0%](https://boostmlbb.ru/heroes/melissa.html#build)
--   [![](/images/heroes/sun.webp)Сан56,0%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/argus.webp)Аргус63,0%](https://boostmlbb.ru/heroes/argus.html#build)
--   [![](/images/heroes/layla.webp)Лейла54,1%](https://boostmlbb.ru/heroes/layla.html#build)
--   [![](/images/heroes/julian.webp)Джулиан51,7%](https://boostmlbb.ru/heroes/julian.html#build)
--   [![](/images/heroes/irithel.webp)Иритель58,7%](https://boostmlbb.ru/heroes/irithel.html#build)
--   [![](/images/heroes/natan.webp)Натан55,6%](https://boostmlbb.ru/heroes/natan.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван53,2%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа55,9%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван53,2%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/julian.webp)Джулиан51,7%](https://boostmlbb.ru/heroes/julian.html#build)
+-   [![](/images/heroes/layla.webp)Лейла54,1%](https://boostmlbb.ru/heroes/layla.html#build)
 -   [![](/images/heroes/roger.webp)Роджер55,4%](https://boostmlbb.ru/heroes/roger.html#build)
+-   [![](/images/heroes/natan.webp)Натан55,6%](https://boostmlbb.ru/heroes/natan.html#build)
+-   [![](/images/heroes/sun.webp)Сан56,0%](https://boostmlbb.ru/heroes/sun.html#build)
+-   [![](/images/heroes/irithel.webp)Иритель58,7%](https://boostmlbb.ru/heroes/irithel.html#build)
 -   [![](/images/heroes/zilong.webp)Зилонг52,2%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## История
@@ -84,4 +84,4 @@ Windtalker
 
 Каким героям собирать предмет «Говорящий с ветром»?
 
-Предмет есть в популярных сборках 13 героев в рейтинге, среди них Маша, Мелисса, Сан, Мия, Аргус и Лейла.
+Предмет есть в популярных сборках 13 героев в рейтинге, среди них Маша, Мелисса, Аргус, Мия, Пополь и Купа и Ванван.

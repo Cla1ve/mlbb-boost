@@ -1,6 +1,6 @@
 ---
 title: "Икс.Борг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 49,07% побед, тир D."
+description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 43,19% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/x-borg.html
 language: ru
 ---
@@ -17,20 +17,20 @@ D
 
 Победы
 
-49,1%
+43,2%
 
 Выбор
 
-0,5%
+0,2%
 
 Баны
 
-1,1%
+0,1%
 
 Мифическая слава, 7 дней
 
--   [**№87**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№114**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№36**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -45,7 +45,7 @@ D
 5.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 6.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
 
-![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -60,8 +60,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,15 +79,15 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Икс.Борга
 
-Сборка 1контрольСборка 2живучестьСборка 3стандартСборка 4вампиризм, урон
+Сборка 1контрольСборка 2живучестьСборка 3стандарт
 
 ### Опыт · контроль
 
-10 800 золота · из прошлого патча
+10 800 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -98,13 +98,13 @@ D
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Эмблема бойца
+Эмблема танка
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Трепет
+    Ловкость
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -123,7 +123,7 @@ D
 
 ### Опыт · живучесть
 
-11 220 золота · из прошлого патча
+11 220 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -138,9 +138,9 @@ D
 
 Эмблема танка
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Трепет
+    Ловкость
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -159,7 +159,7 @@ D
 
 ### Лес · стандарт
 
-10 550 золота · из прошлого патча
+10 550 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -167,42 +167,6 @@ D
 4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
 5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
-
-### Опыт · вампиризм, урон
-
-10 560 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-6.  [_6_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
 
 #### Эмблема и таланты
 
@@ -424,7 +388,7 @@ D
 
 Какой процент побед у Икс.Борга сейчас?
 
-49,07% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+43,19% в Мифической славе за последние 7 дней и 49,97% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Икс.Борга?
 
@@ -432,11 +396,11 @@ D
 
 Стоит ли брать Икс.Борга в текущей мете?
 
-Тир D, 87-е место из 134 героев и 26-е среди бойцов. В турнирах за последний месяц Икс.Борга берут или банят в 0,9% игр; в Мифической славе за 7 дней герой попадает в драфт 5,9% матчей (бан 1,1%) и выигрывает 49,1%.
+Тир D, 114-е место из 134 героев и 36-е среди бойцов. В турнирах за последний месяц Икс.Борга берут или банят в 0,9% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,1%) и выигрывает 43,2%.
 
 Какая сборка на Икс.Борга лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Жезл снежной королевы», «Оракул» и «Господство льда»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Господство льда» и «Кираса грубой силы» выигрывают 54,57% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Жезл снежной королевы», «Оракул» и «Господство льда»; эмблема танка с талантами «Ловкость», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Господство льда» и «Кираса грубой силы» выигрывают 54,57% матчей.
 
 Когда последний раз меняли Икс.Борга?
 

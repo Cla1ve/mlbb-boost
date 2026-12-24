@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB guide: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 49.76% win rate, tier D."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 43.85% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -17,20 +17,20 @@ D
 
 Win rate
 
-49.8%
+43.9%
 
 Pick rate
 
-0.3%
+0.1%
 
 Ban rate
 
-0.8%
+0.4%
 
 Mythical Glory, 7 days
 
--   [**#115**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#22**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#109**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#31**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -42,11 +42,11 @@ Mythical Glory, 7 days
 1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
 3.  [![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-4.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-5.  [![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+4.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
 6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20100.webp)Flicker
+![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20070.webp)Petrify
 
 ### Attributes
 
@@ -80,51 +80,51 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Akai build
 
-Build 1Conceal, pick-offBuild 2Encourage, durabilityBuild 3durability, controlBuild 4standard
+Build 1Conceal, pick-offBuild 2Encourage, durabilityBuild 3durability, control
 
 ### Roam · Conceal, pick-off
 
-11,220 gold · from a previous patch
+11,310 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
 3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-5.  [_5_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20008.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Support
+Tank
 
 -   ![](/images/mlbb/talents/811.webp)
 
     Agility
 
--   ![](/images/mlbb/talents/821.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Pull Yourself Together
+    Wilderness Blessing
 
--   ![](/images/mlbb/talents/831.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Focusing Mark
+    Concussive Blast
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20070.webp)
 
-Flicker
+Petrify
 
 ### Roam · Encourage, durability
 
-11,600 gold · from a previous patch
+11,600 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -139,9 +139,9 @@ Flicker
 
 Tank
 
--   ![](/images/mlbb/talents/311.webp)
+-   ![](/images/mlbb/talents/811.webp)
 
-    Vitality
+    Agility
 
 -   ![](/images/mlbb/talents/121.webp)
 
@@ -154,13 +154,13 @@ Tank
 
 #### Battle spell
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20070.webp)
 
-Flicker
+Petrify
 
 ### Jungle · durability, control
 
-11,430 gold · from a previous patch
+11,430 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -178,42 +178,6 @@ Tank
 -   ![](/images/mlbb/talents/711.webp)
 
     Firmness
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-### Jungle · standard
-
-11,590 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
-3.  [_3_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-5.  [_5_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
 
 -   ![](/images/mlbb/talents/122.webp)
 
@@ -482,7 +446,7 @@ Level "Body Slam" first and take the ultimate whenever it is available. Even thr
 
 What is Akai’s win rate right now?
 
-49.76% at Mythical Glory over the last 7 days and 50.27% across all ranks over 30 days, as of 23 December 2026.
+43.85% at Mythical Glory over the last 7 days and 50.27% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Akai play?
 
@@ -490,11 +454,11 @@ Tank, played on roam.
 
 Is Akai strong in the current meta?
 
-Tier D, #115 of 134 heroes and #22 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.8%) and wins 49.8%.
+Tier D, #109 of 134 heroes and #23 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.4%) and wins 43.9%.
 
 What is the best build for Akai?
 
-A full build: Rapid Boots, Dominance Ice, Fleeting Time, Antique Cuirass, Athena's Shield and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Guardian Helmet first win 54.45% of matches.
+A full build: Rapid Boots, Dominance Ice, Fleeting Time, Guardian Helmet, Cursed Helmet and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Petrify. Ranked players who build Fleeting Time, Dominance Ice and Guardian Helmet first win 54.45% of matches.
 
 When was Akai last changed?
 

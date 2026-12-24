@@ -1,6 +1,6 @@
 ---
 title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 59.42% win rate, tier S."
+description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 48.64% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
 ---
@@ -17,22 +17,22 @@ S
 
 Win rate
 
-59.4%
+48.6%
 
 Pick rate
 
-0.6%
+0.5%
 
 Ban rate
 
-57.2%
+13.1%
 
 Mythical Glory, 7 days
 
--   [**#4**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#2**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#1**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#2**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#11**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#4**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#5**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#5**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -44,8 +44,8 @@ Mythical Glory, 7 days
 2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 3.  [![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
 4.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-5.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-6.  [![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
 
 ![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20070.webp)Petrify
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.9%**![](/images/ranks/Epic.webp)Epic
-2.  **54.7%**![](/images/ranks/Legend.webp)Legend
-3.  **56.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **58.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **54.8%**![](/images/ranks/Legend.webp)Legend
+3.  **56.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **58.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **59.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Masha[All counters](https://boostmlbb.ru/#draft)
@@ -85,18 +85,18 @@ Mythical Glory, 7 days
 
 ## Masha build
 
-Build 1Encourage, durabilityBuild 2durabilityBuild 3standardBuild 4sustain
+Build 1Conceal, durabilityBuild 2durabilityBuild 3standard
 
-### Roam · Encourage, durability
+### Roam · Conceal, durability
 
-11,270 gold · from a previous patch
+11,320 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
 4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-5.  [_5_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-6.  [_6_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
 
 #### Emblem and talents
 
@@ -125,7 +125,7 @@ Petrify
 
 ### EXP · durability
 
-10,880 gold · from a previous patch
+10,880 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -155,13 +155,13 @@ Tank
 
 #### Battle spell
 
-![](/images/mlbb/spells/20040.webp)
+![](/images/mlbb/spells/20070.webp)
 
-Sprint
+Petrify
 
 ### Jungle · standard
 
-11,230 gold · from a previous patch
+11,230 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -194,42 +194,6 @@ Common
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### EXP · sustain
-
-11,050 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
 
 ## How to play Masha
 
@@ -424,19 +388,19 @@ Level "Feral Swipe" first and take the ultimate whenever it is available. Even t
 
 What is Masha’s win rate right now?
 
-59.42% at Mythical Glory over the last 7 days and 58.10% across all ranks over 30 days, as of 23 December 2026.
+48.64% at Mythical Glory over the last 7 days and 58.00% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Masha play?
 
-Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (80%) of the hero's picks over 60 days.
+Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (82%) of the hero's picks over 60 days.
 
 Is Masha strong in the current meta?
 
-Tier S, #4 of 134 heroes and #1 among tanks. In professional games over the last month Masha is picked or banned in 67.7% of them; at Mythical Glory over 7 days the hero is in the draft of 63.0% of matches (banned in 57.2%) and wins 59.4%.
+Tier S, #11 of 134 heroes and #5 among tanks. In professional games over the last month Masha is picked or banned in 61.0% of them; at Mythical Glory over 7 days the hero is in the draft of 17.8% of matches (banned in 13.1%) and wins 48.6%.
 
 What is the best build for Masha?
 
-A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Demon Hunter Sword and Golden Staff, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 60.73% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Sea Halberd and Demon Hunter Sword, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 60.73% of matches.
 
 When was Masha last changed?
 

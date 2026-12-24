@@ -1,6 +1,6 @@
 ---
 title: "Эймон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 49,39% побед, тир D."
+description: "Эймон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эймона. Убийца, 52,83% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aamon.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,4%
+52,8%
 
 Выбор
 
@@ -25,13 +25,13 @@ D
 
 Баны
 
-1,5%
+0,5%
 
 Мифическая слава, 7 дней
 
--   [**№93**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№90**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№23**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№20**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№22**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эймона[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,15 +80,15 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Сборка на Эймона
 
-Сборка 1взрывной уронСборка 2уронСборка 3ранний темпСборка 4стандарт
+Сборка 1взрывной уронСборка 2стандартСборка 3ранний темп
 
 ### Лес · взрывной урон
 
-11 820 золота · из прошлого патча
+11 820 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -107,9 +107,9 @@ D
 
     Трепет
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Опытный охотник
+    Мастер оружий
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -122,9 +122,9 @@ D
 
 Возмездие
 
-### Лес · урон
+### Лес · стандарт
 
-11 840 золота · из прошлого патча
+11 840 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -143,9 +143,9 @@ D
 
     Трепет
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Опытный охотник
+    Мастер оружий
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -160,7 +160,7 @@ D
 
 ### Лес · ранний темп
 
-11 220 золота · из прошлого патча
+11 220 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -182,42 +182,6 @@ D
 -   ![](/images/mlbb/talents/122.webp)
 
     Опытный охотник
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Убийственный пир
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
-
-### Лес · стандарт
-
-11 970 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
-5.  [_5_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -399,7 +363,7 @@ D
 
 Какой процент побед у Эймона сейчас?
 
-49,39% в Мифической славе за последние 7 дней и 48,90% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+52,83% в Мифической славе за последние 7 дней и 48,87% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Эймона?
 
@@ -407,11 +371,11 @@ D
 
 Стоит ли брать Эймона в текущей мете?
 
-Тир D, 93-е место из 134 героев и 20-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 1,5%) и выигрывает 49,4%.
+Тир D, 90-е место из 134 героев и 22-е среди убийц. В турнирах за последний месяц Эймона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,1% матчей (бан 0,5%) и выигрывает 52,8%.
 
 Какая сборка на Эймона лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Райское перо», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Палочка гения» и «Священный кристалл» выигрывают 53,65% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Райское перо», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Трепет», «Мастер оружий» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Палочка гения» и «Священный кристалл» выигрывают 53,65% матчей.
 
 Когда последний раз меняли Эймона?
 

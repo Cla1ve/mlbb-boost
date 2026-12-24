@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 45.00% win rate, tier C."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 50.30% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -17,21 +17,21 @@ C
 
 Win rate
 
-45.0%
+50.3%
 
 Pick rate
 
-0.3%
+0.7%
 
 Ban rate
 
-1.3%
+3.6%
 
 Mythical Glory, 7 days
 
--   [**#61**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#18**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#52**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#16**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -39,11 +39,11 @@ Mythical Glory, 7 days
 
 ### Mathilda build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
 3.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 4.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-5.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 ![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20050.webp)Revitalize
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **47.9%**![](/images/ranks/Epic.webp)Epic
 2.  **47.4%**![](/images/ranks/Legend.webp)Legend
-3.  **45.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **46.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
@@ -80,21 +80,21 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## Mathilda build
 
-Build 1FavorBuild 2anti healing, durabilityBuild 3Dire Hit, burstBuild 4standard
+Build 1FavorBuild 2anti healing, durabilityBuild 3Dire Hit, burst
 
 ### Roam · Favor
 
-10,720 gold · from a previous patch
+11,860 gold · patch 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
 3.  [_3_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
@@ -111,9 +111,9 @@ Support
 
     Wilderness Blessing
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Quantum Charge
+    Impure Rage
 
 
 #### Battle spell
@@ -124,7 +124,7 @@ Revitalize
 
 ### Roam · anti healing, durability
 
-10,610 gold · from a previous patch
+10,610 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -160,7 +160,7 @@ Purify
 
 ### Roam · Dire Hit, burst
 
-11,710 gold · from a previous patch
+11,710 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -168,36 +168,6 @@ Purify
 4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
 5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/811.webp)
-
-    Agility
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-### Roam · standard
-
-11,350 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 
 #### Emblem and talents
 
@@ -213,16 +183,10 @@ Support
 
     Wilderness Blessing
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Quantum Charge
+    Impure Rage
 
-
-#### Battle spell
-
-![](/images/mlbb/spells/20050.webp)
-
-Revitalize
 
 ## How to play Mathilda
 
@@ -342,7 +306,7 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 ### Who Mathilda counters
 
-[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
 
 ### Best teammates for Mathilda
 
@@ -413,7 +377,7 @@ Level "Soul Bloom" first and take the ultimate whenever it is available. Stronge
 
 What is Mathilda’s win rate right now?
 
-45.00% at Mythical Glory over the last 7 days and 45.80% across all ranks over 30 days, as of 23 December 2026.
+50.30% at Mythical Glory over the last 7 days and 45.91% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Mathilda play?
 
@@ -421,11 +385,11 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier C, #61 of 134 heroes and #12 among assassins. In professional games over the last month Mathilda is picked or banned in 7.3% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 1.3%) and wins 45.0%.
+Tier C, #52 of 134 heroes and #9 among assassins. In professional games over the last month Mathilda is picked or banned in 10.6% of them; at Mythical Glory over 7 days the hero is in the draft of 10.3% of matches (banned in 3.6%) and wins 50.3%.
 
 What is the best build for Mathilda?
 
-A full build: Tough Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Oracle and Immortality, the Support emblem with Agility, Wilderness Blessing and Quantum Charge and Revitalize. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 53.68% of matches.
+A full build: Magic Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Holy Crystal and Immortality, the Support emblem with Agility, Wilderness Blessing and Impure Rage and Revitalize. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 53.68% of matches.
 
 When was Mathilda last changed?
 

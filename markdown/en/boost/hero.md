@@ -116,7 +116,7 @@ Party
 
 225 ₽
 
-420 ₽
+410 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
@@ -126,7 +126,7 @@ Party
 
 160 ₽
 
-300 ₽
+290 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
@@ -146,7 +146,7 @@ Party
 
 210 ₽
 
-365 ₽
+360 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Immortal
 
@@ -195,6 +195,36 @@ A hero leaderboard place for a server or country is not guaranteed: hero rating 
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+S
+
+Booster
+
+Seizure
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythic.webp)Мифик, 4⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 70⭐
+
+Это просто зверюга линии опыта, советую рекомендую Но в первую очередь сам буду кидать персоналки
+
+HeroБеня
+
+Time3д 2ч 32м после оплаты
+
+[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
+
+23 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2473)
+
 Т
 
 Booster
@@ -209,51 +239,21 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Legend.webp)Легенда V, 1⭐
+Start![](/images/ranks/Legend.webp)Легенда II, 4⭐
 
-Target![](/images/ranks/Legend.webp)Легенда I, 1⭐
+Target![](/images/ranks/Legend.webp)Легенда I, 5⭐
 
-Спасибо за быстрый буст )
+👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻
 
-HeroКсавьер
+Heroфанни
 
-Time8ч 48м после оплаты
+Time2ч 47м после оплаты
 
-[Calculate · Xavier](https://boostmlbb.ru/en/order.html?type=hero&hero=xavier&hn=Xavier)
+[Calculate · Fanny](https://boostmlbb.ru/en/order.html?type=hero&hero=fanny&hn=Fanny)
 
 23 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2464)
-
-V
-
-Booster
-
-VenomSkie.
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythic.webp)Мифик, 15⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
-
-Сделал всё быстро и качественно, идеальная работа
-
-HeroКсавьер, Валир
-
-Time23ч 37м после оплаты
-
-[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
-
-22 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2463)
+[Open review](https://t.me/Cla1ve_boost/2470)
 
 B
 
@@ -269,21 +269,21 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 35⭐
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
 
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 58⭐
 
-Благодарю, все четко🤝😎
+Все как всегда, отлично
 
 HeroСан
 
-Time1д 5ч 34м после оплаты
+Time7ч 59м после оплаты
 
 [Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
 
-22 December 2026
+23 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2461)
+[Open review](https://t.me/Cla1ve_boost/2469)
 
 ## What your hero costs
 

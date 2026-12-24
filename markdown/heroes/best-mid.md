@@ -1,6 +1,6 @@
 ---
 title: "Лучшие мидеры MLBB: рейтинг на декабрь 2026 | MLBB Boost"
-description: "Рейтинг мидеров Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Чжусинь, Эйдора и Кимми."
+description: "Рейтинг мидеров Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Чжусинь, Ксавьер и Селена."
 canonical: https://boostmlbb.ru/heroes/best-mid.html
 language: ru
 ---
@@ -13,7 +13,7 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди мидеров сейчас лидируют Чжусинь, Эйдора и Кимми. Чжусинь: 49,9% побед и бан в 0,4% матчей Мифической славы за 7 дней. В списке 31 герой, из них 6 в тире S или A.
+Среди мидеров сейчас лидируют Чжусинь, Ксавьер и Селена. Чжусинь: 53,3% побед и бан в 3,0% матчей Мифической славы за 7 дней. В списке 31 герой, из них 8 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,15 +27,15 @@ A
 
 Победы
 
-49,9%
+53,3%
 
 Выбор
 
-0,2%
+1,1%
 
 Баны
 
-0,4%
+3,0%
 
 [
 
@@ -71,25 +71,25 @@ A
 
 Вспышка
 
-[![](/images/heroes/art/eudora.webp)](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html)
 
 2
 
-### [Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+### [Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 A
 
 Победы
 
-50,9%
+52,7%
 
 Выбор
 
-1,6%
+4,0%
 
 Баны
 
-29,9%
+10,9%
 
 [
 
@@ -101,21 +101,21 @@ A
 
 ](https://boostmlbb.ru/items/genius-wand.html)[
 
-![](/images/mlbb/items/3105.webp)
+![](/images/mlbb/items/2014.webp)
 
-Пылающий жезл
-
-
-
-](https://boostmlbb.ru/items/glowing-wand.html)[
-
-![](/images/mlbb/items/3108.webp)
-
-Кровавые крылья
+Пронзающий небеса
 
 
 
-](https://boostmlbb.ru/items/blood-wings.html)
+](https://boostmlbb.ru/items/sky-piercer.html)[
+
+![](/images/mlbb/items/3110.webp)
+
+Жезл молний
+
+
+
+](https://boostmlbb.ru/items/lightning-truncheon.html)
 
 ![](/images/mlbb/emblems/20005.webp)
 
@@ -125,59 +125,59 @@ A
 
 Вспышка
 
-[![](/images/heroes/art/kimmy.webp)](https://boostmlbb.ru/heroes/kimmy.html)
+[![](/images/heroes/art/selena.webp)](https://boostmlbb.ru/heroes/selena.html)
 
 3
 
-### [Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+### [Селена](https://boostmlbb.ru/heroes/selena.html)
 
 A
 
 Победы
 
-47,5%
+54,9%
 
 Выбор
 
-0,7%
+1,6%
 
 Баны
 
-0,5%
+3,3%
 
 [
 
-![](/images/mlbb/items/2108.webp)
+![](/images/mlbb/items/3105.webp)
 
-Райское перо
-
-
-
-](https://boostmlbb.ru/items/feather-of-heaven.html)[
-
-![](/images/mlbb/items/2014.webp)
-
-Пронзающий небеса
+Пылающий жезл
 
 
 
-](https://boostmlbb.ru/items/sky-piercer.html)[
+](https://boostmlbb.ru/items/glowing-wand.html)[
 
-![](/images/mlbb/items/3101.webp)
+![](/images/mlbb/items/2106.webp)
 
-Божественный меч
+Зачарованный талисман
 
 
 
-](https://boostmlbb.ru/items/divine-glaive.html)
+](https://boostmlbb.ru/items/enchanted-talisman.html)[
+
+![](/images/mlbb/items/2112.webp)
+
+Фонарь желаний
+
+
+
+](https://boostmlbb.ru/items/wishing-lantern.html)
 
 ![](/images/mlbb/emblems/20006.webp)
 
 Эмблема мага
 
-![](/images/mlbb/spells/20080.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Очищение
+Вспышка
 
 ## Все мидеры по рейтингу
 
@@ -203,83 +203,83 @@ A
 
 A
 
-49,9%
+53,3%
 
-0,2%
+1,1%
 
-0,4%
+3,0%
 
-64,3%
+60,8%
 
 2
 
-[![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
 
 A
 
-50,9%
+52,7%
 
-1,6%
+4,0%
 
-29,9%
+10,9%
 
-30,6%
+28,3%
 
 3
-
-[![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
-
-A
-
-47,5%
-
-0,7%
-
-0,5%
-
-43,9%
-
-4
-
-[![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
-
-A
-
-53,3%
-
-1,3%
-
-6,4%
-
-34,7%
-
-5
 
 [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 
 A
 
-47,8%
+54,9%
 
-1,4%
+1,6%
 
-2,6%
+3,3%
 
-35,9%
+36,9%
 
-6
+4
 
-[![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
+[![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 A
 
-47,8%
+48,4%
 
-0,5%
+0,7%
 
-0,3%
+0,4%
 
-34,9%
+40,5%
+
+5
+
+[![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
+
+A
+
+48,4%
+
+0,8%
+
+5,5%
+
+35,8%
+
+6
+
+[![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+
+A
+
+52,0%
+
+2,0%
+
+3,9%
+
+27,6%
 
 7
 
@@ -287,181 +287,181 @@ A
 
 B
 
-43,6%
+52,5%
 
-0,2%
+0,5%
 
-0,1%
+0,3%
 
-34,2%
+34,4%
 
 8
 
-[![](/images/heroes/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)
+[![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
 
-B
+A
 
-52,6%
+45,3%
 
-2,4%
+0,4%
 
-3,7%
+0,1%
 
-23,9%
+35,3%
 
 9
 
-[![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
-B
+A
 
-50,6%
+47,1%
 
-1,7%
+0,7%
 
-3,6%
+2,8%
 
-23,3%
+29,5%
 
 10
-
-[![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
-
-B
-
-51,9%
-
-0,9%
-
-2,2%
-
-24,9%
-
-11
-
-[![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
-
-B
-
-52,7%
-
-0,6%
-
-36,2%
-
-7,0%
-
-12
 
 [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 B
 
-53,8%
+52,7%
+
+1,5%
+
+9,3%
+
+16,7%
+
+11
+
+[![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+
+B
+
+40,1%
+
+0,8%
+
+0,2%
+
+22,0%
+
+12
+
+[![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+
+B
+
+50,4%
 
 0,7%
 
-7,0%
+41,9%
 
-16,4%
+6,5%
 
 13
+
+[![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+
+B
+
+51,7%
+
+1,9%
+
+41,0%
+
+—
+
+14
 
 [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 B
 
-50,1%
+55,0%
 
-0,1%
+0,2%
 
 0,0%
 
-14,5%
+13,4%
 
-14
+15
 
 [![](/images/heroes/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
 
 C
 
-47,5%
-
-1,3%
-
-2,5%
-
-8,4%
-
-15
-
-[![](/images/heroes/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)
-
-C
-
-50,7%
+48,3%
 
 0,7%
 
 0,2%
 
-5,2%
+8,4%
 
 16
 
-[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
 
-D
+C
 
-48,3%
+52,4%
 
-1,3%
+1,8%
 
-2,2%
+3,0%
 
 0,1%
 
 17
 
+[![](/images/heroes/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)
+
+C
+
+46,9%
+
+0,6%
+
+0,1%
+
+5,0%
+
+18
+
+[![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+
+D
+
+56,3%
+
+0,7%
+
+0,6%
+
+0,1%
+
+19
+
 [![](/images/heroes/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
 
 D
 
-50,7%
+52,2%
 
-0,9%
+1,2%
 
-2,1%
+1,9%
 
 0,5%
-
-18
-
-[![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
-
-D
-
-48,7%
-
-0,9%
-
-0,4%
-
-0,4%
-
-19
-
-[![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
-
-D
-
-50,8%
-
-0,9%
-
-1,4%
-
-0,1%
 
 20
 
@@ -469,165 +469,165 @@ D
 
 D
 
-46,5%
-
-0,2%
+50,6%
 
 0,1%
 
-2,4%
+0,0%
+
+2,7%
 
 21
 
-[![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 D
 
-51,2%
+50,2%
 
-0,7%
-
-0,5%
-
-0,0%
-
-22
-
-[![](/images/heroes/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)
-
-D
-
-49,2%
+0,8%
 
 0,6%
 
-0,2%
+0,1%
 
-0,2%
-
-23
+22
 
 [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
 D
 
-51,8%
-
-0,4%
-
-0,2%
-
-0,4%
-
-24
-
-[![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
-
-D
-
 50,7%
 
-0,5%
-
-0,1%
-
-0,1%
-
-25
-
-[![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
-
-D
-
-49,4%
-
-0,1%
-
-0,3%
-
-0,6%
-
-26
-
-[![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
-
-D
-
-49,3%
-
-0,3%
-
-0,1%
-
-—
-
-27
-
-[![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
-
-D
-
-51,9%
-
-0,3%
-
 0,2%
 
-—
+0,0%
 
-28
+0,3%
 
-[![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
-
-D
-
-46,2%
-
-0,4%
-
-0,1%
-
-—
-
-29
+23
 
 [![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 D
 
-45,4%
+46,7%
+
+0,1%
+
+0,0%
+
+0,8%
+
+24
+
+[![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+
+D
+
+43,1%
 
 0,1%
 
 0,1%
 
+0,6%
+
+25
+
+[![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
+
+D
+
+45,7%
+
 0,1%
+
+0,0%
+
+—
+
+26
+
+[![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+
+D
+
+47,2%
+
+0,1%
+
+0,0%
+
+—
+
+27
+
+[![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+
+D
+
+45,5%
+
+0,1%
+
+0,0%
+
+—
+
+28
+
+[![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
+
+D
+
+36,2%
+
+0,2%
+
+0,0%
+
+0,4%
+
+29
+
+[![](/images/heroes/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)
+
+D
+
+40,5%
+
+0,2%
+
+0,0%
+
+0,2%
 
 30
+
+[![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+
+D
+
+42,0%
+
+0,1%
+
+0,0%
+
+0,0%
+
+31
 
 [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
 D
 
-45,8%
+41,1%
 
-1,0%
+0,1%
 
-1,2%
-
-—
-
-31
-
-[![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
-
-D
-
-52,5%
-
-0,0%
-
-0,4%
+0,2%
 
 —
 
@@ -646,12 +646,12 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/rafaela.webp)Рафаэль54,4%](https://boostmlbb.ru/heroes/rafaela.html)
-2.  [![](/images/heroes/valir.webp)Валир53,8%](https://boostmlbb.ru/heroes/valir.html)
-3.  [![](/images/heroes/zhask.webp)Заск53,1%](https://boostmlbb.ru/heroes/zhask.html)
+1.  [![](/images/heroes/rafaela.webp)Рафаэль54,5%](https://boostmlbb.ru/heroes/rafaela.html)
+2.  [![](/images/heroes/valir.webp)Валир53,7%](https://boostmlbb.ru/heroes/valir.html)
+3.  [![](/images/heroes/zhask.webp)Заск53,0%](https://boostmlbb.ru/heroes/zhask.html)
 4.  [![](/images/heroes/gord.webp)Горд52,4%](https://boostmlbb.ru/heroes/gord.html)
-5.  [![](/images/heroes/lunox.webp)Люнокс52,1%](https://boostmlbb.ru/heroes/lunox.html)
-6.  [![](/images/heroes/xavier.webp)Ксавьер52,0%](https://boostmlbb.ru/heroes/xavier.html)
+5.  [![](/images/heroes/xavier.webp)Ксавьер52,2%](https://boostmlbb.ru/heroes/xavier.html)
+6.  [![](/images/heroes/lunox.webp)Люнокс52,0%](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Кто обыгрывает мидеров
 
@@ -668,15 +668,15 @@ D
 
 Кто лучший мидер в MLBB сейчас?
 
-Чжусинь: тир A, 49,9% побед, бан в 0,4% матчей Мифической славы за 7 дней. Следом идут Эйдора и Кимми. Данные на 23 декабря 2026 года.
+Чжусинь: тир A, 53,3% побед, бан в 3,0% матчей Мифической славы за 7 дней. Следом идут Ксавьер и Селена. Данные на 23 декабря 2026 года.
 
 Что выбрать новичку среди мидеров?
 
-Проще всего играть Цзэтянь, Вексана и Вэйл: по шкале сложности из карточки героя в игре у них 10, 10 и 10 из 100. Простых героев всех ролей мы собрали на [отдельной странице](https://boostmlbb.ru/heroes/for-beginners.html).
+Проще всего играть Цзэтянь, Дори и Вэйл: по шкале сложности из карточки героя в игре у них 10, 10 и 10 из 100. Простых героев всех ролей мы собрали на [отдельной странице](https://boostmlbb.ru/heroes/for-beginners.html).
 
 Каких мидеров чаще всего банят?
 
-Эстес (36,2%), Эйдора (29,9%) и Рафаэль (7,0%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Эстес (41,9%), Дори (41,0%) и Ксавьер (10,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько мидеров в Mobile Legends?
 

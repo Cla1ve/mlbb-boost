@@ -1,6 +1,6 @@
 ---
 title: "Zilong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 44.74% win rate, tier D."
+description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 37.01% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zilong.html
 language: en
 ---
@@ -17,15 +17,15 @@ D
 
 Win rate
 
-44.7%
+37.0%
 
 Pick rate
 
-0.5%
+0.1%
 
 Ban rate
 
-0.4%
+0.3%
 
 Mythical Glory, 7 days
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.6%**![](/images/ranks/Epic.webp)Epic
-2.  **46.0%**![](/images/ranks/Legend.webp)Legend
-3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
+1.  **46.7%**![](/images/ranks/Epic.webp)Epic
+2.  **46.1%**![](/images/ranks/Legend.webp)Legend
+3.  **46.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Zilong build
 
-Build 1pick-offBuild 2crit, pushBuild 3durabilityBuild 4sustain, damage
+Build 1pick-offBuild 2crit, pushBuild 3durability
 
 ### EXP · pick-off
 
-10,680 gold · from a previous patch
+10,680 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -103,17 +103,17 @@ Build 1pick-offBuild 2crit, pushBuild 3durabilityBuild 4sustain, damage
 
 Assassin
 
--   ![](/images/mlbb/talents/1211.webp)
+-   ![](/images/mlbb/talents/112.webp)
 
-    Fatal
+    Swift
 
 -   ![](/images/mlbb/talents/521.webp)
 
     Master Assassin
 
--   ![](/images/mlbb/talents/531.webp)
+-   ![](/images/mlbb/talents/133.webp)
 
-    Killing Spree
+    War Cry
 
 
 #### Battle spell
@@ -124,9 +124,9 @@ Inspire
 
 ### EXP · crit, push
 
-11,210 gold · from a previous patch
+11,210 gold · patch 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
 3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
 4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -147,9 +147,9 @@ Assassin
 
     Master Assassin
 
--   ![](/images/mlbb/talents/531.webp)
+-   ![](/images/mlbb/talents/133.webp)
 
-    Killing Spree
+    War Cry
 
 
 #### Battle spell
@@ -160,9 +160,9 @@ Inspire
 
 ### EXP · durability
 
-11,150 gold · from a previous patch
+11,150 gold · patch 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
 4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -175,17 +175,17 @@ Inspire
 
 Assassin
 
--   ![](/images/mlbb/talents/1211.webp)
+-   ![](/images/mlbb/talents/112.webp)
 
-    Fatal
+    Swift
 
 -   ![](/images/mlbb/talents/521.webp)
 
     Master Assassin
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/133.webp)
 
-    Lethal Ignition
+    War Cry
 
 
 #### Battle spell
@@ -193,42 +193,6 @@ Assassin
 ![](/images/mlbb/spells/20030.webp)
 
 Inspire
-
-### EXP · sustain, damage
-
-12,490 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-2.  [_2_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
-3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
-4.  [_4_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Killing Spree
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20190.webp)
-
-Vengeance
 
 ## How to play Zilong
 
@@ -436,7 +400,7 @@ Level "Spear Strike" first and take the ultimate whenever it is available. Stron
 
 What is Zilong’s win rate right now?
 
-44.74% at Mythical Glory over the last 7 days and 46.19% across all ranks over 30 days, as of 23 December 2026.
+37.01% at Mythical Glory over the last 7 days and 46.24% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Zilong play?
 
@@ -444,11 +408,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Zilong strong in the current meta?
 
-Tier D, #134 of 134 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.0% of matches (banned in 0.4%) and wins 44.7%.
+Tier D, #134 of 134 heroes and #44 among fighters. In professional games over the last month Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.4% of matches (banned in 0.3%) and wins 37.0%.
 
 What is the best build for Zilong?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Fatal, Master Assassin and Killing Spree and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.23% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Swift, Master Assassin and War Cry and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.23% of matches.
 
 When was Zilong last changed?
 

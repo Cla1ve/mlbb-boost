@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 45.78% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 41.15% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -17,21 +17,21 @@ D
 
 Win rate
 
-45.8%
+41.1%
 
 Pick rate
 
-1.0%
+0.1%
 
 Ban rate
 
-1.2%
+0.2%
 
 Mythical Glory, 7 days
 
--   [**#129**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#32**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#30**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#133**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#33**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#31**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -44,7 +44,7 @@ Mythical Glory, 7 days
 3.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
 4.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
 ![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20140.webp)Flameshot
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.9%**![](/images/ranks/Epic.webp)Epic
-2.  **47.3%**![](/images/ranks/Legend.webp)Legend
+2.  **47.1%**![](/images/ranks/Legend.webp)Legend
 3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Nana build
 
@@ -88,14 +88,14 @@ Build 1burst, pick-offBuild 2control, cooldownBuild 3anti burst
 
 ### Mid · burst, pick-off
 
-12,090 gold · from a previous patch
+12,240 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
 3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
 4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
 #### Emblem and talents
 
@@ -124,7 +124,7 @@ Flameshot
 
 ### Mid · control, cooldown
 
-12,060 gold · from a previous patch
+12,060 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -143,9 +143,9 @@ Mage
 
     Rupture
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Bargain Hunter
+    Weapons Master
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -160,7 +160,7 @@ Flameshot
 
 ### Mid · anti burst
 
-11,770 gold · from a previous patch
+11,770 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
@@ -397,7 +397,7 @@ Level "Magic Boomerang" first and take the ultimate whenever it is available. Ev
 
 What is Nana’s win rate right now?
 
-45.78% at Mythical Glory over the last 7 days and 46.95% across all ranks over 30 days, as of 23 December 2026.
+41.15% at Mythical Glory over the last 7 days and 46.93% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Nana play?
 
@@ -405,11 +405,11 @@ Mage, played in the Mid Lane.
 
 Is Nana strong in the current meta?
 
-Tier D, #129 of 134 heroes and #32 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 1.2%) and wins 45.8%.
+Tier D, #133 of 134 heroes and #33 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.2%) and wins 41.1%.
 
 What is the best build for Nana?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Glowing Wand, Divine Glaive and Wishing Lantern first win 50.79% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Glowing Wand, Divine Glaive and Wishing Lantern first win 50.79% of matches.
 
 When was Nana last changed?
 

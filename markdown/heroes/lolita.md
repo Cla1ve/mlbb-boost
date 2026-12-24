@@ -1,6 +1,6 @@
 ---
 title: "Лолита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 54,36% побед, тир D."
+description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 58,92% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lolita.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-54,4%
+58,9%
 
 Выбор
 
@@ -25,13 +25,13 @@ D
 
 Баны
 
-0,2%
+0,5%
 
 Мифическая слава, 7 дней
 
--   [**№128**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№111**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№24**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№34**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№32**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -44,7 +44,7 @@ D
 3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
 4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 5.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
 
 ![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20050.webp)Исцеление
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **55,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,4%**![](/images/ranks/Legend.webp)Легенда
+2.  **55,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **55,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Сборка на Лолиту
 
@@ -88,14 +88,14 @@ D
 
 ### Роум · Благосклонность, помощь команде
 
-11 040 золота · из прошлого патча
+10 420 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
 3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
 4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
 
 #### Эмблема и таланты
 
@@ -124,7 +124,7 @@ D
 
 ### Роум · Маскировка, ловля
 
-10 570 золота · из прошлого патча
+10 570 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -147,9 +147,9 @@ D
 
     Второе дыхание
 
--   ![](/images/mlbb/talents/831.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Фокус-метка
+    Ударная волна
 
 
 #### Заклинание
@@ -160,7 +160,7 @@ D
 
 ### Роум · против базовых атак
 
-10 450 золота · из прошлого патча
+10 450 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -421,7 +421,7 @@ D
 
 Какой процент побед у Лолиты сейчас?
 
-54,36% в Мифической славе за последние 7 дней и 54,38% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+58,92% в Мифической славе за последние 7 дней и 54,45% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Лолиты?
 
@@ -429,11 +429,11 @@ D
 
 Стоит ли брать Лолиту в текущей мете?
 
-Тир D, 128-е место из 134 героев и 24-е среди танков. В турнирах за последний месяц Лолиту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,1% матчей (бан 0,2%) и выигрывает 54,4%.
+Тир D, 111-е место из 134 героев и 24-е среди танков. В турнирах за последний месяц Лолиту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,5%) и выигрывает 58,9%.
 
 Какая сборка на Лолиту лучшая?
 
-Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Господство льда», «Фляга Оазиса» и «Наплечник наказания» выигрывают 65,21% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Оракул», «Наплечник наказания» и «Сияющая броня»; эмблема поддержки с талантами «Вдохновение», «Второе дыхание» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Господство льда», «Фляга Оазиса» и «Наплечник наказания» выигрывают 65,21% матчей.
 
 Когда последний раз меняли Лолиту?
 

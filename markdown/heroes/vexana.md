@@ -1,6 +1,6 @@
 ---
 title: "Вексана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Вексана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вексану. Маг, 48,73% побед, тир D."
+description: "Вексана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вексану. Маг, 36,23% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/vexana.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-48,7%
+36,2%
 
 Выбор
 
-0,9%
+0,2%
 
 Баны
 
-0,4%
+0,0%
 
 Мифическая слава, 7 дней
 
--   [**№79**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№19**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№18**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№123**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№30**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№28**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -39,10 +39,10 @@ D
 
 ### Сборка на Вексану[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 3.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-4.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Вексану
 
@@ -88,12 +88,12 @@ D
 
 ### Мид · контроль
 
-12 240 золота · из прошлого патча
+12 090 золота · патч 2.2.38
 
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
 3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
 6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 
@@ -107,9 +107,9 @@ D
 
     Разрыв
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Благословение природы
+    Мастер оружий
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -124,7 +124,7 @@ D
 
 ### Мид · живучесть, контроль
 
-11 100 золота · из прошлого патча
+11 100 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона
 
-10 870 золота · из прошлого патча
+10 870 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -179,9 +179,9 @@ D
 
     Разрыв
 
--   ![](/images/mlbb/talents/121.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Благословение природы
+    Мастер оружий
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -412,7 +412,7 @@ D
 
 Какой процент побед у Вексаны сейчас?
 
-48,73% в Мифической славе за последние 7 дней и 49,09% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+36,23% в Мифической славе за последние 7 дней и 49,07% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Вексаны?
 
@@ -420,11 +420,11 @@ D
 
 Стоит ли брать Вексану в текущей мете?
 
-Тир D, 79-е место из 134 героев и 19-е среди магов. В турнирах за последний месяц Вексану берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 0,4%) и выигрывает 48,7%.
+Тир D, 123-е место из 134 героев и 30-е среди магов. В турнирах за последний месяц Вексану берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,0%) и выигрывает 36,2%.
 
 Какая сборка на Вексану лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 54,58% матчей.
+Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл молний», «Кровавые крылья», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 54,58% матчей.
 
 Когда последний раз меняли Вексану?
 

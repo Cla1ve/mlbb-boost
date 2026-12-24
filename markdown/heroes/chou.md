@@ -1,6 +1,6 @@
 ---
 title: "Чу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 44,04% побед, тир B."
+description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 49,44% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/chou.html
 language: ru
 ---
@@ -17,21 +17,21 @@ B
 
 Победы
 
-44,0%
+49,4%
 
 Выбор
 
-1,1%
+0,6%
 
 Баны
 
-2,1%
+0,3%
 
 Мифическая слава, 7 дней
 
--   [**№43**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№48**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№13**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№11**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№13**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **45,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **45,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **45,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **44,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **44,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,15 +80,15 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Сборка на Чу
 
-Сборка 1взрывной уронСборка 2Поощрение, живучестьСборка 3живучестьСборка 4Урон
+Сборка 1взрывной уронСборка 2Поощрение, живучестьСборка 3живучесть
 
 ### Опыт · взрывной урон
 
-12 120 золота · из прошлого патча
+12 120 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -103,13 +103,13 @@ B
 
 Эмблема убийцы
 
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
 -   ![](/images/mlbb/talents/111.webp)
 
     Трепет
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -124,7 +124,7 @@ B
 
 ### Роум · Поощрение, живучесть
 
-11 000 золота · из прошлого патча
+11 000 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
@@ -160,7 +160,7 @@ B
 
 ### Опыт · живучесть
 
-11 390 золота · из прошлого патча
+11 390 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -186,42 +186,6 @@ B
 -   ![](/images/mlbb/talents/331.webp)
 
     Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Урон
-
-12 080 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-3.  [_3_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
 
 
 #### Заклинание
@@ -393,19 +357,19 @@ B
 
 Какой процент побед у Чу сейчас?
 
-44,04% в Мифической славе за последние 7 дней и 44,84% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+49,44% в Мифической славе за последние 7 дней и 44,85% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Чу?
 
-Боец, играет на линии опыта или в роуме. В турнирах героя ставят ещё и на линии золота (65%) — доля от всех выходов героя за 60 дней.
+Боец, играет на линии опыта или в роуме. В турнирах героя ставят ещё и на линии золота (67%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Чу в текущей мете?
 
-Тир B, 43-е место из 134 героев и 13-е среди бойцов. В турнирах за последний месяц Чу берут или банят в 16,3% игр; в Мифической славе за 7 дней герой попадает в драфт 13,1% матчей (бан 2,1%) и выигрывает 44,0%.
+Тир B, 48-е место из 134 героев и 13-е среди бойцов. В турнирах за последний месяц Чу берут или банят в 15,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,6% матчей (бан 0,3%) и выигрывает 49,4%.
 
 Какая сборка на Чу лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Клинок отчаяния», «Бесконечная битва», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Мастер-убийца», «Трепет» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Бесконечная битва» выигрывают 51,01% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Клинок отчаяния», «Бесконечная битва», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Бесконечная битва» выигрывают 51,01% матчей.
 
 Когда последний раз меняли Чу?
 

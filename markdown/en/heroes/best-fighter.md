@@ -1,6 +1,6 @@
 ---
 title: "Best MLBB fighters: ranking for December 2026 | MLBB Boost"
-description: "Ranking of fighters in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Freya, Masha and Kalea lead."
+description: "Ranking of fighters in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Freya, Kalea and Aulus lead."
 canonical: https://boostmlbb.ru/en/heroes/best-fighter.html
 language: en
 ---
@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Freya, Masha and Kalea lead the fighters right now. Freya wins 53.2% of Mythical Glory games over 7 days and is banned in 20.3% of them. The list has 44 heroes, 7 of them in tier S or A.
+Freya, Kalea and Aulus lead the fighters right now. Freya wins 57.5% of Mythical Glory games over 7 days and is banned in 60.7% of them. The list has 44 heroes, 8 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,15 +27,15 @@ S
 
 Win rate
 
-53.2%
+57.5%
 
 Pick rate
 
-1.3%
+1.7%
 
 Ban rate
 
-20.3%
+60.7%
 
 [
 
@@ -71,63 +71,9 @@ Fighter
 
 Vengeance
 
-[![](/images/heroes/art/masha.webp)](https://boostmlbb.ru/en/heroes/masha.html)
-
-2
-
-### [Masha](https://boostmlbb.ru/en/heroes/masha.html)
-
-S
-
-Win rate
-
-59.4%
-
-Pick rate
-
-0.6%
-
-Ban rate
-
-57.2%
-
-[
-
-![](/images/mlbb/items/2212.webp)
-
-Thunder Belt
-
-
-
-](https://boostmlbb.ru/en/items/thunder-belt.html)[
-
-![](/images/mlbb/items/2008.webp)
-
-Corrosion Scythe
-
-
-
-](https://boostmlbb.ru/en/items/corrosion-scythe.html)[
-
-![](/images/mlbb/items/3202.webp)
-
-Guardian Helmet
-
-
-
-](https://boostmlbb.ru/en/items/guardian-helmet.html)
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
-![](/images/mlbb/spells/20070.webp)
-
-Petrify
-
 [![](/images/heroes/art/kalea.webp)](https://boostmlbb.ru/en/heroes/kalea.html)
 
-3
+2
 
 ### [Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 
@@ -135,15 +81,15 @@ S
 
 Win rate
 
-52.8%
+59.3%
 
 Pick rate
 
-0.8%
+1.4%
 
 Ban rate
 
-15.4%
+50.5%
 
 [
 
@@ -179,6 +125,60 @@ Tank
 
 Flicker
 
+[![](/images/heroes/art/aulus.webp)](https://boostmlbb.ru/en/heroes/aulus.html)
+
+3
+
+### [Aulus](https://boostmlbb.ru/en/heroes/aulus.html)
+
+S
+
+Win rate
+
+53.4%
+
+Pick rate
+
+1.1%
+
+Ban rate
+
+5.1%
+
+[
+
+![](/images/mlbb/items/2013.webp)
+
+War Axe
+
+
+
+](https://boostmlbb.ru/en/items/war-axe.html)[
+
+![](/images/mlbb/items/3208.webp)
+
+Brute Force Breastplate
+
+
+
+](https://boostmlbb.ru/en/items/brute-force-breastplate.html)[
+
+![](/images/mlbb/items/3001.webp)
+
+Malefic Roar
+
+
+
+](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
 ## All fighters ranked
 
 Mythical Glory, 7 days. “Pro”: the share of professional games over the last month in which the hero was picked or banned.
@@ -203,55 +203,55 @@ Pro
 
 S
 
-53.2%
+57.5%
 
-1.3%
+1.7%
 
-20.3%
+60.7%
 
-93.7%
+94.5%
 
 2
-
-[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
-
-S
-
-59.4%
-
-0.6%
-
-57.2%
-
-67.7%
-
-3
 
 [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 
 S
 
-52.8%
+59.3%
 
-0.8%
+1.4%
 
-15.4%
+50.5%
 
-81.7%
+82.3%
 
-4
+3
 
 [![](/images/heroes/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)
 
 S
 
-54.0%
+53.4%
+
+1.1%
+
+5.1%
+
+79.3%
+
+4
+
+[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
+
+S
+
+48.6%
 
 0.5%
 
-5.7%
+13.1%
 
-78.6%
+61.0%
 
 5
 
@@ -259,13 +259,13 @@ S
 
 A
 
-50.1%
+48.3%
 
-1.3%
+1.2%
 
-7.9%
+1.7%
 
-59.4%
+57.0%
 
 6
 
@@ -273,97 +273,97 @@ A
 
 A
 
-52.2%
+48.8%
+
+0.5%
 
 0.6%
 
-1.9%
-
-36.0%
+38.6%
 
 7
+
+[![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
+
+A
+
+49.7%
+
+1.6%
+
+23.2%
+
+27.1%
+
+8
 
 [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 
 A
 
-49.2%
+49.9%
 
-2.2%
+2.4%
 
-4.8%
+3.1%
 
-28.2%
-
-8
-
-[![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
-
-B
-
-51.9%
-
-0.7%
-
-12.6%
-
-25.4%
+26.6%
 
 9
-
-[![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
-
-B
-
-48.3%
-
-0.5%
-
-0.7%
-
-28.0%
-
-10
 
 [![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 B
 
-49.9%
+48.0%
 
-0.8%
+1.4%
 
-3.7%
+1.6%
 
-25.5%
+25.9%
 
-11
+10
 
-[![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+[![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 B
 
-52.4%
+46.0%
 
-1.5%
-
-60.7%
+0.3%
 
 0.1%
 
-12
+28.5%
+
+11
 
 [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 B
 
-49.0%
+48.7%
 
-0.3%
+0.5%
 
-0.6%
+1.8%
 
-20.4%
+20.0%
+
+12
+
+[![](/images/heroes/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+
+B
+
+47.9%
+
+1.1%
+
+1.3%
+
+13.0%
 
 13
 
@@ -371,13 +371,13 @@ B
 
 B
 
-44.0%
+49.4%
 
-1.1%
+0.6%
 
-2.1%
+0.3%
 
-16.3%
+15.0%
 
 14
 
@@ -385,9 +385,9 @@ B
 
 B
 
-44.0%
+51.4%
 
-0.3%
+0.1%
 
 0.1%
 
@@ -395,73 +395,73 @@ B
 
 15
 
-[![](/images/heroes/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
-
-B
-
-48.7%
-
-0.8%
-
-0.4%
-
-14.2%
-
-16
-
-[![](/images/heroes/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
-
-C
-
-50.5%
-
-1.4%
-
-5.5%
-
-5.3%
-
-17
-
-[![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
-
-C
-
-51.4%
-
-1.2%
-
-1.2%
-
-6.7%
-
-18
-
 [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 
 C
 
-47.4%
-
-0.7%
+54.0%
 
 1.1%
 
-7.5%
+1.9%
 
-19
+7.6%
+
+16
 
 [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 C
 
-51.6%
+48.9%
 
-1.4%
+1.9%
 
-2.1%
+6.4%
 
-2.6%
+2.5%
+
+17
+
+[![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+
+C
+
+54.4%
+
+1.0%
+
+12.8%
+
+0.3%
+
+18
+
+[![](/images/heroes/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+
+C
+
+45.5%
+
+0.9%
+
+4.5%
+
+5.0%
+
+19
+
+[![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
+
+C
+
+45.6%
+
+0.3%
+
+0.2%
+
+6.4%
 
 20
 
@@ -469,41 +469,41 @@ C
 
 C
 
-50.2%
-
-0.2%
-
-0.2%
-
-3.0%
-
-21
-
-[![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
-
-C
-
-57.1%
-
-0.6%
-
-1.1%
+45.3%
 
 0.3%
 
+0.1%
+
+2.9%
+
+21
+
+[![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+
+D
+
+52.4%
+
+1.3%
+
+4.5%
+
+0.1%
+
 22
 
-[![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
-C
+D
 
-49.3%
+53.8%
 
-0.5%
+0.8%
 
-6.5%
+0.9%
 
-2.0%
+1.2%
 
 23
 
@@ -511,161 +511,91 @@ C
 
 D
 
-47.3%
+45.9%
 
-0.4%
-
-0.1%
-
-2.5%
-
-24
-
-[![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
-
-D
-
-48.6%
-
-0.7%
+0.8%
 
 0.3%
 
-1.4%
-
-25
-
-[![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
-
-D
-
-50.5%
-
-0.5%
-
-0.4%
-
-1.3%
-
-26
-
-[![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
-
-D
-
-49.1%
-
-0.5%
-
-1.1%
-
-0.9%
-
-27
-
-[![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
-
-D
-
-52.4%
-
-0.6%
-
 2.8%
 
-—
-
-28
-
-[![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
-
-D
-
-48.7%
-
-0.5%
-
-0.6%
-
-0.9%
-
-29
-
-[![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
-
-D
-
-52.3%
-
-0.7%
-
-1.4%
-
-0.1%
-
-30
-
-[![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
-
-D
-
-51.2%
-
-0.7%
-
-1.0%
-
-—
-
-31
+24
 
 [![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
 
 D
 
-48.8%
+49.1%
 
-0.4%
+0.7%
 
 0.2%
 
-1.3%
+1.2%
 
-32
+25
 
-[![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
+[![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 
 D
 
-49.0%
-
-0.6%
-
-0.4%
+46.7%
 
 0.0%
 
-33
+0.1%
+
+1.9%
+
+26
 
 [![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 
 D
 
-45.3%
+47.1%
 
-0.3%
+0.2%
 
-0.6%
+0.2%
+
+1.2%
+
+27
+
+[![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+
+D
+
+53.8%
+
+0.4%
+
+0.4%
+
+—
+
+28
+
+[![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+
+D
+
+35.2%
+
+0.1%
+
+0.0%
 
 1.4%
 
-34
+29
 
 [![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 D
 
-49.4%
+41.9%
 
 0.1%
 
@@ -673,131 +603,201 @@ D
 
 1.3%
 
-35
-
-[![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
-
-D
-
-52.3%
-
-0.5%
-
-0.4%
-
-—
-
-36
-
-[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
-
-D
-
-49.4%
-
-0.4%
-
-0.7%
-
-—
-
-37
-
-[![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
-
-D
-
-51.9%
-
-0.4%
-
-0.2%
-
-0.1%
-
-38
-
-[![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
-
-D
-
-50.3%
-
-0.3%
-
-0.1%
-
-0.5%
-
-39
-
-[![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
-
-D
-
-48.1%
-
-0.4%
-
-0.2%
-
-—
-
-40
+30
 
 [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
 D
 
-49.7%
+47.9%
 
 0.3%
 
-0.1%
+0.2%
 
 —
 
-41
+31
+
+[![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+
+D
+
+50.4%
+
+0.3%
+
+0.3%
+
+—
+
+32
+
+[![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
+
+D
+
+43.6%
+
+0.1%
+
+0.1%
+
+0.4%
+
+33
+
+[![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
+
+D
+
+47.0%
+
+0.2%
+
+0.1%
+
+0.0%
+
+34
+
+[![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
+
+D
+
+43.9%
+
+0.2%
+
+0.2%
+
+0.7%
+
+35
 
 [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 D
 
-46.8%
+45.4%
 
-0.3%
+0.1%
 
-0.2%
+0.1%
 
 —
 
-42
+36
+
+[![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+
+D
+
+43.2%
+
+0.2%
+
+0.1%
+
+0.9%
+
+37
+
+[![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+
+D
+
+44.6%
+
+0.1%
+
+0.1%
+
+—
+
+38
 
 [![](/images/heroes/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
 
 D
 
-46.8%
+39.8%
+
+0.0%
+
+0.0%
+
+—
+
+39
+
+[![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
+
+D
+
+43.0%
+
+0.3%
+
+0.3%
+
+0.9%
+
+40
+
+[![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
+
+D
+
+31.5%
+
+0.0%
+
+0.1%
+
+0.2%
+
+41
+
+[![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+
+D
+
+39.2%
+
+0.5%
+
+11.2%
+
+0.1%
+
+42
+
+[![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
+
+D
+
+44.6%
+
+0.4%
+
+0.9%
+
+—
+
+43
+
+[![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+
+D
+
+43.3%
 
 0.2%
 
 0.1%
 
 —
-
-43
-
-[![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
-
-D
-
-45.6%
-
-0.4%
-
-0.2%
-
-0.2%
 
 44
 
@@ -805,11 +805,11 @@ D
 
 D
 
-44.7%
+37.0%
 
-0.5%
+0.1%
 
-0.4%
+0.3%
 
 —
 
@@ -829,11 +829,11 @@ The three core items of every hero’s most common build. Spell: Flicker on 18 a
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
 1.  [![](/images/heroes/argus.webp)Argus57.4%](https://boostmlbb.ru/en/heroes/argus.html)
-2.  [![](/images/heroes/aldous.webp)Aldous53.4%](https://boostmlbb.ru/en/heroes/aldous.html)
-3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.1%](https://boostmlbb.ru/en/heroes/minsitthar.html)
-4.  [![](/images/heroes/aulus.webp)Aulus52.7%](https://boostmlbb.ru/en/heroes/aulus.html)
-5.  [![](/images/heroes/silvanna.webp)Silvanna52.3%](https://boostmlbb.ru/en/heroes/silvanna.html)
-6.  [![](/images/heroes/hilda.webp)Hilda52.2%](https://boostmlbb.ru/en/heroes/hilda.html)
+2.  [![](/images/heroes/masha.webp)Masha55.5%](https://boostmlbb.ru/en/heroes/masha.html)
+3.  [![](/images/heroes/sun.webp)Sun53.8%](https://boostmlbb.ru/en/heroes/sun.html)
+4.  [![](/images/heroes/aldous.webp)Aldous53.3%](https://boostmlbb.ru/en/heroes/aldous.html)
+5.  [![](/images/heroes/minsitthar.webp)Minsitthar53.1%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+6.  [![](/images/heroes/aulus.webp)Aulus52.8%](https://boostmlbb.ru/en/heroes/aulus.html)
 
 ## Who beats fighters
 
@@ -842,15 +842,15 @@ How many heroes of this list it beats, by official counters.
 1.  [![](/images/heroes/saber.webp)Saber12 of 44](https://boostmlbb.ru/en/heroes/saber.html)
 2.  [![](/images/heroes/phoveus.webp)Phoveus7 of 44](https://boostmlbb.ru/en/heroes/phoveus.html)
 3.  [![](/images/heroes/x-borg.webp)X.Borg7 of 44](https://boostmlbb.ru/en/heroes/x-borg.html)
-4.  [![](/images/heroes/zilong.webp)Zilong6 of 44](https://boostmlbb.ru/en/heroes/zilong.html)
-5.  [![](/images/heroes/argus.webp)Argus5 of 44](https://boostmlbb.ru/en/heroes/argus.html)
-6.  [![](/images/heroes/gloo.webp)Gloo5 of 44](https://boostmlbb.ru/en/heroes/gloo.html)
+4.  [![](/images/heroes/helcurt.webp)Helcurt6 of 44](https://boostmlbb.ru/en/heroes/helcurt.html)
+5.  [![](/images/heroes/zilong.webp)Zilong6 of 44](https://boostmlbb.ru/en/heroes/zilong.html)
+6.  [![](/images/heroes/argus.webp)Argus5 of 44](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## Frequently asked questions
 
 Who is the best fighter in MLBB right now?
 
-Freya: tier S, 53.2% win rate, banned in 20.3% of Mythical Glory games over 7 days. Masha and Kalea follow. Data as of 23 December 2026.
+Freya: tier S, 57.5% win rate, banned in 60.7% of Mythical Glory games over 7 days. Kalea and Aulus follow. Data as of 23 December 2026.
 
 Which of the fighters should a beginner pick?
 
@@ -858,7 +858,7 @@ Hilda, Alpha and Zilong are the easiest to play: their difficulty on the in-game
 
 Which fighters get banned most?
 
-Sun (60.7%), Masha (57.2%) and Freya (20.3%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Freya (60.7%), Kalea (50.5%) and Lukas (23.2%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many fighters are there in Mobile Legends?
 

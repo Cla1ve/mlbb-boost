@@ -47,22 +47,22 @@ Parts cost 910, assembly adds 1,150 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/nolan.webp)Nolan51.9%](https://boostmlbb.ru/en/heroes/nolan.html#build)
 -   [![](/images/heroes/aulus.webp)Aulus52.1%](https://boostmlbb.ru/en/heroes/aulus.html#build)
+-   [![](/images/heroes/nolan.webp)Nolan51.9%](https://boostmlbb.ru/en/heroes/nolan.html#build)
 -   [![](/images/heroes/paquito.webp)Paquito55.8%](https://boostmlbb.ru/en/heroes/paquito.html#build)
 -   [![](/images/heroes/fanny.webp)Fanny51.4%](https://boostmlbb.ru/en/heroes/fanny.html#build)
 -   [![](/images/heroes/clint.webp)Clint55.2%](https://boostmlbb.ru/en/heroes/clint.html#build)
 -   [![](/images/heroes/chou.webp)Chou48.5%](https://boostmlbb.ru/en/heroes/chou.html#build)
+-   [![](/images/heroes/granger.webp)Granger47.8%](https://boostmlbb.ru/en/heroes/granger.html#build)
+-   [![](/images/heroes/arlott.webp)Arlott53.3%](https://boostmlbb.ru/en/heroes/arlott.html#build)
 -   [![](/images/heroes/badang.webp)Badang55.5%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth56.9%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
--   [![](/images/heroes/arlott.webp)Arlott53.3%](https://boostmlbb.ru/en/heroes/arlott.html#build)
--   [![](/images/heroes/hayabusa.webp)Hayabusa51.4%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta55.3%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
+-   [![](/images/heroes/hayabusa.webp)Hayabusa51.4%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia60.0%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/aldous.webp)Aldous58.1%](https://boostmlbb.ru/en/heroes/aldous.html#build)
 -   [![](/images/heroes/yin.webp)Yin52.8%](https://boostmlbb.ru/en/heroes/yin.html#build)
--   [![](/images/heroes/natalia.webp)Natalia60.0%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/jawhead.webp)Jawhead57.8%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
--   [![](/images/heroes/granger.webp)Granger47.8%](https://boostmlbb.ru/en/heroes/granger.html#build)
 
 ## Story
 
@@ -88,4 +88,4 @@ What does Malefic Roar give?
 
 Which heroes build Malefic Roar?
 
-It is in the popular ranked builds of 16 heroes, among them Nolan, Aulus, Paquito, Fanny, Clint and Chou.
+It is in the popular ranked builds of 16 heroes, among them Aulus, Nolan, Paquito, Fanny, Clint and Chou.

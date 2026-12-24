@@ -1,6 +1,6 @@
 ---
 title: "Granger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 44.37% win rate, tier D."
+description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 52.22% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/granger.html
 language: en
 ---
@@ -11,26 +11,26 @@ language: en
 
 # Granger
 
-D
+C
 
 ![](/images/mlbb/filters/marksman.webp)Marksman![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Win rate
 
-44.4%
+52.2%
 
 Pick rate
 
-1.5%
+2.7%
 
 Ban rate
 
-1.6%
+18.5%
 
 Mythical Glory, 7 days
 
--   [**#133**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#23**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#49**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#8**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **42.8%**![](/images/ranks/Epic.webp)Epic
-2.  **44.1%**![](/images/ranks/Legend.webp)Legend
-3.  **41.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **41.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **42.7%**![](/images/ranks/Epic.webp)Epic
+2.  **44.0%**![](/images/ranks/Legend.webp)Legend
+3.  **41.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **41.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Granger[All counters](https://boostmlbb.ru/#draft)
@@ -79,15 +79,15 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Granger build
 
-Build 1burstBuild 2durabilityBuild 3standardBuild 4damage
+Build 1burstBuild 2durabilityBuild 3standard
 
 ### Gold · burst
 
-11,250 gold · from a previous patch
+11,250 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -102,9 +102,9 @@ Build 1burstBuild 2durabilityBuild 3standardBuild 4damage
 
 Assassin
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Rupture
+    Thrill
 
 -   ![](/images/mlbb/talents/721.webp)
 
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · durability
 
-11,350 gold · from a previous patch
+11,350 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -153,13 +153,13 @@ Assassin
 
 #### Battle spell
 
-![](/images/mlbb/spells/20080.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Purify
+Flicker
 
 ### Jungle · standard
 
-12,200 gold · from a previous patch
+12,200 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -192,42 +192,6 @@ Assassin
 ![](/images/mlbb/spells/20020.webp)
 
 Retribution
-
-### Gold · damage
-
-11,250 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-3.  [_3_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-6.  [_6_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/133.webp)
-
-    War Cry
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
 
 ## How to play Granger
 
@@ -335,7 +299,7 @@ Granger has been crowding out other Marksmen in the Gold Lane. To address this, 
 
 ### Who Granger counters
 
-[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ### Best teammates for Granger
 
@@ -424,7 +388,7 @@ Level "Rhapsody" first and take the ultimate whenever it is available. Stronger 
 
 What is Granger’s win rate right now?
 
-44.37% at Mythical Glory over the last 7 days and 43.34% across all ranks over 30 days, as of 23 December 2026.
+52.22% at Mythical Glory over the last 7 days and 43.36% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Granger play?
 
@@ -432,11 +396,11 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier D, #133 of 134 heroes and #23 among marksmen. In professional games over the last month Granger is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 16.9% of matches (banned in 1.6%) and wins 44.4%.
+Tier C, #49 of 134 heroes and #8 among marksmen. In professional games over the last month Granger is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 45.4% of matches (banned in 18.5%) and wins 52.2%.
 
 What is the best build for Granger?
 
-A full build: Magic Boots, Hunter Strike, Sky Piercer, Malefic Roar, Blade of Despair and Blade of the Heptaseas, the Assassin emblem with Rupture, Festival of Blood and Impure Rage and Flicker. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 47.76% of matches.
+A full build: Magic Boots, Hunter Strike, Sky Piercer, Malefic Roar, Blade of Despair and Blade of the Heptaseas, the Assassin emblem with Thrill, Festival of Blood and Impure Rage and Flicker. Ranked players who build Hunter Strike, Sky Piercer and Malefic Roar first win 47.76% of matches.
 
 When was Granger last changed?
 

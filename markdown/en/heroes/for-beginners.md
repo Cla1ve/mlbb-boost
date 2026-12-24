@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB heroes for beginners
 
-32 heroes · Updated 23 December
+31 heroes · Updated 23 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-A beginner has an easier start with heroes rated 10 to 30 out of 100 in difficulty in the game. There are 44 of them, and 32 win at least 49% in Epic and Legend. Marcel, Floryn and Minotaur win the most.
+A beginner has an easier start with heroes rated 10 to 30 out of 100 in difficulty in the game. There are 44 of them, and 31 win at least 49% in Epic and Legend. Marcel, Floryn and Minotaur win the most.
 
 ## Three heroes to start with
 
@@ -31,7 +31,7 @@ Win, Epic
 
 Win, Legend
 
-59.2%
+59.4%
 
 Difficulty
 
@@ -77,7 +77,7 @@ Flicker
 
 ### [Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
-C
+B
 
 Win, Epic
 
@@ -131,7 +131,7 @@ Flicker
 
 ### [Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
-B
+A
 
 Win, Epic
 
@@ -188,7 +188,7 @@ Win rate in Epic and Legend over 30 days.
 1.  [![](/images/heroes/minotaur.webp)Minotaur55.4%](https://boostmlbb.ru/en/heroes/minotaur.html)
 2.  [![](/images/heroes/masha.webp)Masha54.8%](https://boostmlbb.ru/en/heroes/masha.html)
 3.  [![](/images/heroes/carmilla.webp)Carmilla53.8%](https://boostmlbb.ru/en/heroes/carmilla.html)
-4.  [![](/images/heroes/belerick.webp)Belerick53.2%](https://boostmlbb.ru/en/heroes/belerick.html)
+4.  [![](/images/heroes/belerick.webp)Belerick53.1%](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Easy fighters
 
@@ -200,20 +200,20 @@ Win rate in Epic and Legend over 30 days.
 ### ![](/images/mlbb/filters/assassin.webp)Easy assassins
 
 1.  [![](/images/heroes/alucard.webp)Alucard49.5%](https://boostmlbb.ru/en/heroes/alucard.html)
-2.  [![](/images/heroes/saber.webp)Saber49.4%](https://boostmlbb.ru/en/heroes/saber.html)
+2.  [![](/images/heroes/saber.webp)Saber49.5%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### ![](/images/mlbb/filters/mage.webp)Easy mages
 
 1.  [![](/images/heroes/valir.webp)Valir53.6%](https://boostmlbb.ru/en/heroes/valir.html)
 2.  [![](/images/heroes/gord.webp)Gord52.0%](https://boostmlbb.ru/en/heroes/gord.html)
-3.  [![](/images/heroes/zetian.webp)Zetian51.6%](https://boostmlbb.ru/en/heroes/zetian.html)
-4.  [![](/images/heroes/vale.webp)Vale50.3%](https://boostmlbb.ru/en/heroes/vale.html)
+3.  [![](/images/heroes/zetian.webp)Zetian51.7%](https://boostmlbb.ru/en/heroes/zetian.html)
+4.  [![](/images/heroes/vale.webp)Vale50.2%](https://boostmlbb.ru/en/heroes/vale.html)
 
 ### ![](/images/mlbb/filters/marksman.webp)Easy marksmen
 
 1.  [![](/images/heroes/natan.webp)Natan53.9%](https://boostmlbb.ru/en/heroes/natan.html)
-2.  [![](/images/heroes/hanabi.webp)Hanabi52.8%](https://boostmlbb.ru/en/heroes/hanabi.html)
-3.  [![](/images/heroes/irithel.webp)Irithel52.4%](https://boostmlbb.ru/en/heroes/irithel.html)
+2.  [![](/images/heroes/hanabi.webp)Hanabi52.6%](https://boostmlbb.ru/en/heroes/hanabi.html)
+3.  [![](/images/heroes/irithel.webp)Irithel52.5%](https://boostmlbb.ru/en/heroes/irithel.html)
 4.  [![](/images/heroes/obsidia.webp)Obsidia51.7%](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ### ![](/images/mlbb/filters/support.webp)Easy supports
@@ -247,7 +247,7 @@ support
 
 58.9%
 
-59.2%
+59.4%
 
 0.3%
 
@@ -295,7 +295,7 @@ tank, fighter
 
 54.9%
 
-54.7%
+54.8%
 
 0.4%
 
@@ -305,9 +305,9 @@ marksman
 
 30
 
-54.9%
+54.8%
 
-52.9%
+53.0%
 
 0.4%
 
@@ -329,7 +329,7 @@ fighter
 
 30
 
-54.1%
+54.2%
 
 53.2%
 
@@ -355,21 +355,9 @@ tank
 
 53.9%
 
-52.4%
+52.2%
 
 1.6%
-
-[![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
-
-marksman
-
-10
-
-52.7%
-
-52.8%
-
-2.4%
 
 [![](/images/heroes/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)
 
@@ -379,9 +367,21 @@ fighter
 
 52.4%
 
-52.9%
+53.1%
 
 0.4%
+
+[![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+
+marksman
+
+10
+
+52.8%
+
+52.5%
+
+2.4%
 
 [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 
@@ -391,7 +391,7 @@ marksman
 
 52.3%
 
-52.5%
+52.7%
 
 0.5%
 
@@ -403,7 +403,7 @@ fighter
 
 52.6%
 
-52.1%
+52.2%
 
 0.7%
 
@@ -413,7 +413,7 @@ fighter
 
 30
 
-52.4%
+52.5%
 
 51.8%
 
@@ -425,9 +425,9 @@ support
 
 30
 
-52.1%
+52.2%
 
-52.1%
+52.0%
 
 0.6%
 
@@ -441,7 +441,19 @@ mage
 
 52.1%
 
-0.6%
+0.5%
+
+[![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+
+marksman
+
+30
+
+52.8%
+
+50.7%
+
+2.0%
 
 [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
@@ -455,25 +467,13 @@ tank
 
 0.3%
 
-[![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
-
-marksman
-
-30
-
-52.8%
-
-50.6%
-
-2.0%
-
 [![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
 mage
 
 10
 
-52.5%
+52.6%
 
 50.7%
 
@@ -497,9 +497,9 @@ tank, fighter
 
 10
 
-51.2%
+51.3%
 
-51.0%
+50.6%
 
 0.6%
 
@@ -535,7 +535,7 @@ mage
 
 50.3%
 
-50.3%
+50.1%
 
 0.5%
 
@@ -545,9 +545,9 @@ fighter
 
 30
 
-50.1%
-
 50.0%
+
+50.1%
 
 1.3%
 
@@ -557,7 +557,7 @@ mage
 
 20
 
-50.1%
+50.2%
 
 49.7%
 
@@ -581,9 +581,9 @@ assassin
 
 30
 
-48.5%
+48.6%
 
-50.3%
+50.4%
 
 1.1%
 
@@ -595,7 +595,7 @@ marksman
 
 48.9%
 
-49.7%
+49.6%
 
 0.8%
 
@@ -607,21 +607,9 @@ mage
 
 49.5%
 
-49.0%
+48.9%
 
 1.3%
-
-[![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
-
-marksman
-
-20
-
-49.0%
-
-49.2%
-
-1.4%
 
 ## Which roles are easier
 
@@ -681,10 +669,10 @@ Difficulty 80 out of 100 or higher.
 6.  [![](/images/heroes/natalia.webp)Natalia90](https://boostmlbb.ru/en/heroes/natalia.html)
 7.  [![](/images/heroes/selena.webp)Selena80](https://boostmlbb.ru/en/heroes/selena.html)
 8.  [![](/images/heroes/valentina.webp)Valentina80](https://boostmlbb.ru/en/heroes/valentina.html)
-9.  [![](/images/heroes/gusion.webp)Gusion80](https://boostmlbb.ru/en/heroes/gusion.html)
-10.  [![](/images/heroes/benedetta.webp)Benedetta80](https://boostmlbb.ru/en/heroes/benedetta.html)
-11.  [![](/images/heroes/wanwan.webp)Wanwan80](https://boostmlbb.ru/en/heroes/wanwan.html)
-12.  [![](/images/heroes/luo-yi.webp)Luo Yi80](https://boostmlbb.ru/en/heroes/luo-yi.html)
+9.  [![](/images/heroes/benedetta.webp)Benedetta80](https://boostmlbb.ru/en/heroes/benedetta.html)
+10.  [![](/images/heroes/gusion.webp)Gusion80](https://boostmlbb.ru/en/heroes/gusion.html)
+11.  [![](/images/heroes/luo-yi.webp)Luo Yi80](https://boostmlbb.ru/en/heroes/luo-yi.html)
+12.  [![](/images/heroes/wanwan.webp)Wanwan80](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## Frequently asked questions
 

@@ -47,10 +47,10 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/carmilla.webp)Carmilla58.3%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/minotaur.webp)Minotaur60.3%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
 -   [![](/images/heroes/khufra.webp)Khufra58.8%](https://boostmlbb.ru/en/heroes/khufra.html#build)
--   [![](/images/heroes/hylos.webp)Hylos55.2%](https://boostmlbb.ru/en/heroes/hylos.html#build)
--   [![](/images/heroes/tigreal.webp)Tigreal47.9%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
 -   [![](/images/heroes/johnson.webp)Johnson51.9%](https://boostmlbb.ru/en/heroes/johnson.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos55.2%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/franco.webp)Franco49.1%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/tigreal.webp)Tigreal47.9%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
 
 ## Story
 
@@ -76,4 +76,4 @@ What does Athena's Shield give?
 
 Which heroes build Athena's Shield?
 
-It is in the popular ranked builds of 7 heroes, among them Carmilla, Minotaur, Khufra, Hylos, Tigreal and Johnson.
+It is in the popular ranked builds of 7 heroes, among them Carmilla, Minotaur, Khufra, Johnson, Hylos and Franco.

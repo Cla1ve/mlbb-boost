@@ -1,6 +1,6 @@
 ---
 title: "Beatrix MLBB guide: build, combos and counters | MLBB Boost"
-description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 49.84% win rate, tier D."
+description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 51.85% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/beatrix.html
 language: en
 ---
@@ -11,26 +11,26 @@ language: en
 
 # Beatrix
 
-D
+C
 
 ![](/images/mlbb/filters/marksman.webp)Marksman![](/images/mlbb/filters/gold.webp)Gold Lane
 
 Win rate
 
-49.8%
+51.9%
 
 Pick rate
 
-0.8%
+1.5%
 
 Ban rate
 
-0.5%
+8.8%
 
 Mythical Glory, 7 days
 
--   [**#73**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#12**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#59**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.7%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.7%**![](/images/ranks/Legend.webp)Legend
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,15 +79,15 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Beatrix build
 
-Build 1standardBuild 2damageBuild 3control, late gameBuild 4standard
+Build 1standardBuild 2damageBuild 3control, late game
 
 ### Gold · standard
 
-11,840 gold · from a previous patch
+11,840 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
@@ -110,9 +110,9 @@ Marksman
 
     Weapons Master
 
--   ![](/images/mlbb/talents/1231.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Weakness Finder
+    Lethal Ignition
 
 
 #### Battle spell
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · damage
 
-11,990 gold · from a previous patch
+11,990 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Gold · control, late game
 
-12,020 gold · from a previous patch
+12,020 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
@@ -182,9 +182,9 @@ Marksman
 
     Weapons Master
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Quantum Charge
+    Lethal Ignition
 
 
 #### Battle spell
@@ -192,42 +192,6 @@ Marksman
 ![](/images/mlbb/spells/20080.webp)
 
 Purify
-
-### Gold · standard
-
-11,430 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20012.webp)
-
-Marksman
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Weapons Master
-
--   ![](/images/mlbb/talents/1231.webp)
-
-    Weakness Finder
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
 
 ## How to play Beatrix
 
@@ -425,7 +389,7 @@ Level "Renner's Apathy" first and take the ultimate whenever it is available. Ev
 
 What is Beatrix’s win rate right now?
 
-49.84% at Mythical Glory over the last 7 days and 50.27% across all ranks over 30 days, as of 23 December 2026.
+51.85% at Mythical Glory over the last 7 days and 50.27% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Beatrix play?
 
@@ -433,11 +397,11 @@ Marksman, played in the Gold Lane.
 
 Is Beatrix strong in the current meta?
 
-Tier D, #73 of 134 heroes and #12 among marksmen. In professional games over the last month Beatrix is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 8.9% of matches (banned in 0.5%) and wins 49.8%.
+Tier C, #59 of 134 heroes and #9 among marksmen. In professional games over the last month Beatrix is picked or banned in 2.0% of them; at Mythical Glory over 7 days the hero is in the draft of 24.2% of matches (banned in 8.8%) and wins 51.9%.
 
 What is the best build for Beatrix?
 
-A full build: Swift Boots, Blade of Despair, Malefic Gun, Sea Halberd, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Weapons Master and Weakness Finder and Flicker. Ranked players who build Blade of Despair, Malefic Gun and Sea Halberd first win 55.63% of matches.
+A full build: Swift Boots, Blade of Despair, Malefic Gun, Sea Halberd, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Blade of Despair, Malefic Gun and Sea Halberd first win 55.63% of matches.
 
 When was Beatrix last changed?
 

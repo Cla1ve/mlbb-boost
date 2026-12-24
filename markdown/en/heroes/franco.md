@@ -1,6 +1,6 @@
 ---
 title: "Franco MLBB guide: build, combos and counters | MLBB Boost"
-description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 42.12% win rate, tier D."
+description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 44.06% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/franco.html
 language: en
 ---
@@ -17,21 +17,21 @@ D
 
 Win rate
 
-42.1%
+44.1%
 
 Pick rate
 
-1.0%
+0.2%
 
 Ban rate
 
-2.7%
+0.6%
 
 Mythical Glory, 7 days
 
--   [**#132**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#25**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#35**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#97**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#20**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#28**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -42,8 +42,8 @@ Mythical Glory, 7 days
 1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 3.  [![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-4.  [![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
-5.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+4.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
 6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 ![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20100.webp)Flicker
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **43.8%**![](/images/ranks/Epic.webp)Epic
 2.  **43.2%**![](/images/ranks/Legend.webp)Legend
-3.  **43.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **43.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **42.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **41.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Franco build
 
@@ -88,13 +88,13 @@ Build 1EncourageBuild 2durabilityBuild 3anti physical
 
 ### Roam · Encourage
 
-11,120 gold · from a previous patch
+10,960 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
@@ -107,9 +107,9 @@ Support
 
     Agility
 
--   ![](/images/mlbb/talents/821.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Pull Yourself Together
+    Wilderness Blessing
 
 -   ![](/images/mlbb/talents/831.webp)
 
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · durability
 
-11,220 gold · from a previous patch
+11,220 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
@@ -143,9 +143,9 @@ Tank
 
     Agility
 
--   ![](/images/mlbb/talents/321.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Tenacity
+    Wilderness Blessing
 
 -   ![](/images/mlbb/talents/331.webp)
 
@@ -160,7 +160,7 @@ Flicker
 
 ### Roam · anti physical
 
-11,430 gold · from a previous patch
+11,430 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -373,7 +373,7 @@ Level "Iron Hook" first and take the ultimate whenever it is available. Stronger
 
 What is Franco’s win rate right now?
 
-42.12% at Mythical Glory over the last 7 days and 42.89% across all ranks over 30 days, as of 23 December 2026.
+44.06% at Mythical Glory over the last 7 days and 42.95% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Franco play?
 
@@ -381,11 +381,11 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier D, #132 of 134 heroes and #25 among tanks. In professional games over the last month Franco is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 12.6% of matches (banned in 2.7%) and wins 42.1%.
+Tier D, #97 of 134 heroes and #20 among tanks. In professional games over the last month Franco is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.6%) and wins 44.1%.
 
 What is the best build for Franco?
 
-A full build: Rapid Boots, Winter Crown, Fleeting Time, Athena's Shield, Antique Cuirass and Immortality, the Support emblem with Agility, Pull Yourself Together and Focusing Mark and Flicker. Ranked players who build Winter Crown, Fleeting Time and Dominance Ice first win 47.58% of matches.
+A full build: Rapid Boots, Winter Crown, Fleeting Time, Dominance Ice, Athena's Shield and Immortality, the Support emblem with Agility, Wilderness Blessing and Focusing Mark and Flicker. Ranked players who build Winter Crown, Fleeting Time and Dominance Ice first win 47.58% of matches.
 
 When was Franco last changed?
 

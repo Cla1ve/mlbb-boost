@@ -1,6 +1,6 @@
 ---
 title: "Эстес MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эстес, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эстеса. Поддержка, 52,70% побед, тир B."
+description: "Эстес, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эстеса. Поддержка, 50,36% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/estes.html
 language: ru
 ---
@@ -17,21 +17,21 @@ B
 
 Победы
 
-52,7%
+50,4%
 
 Выбор
 
-0,6%
+0,7%
 
 Баны
 
-36,2%
+41,9%
 
 Мифическая слава, 7 дней
 
--   [**№40**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№10**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
--   [**№11**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№38**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№11**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№12**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -42,9 +42,9 @@ B
 1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
 3.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-4.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-5.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
-6.  [![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+4.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+6.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
 ![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20080.webp)Очищение
 
@@ -60,9 +60,9 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,2%**![](/images/ranks/Mythic.webp)Мифик
+1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,22 +80,22 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Сборка на Эстеса
 
-Сборка 1БлагосклонностьСборка 2против лечения, вампиризмСборка 3стандартСборка 4живучесть, поздняя игра
+Сборка 1БлагосклонностьСборка 2против лечения, вампиризмСборка 3стандарт
 
 ### Роум · Благосклонность
 
-10 700 золота · из прошлого патча
+11 600 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
 3.  [_3_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-4.  [_4_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-5.  [_5_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
-6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 
 #### Эмблема и таланты
 
@@ -107,9 +107,9 @@ B
 
     Вдохновение
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Охотник за скидками
+    Стойкость
 
 -   ![](/images/mlbb/talents/831.webp)
 
@@ -124,7 +124,7 @@ B
 
 ### Роум · против лечения, вампиризм
 
-10 820 золота · из прошлого патча
+10 820 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -160,7 +160,7 @@ B
 
 ### Роум · стандарт
 
-11 810 золота · из прошлого патча
+11 810 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -193,42 +193,6 @@ B
 ![](/images/mlbb/spells/20050.webp)
 
 Исцеление
-
-### Роум · живучесть, поздняя игра
-
-11 010 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
-
--   ![](/images/mlbb/talents/831.webp)
-
-    Фокус-метка
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ## Как играть за Эстеса
 
@@ -403,7 +367,7 @@ B
 
 Какой процент побед у Эстеса сейчас?
 
-52,70% в Мифической славе за последние 7 дней и 52,45% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+50,36% в Мифической славе за последние 7 дней и 52,41% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Эстеса?
 
@@ -411,11 +375,11 @@ B
 
 Стоит ли брать Эстеса в текущей мете?
 
-Тир B, 40-е место из 134 героев и 5-е среди героев поддержки. В турнирах за последний месяц Эстеса берут или банят в 7,0% игр; в Мифической славе за 7 дней герой попадает в драфт 42,1% матчей (бан 36,2%) и выигрывает 52,7%.
+Тир B, 38-е место из 134 героев и 6-е среди героев поддержки. В турнирах за последний месяц Эстеса берут или банят в 6,5% игр; в Мифической славе за 7 дней герой попадает в драфт 48,6% матчей (бан 41,9%) и выигрывает 50,4%.
 
 Какая сборка на Эстеса лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Фляга Оазиса», «Зачарованный талисман», «Мимолетное время», «Зимняя корона» и «Наплечник наказания»; эмблема поддержки с талантами «Вдохновение», «Охотник за скидками» и «Фокус-метка»; заклинание «Очищение». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Мимолетное время» выигрывают 57,77% матчей.
+Полная сборка: «Сапоги-скороходы», «Фляга Оазиса», «Зачарованный талисман», «Священный кристалл», «Мимолетное время» и «Зимняя корона»; эмблема поддержки с талантами «Вдохновение», «Стойкость» и «Фокус-метка»; заклинание «Очищение». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Мимолетное время» выигрывают 57,77% матчей.
 
 Когда последний раз меняли Эстеса?
 

@@ -1,6 +1,6 @@
 ---
 title: "Лилия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лилия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лилию. Маг, 47,84% побед, тир A."
+description: "Лилия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лилию. Маг, 45,30% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/lylia.html
 language: ru
 ---
@@ -17,21 +17,21 @@ A
 
 Победы
 
-47,8%
+45,3%
 
 Выбор
 
-0,5%
+0,4%
 
 Баны
 
-0,3%
+0,1%
 
 Мифическая слава, 7 дней
 
--   [**№25**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№8**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№6**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№30**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№8**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Лилию
 
@@ -88,7 +88,7 @@ A
 
 ### Мид · стандарт
 
-12 060 золота · из прошлого патча
+12 060 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -111,9 +111,9 @@ A
 
     Охотник за скидками
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Нечестивая ярость
+    Смертельное воспламенение
 
 
 #### Заклинание
@@ -124,7 +124,7 @@ A
 
 ### Мид · живучесть, контроль
 
-11 100 золота · из прошлого патча
+11 100 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ A
 
 ### Мид · против взрывного урона
 
-10 820 золота · из прошлого патча
+10 820 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -373,7 +373,7 @@ A
 
 Какой процент побед у Лилии сейчас?
 
-47,84% в Мифической славе за последние 7 дней и 48,75% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+45,30% в Мифической славе за последние 7 дней и 48,75% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Лилии?
 
@@ -381,11 +381,11 @@ A
 
 Стоит ли брать Лилию в текущей мете?
 
-Тир A, 25-е место из 134 героев и 8-е среди магов. В турнирах за последний месяц Лилию берут или банят в 34,9% игр; в Мифической славе за 7 дней герой попадает в драфт 5,6% матчей (бан 0,3%) и выигрывает 47,8%.
+Тир A, 30-е место из 134 героев и 10-е среди магов. В турнирах за последний месяц Лилию берут или банят в 35,3% игр; в Мифической славе за 7 дней герой попадает в драфт 4,3% матчей (бан 0,1%) и выигрывает 45,3%.
 
 Какая сборка на Лилию лучшая?
 
-Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний» выигрывают 52,04% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Смертельное воспламенение»; заклинание «Очищение». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний» выигрывают 52,04% матчей.
 
 Когда последний раз меняли Лилию?
 

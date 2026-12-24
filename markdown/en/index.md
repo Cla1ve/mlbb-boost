@@ -7,7 +7,7 @@ language: en
 
 Trusted service
 
-1427 reviews
+1435 reviews
 
 # Professional boost Mobile Legends by PRO players from MCC tournaments
 
@@ -79,7 +79,7 @@ VPN protection, zero bans throughout our history
 
 Always in touch, we reply within 5 minutes
 
-1427 Reviews
+1435 Reviews
 
 99% Satisfied
 

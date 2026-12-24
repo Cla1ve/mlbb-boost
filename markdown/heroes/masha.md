@@ -1,6 +1,6 @@
 ---
 title: "Маша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 59,42% побед, тир S."
+description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 48,64% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/masha.html
 language: ru
 ---
@@ -17,22 +17,22 @@ S
 
 Победы
 
-59,4%
+48,6%
 
 Выбор
 
-0,6%
+0,5%
 
 Баны
 
-57,2%
+13,1%
 
 Мифическая слава, 7 дней
 
--   [**№4**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№2**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№1**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№2**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№11**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№4**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№5**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№5**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -44,8 +44,8 @@ S
 2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 3.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
 4.  [![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-5.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-6.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 
 ![](/images/mlbb/emblems/20003.webp)Эмблема танка![](/images/mlbb/spells/20070.webp)Оцепенение
 
@@ -62,9 +62,9 @@ S
 ### Победы по рангам, 30 дней
 
 1.  **54,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **56,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **58,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **54,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **56,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **58,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **59,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Машу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -85,18 +85,18 @@ S
 
 ## Сборка на Машу
 
-Сборка 1Поощрение, живучестьСборка 2живучестьСборка 3стандартСборка 4вампиризм
+Сборка 1Маскировка, живучестьСборка 2живучестьСборка 3стандарт
 
-### Роум · Поощрение, живучесть
+### Роум · Маскировка, живучесть
 
-11 270 золота · из прошлого патча
+11 320 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
 3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
 4.  [_4_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
-5.  [_5_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-6.  [_6_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 
 #### Эмблема и таланты
 
@@ -125,7 +125,7 @@ S
 
 ### Опыт · живучесть
 
-10 880 золота · из прошлого патча
+10 880 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -155,13 +155,13 @@ S
 
 #### Заклинание
 
-![](/images/mlbb/spells/20040.webp)
+![](/images/mlbb/spells/20070.webp)
 
-Спринт
+Оцепенение
 
 ### Лес · стандарт
 
-11 230 золота · из прошлого патча
+11 230 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -194,42 +194,6 @@ S
 ![](/images/mlbb/spells/20020.webp)
 
 Возмездие
-
-### Опыт · вампиризм
-
-11 050 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ## Как играть за Машу
 
@@ -424,19 +388,19 @@ S
 
 Какой процент побед у Маши сейчас?
 
-59,42% в Мифической славе за последние 7 дней и 58,10% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+48,64% в Мифической славе за последние 7 дней и 58,00% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Маши?
 
-Танк и боец, играет на линии опыта. В турнирах героя ставят ещё и в роуме (80%) — доля от всех выходов героя за 60 дней.
+Танк и боец, играет на линии опыта. В турнирах героя ставят ещё и в роуме (82%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Машу в текущей мете?
 
-Тир S, 4-е место из 134 героев и 1-е среди танков. В турнирах за последний месяц Машу берут или банят в 67,7% игр; в Мифической славе за 7 дней герой попадает в драфт 63,0% матчей (бан 57,2%) и выигрывает 59,4%.
+Тир S, 11-е место из 134 героев и 5-е среди танков. В турнирах за последний месяц Машу берут или банят в 61,0% игр; в Мифической славе за 7 дней герой попадает в драфт 17,8% матчей (бан 13,1%) и выигрывает 48,6%.
 
 Какая сборка на Машу лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Штормовой пояс», «Защитный шлем», «Меч охотника на демонов» и «Золотой посох»; эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Штормовой пояс», «Коса коррозии» и «Защитный шлем» выигрывают 60,73% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Штормовой пояс», «Защитный шлем», «Трезубец» и «Меч охотника на демонов»; эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Штормовой пояс», «Коса коррозии» и «Защитный шлем» выигрывают 60,73% матчей.
 
 Когда последний раз меняли Машу?
 

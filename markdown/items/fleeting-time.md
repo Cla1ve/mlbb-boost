@@ -49,15 +49,15 @@ Fleeting Time
 -   [![](/images/heroes/atlas.webp)Атлас52,6%](https://boostmlbb.ru/heroes/atlas.html#build)
 -   [![](/images/heroes/zetian.webp)Цзэтянь57,0%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/estes.webp)Эстес57,8%](https://boostmlbb.ru/heroes/estes.html#build)
--   [![](/images/heroes/angela.webp)Ангела55,8%](https://boostmlbb.ru/heroes/angela.html#build)
 -   [![](/images/heroes/floryn.webp)Флорин54,9%](https://boostmlbb.ru/heroes/floryn.html#build)
--   [![](/images/heroes/kaja.webp)Кайя56,3%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги63,1%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/tigreal.webp)Тигрил47,9%](https://boostmlbb.ru/heroes/tigreal.html#build)
--   [![](/images/heroes/johnson.webp)Джонсон51,9%](https://boostmlbb.ru/heroes/johnson.html#build)
+-   [![](/images/heroes/angela.webp)Ангела55,8%](https://boostmlbb.ru/heroes/angela.html#build)
 -   [![](/images/heroes/chip.webp)Чип54,8%](https://boostmlbb.ru/heroes/chip.html#build)
--   [![](/images/heroes/akai.webp)Акай54,5%](https://boostmlbb.ru/heroes/akai.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон51,9%](https://boostmlbb.ru/heroes/johnson.html#build)
 -   [![](/images/heroes/franco.webp)Франко47,6%](https://boostmlbb.ru/heroes/franco.html#build)
+-   [![](/images/heroes/akai.webp)Акай54,5%](https://boostmlbb.ru/heroes/akai.html#build)
+-   [![](/images/heroes/tigreal.webp)Тигрил47,9%](https://boostmlbb.ru/heroes/tigreal.html#build)
+-   [![](/images/heroes/kaja.webp)Кайя56,3%](https://boostmlbb.ru/heroes/kaja.html#build)
 
 ## История
 
@@ -83,4 +83,4 @@ Fleeting Time
 
 Каким героям собирать предмет «Мимолетное время»?
 
-Предмет есть в популярных сборках 13 героев в рейтинге, среди них Калеа, Атлас, Цзэтянь, Эстес, Ангела и Флорин.
+Предмет есть в популярных сборках 13 героев в рейтинге, среди них Калеа, Атлас, Цзэтянь, Эстес, Флорин и Дигги.

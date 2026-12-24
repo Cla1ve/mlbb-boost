@@ -55,15 +55,15 @@ Endless Battle
 -   [![](/images/heroes/clint.webp)Клинт51,7%](https://boostmlbb.ru/heroes/clint.html#build)
 -   [![](/images/heroes/chou.webp)Чу51,0%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/saber.webp)Сабер59,8%](https://boostmlbb.ru/heroes/saber.html#build)
--   [![](/images/heroes/leomord.webp)Леоморд56,2%](https://boostmlbb.ru/heroes/leomord.html#build)
--   [![](/images/heroes/hayabusa.webp)Хаябуса53,3%](https://boostmlbb.ru/heroes/hayabusa.html#build)
 -   [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син55,1%](https://boostmlbb.ru/heroes/yi-sun-shin.html#build)
+-   [![](/images/heroes/leomord.webp)Леоморд56,2%](https://boostmlbb.ru/heroes/leomord.html#build)
+-   [![](/images/heroes/lancelot.webp)Ланселот49,7%](https://boostmlbb.ru/heroes/lancelot.html#build)
+-   [![](/images/heroes/hayabusa.webp)Хаябуса53,3%](https://boostmlbb.ru/heroes/hayabusa.html#build)
 -   [![](/images/heroes/ling.webp)Линг58,1%](https://boostmlbb.ru/heroes/ling.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос58,1%](https://boostmlbb.ru/heroes/aldous.html#build)
+-   [![](/images/heroes/alucard.webp)Алукард60,8%](https://boostmlbb.ru/heroes/alucard.html#build)
 -   [![](/images/heroes/yin.webp)Инь56,5%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/bane.webp)Бэйн54,2%](https://boostmlbb.ru/heroes/bane.html#build)
--   [![](/images/heroes/alucard.webp)Алукард60,8%](https://boostmlbb.ru/heroes/alucard.html#build)
--   [![](/images/heroes/lancelot.webp)Ланселот49,7%](https://boostmlbb.ru/heroes/lancelot.html#build)
 
 ## История
 
@@ -89,4 +89,4 @@ Endless Battle
 
 Каким героям собирать предмет «Бесконечная битва»?
 
-Предмет есть в популярных сборках 13 героев в рейтинге, среди них Фрейя, Клинт, Чу, Сабер, Леоморд и Хаябуса.
+Предмет есть в популярных сборках 13 героев в рейтинге, среди них Фрейя, Клинт, Чу, Сабер, Ли Сун-Син и Леоморд.

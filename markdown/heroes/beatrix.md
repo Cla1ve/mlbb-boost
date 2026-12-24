@@ -1,6 +1,6 @@
 ---
 title: "Беатрис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Беатрис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Беатрис. Стрелок, 49,84% побед, тир D."
+description: "Беатрис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Беатрис. Стрелок, 51,85% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/beatrix.html
 language: ru
 ---
@@ -11,26 +11,26 @@ language: ru
 
 # Беатрис
 
-D
+C
 
 ![](/images/mlbb/filters/marksman.webp)Стрелок![](/images/mlbb/filters/gold.webp)Линия золота
 
 Победы
 
-49,8%
+51,9%
 
 Выбор
 
-0,8%
+1,5%
 
 Баны
 
-0,5%
+8,8%
 
 Мифическая слава, 7 дней
 
--   [**№73**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№59**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,15 +79,15 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Беатрис
 
-Сборка 1стандартСборка 2уронСборка 3контроль, поздняя играСборка 4стандарт
+Сборка 1стандартСборка 2уронСборка 3контроль, поздняя игра
 
 ### Золото · стандарт
 
-11 840 золота · из прошлого патча
+11 840 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
@@ -110,9 +110,9 @@ D
 
     Мастер оружий
 
--   ![](/images/mlbb/talents/1231.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Точно в цель
+    Смертельное воспламенение
 
 
 #### Заклинание
@@ -123,7 +123,7 @@ D
 
 ### Золото · урон
 
-11 990 золота · из прошлого патча
+11 990 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
@@ -159,7 +159,7 @@ D
 
 ### Золото · контроль, поздняя игра
 
-12 020 золота · из прошлого патча
+12 020 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
@@ -182,9 +182,9 @@ D
 
     Мастер оружий
 
--   ![](/images/mlbb/talents/132.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Квантовый заряд
+    Смертельное воспламенение
 
 
 #### Заклинание
@@ -192,42 +192,6 @@ D
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Золото · стандарт
-
-11 430 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20012.webp)
-
-Эмблема стрелка
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/1221.webp)
-
-    Мастер оружий
-
--   ![](/images/mlbb/talents/1231.webp)
-
-    Точно в цель
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
 
 ## Как играть за Беатрис
 
@@ -425,7 +389,7 @@ D
 
 Какой процент побед у Беатрис сейчас?
 
-49,84% в Мифической славе за последние 7 дней и 50,27% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+51,85% в Мифической славе за последние 7 дней и 50,27% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Беатрис?
 
@@ -433,11 +397,11 @@ D
 
 Стоит ли брать Беатрис в текущей мете?
 
-Тир D, 73-е место из 134 героев и 12-е среди стрелков. В турнирах за последний месяц Беатрис берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 8,9% матчей (бан 0,5%) и выигрывает 49,8%.
+Тир C, 59-е место из 134 героев и 9-е среди стрелков. В турнирах за последний месяц Беатрис берут или банят в 2,0% игр; в Мифической славе за 7 дней герой попадает в драфт 24,2% матчей (бан 8,8%) и выигрывает 51,9%.
 
 Какая сборка на Беатрис лучшая?
 
-Полная сборка: «Сапоги спешки», «Клинок отчаяния», «Губительный пулемет», «Трезубец», «Золотой метеор» и «Ветер природы»; эмблема стрелка с талантами «Проворность», «Мастер оружий» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок отчаяния», «Губительный пулемет» и «Трезубец» выигрывают 55,63% матчей.
+Полная сборка: «Сапоги спешки», «Клинок отчаяния», «Губительный пулемет», «Трезубец», «Золотой метеор» и «Ветер природы»; эмблема стрелка с талантами «Проворность», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок отчаяния», «Губительный пулемет» и «Трезубец» выигрывают 55,63% матчей.
 
 Когда последний раз меняли Беатрис?
 

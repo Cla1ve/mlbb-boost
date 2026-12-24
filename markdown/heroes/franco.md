@@ -1,6 +1,6 @@
 ---
 title: "Франко MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 42,12% побед, тир D."
+description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 44,06% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/franco.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-42,1%
+44,1%
 
 Выбор
 
-1,0%
+0,2%
 
 Баны
 
-2,7%
+0,6%
 
 Мифическая слава, 7 дней
 
--   [**№132**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№25**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№35**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№97**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№28**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -42,8 +42,8 @@ D
 1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 3.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
-5.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+4.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
 6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 ![](/images/mlbb/emblems/20008.webp)Эмблема поддержки![](/images/mlbb/spells/20100.webp)Вспышка
@@ -62,7 +62,7 @@ D
 
 1.  **43,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **43,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **43,1%**![](/images/ranks/Mythic.webp)Мифик
+3.  **43,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **42,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **41,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Сборка на Франко
 
@@ -88,13 +88,13 @@ D
 
 ### Роум · Поощрение
 
-11 120 золота · из прошлого патча
+10 960 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
 3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
 #### Эмблема и таланты
@@ -107,9 +107,9 @@ D
 
     Ловкость
 
--   ![](/images/mlbb/talents/821.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Второе дыхание
+    Благословение природы
 
 -   ![](/images/mlbb/talents/831.webp)
 
@@ -124,7 +124,7 @@ D
 
 ### Роум · живучесть
 
-11 220 золота · из прошлого патча
+11 220 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
@@ -143,9 +143,9 @@ D
 
     Ловкость
 
--   ![](/images/mlbb/talents/321.webp)
+-   ![](/images/mlbb/talents/121.webp)
 
-    Стойкость
+    Благословение природы
 
 -   ![](/images/mlbb/talents/331.webp)
 
@@ -160,7 +160,7 @@ D
 
 ### Роум · против физического урона
 
-11 430 золота · из прошлого патча
+11 430 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -373,7 +373,7 @@ D
 
 Какой процент побед у Франко сейчас?
 
-42,12% в Мифической славе за последние 7 дней и 42,89% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+44,06% в Мифической славе за последние 7 дней и 42,95% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Франко?
 
@@ -381,11 +381,11 @@ D
 
 Стоит ли брать Франко в текущей мете?
 
-Тир D, 132-е место из 134 героев и 25-е среди танков. В турнирах за последний месяц Франко берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 12,6% матчей (бан 2,7%) и выигрывает 42,1%.
+Тир D, 97-е место из 134 героев и 20-е среди танков. В турнирах за последний месяц Франко берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,6%) и выигрывает 44,1%.
 
 Какая сборка на Франко лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Зимняя корона», «Мимолетное время», «Щит валькирии», «Древняя кираса» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Второе дыхание» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зимняя корона», «Мимолетное время» и «Господство льда» выигрывают 47,58% матчей.
+Полная сборка: «Сапоги-скороходы», «Зимняя корона», «Мимолетное время», «Господство льда», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зимняя корона», «Мимолетное время» и «Господство льда» выигрывают 47,58% матчей.
 
 Когда последний раз меняли Франко?
 

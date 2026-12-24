@@ -1,6 +1,6 @@
 ---
 title: "Клинок семи морей в MLBB: цена 1950, сборка и эффект | MLBB Boost"
-description: "Клинок семи морей (Blade of the Heptaseas) в Mobile Legends: 1 950 золота, +15 физическое проникновение, +70 физическая атака, +250 ОЗ. Собирают Нолан, Фанни и Чу."
+description: "Клинок семи морей (Blade of the Heptaseas) в Mobile Legends: 1 950 золота, +15 физическое проникновение, +70 физическая атака, +250 ОЗ. Собирают Нолан, Фанни и Броуди."
 canonical: https://boostmlbb.ru/items/blade-of-the-heptaseas.html
 language: ru
 ---
@@ -49,14 +49,14 @@ Blade of the Heptaseas
 
 -   [![](/images/heroes/nolan.webp)Нолан51,9%](https://boostmlbb.ru/heroes/nolan.html#build)
 -   [![](/images/heroes/fanny.webp)Фанни51,4%](https://boostmlbb.ru/heroes/fanny.html#build)
--   [![](/images/heroes/chou.webp)Чу51,0%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/brody.webp)Броуди55,6%](https://boostmlbb.ru/heroes/brody.html#build)
+-   [![](/images/heroes/chou.webp)Чу51,0%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус56,9%](https://boostmlbb.ru/heroes/dyrroth.html#build)
 -   [![](/images/heroes/benedetta.webp)Бенедетта55,3%](https://boostmlbb.ru/heroes/benedetta.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья56,0%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос58,1%](https://boostmlbb.ru/heroes/aldous.html#build)
 -   [![](/images/heroes/yin.webp)Инь52,8%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/helcurt.webp)Хелкарт53,7%](https://boostmlbb.ru/heroes/helcurt.html#build)
--   [![](/images/heroes/natalia.webp)Наталья56,0%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака57,8%](https://boostmlbb.ru/heroes/jawhead.html#build)
 
 ## История
@@ -83,4 +83,4 @@ Blade of the Heptaseas
 
 Каким героям собирать предмет «Клинок семи морей»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Нолан, Фанни, Чу, Броуди, Дариус и Бенедетта.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Нолан, Фанни, Броуди, Чу, Дариус и Бенедетта.

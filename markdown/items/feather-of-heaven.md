@@ -1,6 +1,6 @@
 ---
 title: "Райское перо в MLBB: цена 2030, сборка и эффект | MLBB Boost"
-description: "Райское перо (Feather of Heaven) в Mobile Legends: 2 030 золота, +60 магическая сила, +20% скорость атаки, +10% вампиризм. Собирают Кимми, Харит и Сильвана."
+description: "Райское перо (Feather of Heaven) в Mobile Legends: 2 030 золота, +60 магическая сила, +20% скорость атаки, +10% вампиризм. Собирают Кимми, Харит и Джулиан."
 canonical: https://boostmlbb.ru/items/feather-of-heaven.html
 language: ru
 ---
@@ -55,10 +55,10 @@ Feather of Heaven
 
 -   [![](/images/heroes/kimmy.webp)Кимми48,4%](https://boostmlbb.ru/heroes/kimmy.html#build)
 -   [![](/images/heroes/harith.webp)Харит55,4%](https://boostmlbb.ru/heroes/harith.html#build)
--   [![](/images/heroes/silvanna.webp)Сильвана56,9%](https://boostmlbb.ru/heroes/silvanna.html#build)
 -   [![](/images/heroes/julian.webp)Джулиан51,7%](https://boostmlbb.ru/heroes/julian.html#build)
--   [![](/images/heroes/natan.webp)Натан55,6%](https://boostmlbb.ru/heroes/natan.html#build)
 -   [![](/images/heroes/edith.webp)Эдит59,9%](https://boostmlbb.ru/heroes/edith.html#build)
+-   [![](/images/heroes/silvanna.webp)Сильвана56,9%](https://boostmlbb.ru/heroes/silvanna.html#build)
+-   [![](/images/heroes/natan.webp)Натан55,6%](https://boostmlbb.ru/heroes/natan.html#build)
 
 ## Изменения в патчах
 
@@ -94,4 +94,4 @@ Feather of Heaven
 
 Каким героям собирать предмет «Райское перо»?
 
-Предмет есть в популярных сборках 6 героев в рейтинге, среди них Кимми, Харит, Сильвана, Джулиан, Натан и Эдит.
+Предмет есть в популярных сборках 6 героев в рейтинге, среди них Кимми, Харит, Джулиан, Эдит, Сильвана и Натан.

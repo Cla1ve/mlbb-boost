@@ -50,18 +50,18 @@ Brute Force Breastplate
 -   [![](/images/heroes/alice.webp)Алиса52,5%](https://boostmlbb.ru/heroes/alice.html#build)
 -   [![](/images/heroes/barats.webp)Бартс58,8%](https://boostmlbb.ru/heroes/barats.html#build)
 -   [![](/images/heroes/valir.webp)Валир61,0%](https://boostmlbb.ru/heroes/valir.html#build)
--   [![](/images/heroes/cici.webp)Чичи57,2%](https://boostmlbb.ru/heroes/cici.html#build)
 -   [![](/images/heroes/sora.webp)Сора53,1%](https://boostmlbb.ru/heroes/sora.html#build)
+-   [![](/images/heroes/cici.webp)Чичи57,2%](https://boostmlbb.ru/heroes/cici.html#build)
 -   [![](/images/heroes/harley.webp)Харли43,6%](https://boostmlbb.ru/heroes/harley.html#build)
+-   [![](/images/heroes/guinevere.webp)Гвиневра57,9%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/saber.webp)Сабер55,8%](https://boostmlbb.ru/heroes/saber.html#build)
 -   [![](/images/heroes/badang.webp)Баданг54,4%](https://boostmlbb.ru/heroes/badang.html#build)
--   [![](/images/heroes/kaja.webp)Кайя54,2%](https://boostmlbb.ru/heroes/kaja.html#build)
--   [![](/images/heroes/guinevere.webp)Гвиневра57,9%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/leomord.webp)Леоморд56,2%](https://boostmlbb.ru/heroes/leomord.html#build)
--   [![](/images/heroes/x-borg.webp)Икс.Борг54,6%](https://boostmlbb.ru/heroes/x-borg.html#build)
 -   [![](/images/heroes/fredrinn.webp)Фредрин60,9%](https://boostmlbb.ru/heroes/fredrinn.html#build)
--   [![](/images/heroes/hanzo.webp)Ханзо50,4%](https://boostmlbb.ru/heroes/hanzo.html#build)
 -   [![](/images/heroes/lancelot.webp)Ланселот51,3%](https://boostmlbb.ru/heroes/lancelot.html#build)
+-   [![](/images/heroes/hanzo.webp)Ханзо50,4%](https://boostmlbb.ru/heroes/hanzo.html#build)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг54,6%](https://boostmlbb.ru/heroes/x-borg.html#build)
+-   [![](/images/heroes/kaja.webp)Кайя54,2%](https://boostmlbb.ru/heroes/kaja.html#build)
 
 ## История
 
@@ -87,4 +87,4 @@ Brute Force Breastplate
 
 Каким героям собирать предмет «Кираса грубой силы»?
 
-Предмет есть в популярных сборках 16 героев в рейтинге, среди них Аулус, Алиса, Бартс, Валир, Чичи и Сора.
+Предмет есть в популярных сборках 16 героев в рейтинге, среди них Аулус, Алиса, Бартс, Валир, Сора и Чичи.

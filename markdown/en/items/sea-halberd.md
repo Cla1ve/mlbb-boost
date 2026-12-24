@@ -1,6 +1,6 @@
 ---
 title: "Sea Halberd MLBB: 2,050 gold, recipe and effect | MLBB Boost"
-description: "Sea Halberd in Mobile Legends: 2,050 gold, +80 Physical Attack, +20% Attack Speed. Builds from Legion Sword and Regular Spear. Built by Paquito, Sun and Lesley."
+description: "Sea Halberd in Mobile Legends: 2,050 gold, +80 Physical Attack, +20% Attack Speed. Builds from Legion Sword and Regular Spear. Built by Paquito, Granger and Arlott."
 canonical: https://boostmlbb.ru/en/items/sea-halberd.html
 language: en
 ---
@@ -52,20 +52,20 @@ Parts cost 1,510, assembly adds 540 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/paquito.webp)Paquito54.1%](https://boostmlbb.ru/en/heroes/paquito.html#build)
--   [![](/images/heroes/sun.webp)Sun59.8%](https://boostmlbb.ru/en/heroes/sun.html#build)
+-   [![](/images/heroes/granger.webp)Granger40.8%](https://boostmlbb.ru/en/heroes/granger.html#build)
+-   [![](/images/heroes/arlott.webp)Arlott53.3%](https://boostmlbb.ru/en/heroes/arlott.html#build)
+-   [![](/images/heroes/beatrix.webp)Beatrix55.6%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
+-   [![](/images/heroes/argus.webp)Argus63.0%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/lesley.webp)Lesley52.4%](https://boostmlbb.ru/en/heroes/lesley.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth58.1%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
--   [![](/images/heroes/arlott.webp)Arlott53.3%](https://boostmlbb.ru/en/heroes/arlott.html#build)
--   [![](/images/heroes/argus.webp)Argus63.0%](https://boostmlbb.ru/en/heroes/argus.html#build)
--   [![](/images/heroes/beatrix.webp)Beatrix55.6%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
--   [![](/images/heroes/ixia.webp)Ixia53.1%](https://boostmlbb.ru/en/heroes/ixia.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta52.1%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
+-   [![](/images/heroes/ixia.webp)Ixia53.1%](https://boostmlbb.ru/en/heroes/ixia.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia56.0%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Yin52.6%](https://boostmlbb.ru/en/heroes/yin.html#build)
 -   [![](/images/heroes/bane.webp)Bane54.2%](https://boostmlbb.ru/en/heroes/bane.html#build)
--   [![](/images/heroes/natalia.webp)Natalia56.0%](https://boostmlbb.ru/en/heroes/natalia.html#build)
--   [![](/images/heroes/martis.webp)Martis50.7%](https://boostmlbb.ru/en/heroes/martis.html#build)
 -   [![](/images/heroes/jawhead.webp)Jawhead51.0%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
--   [![](/images/heroes/granger.webp)Granger40.8%](https://boostmlbb.ru/en/heroes/granger.html#build)
+-   [![](/images/heroes/sun.webp)Sun59.8%](https://boostmlbb.ru/en/heroes/sun.html#build)
+-   [![](/images/heroes/martis.webp)Martis50.7%](https://boostmlbb.ru/en/heroes/martis.html#build)
 
 ## Story
 
@@ -91,4 +91,4 @@ What does Sea Halberd give?
 
 Which heroes build Sea Halberd?
 
-It is in the popular ranked builds of 15 heroes, among them Paquito, Sun, Lesley, Dyrroth, Arlott and Argus.
+It is in the popular ranked builds of 15 heroes, among them Paquito, Granger, Arlott, Beatrix, Argus and Lesley.

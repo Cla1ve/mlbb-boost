@@ -53,15 +53,15 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/clint.webp)Clint51.7%](https://boostmlbb.ru/en/heroes/clint.html#build)
 -   [![](/images/heroes/chou.webp)Chou51.0%](https://boostmlbb.ru/en/heroes/chou.html#build)
 -   [![](/images/heroes/saber.webp)Saber59.8%](https://boostmlbb.ru/en/heroes/saber.html#build)
--   [![](/images/heroes/leomord.webp)Leomord56.2%](https://boostmlbb.ru/en/heroes/leomord.html#build)
--   [![](/images/heroes/hayabusa.webp)Hayabusa53.3%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
 -   [![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin55.1%](https://boostmlbb.ru/en/heroes/yi-sun-shin.html#build)
+-   [![](/images/heroes/leomord.webp)Leomord56.2%](https://boostmlbb.ru/en/heroes/leomord.html#build)
+-   [![](/images/heroes/lancelot.webp)Lancelot49.7%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
+-   [![](/images/heroes/hayabusa.webp)Hayabusa53.3%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
 -   [![](/images/heroes/ling.webp)Ling58.1%](https://boostmlbb.ru/en/heroes/ling.html#build)
 -   [![](/images/heroes/aldous.webp)Aldous58.1%](https://boostmlbb.ru/en/heroes/aldous.html#build)
+-   [![](/images/heroes/alucard.webp)Alucard60.8%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 -   [![](/images/heroes/yin.webp)Yin56.5%](https://boostmlbb.ru/en/heroes/yin.html#build)
 -   [![](/images/heroes/bane.webp)Bane54.2%](https://boostmlbb.ru/en/heroes/bane.html#build)
--   [![](/images/heroes/alucard.webp)Alucard60.8%](https://boostmlbb.ru/en/heroes/alucard.html#build)
--   [![](/images/heroes/lancelot.webp)Lancelot49.7%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 
 ## Story
 
@@ -87,4 +87,4 @@ What does Endless Battle give?
 
 Which heroes build Endless Battle?
 
-It is in the popular ranked builds of 13 heroes, among them Freya, Clint, Chou, Saber, Leomord and Hayabusa.
+It is in the popular ranked builds of 13 heroes, among them Freya, Clint, Chou, Saber, Yi Sun-shin and Leomord.

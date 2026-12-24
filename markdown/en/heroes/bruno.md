@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.33% win rate, tier A."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.13% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -17,20 +17,20 @@ A
 
 Win rate
 
-55.3%
+55.1%
 
 Pick rate
 
-1.3%
+3.3%
 
 Ban rate
 
-2.0%
+19.1%
 
 Mythical Glory, 7 days
 
--   [**#17**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#2**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#10**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#1**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.6%**![](/images/ranks/Epic.webp)Epic
-2.  **56.4%**![](/images/ranks/Legend.webp)Legend
-3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **54.5%**![](/images/ranks/Epic.webp)Epic
+2.  **56.5%**![](/images/ranks/Legend.webp)Legend
+3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Bruno[All counters](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Bruno build
 
@@ -87,7 +87,7 @@ Build 1standardBuild 2durability, sustainBuild 3anti burst
 
 ### Gold · standard
 
-11,160 gold · from a previous patch
+11,160 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -106,9 +106,9 @@ Marksman
 
     Fatal
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Master Assassin
+    Bargain Hunter
 
 -   ![](/images/mlbb/talents/132.webp)
 
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · durability, sustain
 
-11,310 gold · from a previous patch
+11,310 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -142,9 +142,9 @@ Marksman
 
     Fatal
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Weapons Master
+    Bargain Hunter
 
 -   ![](/images/mlbb/talents/132.webp)
 
@@ -159,7 +159,7 @@ Inspire
 
 ### Gold · anti burst
 
-11,040 gold · from a previous patch
+11,040 gold · patch 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -407,7 +407,7 @@ Level "Volley Shot" first and take the ultimate whenever it is available. Strong
 
 What is Bruno’s win rate right now?
 
-55.33% at Mythical Glory over the last 7 days and 54.99% across all ranks over 30 days, as of 23 December 2026.
+55.13% at Mythical Glory over the last 7 days and 55.08% across all ranks over 30 days, as of 23 December 2026.
 
 What role and lane does Bruno play?
 
@@ -415,11 +415,11 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier A, #17 of 134 heroes and #2 among marksmen. In professional games over the last month Bruno is picked or banned in 49.2% of them; at Mythical Glory over 7 days the hero is in the draft of 14.9% of matches (banned in 2.0%) and wins 55.3%.
+Tier A, #10 of 134 heroes and #1 among marksmen. In professional games over the last month Bruno is picked or banned in 51.8% of them; at Mythical Glory over 7 days the hero is in the draft of 52.5% of matches (banned in 19.1%) and wins 55.1%.
 
 What is the best build for Bruno?
 
-A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Master Assassin and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 62.91% of matches.
+A full build: Warrior Boots, Haas's Claws, Berserker's Fury, Malefic Gun, Windtalker and Rose Gold Meteor, the Marksman emblem with Fatal, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Haas's Claws, Berserker's Fury and Malefic Gun first win 62.91% of matches.
 
 When was Bruno last changed?
 

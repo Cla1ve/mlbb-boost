@@ -1,6 +1,6 @@
 ---
 title: "Бруно MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,33% побед, тир A."
+description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,13% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/bruno.html
 language: ru
 ---
@@ -17,20 +17,20 @@ A
 
 Победы
 
-55,3%
+55,1%
 
 Выбор
 
-1,3%
+3,3%
 
 Баны
 
-2,0%
+19,1%
 
 Мифическая слава, 7 дней
 
--   [**№17**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№2**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№10**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№1**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **54,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **54,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **56,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **55,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бруно[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ A
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Бруно
 
@@ -87,7 +87,7 @@ A
 
 ### Золото · стандарт
 
-11 160 золота · из прошлого патча
+11 160 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
@@ -106,9 +106,9 @@ A
 
     Фатальность
 
--   ![](/images/mlbb/talents/521.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Мастер-убийца
+    Охотник за скидками
 
 -   ![](/images/mlbb/talents/132.webp)
 
@@ -123,7 +123,7 @@ A
 
 ### Золото · живучесть, вампиризм
 
-11 310 золота · из прошлого патча
+11 310 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
@@ -142,9 +142,9 @@ A
 
     Фатальность
 
--   ![](/images/mlbb/talents/1221.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Мастер оружий
+    Охотник за скидками
 
 -   ![](/images/mlbb/talents/132.webp)
 
@@ -159,7 +159,7 @@ A
 
 ### Золото · против взрывного урона
 
-11 040 золота · из прошлого патча
+11 040 золота · патч 2.2.38
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
@@ -407,7 +407,7 @@ A
 
 Какой процент побед у Бруно сейчас?
 
-55,33% в Мифической славе за последние 7 дней и 54,99% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+55,13% в Мифической славе за последние 7 дней и 55,08% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
 
 Какая роль и линия у Бруно?
 
@@ -415,11 +415,11 @@ A
 
 Стоит ли брать Бруно в текущей мете?
 
-Тир A, 17-е место из 134 героев и 2-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 49,2% игр; в Мифической славе за 7 дней герой попадает в драфт 14,9% матчей (бан 2,0%) и выигрывает 55,3%.
+Тир A, 10-е место из 134 героев и 1-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 51,8% игр; в Мифической славе за 7 дней герой попадает в драфт 52,5% матчей (бан 19,1%) и выигрывает 55,1%.
 
 Какая сборка на Бруно лучшая?
 
-Полная сборка: «Сапоги воина», «Когти Хааса», «Ярость берсерка», «Губительный пулемет», «Говорящий с ветром» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Мастер-убийца» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Когти Хааса», «Ярость берсерка» и «Губительный пулемет» выигрывают 62,91% матчей.
+Полная сборка: «Сапоги воина», «Когти Хааса», «Ярость берсерка», «Губительный пулемет», «Говорящий с ветром» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Когти Хааса», «Ярость берсерка» и «Губительный пулемет» выигрывают 62,91% матчей.
 
 Когда последний раз меняли Бруно?
 

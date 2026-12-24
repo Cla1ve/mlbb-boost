@@ -116,7 +116,7 @@ language: ru
 
 225 ₽
 
-420 ₽
+410 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
@@ -126,7 +126,7 @@ language: ru
 
 160 ₽
 
-300 ₽
+290 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
@@ -146,7 +146,7 @@ language: ru
 
 210 ₽
 
-365 ₽
+360 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Бессмертный
 
@@ -195,6 +195,36 @@ language: ru
 
 Последние отзывы из Telegram-канала, без правок.
 
+S
+
+Бустер
+
+Seizure
+
+Проверенный бустер
+
+★★★★★
+
+Оценка клиента
+
+На герое
+
+Старт![](/images/ranks/Mythic.webp)Мифик, 4⭐
+
+Цель![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 70⭐
+
+Это просто зверюга линии опыта, советую рекомендую Но в первую очередь сам буду кидать персоналки
+
+ГеройБеня
+
+Срок3д 2ч 32м после оплаты
+
+[Рассчитать буст на герое](https://boostmlbb.ru/order.html?type=hero)
+
+23 декабря 2026
+
+[Открыть отзыв](https://t.me/Cla1ve_boost/2473)
+
 Т
 
 Бустер
@@ -209,51 +239,21 @@ language: ru
 
 На герое
 
-Старт![](/images/ranks/Legend.webp)Легенда V, 1⭐
+Старт![](/images/ranks/Legend.webp)Легенда II, 4⭐
 
-Цель![](/images/ranks/Legend.webp)Легенда I, 1⭐
+Цель![](/images/ranks/Legend.webp)Легенда I, 5⭐
 
-Спасибо за быстрый буст )
+👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻
 
-ГеройКсавьер
+Геройфанни
 
-Срок8ч 48м после оплаты
+Срок2ч 47м после оплаты
 
-[Рассчитать · Ксавьер](https://boostmlbb.ru/order.html?type=hero&hero=xavier&hn=Ксавьер)
+[Рассчитать · Фанни](https://boostmlbb.ru/order.html?type=hero&hero=fanny&hn=Фанни)
 
 23 декабря 2026
 
-[Открыть отзыв](https://t.me/Cla1ve_boost/2464)
-
-V
-
-Бустер
-
-VenomSkie.
-
-Проверенный бустер
-
-★★★★★
-
-Оценка клиента
-
-На герое
-
-Старт![](/images/ranks/Mythic.webp)Мифик, 15⭐
-
-Цель![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
-
-Сделал всё быстро и качественно, идеальная работа
-
-ГеройКсавьер, Валир
-
-Срок23ч 37м после оплаты
-
-[Рассчитать буст на герое](https://boostmlbb.ru/order.html?type=hero)
-
-22 декабря 2026
-
-[Открыть отзыв](https://t.me/Cla1ve_boost/2463)
+[Открыть отзыв](https://t.me/Cla1ve_boost/2470)
 
 B
 
@@ -269,21 +269,21 @@ boonis
 
 На герое
 
-Старт![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 35⭐
+Старт![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
 
-Цель![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
+Цель![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 58⭐
 
-Благодарю, все четко🤝😎
+Все как всегда, отлично
 
 ГеройСан
 
-Срок1д 5ч 34м после оплаты
+Срок7ч 59м после оплаты
 
 [Рассчитать · Сан](https://boostmlbb.ru/order.html?type=hero&hero=sun&hn=Сан)
 
-22 декабря 2026
+23 декабря 2026
 
-[Открыть отзыв](https://t.me/Cla1ve_boost/2461)
+[Открыть отзыв](https://t.me/Cla1ve_boost/2469)
 
 ## Сколько стоит ваш герой
 

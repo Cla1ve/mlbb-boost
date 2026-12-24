@@ -83,7 +83,7 @@ Role195 ₽/win
 
 On hero225 ₽/win
 
-In party420 ₽/win
+In party410 ₽/win
 
 [Calculate order](https://boostmlbb.ru/en/order.html)
 
@@ -97,7 +97,7 @@ Role 140 ₽/⭐
 
 On hero 160 ₽/⭐
 
-In party 300 ₽/⭐
+In party 290 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=mythic&fs=0)
 
@@ -125,7 +125,7 @@ Role 170 ₽/⭐
 
 On hero 210 ₽/⭐
 
-In party 365 ₽/⭐
+In party 360 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=glory&fs=50)
 

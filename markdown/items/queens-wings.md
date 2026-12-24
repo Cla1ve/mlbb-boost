@@ -1,6 +1,6 @@
 ---
 title: "Крылья королевы в MLBB: цена 2250, сборка и эффект | MLBB Boost"
-description: "Крылья королевы (Queen's Wings) в Mobile Legends: 2 250 золота, +750 ОЗ, +30 адаптивная атака, +10% сокращение перезарядки. Собирают Хирара, Бартс и Су Ё."
+description: "Крылья королевы (Queen's Wings) в Mobile Legends: 2 250 золота, +750 ОЗ, +30 адаптивная атака, +10% сокращение перезарядки. Собирают Хирара, Бартс и Лукас."
 canonical: https://boostmlbb.ru/items/queens-wings.html
 language: ru
 ---
@@ -55,25 +55,25 @@ Queen's Wings
 
 -   [![](/images/heroes/hirara.webp)Хирара53,6%](https://boostmlbb.ru/heroes/hirara.html#build)
 -   [![](/images/heroes/barats.webp)Бартс58,8%](https://boostmlbb.ru/heroes/barats.html#build)
--   [![](/images/heroes/suyou.webp)Су Ё53,7%](https://boostmlbb.ru/heroes/suyou.html#build)
 -   [![](/images/heroes/lukas.webp)Лукас55,3%](https://boostmlbb.ru/heroes/lukas.html#build)
+-   [![](/images/heroes/suyou.webp)Су Ё53,7%](https://boostmlbb.ru/heroes/suyou.html#build)
 -   [![](/images/heroes/sora.webp)Сора54,3%](https://boostmlbb.ru/heroes/sora.html#build)
--   [![](/images/heroes/phoveus.webp)Фовиус58,0%](https://boostmlbb.ru/heroes/phoveus.html#build)
 -   [![](/images/heroes/rafaela.webp)Рафаэль61,0%](https://boostmlbb.ru/heroes/rafaela.html#build)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача53,9%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/phoveus.webp)Фовиус58,0%](https://boostmlbb.ru/heroes/phoveus.html#build)
 -   [![](/images/heroes/yu-zhong.webp)Чонг57,1%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача53,9%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра57,9%](https://boostmlbb.ru/heroes/guinevere.html#build)
--   [![](/images/heroes/karina.webp)Карина62,5%](https://boostmlbb.ru/heroes/karina.html#build)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу55,3%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
--   [![](/images/heroes/alpha.webp)Альфа53,9%](https://boostmlbb.ru/heroes/alpha.html#build)
--   [![](/images/heroes/thamuz.webp)Тамуз57,4%](https://boostmlbb.ru/heroes/thamuz.html#build)
 -   [![](/images/heroes/fredrinn.webp)Фредрин60,9%](https://boostmlbb.ru/heroes/fredrinn.html#build)
--   [![](/images/heroes/cyclops.webp)Циклоп61,8%](https://boostmlbb.ru/heroes/cyclops.html#build)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу55,3%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/ruby.webp)Руби57,4%](https://boostmlbb.ru/heroes/ruby.html#build)
--   [![](/images/heroes/bane.webp)Бэйн58,1%](https://boostmlbb.ru/heroes/bane.html#build)
+-   [![](/images/heroes/alpha.webp)Альфа53,9%](https://boostmlbb.ru/heroes/alpha.html#build)
 -   [![](/images/heroes/terizla.webp)Тэризла58,5%](https://boostmlbb.ru/heroes/terizla.html#build)
--   [![](/images/heroes/martis.webp)Мартис56,5%](https://boostmlbb.ru/heroes/martis.html#build)
+-   [![](/images/heroes/bane.webp)Бэйн58,1%](https://boostmlbb.ru/heroes/bane.html#build)
+-   [![](/images/heroes/thamuz.webp)Тамуз57,4%](https://boostmlbb.ru/heroes/thamuz.html#build)
 -   [![](/images/heroes/balmond.webp)Бальмонд52,5%](https://boostmlbb.ru/heroes/balmond.html#build)
+-   [![](/images/heroes/karina.webp)Карина62,5%](https://boostmlbb.ru/heroes/karina.html#build)
+-   [![](/images/heroes/cyclops.webp)Циклоп61,8%](https://boostmlbb.ru/heroes/cyclops.html#build)
+-   [![](/images/heroes/martis.webp)Мартис56,5%](https://boostmlbb.ru/heroes/martis.html#build)
 
 ## Изменения в патчах
 
@@ -105,4 +105,4 @@ Queen's Wings
 
 Каким героям собирать предмет «Крылья королевы»?
 
-Предмет есть в популярных сборках 21 героя в рейтинге, среди них Хирара, Бартс, Су Ё, Лукас, Сора и Фовиус.
+Предмет есть в популярных сборках 21 героя в рейтинге, среди них Хирара, Бартс, Лукас, Су Ё, Сора и Рафаэль.
