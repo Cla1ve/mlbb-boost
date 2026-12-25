@@ -1,6 +1,6 @@
 ---
 title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 49.10% win rate, tier A."
+description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 49.38% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.1%
+49.4%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-3.3%
+3.2%
 
 Mythical Glory, 7 days
 
 -   [**#16**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#6**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#5**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#3**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#7**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **50.9%**![](/images/ranks/Epic.webp)Epic
 2.  **50.4%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Alice build
 
@@ -305,7 +305,7 @@ New: Damage Dealt -6%
 
 ### Who counters Alice
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
 ### Who Alice counters
 
@@ -315,10 +315,10 @@ New: Damage Dealt -6%
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cici.webp)Cici+2.7%](https://boostmlbb.ru/en/heroes/cici.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+2.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/cici.webp)Cici+2.6%](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/argus.webp)Argus+2.6%](https://boostmlbb.ru/en/heroes/argus.html)
--   [![](/images/heroes/angela.webp)Angela+2.4%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/aldous.webp)Aldous+2.5%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+2.5%](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## Alice skins
 
@@ -378,7 +378,7 @@ Love and hatred are long dead; only power and desire can forge eternity.
 
 Who counters Alice in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Tigreal, Chip, Phoveus and Barats.
+Over the last 30 days the toughest opponents are Gloo, Tigreal, Phoveus, Chip and Barats.
 
 How do you play Alice?
 
@@ -386,7 +386,7 @@ Level "Doom Waltz" first and take the ultimate whenever it is available. Stronge
 
 What is Alice’s win rate right now?
 
-49.10% at Mythical Glory over the last 7 days and 50.27% across all ranks over 30 days, as of 23 December 2026.
+49.38% at Mythical Glory over the last 7 days and 50.29% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Alice play?
 
@@ -394,11 +394,11 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #16 of 134 heroes and #7 among tanks. In professional games over the last month Alice is picked or banned in 50.8% of them; at Mythical Glory over 7 days the hero is in the draft of 14.6% of matches (banned in 3.3%) and wins 49.1%.
+Tier A, #16 of 134 heroes and #7 among tanks. In professional games over the last month Alice is picked or banned in 50.0% of them; at Mythical Glory over 7 days the hero is in the draft of 14.3% of matches (banned in 3.2%) and wins 49.4%.
 
 What is the best build for Alice?
 
-A full build: Tough Boots, Clock of Destiny, Oracle, Glowing Wand, Concentrated Energy and Brute Force Breastplate, the Tank emblem with Vitality, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Clock of Destiny, Oracle and Concentrated Energy first win 56.70% of matches.
+A full build: Tough Boots, Clock of Destiny, Oracle, Glowing Wand, Concentrated Energy and Brute Force Breastplate, the Tank emblem with Vitality, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Clock of Destiny, Oracle and Concentrated Energy first win 56.58% of matches.
 
 When was Alice last changed?
 

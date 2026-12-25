@@ -1,6 +1,6 @@
 ---
 title: "Джулиан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 47,05% побед, тир D."
+description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 44,86% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/julian.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,0%
+44,9%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№105**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№29**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№26**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№115**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№32**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№27**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,9 +62,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джулиана[Все контрпики](https://boostmlbb.ru/#draft)
@@ -77,10 +77,10 @@ D
 
 ### С кем Джулиан выигрывает чаще
 
--   [![](/images/heroes/benedetta.webp)Бенедетта+1,8%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,8%](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил+1,8%](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,7%](https://boostmlbb.ru/heroes/johnson.html)
--   [![](/images/heroes/atlas.webp)Атлас+1,5%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,7%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/atlas.webp)Атлас+1,7%](https://boostmlbb.ru/heroes/atlas.html)
 
 ### Другие бойцы этой линии
 
@@ -290,10 +290,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/benedetta.webp)Бенедетта+1,8%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,8%](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил+1,8%](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,7%](https://boostmlbb.ru/heroes/johnson.html)
--   [![](/images/heroes/atlas.webp)Атлас+1,5%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+1,7%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/atlas.webp)Атлас+1,7%](https://boostmlbb.ru/heroes/atlas.html)
 
 ## Скины Джулиана
 
@@ -413,7 +413,7 @@ D
 
 Какой процент побед у Джулиана сейчас?
 
-47,05% в Мифической славе за последние 7 дней и 49,43% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+44,86% в Мифической славе за последние 7 дней и 49,39% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Джулиана?
 
@@ -421,8 +421,8 @@ D
 
 Стоит ли брать Джулиана в текущей мете?
 
-Тир D, 105-е место из 134 героев и 33-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,2% матчей (бан 0,1%) и выигрывает 47,0%.
+Тир D, 115-е место из 134 героев и 37-е среди бойцов. В турнирах за последний месяц Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,4% матчей (бан 0,1%) и выигрывает 44,9%.
 
 Какая сборка на Джулиана лучшая?
 
-Полная сборка: «Прочные сапоги», «Палочка гения», «Райское перо», «Старлиумовая коса», «Священный кристалл» и «Зимняя корона»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 51,73% матчей.
+Полная сборка: «Прочные сапоги», «Палочка гения», «Райское перо», «Старлиумовая коса», «Священный кристалл» и «Зимняя корона»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 51,23% матчей.

@@ -1,6 +1,6 @@
 ---
 title: "Cecilion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 46.87% win rate, tier C."
+description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 47.42% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/cecilion.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-46.9%
+47.4%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
-2.  **49.6%**![](/images/ranks/Legend.webp)Legend
+2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 -   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Cecilion build
 
@@ -324,16 +324,16 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Cecilion
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Cecilion
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/harley.webp)Harley+1.8%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+1.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/harith.webp)Harith+1.0%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Harith+0.9%](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## Cecilion skins
 
@@ -379,7 +379,7 @@ When the night came, Carmilla nestled in Cecilion's arms above the top tower of 
 
 Who counters Cecilion in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Barats, Zhask, Phoveus and Cyclops.
+Over the last 30 days the toughest opponents are Lolita, Barats, Zhask, Phoveus and Baxia.
 
 How do you play Cecilion?
 
@@ -387,7 +387,7 @@ Level "Bats Feast" first and take the ultimate whenever it is available. Even th
 
 What is Cecilion’s win rate right now?
 
-46.87% at Mythical Glory over the last 7 days and 50.35% across all ranks over 30 days, as of 23 December 2026.
+47.42% at Mythical Glory over the last 7 days and 50.33% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Cecilion play?
 
@@ -395,11 +395,11 @@ Mage, played in the Mid Lane.
 
 Is Cecilion strong in the current meta?
 
-Tier C, #68 of 134 heroes and #19 among mages. In professional games over the last month Cecilion is picked or banned in 5.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.1%) and wins 46.9%.
+Tier C, #68 of 134 heroes and #19 among mages. In professional games over the last month Cecilion is picked or banned in 4.7% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 0.1%) and wins 47.4%.
 
 What is the best build for Cecilion?
 
-A full build: Demon Boots, Clock of Destiny, Enchanted Talisman, Wishing Lantern, Divine Glaive and Concentrated Energy, the Common emblem with Inspire, Bargain Hunter and Temporal Reign and Purify. Ranked players who build Clock of Destiny, Enchanted Talisman and Wishing Lantern first win 54.07% of matches.
+A full build: Demon Boots, Clock of Destiny, Enchanted Talisman, Wishing Lantern, Divine Glaive and Concentrated Energy, the Common emblem with Inspire, Bargain Hunter and Temporal Reign and Purify. Ranked players who build Clock of Destiny, Enchanted Talisman and Wishing Lantern first win 53.69% of matches.
 
 When was Cecilion last changed?
 

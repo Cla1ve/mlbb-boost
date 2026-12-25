@@ -1,6 +1,6 @@
 ---
 title: "Акай MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 43,85% побед, тир D."
+description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 47,23% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/akai.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-43,9%
+47,2%
 
 Выбор
 
-0,1%
+0,2%
 
 Баны
 
-0,4%
+0,3%
 
 Мифическая слава, 7 дней
 
--   [**№109**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№23**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№31**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№107**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№22**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№30**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,3%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+-   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -317,20 +317,20 @@ D
 
 ### Кто контрит Акая
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ### Кого контрит Акай
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### С кем Акай выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/natalia.webp)Наталья+3,7%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/angela.webp)Ангела+3,5%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+2,9%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль+2,5%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/natalia.webp)Наталья+3,9%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/angela.webp)Ангела+3,6%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,7%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/estes.webp)Эстес+2,6%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Акая
 
@@ -438,7 +438,7 @@ D
 
 Кто контрит Акая в MLBB?
 
-За последние 30 дней Акая чаще всего обыгрывают Грейнджер, Харит, Алукард, Сильвана и Нана.
+За последние 30 дней Акая чаще всего обыгрывают Грейнджер, Харит, Алукард, Сильвана и Беатрис.
 
 Как играть за Акая?
 
@@ -446,7 +446,7 @@ D
 
 Какой процент побед у Акая сейчас?
 
-43,85% в Мифической славе за последние 7 дней и 50,27% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+47,23% в Мифической славе за последние 7 дней и 50,26% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Акая?
 
@@ -454,11 +454,11 @@ D
 
 Стоит ли брать Акая в текущей мете?
 
-Тир D, 109-е место из 134 героев и 23-е среди танков. В турнирах за последний месяц Акая берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,4%) и выигрывает 43,9%.
+Тир D, 107-е место из 134 героев и 22-е среди танков. В турнирах за последний месяц Акая берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,9% матчей (бан 0,3%) и выигрывает 47,2%.
 
 Какая сборка на Акая лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Защитный шлем», «Проклятый шлем» и «Бессмертие»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Мимолетное время», «Господство льда» и «Защитный шлем» выигрывают 54,45% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Защитный шлем», «Проклятый шлем» и «Бессмертие»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Мимолетное время», «Господство льда» и «Защитный шлем» выигрывают 54,03% матчей.
 
 Когда последний раз меняли Акая?
 

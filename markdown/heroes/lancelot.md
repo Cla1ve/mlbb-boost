@@ -1,6 +1,6 @@
 ---
 title: "Ланселот MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 47,55% побед, тир D."
+description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 46,43% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lancelot.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,5%
+46,4%
 
 Выбор
 
@@ -25,13 +25,13 @@ D
 
 Баны
 
-2,2%
+1,9%
 
 Мифическая слава, 7 дней
 
--   [**№73**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№75**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№16**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№15**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **43,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **43,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **43,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **43,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ланселота[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
--   [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -300,16 +300,16 @@ D
 
 ### Кто контрит Ланселота
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ### С кем Ланселот выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/angela.webp)Ангела+2,6%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/dori.webp)Дори+2,5%](https://boostmlbb.ru/heroes/dori.html)
--   [![](/images/heroes/wanwan.webp)Ванван+1,9%](https://boostmlbb.ru/heroes/wanwan.html)
--   [![](/images/heroes/melissa.webp)Мелисса+1,8%](https://boostmlbb.ru/heroes/melissa.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,5%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/dori.webp)Дори+1,3%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/melissa.webp)Мелисса+1,2%](https://boostmlbb.ru/heroes/melissa.html)
+-   [![](/images/heroes/wanwan.webp)Ванван+1,1%](https://boostmlbb.ru/heroes/wanwan.html)
 
 ## Скины Ланселота
 
@@ -377,7 +377,7 @@ D
 
 Кто контрит Ланселота в MLBB?
 
-За последние 30 дней Ланселота чаще всего обыгрывают Инь, Атлас, Альфа, Джонсон и Дори.
+За последние 30 дней Ланселота чаще всего обыгрывают Инь, Атлас, Альфа, Джонсон и Эйдора.
 
 Как играть за Ланселота?
 
@@ -385,7 +385,7 @@ D
 
 Какой процент побед у Ланселота сейчас?
 
-47,55% в Мифической славе за последние 7 дней и 44,94% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+46,43% в Мифической славе за последние 7 дней и 45,08% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Ланселота?
 
@@ -393,11 +393,11 @@ D
 
 Стоит ли брать Ланселота в текущей мете?
 
-Тир D, 73-е место из 134 героев и 14-е среди убийц. В турнирах за последний месяц Ланселота берут или банят в 3,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 2,2%) и выигрывает 47,5%.
+Тир D, 75-е место из 134 героев и 15-е среди убийц. В турнирах за последний месяц Ланселота берут или банят в 3,2% игр; в Мифической славе за 7 дней герой попадает в драфт 8,5% матчей (бан 1,9%) и выигрывает 46,4%.
 
 Какая сборка на Ланселота лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Бесконечная битва», «Кираса грубой силы», «Клинок отчаяния» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 49,66% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Бесконечная битва», «Кираса грубой силы», «Клинок отчаяния» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 50,50% матчей.
 
 Когда последний раз меняли Ланселота?
 

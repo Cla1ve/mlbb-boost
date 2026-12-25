@@ -1,6 +1,6 @@
 ---
 title: "Clint MLBB guide: build, combos and counters | MLBB Boost"
-description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 49.75% win rate, tier B."
+description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 49.41% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/clint.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-49.8%
+49.4%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.5%
+0.4%
 
 Mythical Glory, 7 days
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.7%**![](/images/ranks/Epic.webp)Epic
-2.  **50.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -311,10 +311,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+4.2%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/dori.webp)Dori+1.8%](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/roger.webp)Roger+1.6%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/harith.webp)Harith+3.8%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.7%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/yve.webp)Yve+1.6%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/dori.webp)Dori+1.5%](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Clint skins
 
@@ -374,7 +374,7 @@ Level "Quick Draw" first and take the ultimate whenever it is available. Stronge
 
 What is Clint’s win rate right now?
 
-49.75% at Mythical Glory over the last 7 days and 50.04% across all ranks over 30 days, as of 23 December 2026.
+49.41% at Mythical Glory over the last 7 days and 50.07% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Clint play?
 
@@ -382,11 +382,11 @@ Marksman, played in the Gold Lane.
 
 Is Clint strong in the current meta?
 
-Tier B, #32 of 134 heroes and #5 among marksmen. In professional games over the last month Clint is picked or banned in 25.7% of them; at Mythical Glory over 7 days the hero is in the draft of 14.8% of matches (banned in 0.5%) and wins 49.8%.
+Tier B, #32 of 134 heroes and #5 among marksmen. In professional games over the last month Clint is picked or banned in 25.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.0% of matches (banned in 0.4%) and wins 49.4%.
 
 What is the best build for Clint?
 
-A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Impure Rage and Flicker. Ranked players who build Hunter Strike, Endless Battle and Malefic Gun first win 51.72% of matches.
+A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Impure Rage and Flicker. Ranked players who build Hunter Strike, Endless Battle and Malefic Gun first win 51.97% of matches.
 
 When was Clint last changed?
 

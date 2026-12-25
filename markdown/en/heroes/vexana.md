@@ -1,6 +1,6 @@
 ---
 title: "Vexana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 36.23% win rate, tier D."
+description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 38.13% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vexana.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-36.2%
+38.1%
 
 Pick rate
 
@@ -30,8 +30,8 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#123**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#30**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#28**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#31**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#29**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Vexana build
 
@@ -299,10 +299,10 @@ Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+1.6%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.7%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.6%](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/johnson.webp)Johnson+1.5%](https://boostmlbb.ru/en/heroes/johnson.html)
--   [![](/images/heroes/sun.webp)Sun+1.3%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/sun.webp)Sun+1.4%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Vexana skins
 
@@ -412,7 +412,7 @@ Level "Cursed Blast" first and take the ultimate whenever it is available. Stron
 
 What is Vexana’s win rate right now?
 
-36.23% at Mythical Glory over the last 7 days and 49.07% across all ranks over 30 days, as of 23 December 2026.
+38.13% at Mythical Glory over the last 7 days and 49.05% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Vexana play?
 
@@ -420,11 +420,11 @@ Mage, played in the Mid Lane.
 
 Is Vexana strong in the current meta?
 
-Tier D, #123 of 134 heroes and #30 among mages. In professional games over the last month Vexana is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.0%) and wins 36.2%.
+Tier D, #123 of 134 heroes and #31 among mages. In professional games over the last month Vexana is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 1.9% of matches (banned in 0.0%) and wins 38.1%.
 
 What is the best build for Vexana?
 
-A full build: Rapid Boots, Glowing Wand, Lightning Truncheon, Blood Wings, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.58% of matches.
+A full build: Rapid Boots, Glowing Wand, Lightning Truncheon, Blood Wings, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Divine Glaive first win 54.22% of matches.
 
 When was Vexana last changed?
 

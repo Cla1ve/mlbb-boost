@@ -47,9 +47,8 @@ Great Dragon Spear
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/argus.webp)Аргус65,8%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/natalia.webp)Наталья60,0%](https://boostmlbb.ru/heroes/natalia.html#build)
--   [![](/images/heroes/sun.webp)Сан56,0%](https://boostmlbb.ru/heroes/sun.html#build)
+-   [![](/images/heroes/sun.webp)Сан55,7%](https://boostmlbb.ru/heroes/sun.html#build)
 
 ## История
 
@@ -75,4 +74,4 @@ Great Dragon Spear
 
 Каким героям собирать предмет «Копье Великого дракона»?
 
-Предмет есть в популярных сборках 3 героев в рейтинге, среди них Аргус, Наталья и Сан.
+Предмет есть в популярных сборках 2 героев в рейтинге, среди них Наталья и Сан.

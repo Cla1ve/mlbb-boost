@@ -1,6 +1,6 @@
 ---
 title: "Минотавр MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 51,29% побед, тир A."
+description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 52,67% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/minotaur.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-51,3%
+52,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ A
 
 Баны
 
-27,4%
+27,0%
 
 Мифическая слава, 7 дней
 
@@ -61,15 +61,15 @@ A
 
 1.  **55,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **55,0%**![](/images/ranks/Mythic.webp)Мифик
+3.  **54,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Минотавра[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
@@ -312,7 +312,7 @@ A
 
 ### Кто контрит Минотавра
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
 ### Кого контрит Минотавр
 
@@ -322,10 +322,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/saber.webp)Сабер+3,2%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/kalea.webp)Калеа+3,1%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/natalia.webp)Наталья+2,0%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/chou.webp)Чу+1,9%](https://boostmlbb.ru/heroes/chou.html)
+-   [![](/images/heroes/saber.webp)Сабер+3,0%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,8%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,5%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/jawhead.webp)Кусака+1,8%](https://boostmlbb.ru/heroes/jawhead.html)
 
 ## Скины Минотавра
 
@@ -383,7 +383,7 @@ A
 
 Кто контрит Минотавра в MLBB?
 
-За последние 30 дней Минотавра чаще всего обыгрывают Лолита, Сильвана, Хуфра, Циклоп и Одетта.
+За последние 30 дней Минотавра чаще всего обыгрывают Лолита, Хуфра, Сильвана, Циклоп и Одетта.
 
 Как играть за Минотавра?
 
@@ -391,7 +391,7 @@ A
 
 Какой процент побед у Минотавра сейчас?
 
-51,29% в Мифической славе за последние 7 дней и 54,51% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+52,67% в Мифической славе за последние 7 дней и 54,55% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Минотавра?
 
@@ -399,11 +399,11 @@ A
 
 Стоит ли брать Минотавра в текущей мете?
 
-Тир A, 19-е место из 134 героев и 8-е среди танков. В турнирах за последний месяц Минотавра берут или банят в 28,3% игр; в Мифической славе за 7 дней герой попадает в драфт 45,3% матчей (бан 27,4%) и выигрывает 51,3%.
+Тир A, 19-е место из 134 героев и 8-е среди танков. В турнирах за последний месяц Минотавра берут или банят в 28,4% игр; в Мифической славе за 7 дней герой попадает в драфт 44,6% матчей (бан 27,0%) и выигрывает 52,7%.
 
 Какая сборка на Минотавра лучшая?
 
-Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Наплечник наказания», «Оракул» и «Древняя кираса»; эмблема поддержки с талантами «Живучесть», «Второе дыхание» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Господство льда» и «Щит валькирии» выигрывают 60,26% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Наплечник наказания», «Оракул» и «Древняя кираса»; эмблема поддержки с талантами «Живучесть», «Второе дыхание» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Господство льда» и «Щит валькирии» выигрывают 60,12% матчей.
 
 Когда последний раз меняли Минотавра?
 

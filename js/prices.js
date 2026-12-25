@@ -21,7 +21,7 @@ let lastDataStatusMode = 'fallback';
 let lastDataStatusTimestamp = null;
 let lastRenderedPrices = null;
 
-// Последний проверенный fallback с API на 2026-12-24.
+// Последний проверенный fallback с API на 2026-12-25.
 // Он нужен для первого визита, если API временно недоступен и localStorage ещё пуст.
 const LAST_KNOWN_PRICES = [
   {
@@ -124,25 +124,25 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "hero",
         "type_name": "На герое",
-        "price": 125,
+        "price": 120,
         "unit": "star"
       },
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 195,
+        "price": 190,
         "unit": "star"
       },
       {
         "type": "role",
         "type_name": "На роли",
-        "price": 110,
+        "price": 105,
         "unit": "star"
       },
       {
         "type": "standard",
         "type_name": "Стандарт",
-        "price": 100,
+        "price": 95,
         "unit": "star"
       }
     ],
@@ -155,13 +155,13 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "hero",
         "type_name": "На герое",
-        "price": 225,
+        "price": 215,
         "unit": "win"
       },
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 410,
+        "price": 395,
         "unit": "win"
       },
       {
@@ -173,7 +173,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "standard",
         "type_name": "Стандарт",
-        "price": 175,
+        "price": 170,
         "unit": "win"
       }
     ],
@@ -186,13 +186,13 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "hero",
         "type_name": "На герое",
-        "price": 160,
+        "price": 155,
         "unit": "star"
       },
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 290,
+        "price": 280,
         "unit": "star"
       },
       {
@@ -204,7 +204,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "standard",
         "type_name": "Стандарт",
-        "price": 125,
+        "price": 120,
         "unit": "star"
       }
     ],
@@ -217,13 +217,13 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "hero",
         "type_name": "На герое",
-        "price": 170,
+        "price": 165,
         "unit": "star"
       },
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 310,
+        "price": 305,
         "unit": "star"
       },
       {
@@ -235,7 +235,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "standard",
         "type_name": "Стандарт",
-        "price": 140,
+        "price": 135,
         "unit": "star"
       }
     ],
@@ -248,13 +248,13 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "hero",
         "type_name": "На герое",
-        "price": 210,
+        "price": 205,
         "unit": "star"
       },
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 360,
+        "price": 355,
         "unit": "star"
       },
       {
@@ -266,7 +266,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "standard",
         "type_name": "Стандарт",
-        "price": 160,
+        "price": 155,
         "unit": "star"
       }
     ],

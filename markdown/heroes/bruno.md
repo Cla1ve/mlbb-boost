@@ -1,6 +1,6 @@
 ---
 title: "Бруно MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,13% побед, тир A."
+description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 55,73% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/bruno.html
 language: ru
 ---
@@ -11,25 +11,25 @@ language: ru
 
 # Бруно
 
-A
+S
 
 ![](/images/mlbb/filters/marksman.webp)Стрелок![](/images/mlbb/filters/gold.webp)Линия золота
 
 Победы
 
-55,1%
+55,7%
 
 Выбор
 
-3,3%
+3,2%
 
 Баны
 
-19,1%
+19,5%
 
 Мифическая слава, 7 дней
 
--   [**№10**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№8**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№1**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,10 +59,10 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **54,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **54,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **54,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **55,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бруно[Все контрпики](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ A
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -300,7 +300,7 @@ A
 
 ### Кто контрит Бруно
 
-[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 
 ### Кого контрит Бруно
 
@@ -310,10 +310,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+2,6%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+2,6%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/dori.webp)Дори+2,2%](https://boostmlbb.ru/heroes/dori.html)
--   [![](/images/heroes/harith.webp)Харит+2,1%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,5%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/harith.webp)Харит+2,5%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+2,2%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/fanny.webp)Фанни+2,0%](https://boostmlbb.ru/heroes/fanny.html)
 
 ## Скины Бруно
 
@@ -399,7 +399,7 @@ A
 
 Кто контрит Бруно в MLBB?
 
-За последние 30 дней Бруно чаще всего обыгрывают Ванван, Линг, Джой, Фанни и Бенедетта.
+За последние 30 дней Бруно чаще всего обыгрывают Ванван, Линг, Джой, Бенедетта и Фанни.
 
 Как играть за Бруно?
 
@@ -407,7 +407,7 @@ A
 
 Какой процент побед у Бруно сейчас?
 
-55,13% в Мифической славе за последние 7 дней и 55,08% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+55,73% в Мифической славе за последние 7 дней и 55,16% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Бруно?
 
@@ -415,11 +415,11 @@ A
 
 Стоит ли брать Бруно в текущей мете?
 
-Тир A, 10-е место из 134 героев и 1-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 51,8% игр; в Мифической славе за 7 дней герой попадает в драфт 52,5% матчей (бан 19,1%) и выигрывает 55,1%.
+Тир S, 8-е место из 134 героев и 1-е среди стрелков. В турнирах за последний месяц Бруно берут или банят в 53,8% игр; в Мифической славе за 7 дней герой попадает в драфт 51,4% матчей (бан 19,5%) и выигрывает 55,7%.
 
 Какая сборка на Бруно лучшая?
 
-Полная сборка: «Сапоги воина», «Когти Хааса», «Ярость берсерка», «Губительный пулемет», «Говорящий с ветром» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Когти Хааса», «Ярость берсерка» и «Губительный пулемет» выигрывают 62,91% матчей.
+Полная сборка: «Сапоги воина», «Когти Хааса», «Ярость берсерка», «Губительный пулемет», «Говорящий с ветром» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Когти Хааса», «Ярость берсерка» и «Губительный пулемет» выигрывают 63,25% матчей.
 
 Когда последний раз меняли Бруно?
 

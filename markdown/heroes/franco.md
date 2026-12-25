@@ -1,6 +1,6 @@
 ---
 title: "Франко MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 44,06% побед, тир D."
+description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 42,30% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/franco.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,1%
+42,3%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№97**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№20**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№28**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№119**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№24**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№34**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,10 +61,10 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **43,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **43,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **43,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **43,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **42,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **41,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **42,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Франко[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -314,10 +314,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/hanabi.webp)Ханаби+2,0%](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/silvanna.webp)Сильвана+1,8%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,5%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/change.webp)Чан'Э+1,4%](https://boostmlbb.ru/heroes/change.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби+1,9%](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/natalia.webp)Наталья+1,8%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана+1,6%](https://boostmlbb.ru/heroes/silvanna.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+1,4%](https://boostmlbb.ru/heroes/helcurt.html)
 
 ## Скины Франко
 
@@ -373,7 +373,7 @@ D
 
 Какой процент побед у Франко сейчас?
 
-44,06% в Мифической славе за последние 7 дней и 42,95% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+42,30% в Мифической славе за последние 7 дней и 43,01% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Франко?
 
@@ -381,11 +381,11 @@ D
 
 Стоит ли брать Франко в текущей мете?
 
-Тир D, 97-е место из 134 героев и 20-е среди танков. В турнирах за последний месяц Франко берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,6%) и выигрывает 44,1%.
+Тир D, 119-е место из 134 героев и 24-е среди танков. В турнирах за последний месяц Франко берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,6%) и выигрывает 42,3%.
 
 Какая сборка на Франко лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Зимняя корона», «Мимолетное время», «Господство льда», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зимняя корона», «Мимолетное время» и «Господство льда» выигрывают 47,58% матчей.
+Полная сборка: «Сапоги-скороходы», «Зимняя корона», «Мимолетное время», «Господство льда», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зимняя корона», «Мимолетное время» и «Господство льда» выигрывают 47,47% матчей.
 
 Когда последний раз меняли Франко?
 

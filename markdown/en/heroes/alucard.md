@@ -1,6 +1,6 @@
 ---
 title: "Alucard MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 47.93% win rate, tier D."
+description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 47.95% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alucard.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.9%
+48.0%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#98**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#26**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#30**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#23**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#99**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#28**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#32**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -307,10 +307,10 @@ Alucard's scaling ability is too strong in the current patch, so we've reduced h
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/tigreal.webp)Tigreal+2.0%](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/kaja.webp)Kaja+1.4%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/chip.webp)Chip+1.4%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/tigreal.webp)Tigreal+2.1%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/joy.webp)Joy+1.5%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/sora.webp)Sora+1.4%](https://boostmlbb.ru/en/heroes/sora.html)
 
 ## Alucard skins
 
@@ -360,7 +360,7 @@ Level "Whirling Smash" first and take the ultimate whenever it is available. Str
 
 What is Alucard’s win rate right now?
 
-47.93% at Mythical Glory over the last 7 days and 49.45% across all ranks over 30 days, as of 23 December 2026.
+47.95% at Mythical Glory over the last 7 days and 49.46% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Alucard play?
 
@@ -368,11 +368,11 @@ Fighter and assassin, played in the jungle.
 
 Is Alucard strong in the current meta?
 
-Tier D, #98 of 134 heroes and #30 among fighters. In professional games over the last month Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.2%) and wins 47.9%.
+Tier D, #99 of 134 heroes and #32 among fighters. In professional games over the last month Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.2%) and wins 48.0%.
 
 What is the best build for Alucard?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Endless Battle, Blade of Despair and Malefic Roar, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 60.82% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Endless Battle, Blade of Despair and Malefic Roar, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 60.42% of matches.
 
 When was Alucard last changed?
 

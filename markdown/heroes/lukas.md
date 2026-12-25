@@ -1,6 +1,6 @@
 ---
 title: "Лукас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 49,66% побед, тир A."
+description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 50,58% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/lukas.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-49,7%
+50,6%
 
 Выбор
 
@@ -25,13 +25,13 @@ A
 
 Баны
 
-23,2%
+23,9%
 
 Мифическая слава, 7 дней
 
--   [**№24**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№9**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№7**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№6**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,6%**![](/images/ranks/Mythic.webp)Мифик
+2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,7 +72,7 @@ A
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
--   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -356,7 +356,7 @@ A
 
 ### Кто контрит Лукаса
 
-[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### Кого контрит Лукас
 
@@ -366,10 +366,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+3,6%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/floryn.webp)Флорин+2,1%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/phoveus.webp)Фовиус+1,6%](https://boostmlbb.ru/heroes/phoveus.html)
--   [![](/images/heroes/guinevere.webp)Гвиневра+1,6%](https://boostmlbb.ru/heroes/guinevere.html)
+-   [![](/images/heroes/chip.webp)Чип+3,5%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,0%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус+1,3%](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+1,2%](https://boostmlbb.ru/heroes/granger.html)
 
 ## Скины Лукаса
 
@@ -441,7 +441,7 @@ A
 
 Кто контрит Лукаса в MLBB?
 
-За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Хелкарт, Зилонг и Арлотт.
+За последние 30 дней Лукаса чаще всего обыгрывают Линг, Наталья, Хелкарт, Зилонг и Маша.
 
 Как играть за Лукаса?
 
@@ -449,7 +449,7 @@ A
 
 Какой процент побед у Лукаса сейчас?
 
-49,66% в Мифической славе за последние 7 дней и 51,55% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+50,58% в Мифической славе за последние 7 дней и 51,61% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Лукаса?
 
@@ -457,11 +457,11 @@ A
 
 Стоит ли брать Лукаса в текущей мете?
 
-Тир A, 24-е место из 134 героев и 7-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 27,1% игр; в Мифической славе за 7 дней герой попадает в драфт 39,0% матчей (бан 23,2%) и выигрывает 49,7%.
+Тир A, 20-е место из 134 героев и 6-е среди бойцов. В турнирах за последний месяц Лукаса берут или банят в 28,5% игр; в Мифической славе за 7 дней герой попадает в драфт 39,6% матчей (бан 23,9%) и выигрывает 50,6%.
 
 Какая сборка на Лукаса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Наплечник наказания» и «Бессмертие»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 55,33% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Наплечник наказания» и «Бессмертие»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 55,32% матчей.
 
 Когда последний раз меняли Лукаса?
 

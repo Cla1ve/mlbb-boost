@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB mages
 
-33 heroes · Updated 23 December
+33 heroes · Updated 24 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 49.1% of Mythical Glory games over 7 days and is banned in 2.7% of them. The list has 33 heroes, 10 of them in tier S or A.
+Esmeralda, Zhuxin and Alice lead the mages right now. Esmeralda wins 48.9% of Mythical Glory games over 7 days and is banned in 2.4% of them. The list has 33 heroes, 9 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-49.1%
+48.9%
 
 Pick rate
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-2.7%
+2.4%
 
 [
 
@@ -81,15 +81,15 @@ A
 
 Win rate
 
-53.3%
+53.5%
 
 Pick rate
 
-1.1%
+1.0%
 
 Ban rate
 
-3.0%
+2.4%
 
 [
 
@@ -135,7 +135,7 @@ A
 
 Win rate
 
-49.1%
+49.4%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-3.3%
+3.2%
 
 [
 
@@ -203,13 +203,13 @@ Pro
 
 S
 
-49.1%
+48.9%
 
 1.0%
 
-2.7%
+2.4%
 
-70.0%
+68.7%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 A
 
-53.3%
+53.5%
 
-1.1%
+1.0%
 
-3.0%
+2.4%
 
-60.8%
+58.1%
 
 3
 
@@ -231,13 +231,13 @@ A
 
 A
 
-49.1%
+49.4%
 
 1.1%
 
-3.3%
+3.2%
 
-50.8%
+50.0%
 
 4
 
@@ -245,55 +245,55 @@ A
 
 A
 
-52.7%
+52.4%
 
 4.0%
 
-10.9%
+10.8%
 
-28.3%
+30.2%
 
 5
-
-[![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
-
-A
-
-54.9%
-
-1.6%
-
-3.3%
-
-36.9%
-
-6
-
-[![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
-
-A
-
-48.4%
-
-0.7%
-
-0.4%
-
-40.5%
-
-7
 
 [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
 A
 
-48.4%
+48.8%
 
 0.8%
 
-5.5%
+5.0%
 
-35.8%
+37.6%
+
+6
+
+[![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
+
+A
+
+54.7%
+
+1.6%
+
+3.0%
+
+34.7%
+
+7
+
+[![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+
+A
+
+48.6%
+
+0.7%
+
+0.3%
+
+38.9%
 
 8
 
@@ -301,55 +301,55 @@ A
 
 A
 
-52.0%
+52.2%
 
-2.0%
+1.9%
 
 3.9%
 
-27.6%
+29.9%
 
 9
-
-[![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
-
-B
-
-52.5%
-
-0.5%
-
-0.3%
-
-34.4%
-
-10
 
 [![](/images/heroes/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)
 
 A
 
-45.3%
+45.1%
 
 0.4%
 
 0.1%
 
-35.3%
+36.8%
+
+10
+
+[![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+
+B
+
+50.6%
+
+0.5%
+
+0.3%
+
+32.7%
 
 11
 
 [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
-A
+B
 
-47.1%
+47.9%
 
 0.7%
 
-2.8%
+3.1%
 
-29.5%
+29.2%
 
 12
 
@@ -357,7 +357,7 @@ A
 
 B
 
-40.1%
+41.4%
 
 0.8%
 
@@ -367,31 +367,31 @@ B
 
 13
 
-[![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
-
-B
-
-51.7%
-
-1.9%
-
-41.0%
-
-—
-
-14
-
 [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 
 B
 
-48.5%
+48.8%
 
 0.2%
 
 0.1%
 
-18.3%
+19.2%
+
+14
+
+[![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+
+B
+
+51.2%
+
+1.7%
+
+39.7%
+
+—
 
 15
 
@@ -399,7 +399,7 @@ B
 
 B
 
-55.0%
+52.6%
 
 0.2%
 
@@ -409,31 +409,31 @@ B
 
 16
 
-[![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
-
-C
-
-49.3%
-
-0.5%
-
-0.2%
-
-10.3%
-
-17
-
 [![](/images/heroes/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
 
 C
 
-48.3%
+47.6%
 
 0.7%
 
 0.2%
 
-8.4%
+8.9%
+
+17
+
+[![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+
+C
+
+51.1%
+
+0.5%
+
+0.2%
+
+9.5%
 
 18
 
@@ -441,11 +441,11 @@ C
 
 C
 
-52.4%
+52.8%
 
 1.8%
 
-3.0%
+2.6%
 
 0.1%
 
@@ -455,29 +455,15 @@ C
 
 C
 
-46.9%
+47.4%
 
 0.6%
 
 0.1%
 
-5.0%
+4.7%
 
 20
-
-[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
-
-D
-
-56.3%
-
-0.7%
-
-0.6%
-
-0.1%
-
-21
 
 [![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
@@ -487,27 +473,27 @@ D
 
 1.2%
 
-1.9%
+1.8%
 
 0.5%
+
+21
+
+[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+
+D
+
+55.7%
+
+0.7%
+
+0.4%
+
+0.1%
 
 22
 
 [![](/images/heroes/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
-
-D
-
-50.6%
-
-0.1%
-
-0.0%
-
-2.7%
-
-23
-
-[![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
 D
 
@@ -517,29 +503,57 @@ D
 
 0.0%
 
-0.3%
+2.4%
+
+23
+
+[![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
+
+D
+
+46.8%
+
+0.2%
+
+0.2%
+
+0.6%
 
 24
+
+[![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
+
+D
+
+49.6%
+
+0.3%
+
+0.0%
+
+0.3%
+
+25
 
 [![](/images/heroes/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 D
 
-46.7%
+43.9%
 
 0.1%
 
 0.0%
 
-0.8%
+0.7%
 
-25
+26
 
 [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 D
 
-43.1%
+42.5%
 
 0.1%
 
@@ -547,27 +561,13 @@ D
 
 0.6%
 
-26
-
-[![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
-
-D
-
-43.9%
-
-0.2%
-
-0.2%
-
-0.7%
-
 27
 
-[![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
+[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 
 D
 
-45.7%
+48.4%
 
 0.1%
 
@@ -577,11 +577,11 @@ D
 
 28
 
-[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+[![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
 
 D
 
-47.2%
+44.8%
 
 0.1%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-45.5%
+45.4%
 
 0.1%
 
@@ -605,45 +605,45 @@ D
 
 30
 
-[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
+[![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 D
 
-36.2%
+44.4%
 
 0.2%
 
 0.0%
 
-0.4%
+0.0%
 
 31
+
+[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
+
+D
+
+38.1%
+
+0.2%
+
+0.0%
+
+0.3%
+
+32
 
 [![](/images/heroes/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)
 
 D
 
-40.5%
+41.0%
 
 0.2%
 
 0.0%
 
 0.2%
-
-32
-
-[![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
-
-D
-
-42.0%
-
-0.1%
-
-0.0%
-
-0.0%
 
 33
 
@@ -651,7 +651,7 @@ D
 
 D
 
-41.1%
+38.1%
 
 0.1%
 
@@ -661,24 +661,24 @@ D
 
 ## What they build most
 
--   [![](/images/mlbb/items/3105.webp)Glowing Wand20 of 33](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [![](/images/mlbb/items/3101.webp)Divine Glaive13 of 33](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [![](/images/mlbb/items/2014.webp)Sky Piercer10 of 33](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [![](/images/mlbb/items/3110.webp)Lightning Truncheon9 of 33](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [![](/images/mlbb/items/3111.webp)Genius Wand7 of 33](https://boostmlbb.ru/en/items/genius-wand.html)
--   [![](/images/mlbb/items/2106.webp)Enchanted Talisman6 of 33](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+-   [![](/images/mlbb/items/3105.webp)Glowing Wand23 of 33](https://boostmlbb.ru/en/items/glowing-wand.html)
+-   [![](/images/mlbb/items/3101.webp)Divine Glaive16 of 33](https://boostmlbb.ru/en/items/divine-glaive.html)
+-   [![](/images/mlbb/items/2014.webp)Sky Piercer8 of 33](https://boostmlbb.ru/en/items/sky-piercer.html)
+-   [![](/images/mlbb/items/3110.webp)Lightning Truncheon8 of 33](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+-   [![](/images/mlbb/items/2106.webp)Enchanted Talisman7 of 33](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+-   [![](/images/mlbb/items/2112.webp)Wishing Lantern6 of 33](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
-The three core items of every hero’s most common build. Spell: Flicker on 22 and Flameshot on 6. Mage on 16, Assassin on 11.
+The three core items of every hero’s most common build. Spell: Flicker on 22 and Flameshot on 6. Mage on 18, Assassin on 9.
 
 ## Who to pick solo
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
 1.  [![](/images/heroes/valir.webp)Valir53.7%](https://boostmlbb.ru/en/heroes/valir.html)
-2.  [![](/images/heroes/zhask.webp)Zhask53.0%](https://boostmlbb.ru/en/heroes/zhask.html)
-3.  [![](/images/heroes/gord.webp)Gord52.4%](https://boostmlbb.ru/en/heroes/gord.html)
-4.  [![](/images/heroes/bane.webp)Bane52.3%](https://boostmlbb.ru/en/heroes/bane.html)
-5.  [![](/images/heroes/xavier.webp)Xavier52.2%](https://boostmlbb.ru/en/heroes/xavier.html)
+2.  [![](/images/heroes/zhask.webp)Zhask52.9%](https://boostmlbb.ru/en/heroes/zhask.html)
+3.  [![](/images/heroes/xavier.webp)Xavier52.4%](https://boostmlbb.ru/en/heroes/xavier.html)
+4.  [![](/images/heroes/gord.webp)Gord52.3%](https://boostmlbb.ru/en/heroes/gord.html)
+5.  [![](/images/heroes/bane.webp)Bane52.3%](https://boostmlbb.ru/en/heroes/bane.html)
 6.  [![](/images/heroes/lunox.webp)Lunox52.0%](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Who beats mages
@@ -696,7 +696,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mage in MLBB right now?
 
-Esmeralda: tier S, 49.1% win rate, banned in 2.7% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 23 December 2026.
+Esmeralda: tier S, 48.9% win rate, banned in 2.4% of Mythical Glory games over 7 days. Zhuxin and Alice follow. Data as of 24 December 2026.
 
 Which of the mages should a beginner pick?
 
@@ -704,12 +704,12 @@ Zetian, Dori and Vale are the easiest to play: their difficulty on the in-game h
 
 Which mages get banned most?
 
-Dori (41.0%), Xavier (10.9%) and Valir (5.5%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Dori (39.7%), Xavier (10.8%) and Valir (5.0%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mages are there in Mobile Legends?
 
-33 of 134 heroes as of 23 December 2026. The list has every hero with the Mage role.
+33 of 134 heroes as of 24 December 2026. The list has every hero with the Mage role.
 
 Which items do mages build most often?
 
-The most common builds most often include Glowing Wand (20 of 33), Divine Glaive (13 of 33) and Sky Piercer (10 of 33). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Glowing Wand (23 of 33), Divine Glaive (16 of 33) and Sky Piercer (8 of 33). Every hero’s full build is on its page, in the Build tab.

@@ -63,13 +63,13 @@ In party 185 ₽/⭐
 
 ### Legend
 
-Standard 100 ₽/⭐
+Standard 95 ₽/⭐
 
-Role 110 ₽/⭐
+Role 105 ₽/⭐
 
-On hero 125 ₽/⭐
+On hero 120 ₽/⭐
 
-In party 195 ₽/⭐
+In party 190 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=legend-5&fs=1)
 
@@ -77,13 +77,13 @@ In party 195 ₽/⭐
 
 ### Mythic placement
 
-Standard175 ₽/win
+Standard170 ₽/win
 
 Role195 ₽/win
 
-On hero225 ₽/win
+On hero215 ₽/win
 
-In party410 ₽/win
+In party395 ₽/win
 
 [Calculate order](https://boostmlbb.ru/en/order.html)
 
@@ -91,13 +91,13 @@ In party410 ₽/win
 
 ### Mythic
 
-Standard 125 ₽/⭐
+Standard 120 ₽/⭐
 
 Role 140 ₽/⭐
 
-On hero 160 ₽/⭐
+On hero 155 ₽/⭐
 
-In party 290 ₽/⭐
+In party 280 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=mythic&fs=0)
 
@@ -105,13 +105,13 @@ In party 290 ₽/⭐
 
 ### Mythic Honor
 
-Standard 140 ₽/⭐
+Standard 135 ₽/⭐
 
 Role 150 ₽/⭐
 
-On hero 170 ₽/⭐
+On hero 165 ₽/⭐
 
-In party 310 ₽/⭐
+In party 305 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=honor&fs=25)
 
@@ -119,13 +119,13 @@ In party 310 ₽/⭐
 
 ### Mythic Glory
 
-Standard 160 ₽/⭐
+Standard 155 ₽/⭐
 
 Role 170 ₽/⭐
 
-On hero 210 ₽/⭐
+On hero 205 ₽/⭐
 
-In party 360 ₽/⭐
+In party 355 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=glory&fs=50)
 

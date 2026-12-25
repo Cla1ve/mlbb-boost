@@ -1,6 +1,6 @@
 ---
 title: "Kalea MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 59.28% win rate, tier S."
+description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 58.29% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/kalea.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-59.3%
+58.3%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-50.5%
+48.6%
 
 Mythical Glory, 7 days
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
 2.  **51.3%**![](/images/ranks/Legend.webp)Legend
-3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kalea[All counters](https://boostmlbb.ru/#draft)
@@ -382,16 +382,16 @@ Slightly reduced the cast frequency of her control and mobility skills, and adju
 
 ### Who Kalea counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ### Best teammates for Kalea
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+9.6%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/floryn.webp)Floryn+7.0%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/marcel.webp)Marcel+5.2%](https://boostmlbb.ru/en/heroes/marcel.html)
--   [![](/images/heroes/estes.webp)Estes+5.1%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/diggie.webp)Diggie+9.7%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/floryn.webp)Floryn+6.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Estes+5.2%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/marcel.webp)Marcel+4.9%](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ## Kalea skins
 
@@ -467,7 +467,7 @@ Level "Tidal Strike" first and take the ultimate whenever it is available. Stron
 
 What is Kalea’s win rate right now?
 
-59.28% at Mythical Glory over the last 7 days and 51.53% across all ranks over 30 days, as of 23 December 2026.
+58.29% at Mythical Glory over the last 7 days and 51.54% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Kalea play?
 
@@ -475,11 +475,11 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #3 of 134 heroes and #2 among fighters. In professional games over the last month Kalea is picked or banned in 82.3% of them; at Mythical Glory over 7 days the hero is in the draft of 64.7% of matches (banned in 50.5%) and wins 59.3%.
+Tier S, #3 of 134 heroes and #2 among fighters. In professional games over the last month Kalea is picked or banned in 83.2% of them; at Mythical Glory over 7 days the hero is in the draft of 62.1% of matches (banned in 48.6%) and wins 58.3%.
 
 What is the best build for Kalea?
 
-A full build: Rapid Boots, Dominance Ice, Fleeting Time, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Vitality, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Oracle, Flask of the Oasis and Guardian Helmet first win 54.91% of matches.
+A full build: Rapid Boots, Dominance Ice, Fleeting Time, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Vitality, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Oracle, Flask of the Oasis and Guardian Helmet first win 54.61% of matches.
 
 When was Kalea last changed?
 

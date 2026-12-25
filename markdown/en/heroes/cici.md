@@ -1,6 +1,6 @@
 ---
 title: "Cici MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 46.05% win rate, tier B."
+description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 45.69% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-46.0%
+45.7%
 
 Pick rate
 
@@ -333,15 +333,15 @@ Cici's Delight stacks decay gradually when not dealing damage, granting her Move
 
 ### Who Cici counters
 
-[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
+[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 
 ### Best teammates for Cici
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.7%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/sun.webp)Sun+2.4%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.9%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/alice.webp)Alice+2.6%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+2.5%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/sun.webp)Sun+2.5%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/alpha.webp)Alpha+1.6%](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Cici skins
@@ -470,19 +470,19 @@ Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Strong
 
 What is Cici’s win rate right now?
 
-46.05% at Mythical Glory over the last 7 days and 48.58% across all ranks over 30 days, as of 23 December 2026.
+45.69% at Mythical Glory over the last 7 days and 48.56% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Cici play?
 
-Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (53%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (54%) of the hero's picks over 60 days.
 
 Is Cici strong in the current meta?
 
-Tier B, #34 of 134 heroes and #10 among fighters. In professional games over the last month Cici is picked or banned in 28.5% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.1%) and wins 46.0%.
+Tier B, #34 of 134 heroes and #10 among fighters. In professional games over the last month Cici is picked or banned in 27.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.1%) and wins 45.7%.
 
 What is the best build for Cici?
 
-A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Oracle and Malefic Roar, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Brute Force Breastplate and Hunter Strike first win 57.17% of matches.
+A full build: Rapid Boots, War Axe, Brute Force Breastplate, Hunter Strike, Oracle and Malefic Roar, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build War Axe, Brute Force Breastplate and Hunter Strike first win 56.77% of matches.
 
 When was Cici last changed?
 

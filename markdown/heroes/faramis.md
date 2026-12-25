@@ -1,6 +1,6 @@
 ---
 title: "Фарамис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 43,08% побед, тир D."
+description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 42,55% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/faramis.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-43,1%
+42,5%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№103**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№25**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№30**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№101**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№26**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№28**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 -   [**№24**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,10 +61,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фарамиса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -81,7 +81,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Фарамиса
 
@@ -328,10 +328,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kaja.webp)Кайя+2,9%](https://boostmlbb.ru/heroes/kaja.html)
--   [![](/images/heroes/saber.webp)Сабер+2,4%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/floryn.webp)Флорин+2,2%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Эстес+2,1%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/kaja.webp)Кайя+2,5%](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,2%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,1%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,1%](https://boostmlbb.ru/heroes/angela.html)
 
 ## Скины Фарамиса
 
@@ -401,7 +401,7 @@ D
 
 Какой процент побед у Фарамиса сейчас?
 
-43,08% в Мифической славе за последние 7 дней и 50,14% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+42,55% в Мифической славе за последние 7 дней и 50,13% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Фарамиса?
 
@@ -409,11 +409,11 @@ D
 
 Стоит ли брать Фарамиса в текущей мете?
 
-Тир D, 103-е место из 134 героев и 25-е среди магов. В турнирах за последний месяц Фарамиса берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,1%) и выигрывает 43,1%.
+Тир D, 101-е место из 134 героев и 26-е среди магов. В турнирах за последний месяц Фарамиса берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 0,9% матчей (бан 0,1%) и выигрывает 42,5%.
 
 Какая сборка на Фарамиса лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Фонарь желаний», «Пылающий жезл», «Палочка гения», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Пылающий жезл», «Священный кристалл» и «Кровавые крылья» выигрывают 56,95% матчей.
+Полная сборка: «Сапоги заклинателя», «Фонарь желаний», «Пылающий жезл», «Палочка гения», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Очищение». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Кровавые крылья» выигрывают 58,07% матчей.
 
 Когда последний раз меняли Фарамиса?
 

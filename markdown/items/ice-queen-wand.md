@@ -1,6 +1,6 @@
 ---
 title: "Жезл снежной королевы в MLBB: цена 2040, сборка и эффект | MLBB Boost"
-description: "Жезл снежной королевы (Ice Queen Wand) в Mobile Legends: 2 040 золота, +60 магическая сила, +10% вампиризм навыков, +300 ОЗ. Собирают Чжусинь, Валир и Лилия."
+description: "Жезл снежной королевы (Ice Queen Wand) в Mobile Legends: 2 040 золота, +60 магическая сила, +10% вампиризм навыков, +300 ОЗ. Собирают Чжусинь, Валир и Горд."
 canonical: https://boostmlbb.ru/items/ice-queen-wand.html
 language: ru
 ---
@@ -48,12 +48,10 @@ Ice Queen Wand
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь56,7%](https://boostmlbb.ru/heroes/zhuxin.html#build)
--   [![](/images/heroes/valir.webp)Валир59,0%](https://boostmlbb.ru/heroes/valir.html#build)
--   [![](/images/heroes/lylia.webp)Лилия53,4%](https://boostmlbb.ru/heroes/lylia.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль59,1%](https://boostmlbb.ru/heroes/rafaela.html#build)
--   [![](/images/heroes/gord.webp)Горд55,4%](https://boostmlbb.ru/heroes/gord.html#build)
--   [![](/images/heroes/x-borg.webp)Икс.Борг58,5%](https://boostmlbb.ru/heroes/x-borg.html#build)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь57,0%](https://boostmlbb.ru/heroes/zhuxin.html#build)
+-   [![](/images/heroes/valir.webp)Валир58,8%](https://boostmlbb.ru/heroes/valir.html#build)
+-   [![](/images/heroes/gord.webp)Горд55,1%](https://boostmlbb.ru/heroes/gord.html#build)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг58,9%](https://boostmlbb.ru/heroes/x-borg.html#build)
 
 ## Изменения в патчах
 
@@ -93,4 +91,4 @@ Ice Queen Wand
 
 Каким героям собирать предмет «Жезл снежной королевы»?
 
-Предмет есть в популярных сборках 6 героев в рейтинге, среди них Чжусинь, Валир, Лилия, Рафаэль, Горд и Икс.Борг.
+Предмет есть в популярных сборках 4 героев в рейтинге, среди них Чжусинь, Валир, Горд и Икс.Борг.

@@ -1,6 +1,6 @@
 ---
 title: "Alpha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 35.21% win rate, tier D."
+description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 37.39% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alpha.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-35.2%
+37.4%
 
 Pick rate
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.1%**![](/images/ranks/Epic.webp)Epic
-2.  **47.7%**![](/images/ranks/Legend.webp)Legend
-3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **47.5%**![](/images/ranks/Legend.webp)Legend
+3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alpha[All counters](https://boostmlbb.ru/#draft)
@@ -311,8 +311,8 @@ Alpha's early-game laning was relatively weak, so we've adjusted his Passive to 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+1.9%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+2.2%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.9%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/johnson.webp)Johnson+1.7%](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/atlas.webp)Atlas+1.7%](https://boostmlbb.ru/en/heroes/atlas.html)
 
@@ -396,7 +396,7 @@ Level "Force Swing" first and take the ultimate whenever it is available. Strong
 
 What is Alpha’s win rate right now?
 
-35.21% at Mythical Glory over the last 7 days and 48.19% across all ranks over 30 days, as of 23 December 2026.
+37.39% at Mythical Glory over the last 7 days and 48.13% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Alpha play?
 
@@ -404,11 +404,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Alpha strong in the current meta?
 
-Tier D, #94 of 134 heroes and #28 among fighters. In professional games over the last month Alpha is picked or banned in 1.4% of them; at Mythical Glory over 7 days the hero is in the draft of 0.6% of matches (banned in 0.0%) and wins 35.2%.
+Tier D, #94 of 134 heroes and #28 among fighters. In professional games over the last month Alpha is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.0%) and wins 37.4%.
 
 What is the best build for Alpha?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Blade of Despair, Sky Piercer and Rose Gold Meteor, the Fighter emblem with Thrill, Festival of Blood and Killing Spree and Retribution. Ranked players who build War Axe, Sky Piercer and Queen's Wings first win 53.86% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Blade of Despair, Sky Piercer and Rose Gold Meteor, the Fighter emblem with Thrill, Festival of Blood and Killing Spree and Retribution. Ranked players who build War Axe, Sky Piercer and Queen's Wings first win 53.15% of matches.
 
 When was Alpha last changed?
 

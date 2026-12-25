@@ -48,16 +48,16 @@ Haas's Claws
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/bruno.webp)Бруно62,9%](https://boostmlbb.ru/heroes/bruno.html#build)
--   [![](/images/heroes/masha.webp)Маша62,3%](https://boostmlbb.ru/heroes/masha.html#build)
+-   [![](/images/heroes/bruno.webp)Бруно63,3%](https://boostmlbb.ru/heroes/bruno.html#build)
+-   [![](/images/heroes/masha.webp)Маша60,3%](https://boostmlbb.ru/heroes/masha.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса63,0%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
--   [![](/images/heroes/ling.webp)Линг58,1%](https://boostmlbb.ru/heroes/ling.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван62,5%](https://boostmlbb.ru/heroes/wanwan.html#build)
--   [![](/images/heroes/layla.webp)Лейла54,1%](https://boostmlbb.ru/heroes/layla.html#build)
--   [![](/images/heroes/roger.webp)Роджер56,2%](https://boostmlbb.ru/heroes/roger.html#build)
--   [![](/images/heroes/irithel.webp)Иритель58,7%](https://boostmlbb.ru/heroes/irithel.html#build)
--   [![](/images/heroes/zilong.webp)Зилонг52,2%](https://boostmlbb.ru/heroes/zilong.html#build)
+-   [![](/images/heroes/ling.webp)Линг58,6%](https://boostmlbb.ru/heroes/ling.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван60,6%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Роджер56,3%](https://boostmlbb.ru/heroes/roger.html#build)
+-   [![](/images/heroes/irithel.webp)Иритель58,5%](https://boostmlbb.ru/heroes/irithel.html#build)
+-   [![](/images/heroes/layla.webp)Лейла53,9%](https://boostmlbb.ru/heroes/layla.html#build)
+-   [![](/images/heroes/zilong.webp)Зилонг52,4%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## История
 

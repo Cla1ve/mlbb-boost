@@ -1,6 +1,6 @@
 ---
 title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 48.64% win rate, tier S."
+description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 48.35% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
 ---
@@ -11,13 +11,13 @@ language: en
 
 # Masha
 
-S
+A
 
 ![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/fighter.webp)Fighter![](/images/mlbb/filters/exp.webp)EXP Lane![](/images/mlbb/filters/roam.webp)Roampro
 
 Win rate
 
-48.6%
+48.4%
 
 Pick rate
 
@@ -25,14 +25,14 @@ Pick rate
 
 Ban rate
 
-13.1%
+12.0%
 
 Mythical Glory, 7 days
 
--   [**#11**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#12**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#4**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#5**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#5**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#6**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#6**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,16 +63,16 @@ Mythical Glory, 7 days
 
 1.  **54.9%**![](/images/ranks/Epic.webp)Epic
 2.  **54.8%**![](/images/ranks/Legend.webp)Legend
-3.  **56.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **58.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **56.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **58.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **59.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Masha[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
 -   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
--   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 -   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
+[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
 ## Masha build
 
@@ -339,20 +339,20 @@ To improve Masha's lane clear and help her push minion waves faster, we've moved
 
 ### Who counters Masha
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Who Masha counters
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ### Best teammates for Masha
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+2.0%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/saber.webp)Saber+2.0%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/xavier.webp)Xavier+1.7%](https://boostmlbb.ru/en/heroes/xavier.html)
--   [![](/images/heroes/freya.webp)Freya+1.7%](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/freya.webp)Freya+2.2%](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/saber.webp)Saber+2.1%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.9%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## Masha skins
 
@@ -380,7 +380,7 @@ She used her own cloth to bind the wounds sustained by the bears and placed them
 
 Who counters Masha in MLBB?
 
-Over the last 30 days the toughest opponents are Lesley, Aamon, Eudora, Cici and Johnson.
+Over the last 30 days the toughest opponents are Lesley, Aamon, Cici, Eudora and Johnson.
 
 How do you play Masha?
 
@@ -388,7 +388,7 @@ Level "Feral Swipe" first and take the ultimate whenever it is available. Even t
 
 What is Masha’s win rate right now?
 
-48.64% at Mythical Glory over the last 7 days and 58.00% across all ranks over 30 days, as of 23 December 2026.
+48.35% at Mythical Glory over the last 7 days and 57.89% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Masha play?
 
@@ -396,11 +396,11 @@ Tank and fighter, played in the EXP Lane. In professional games the hero also go
 
 Is Masha strong in the current meta?
 
-Tier S, #11 of 134 heroes and #5 among tanks. In professional games over the last month Masha is picked or banned in 61.0% of them; at Mythical Glory over 7 days the hero is in the draft of 17.8% of matches (banned in 13.1%) and wins 48.6%.
+Tier A, #12 of 134 heroes and #6 among tanks. In professional games over the last month Masha is picked or banned in 57.6% of them; at Mythical Glory over 7 days the hero is in the draft of 16.6% of matches (banned in 12.0%) and wins 48.4%.
 
 What is the best build for Masha?
 
-A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Sea Halberd and Demon Hunter Sword, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 60.73% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Sea Halberd and Demon Hunter Sword, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 59.60% of matches.
 
 When was Masha last changed?
 

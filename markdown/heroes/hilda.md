@@ -1,6 +1,6 @@
 ---
 title: "Хильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 46,67% побед, тир D."
+description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 42,87% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hilda.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-46,7%
+42,9%
 
 Выбор
 
-0,0%
+0,1%
 
 Баны
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№89**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№25**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№17**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№92**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,3%**![](/images/ranks/Mythic.webp)Мифик
+1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -81,7 +81,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Сборка на Хильду
 
@@ -366,10 +366,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
+-   [![](/images/heroes/natalia.webp)Наталья+2,4%](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана+2,4%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+2,0%](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/yin.webp)Инь+1,9%](https://boostmlbb.ru/heroes/yin.html)
--   [![](/images/heroes/natalia.webp)Наталья+1,8%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,1%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,9%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Хильды
 
@@ -429,7 +429,7 @@ D
 
 Какой процент побед у Хильды сейчас?
 
-46,67% в Мифической славе за последние 7 дней и 50,68% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+42,87% в Мифической славе за последние 7 дней и 50,63% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Хильды?
 
@@ -437,11 +437,11 @@ D
 
 Стоит ли брать Хильду в текущей мете?
 
-Тир D, 89-е место из 134 героев и 17-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 0,5% матчей (бан 0,1%) и выигрывает 46,7%.
+Тир D, 92-е место из 134 героев и 18-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,7% игр; в Мифической славе за 7 дней герой попадает в драфт 0,6% матчей (бан 0,1%) и выигрывает 42,9%.
 
 Какая сборка на Хильду лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Трепет», «Благословение природы» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Оракул» выигрывают 58,01% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Трепет», «Благословение природы» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Оракул» выигрывают 57,28% матчей.
 
 Когда последний раз меняли Хильду?
 

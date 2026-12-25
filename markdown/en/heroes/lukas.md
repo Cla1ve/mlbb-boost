@@ -1,6 +1,6 @@
 ---
 title: "Lukas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 49.66% win rate, tier A."
+description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 50.58% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lukas.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.7%
+50.6%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-23.2%
+23.9%
 
 Mythical Glory, 7 days
 
--   [**#24**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#20**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#7**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#6**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.6%**![](/images/ranks/Epic.webp)Epic
-2.  **52.2%**![](/images/ranks/Legend.webp)Legend
-3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
+2.  **52.3%**![](/images/ranks/Legend.webp)Legend
+3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -356,7 +356,7 @@ To improve Sacred Beast's viability in the current meta, we've increased his sus
 
 ### Who counters Lukas
 
-[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 
 ### Who Lukas counters
 
@@ -366,10 +366,10 @@ To improve Sacred Beast's viability in the current meta, we've increased his sus
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+3.6%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/floryn.webp)Floryn+2.1%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/phoveus.webp)Phoveus+1.6%](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/guinevere.webp)Guinevere+1.6%](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/chip.webp)Chip+3.5%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus+1.3%](https://boostmlbb.ru/en/heroes/phoveus.html)
+-   [![](/images/heroes/granger.webp)Granger+1.2%](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## Lukas skins
 
@@ -441,7 +441,7 @@ In front of the emblem of the sun and sword was a golden-horned beast with its h
 
 Who counters Lukas in MLBB?
 
-Over the last 30 days the toughest opponents are Ling, Natalia, Helcurt, Zilong and Arlott.
+Over the last 30 days the toughest opponents are Ling, Natalia, Helcurt, Zilong and Masha.
 
 How do you play Lukas?
 
@@ -449,7 +449,7 @@ Level "Flash Combo" first and take the ultimate whenever it is available. Strong
 
 What is Lukas’s win rate right now?
 
-49.66% at Mythical Glory over the last 7 days and 51.55% across all ranks over 30 days, as of 23 December 2026.
+50.58% at Mythical Glory over the last 7 days and 51.61% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Lukas play?
 
@@ -457,11 +457,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Lukas strong in the current meta?
 
-Tier A, #24 of 134 heroes and #7 among fighters. In professional games over the last month Lukas is picked or banned in 27.1% of them; at Mythical Glory over 7 days the hero is in the draft of 39.0% of matches (banned in 23.2%) and wins 49.7%.
+Tier A, #20 of 134 heroes and #6 among fighters. In professional games over the last month Lukas is picked or banned in 28.5% of them; at Mythical Glory over 7 days the hero is in the draft of 39.6% of matches (banned in 23.9%) and wins 50.6%.
 
 What is the best build for Lukas?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Chastise Pauldron and Immortality, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 55.33% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Chastise Pauldron and Immortality, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 55.32% of matches.
 
 When was Lukas last changed?
 

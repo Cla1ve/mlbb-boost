@@ -1,6 +1,6 @@
 ---
 title: "Best MLBB tanks: ranking for December 2026 | MLBB Boost"
-description: "Ranking of tanks in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Carmilla, Atlas and Esmeralda lead."
+description: "Ranking of tanks in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Carmilla, Atlas and Uranus lead."
 canonical: https://boostmlbb.ru/en/heroes/best-tank.html
 language: en
 ---
@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB tanks
 
-25 heroes · Updated 23 December
+25 heroes · Updated 24 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Carmilla, Atlas and Esmeralda lead the tanks right now. Carmilla wins 47.0% of Mythical Glory games over 7 days and is banned in 39.7% of them. The list has 25 heroes, 9 of them in tier S or A.
+Carmilla, Atlas and Uranus lead the tanks right now. Carmilla wins 47.3% of Mythical Glory games over 7 days and is banned in 39.7% of them. The list has 25 heroes, 9 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-47.0%
+47.3%
 
 Pick rate
 
@@ -81,15 +81,15 @@ S
 
 Win rate
 
-55.1%
+54.1%
 
 Pick rate
 
-1.1%
+1.0%
 
 Ban rate
 
-9.7%
+8.3%
 
 [
 
@@ -125,35 +125,27 @@ Tank
 
 Flicker
 
-[![](/images/heroes/art/esmeralda.webp)](https://boostmlbb.ru/en/heroes/esmeralda.html)
+[![](/images/heroes/art/uranus.webp)](https://boostmlbb.ru/en/heroes/uranus.html)
 
 3
 
-### [Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
+### [Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 S
 
 Win rate
 
-49.1%
+54.8%
 
 Pick rate
 
-1.0%
+0.7%
 
 Ban rate
 
-2.7%
+1.1%
 
 [
-
-![](/images/mlbb/items/2106.webp)
-
-Enchanted Talisman
-
-
-
-](https://boostmlbb.ru/en/items/enchanted-talisman.html)[
 
 ![](/images/mlbb/items/3204.webp)
 
@@ -169,15 +161,23 @@ Dominance Ice
 
 
 
-](https://boostmlbb.ru/en/items/dominance-ice.html)
+](https://boostmlbb.ru/en/items/dominance-ice.html)[
 
-![](/images/mlbb/emblems/20008.webp)
+![](/images/mlbb/items/3212.webp)
 
-Support
+Chastise Pauldron
 
-![](/images/mlbb/spells/20190.webp)
 
-Vengeance
+
+](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
 
 ## All tanks ranked
 
@@ -203,13 +203,13 @@ Pro
 
 S
 
-47.0%
+47.3%
 
 1.7%
 
 39.7%
 
-67.5%
+67.8%
 
 2
 
@@ -217,69 +217,69 @@ S
 
 S
 
-55.1%
+54.1%
+
+1.0%
+
+8.3%
+
+81.2%
+
+3
+
+[![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
+
+S
+
+54.8%
+
+0.7%
 
 1.1%
 
-9.7%
+68.7%
 
-79.7%
-
-3
+4
 
 [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 S
 
-49.1%
+48.9%
 
 1.0%
 
-2.7%
+2.4%
 
-70.0%
-
-4
-
-[![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
-
-A
-
-55.9%
-
-0.8%
-
-1.3%
-
-66.9%
+68.7%
 
 5
-
-[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
-
-S
-
-48.6%
-
-0.5%
-
-13.1%
-
-61.0%
-
-6
 
 [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 A
 
-44.0%
+45.1%
 
-1.7%
+1.6%
 
-25.9%
+26.6%
 
-49.8%
+50.6%
+
+6
+
+[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
+
+A
+
+48.4%
+
+0.5%
+
+12.0%
+
+57.6%
 
 7
 
@@ -287,13 +287,13 @@ A
 
 A
 
-49.1%
+49.4%
 
 1.1%
 
-3.3%
+3.2%
 
-50.8%
+50.0%
 
 8
 
@@ -301,13 +301,13 @@ A
 
 A
 
-51.3%
+52.7%
 
 1.8%
 
-27.4%
+27.0%
 
-28.3%
+28.4%
 
 9
 
@@ -315,13 +315,13 @@ A
 
 A
 
-48.8%
+48.5%
 
 0.5%
 
-0.6%
+0.5%
 
-38.6%
+38.4%
 
 10
 
@@ -329,13 +329,13 @@ A
 
 B
 
-51.3%
+50.8%
 
 0.6%
 
-3.3%
+3.5%
 
-21.1%
+20.9%
 
 11
 
@@ -343,13 +343,13 @@ B
 
 B
 
-51.4%
+49.9%
 
 0.1%
 
 0.1%
 
-20.9%
+20.6%
 
 12
 
@@ -357,13 +357,13 @@ B
 
 C
 
-53.9%
+53.6%
 
 1.4%
 
-17.0%
+17.6%
 
-2.5%
+2.3%
 
 13
 
@@ -371,41 +371,41 @@ C
 
 C
 
-62.6%
+62.0%
 
 0.3%
 
-6.9%
+5.4%
 
-1.1%
+1.0%
 
 14
 
-[![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 C
 
-57.6%
-
-0.5%
-
-7.5%
-
-—
-
-15
-
-[![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
-
-D
-
-52.4%
+52.9%
 
 1.3%
 
 4.5%
 
-0.1%
+1.3%
+
+15
+
+[![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+
+C
+
+56.6%
+
+0.4%
+
+5.8%
+
+—
 
 16
 
@@ -413,41 +413,41 @@ D
 
 D
 
-45.2%
+46.0%
 
 0.1%
 
 0.1%
 
-4.4%
+4.2%
 
 17
-
-[![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
-
-D
-
-46.7%
-
-0.0%
-
-0.1%
-
-1.9%
-
-18
 
 [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 D
 
-47.9%
+48.7%
 
 0.1%
 
 0.1%
 
-1.3%
+1.8%
+
+18
+
+[![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+
+D
+
+42.9%
+
+0.1%
+
+0.1%
+
+1.7%
 
 19
 
@@ -455,49 +455,35 @@ D
 
 D
 
-47.1%
+45.6%
 
 0.2%
 
 0.2%
 
-1.2%
+1.1%
 
 20
-
-[![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
-
-D
-
-44.1%
-
-0.2%
-
-0.6%
-
-1.3%
-
-21
 
 [![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
 D
 
-43.6%
+44.3%
 
-0.1%
+0.2%
 
-0.1%
+0.0%
 
 0.4%
 
-22
+21
 
 [![](/images/heroes/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
 D
 
-50.2%
+48.8%
 
 0.2%
 
@@ -505,13 +491,27 @@ D
 
 —
 
-23
+22
 
 [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 D
 
-43.9%
+47.2%
+
+0.2%
+
+0.3%
+
+—
+
+23
+
+[![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+
+D
+
+58.2%
 
 0.1%
 
@@ -521,17 +521,17 @@ D
 
 24
 
-[![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 
 D
 
-58.9%
+42.3%
 
-0.1%
+0.2%
 
-0.5%
+0.6%
 
-—
+1.1%
 
 25
 
@@ -539,35 +539,35 @@ D
 
 D
 
-45.3%
+44.3%
 
 0.6%
 
-0.5%
+0.6%
 
-0.8%
+0.7%
 
 ## What they build most
 
--   [![](/images/mlbb/items/3206.webp)Dominance Ice15 of 25](https://boostmlbb.ru/en/items/dominance-ice.html)
+-   [![](/images/mlbb/items/3206.webp)Dominance Ice16 of 25](https://boostmlbb.ru/en/items/dominance-ice.html)
+-   [![](/images/mlbb/items/2212.webp)Thunder Belt7 of 25](https://boostmlbb.ru/en/items/thunder-belt.html)
 -   [![](/images/mlbb/items/3204.webp)Oracle7 of 25](https://boostmlbb.ru/en/items/oracle.html)
 -   [![](/images/mlbb/items/3212.webp)Chastise Pauldron7 of 25](https://boostmlbb.ru/en/items/chastise-pauldron.html)
--   [![](/images/mlbb/items/2212.webp)Thunder Belt6 of 25](https://boostmlbb.ru/en/items/thunder-belt.html)
 -   [![](/images/mlbb/items/2208.webp)Queen's Wings4 of 25](https://boostmlbb.ru/en/items/queens-wings.html)
 -   [![](/images/mlbb/items/3109.webp)Fleeting Time4 of 25](https://boostmlbb.ru/en/items/fleeting-time.html)
 
-The three core items of every hero’s most common build. Spell: Flicker on 9 and Revitalize on 5. Tank on 12, Support on 8.
+The three core items of every hero’s most common build. Spell: Flicker on 9 and Revitalize on 6. Tank on 14, Support on 7.
 
 ## Who to pick solo
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/khufra.webp)Khufra56.1%](https://boostmlbb.ru/en/heroes/khufra.html)
-2.  [![](/images/heroes/masha.webp)Masha55.5%](https://boostmlbb.ru/en/heroes/masha.html)
+1.  [![](/images/heroes/khufra.webp)Khufra56.3%](https://boostmlbb.ru/en/heroes/khufra.html)
+2.  [![](/images/heroes/masha.webp)Masha55.4%](https://boostmlbb.ru/en/heroes/masha.html)
 3.  [![](/images/heroes/minotaur.webp)Minotaur55.0%](https://boostmlbb.ru/en/heroes/minotaur.html)
-4.  [![](/images/heroes/edith.webp)Edith53.7%](https://boostmlbb.ru/en/heroes/edith.html)
-5.  [![](/images/heroes/belerick.webp)Belerick52.9%](https://boostmlbb.ru/en/heroes/belerick.html)
-6.  [![](/images/heroes/gloo.webp)Gloo52.8%](https://boostmlbb.ru/en/heroes/gloo.html)
+4.  [![](/images/heroes/edith.webp)Edith53.6%](https://boostmlbb.ru/en/heroes/edith.html)
+5.  [![](/images/heroes/belerick.webp)Belerick52.7%](https://boostmlbb.ru/en/heroes/belerick.html)
+6.  [![](/images/heroes/gloo.webp)Gloo52.6%](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## Who beats tanks
 
@@ -584,7 +584,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best tank in MLBB right now?
 
-Carmilla: tier S, 47.0% win rate, banned in 39.7% of Mythical Glory games over 7 days. Atlas and Esmeralda follow. Data as of 23 December 2026.
+Carmilla: tier S, 47.3% win rate, banned in 39.7% of Mythical Glory games over 7 days. Atlas and Uranus follow. Data as of 24 December 2026.
 
 Which of the tanks should a beginner pick?
 
@@ -592,12 +592,12 @@ Carmilla, Belerick and Hilda are the easiest to play: their difficulty on the in
 
 Which tanks get banned most?
 
-Carmilla (39.7%), Minotaur (27.4%) and Belerick (25.9%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Carmilla (39.7%), Minotaur (27.0%) and Belerick (26.6%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many tanks are there in Mobile Legends?
 
-25 of 134 heroes as of 23 December 2026. The list has every hero with the Tank role.
+25 of 134 heroes as of 24 December 2026. The list has every hero with the Tank role.
 
 Which items do tanks build most often?
 
-The most common builds most often include Dominance Ice (15 of 25), Oracle (7 of 25) and Chastise Pauldron (7 of 25). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Dominance Ice (16 of 25), Thunder Belt (7 of 25) and Oracle (7 of 25). Every hero’s full build is on its page, in the Build tab.

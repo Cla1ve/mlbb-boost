@@ -1,6 +1,6 @@
 ---
 title: "Jawhead MLBB guide: build, combos and counters | MLBB Boost"
-description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 45.40% win rate, tier D."
+description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 45.21% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/jawhead.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.4%
+45.2%
 
 Pick rate
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.2%**![](/images/ranks/Epic.webp)Epic
-2.  **48.8%**![](/images/ranks/Legend.webp)Legend
-3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
+1.  **49.3%**![](/images/ranks/Epic.webp)Epic
+2.  **48.9%**![](/images/ranks/Legend.webp)Legend
+3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -305,10 +305,10 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/estes.webp)Estes+2.6%](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela+2.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
--   [![](/images/heroes/estes.webp)Estes+2.3%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/belerick.webp)Belerick+2.0%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/sun.webp)Sun+1.7%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/belerick.webp)Belerick+2.1%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/lolita.webp)Lolita+2.0%](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ## Jawhead skins
 
@@ -344,7 +344,7 @@ Level "Smart Missiles" first and take the ultimate whenever it is available. Eve
 
 What is Jawhead’s win rate right now?
 
-45.40% at Mythical Glory over the last 7 days and 48.47% across all ranks over 30 days, as of 23 December 2026.
+45.21% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Jawhead play?
 
@@ -352,11 +352,11 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Jawhead strong in the current meta?
 
-Tier D, #112 of 134 heroes and #35 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.1%) and wins 45.4%.
+Tier D, #112 of 134 heroes and #35 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.1%) and wins 45.2%.
 
 What is the best build for Jawhead?
 
-A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Chastise Pauldron, Athena's Shield and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 57.75% of matches.
+A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Chastise Pauldron, Athena's Shield and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 58.04% of matches.
 
 When was Jawhead last changed?
 

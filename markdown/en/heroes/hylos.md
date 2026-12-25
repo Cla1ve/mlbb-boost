@@ -1,6 +1,6 @@
 ---
 title: "Hylos MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hylos in Mobile Legends: ranked build, skill combos, how to play and who counters Hylos. Tank, 45.21% win rate, tier D."
+description: "Hylos in Mobile Legends: ranked build, skill combos, how to play and who counters Hylos. Tank, 45.95% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hylos.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.2%
+46.0%
 
 Pick rate
 
@@ -60,17 +60,17 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.5%**![](/images/ranks/Epic.webp)Epic
+1.  **50.6%**![](/images/ranks/Epic.webp)Epic
 2.  **49.2%**![](/images/ranks/Legend.webp)Legend
-3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hylos[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
--   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 -   [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+-   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
@@ -306,7 +306,7 @@ Increased Hylos's survivability to adapt to the Roaming hero attribute adjustmen
 
 ### Who counters Hylos
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### Who Hylos counters
 
@@ -316,10 +316,10 @@ Increased Hylos's survivability to adapt to the Roaming hero attribute adjustmen
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+3.5%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/floryn.webp)Floryn+3.3%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.9%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/angela.webp)Angela+2.3%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.8%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.5%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+3.0%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/angela.webp)Angela+2.6%](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Hylos skins
 
@@ -343,7 +343,7 @@ However, as time went on, the centaurs became tired and attrition soon took hold
 
 Who counters Hylos in MLBB?
 
-Over the last 30 days the toughest opponents are Layla, Nana, Vale, Johnson and Silvanna.
+Over the last 30 days the toughest opponents are Layla, Vale, Nana, Johnson and Silvanna.
 
 How do you play Hylos?
 
@@ -351,7 +351,7 @@ Level "Ring of Punishment" first and take the ultimate whenever it is available.
 
 What is Hylos’s win rate right now?
 
-45.21% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 23 December 2026.
+45.95% at Mythical Glory over the last 7 days and 48.89% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Hylos play?
 
@@ -359,11 +359,11 @@ Tank, played on roam.
 
 Is Hylos strong in the current meta?
 
-Tier D, #77 of 134 heroes and #16 among tanks. In professional games over the last month Hylos is picked or banned in 4.4% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.1%) and wins 45.2%.
+Tier D, #77 of 134 heroes and #16 among tanks. In professional games over the last month Hylos is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 1.2% of matches (banned in 0.1%) and wins 46.0%.
 
 What is the best build for Hylos?
 
-A full build: Tough Boots, Cursed Helmet, Clock of Destiny, Thunder Belt, Dominance Ice and Guardian Helmet, the Tank emblem with Vitality, Seasoned Hunter and Concussive Blast and Retribution. Ranked players who build Thunder Belt, Clock of Destiny and Dominance Ice first win 54.84% of matches.
+A full build: Tough Boots, Cursed Helmet, Clock of Destiny, Thunder Belt, Dominance Ice and Guardian Helmet, the Tank emblem with Vitality, Seasoned Hunter and Concussive Blast and Retribution. Ranked players who build Thunder Belt, Clock of Destiny and Dominance Ice first win 54.47% of matches.
 
 When was Hylos last changed?
 

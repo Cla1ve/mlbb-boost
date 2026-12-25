@@ -51,36 +51,35 @@ Parts cost 1,220, assembly adds 790 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/marcel.webp)Marcel58.1%](https://boostmlbb.ru/en/heroes/marcel.html#build)
--   [![](/images/heroes/kalea.webp)Kalea53.0%](https://boostmlbb.ru/en/heroes/kalea.html#build)
--   [![](/images/heroes/carmilla.webp)Carmilla56.8%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
--   [![](/images/heroes/atlas.webp)Atlas55.6%](https://boostmlbb.ru/en/heroes/atlas.html#build)
+-   [![](/images/heroes/marcel.webp)Marcel58.5%](https://boostmlbb.ru/en/heroes/marcel.html#build)
+-   [![](/images/heroes/kalea.webp)Kalea53.1%](https://boostmlbb.ru/en/heroes/kalea.html#build)
+-   [![](/images/heroes/carmilla.webp)Carmilla56.6%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
+-   [![](/images/heroes/atlas.webp)Atlas55.4%](https://boostmlbb.ru/en/heroes/atlas.html#build)
+-   [![](/images/heroes/uranus.webp)Uranus57.7%](https://boostmlbb.ru/en/heroes/uranus.html#build)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda55.1%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
--   [![](/images/heroes/uranus.webp)Uranus57.8%](https://boostmlbb.ru/en/heroes/uranus.html#build)
--   [![](/images/heroes/belerick.webp)Belerick60.0%](https://boostmlbb.ru/en/heroes/belerick.html#build)
--   [![](/images/heroes/minotaur.webp)Minotaur60.3%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
--   [![](/images/heroes/sora.webp)Sora54.3%](https://boostmlbb.ru/en/heroes/sora.html#build)
+-   [![](/images/heroes/belerick.webp)Belerick59.7%](https://boostmlbb.ru/en/heroes/belerick.html#build)
+-   [![](/images/heroes/minotaur.webp)Minotaur60.1%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
+-   [![](/images/heroes/sora.webp)Sora54.2%](https://boostmlbb.ru/en/heroes/sora.html#build)
+-   [![](/images/heroes/diggie.webp)Diggie61.0%](https://boostmlbb.ru/en/heroes/diggie.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus56.2%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
--   [![](/images/heroes/diggie.webp)Diggie60.7%](https://boostmlbb.ru/en/heroes/diggie.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca57.3%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
--   [![](/images/heroes/khufra.webp)Khufra61.6%](https://boostmlbb.ru/en/heroes/khufra.html#build)
--   [![](/images/heroes/chip.webp)Chip52.8%](https://boostmlbb.ru/en/heroes/chip.html#build)
--   [![](/images/heroes/badang.webp)Badang56.2%](https://boostmlbb.ru/en/heroes/badang.html#build)
--   [![](/images/heroes/johnson.webp)Johnson55.8%](https://boostmlbb.ru/en/heroes/johnson.html#build)
--   [![](/images/heroes/hylos.webp)Hylos54.8%](https://boostmlbb.ru/en/heroes/hylos.html#build)
--   [![](/images/heroes/hilda.webp)Hilda58.0%](https://boostmlbb.ru/en/heroes/hilda.html#build)
--   [![](/images/heroes/grock.webp)Grock53.8%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/khaleed.webp)Khaleed55.9%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
--   [![](/images/heroes/franco.webp)Franco47.6%](https://boostmlbb.ru/en/heroes/franco.html#build)
--   [![](/images/heroes/terizla.webp)Terizla58.5%](https://boostmlbb.ru/en/heroes/terizla.html#build)
--   [![](/images/heroes/edith.webp)Edith59.9%](https://boostmlbb.ru/en/heroes/edith.html#build)
--   [![](/images/heroes/akai.webp)Akai54.5%](https://boostmlbb.ru/en/heroes/akai.html#build)
--   [![](/images/heroes/lolita.webp)Lolita65.2%](https://boostmlbb.ru/en/heroes/lolita.html#build)
--   [![](/images/heroes/jawhead.webp)Jawhead51.0%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca56.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/khufra.webp)Khufra61.4%](https://boostmlbb.ru/en/heroes/khufra.html#build)
+-   [![](/images/heroes/badang.webp)Badang55.7%](https://boostmlbb.ru/en/heroes/badang.html#build)
+-   [![](/images/heroes/chip.webp)Chip50.8%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/johnson.webp)Johnson55.2%](https://boostmlbb.ru/en/heroes/johnson.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos54.5%](https://boostmlbb.ru/en/heroes/hylos.html#build)
+-   [![](/images/heroes/hilda.webp)Hilda57.3%](https://boostmlbb.ru/en/heroes/hilda.html#build)
+-   [![](/images/heroes/grock.webp)Grock53.5%](https://boostmlbb.ru/en/heroes/grock.html#build)
+-   [![](/images/heroes/khaleed.webp)Khaleed55.5%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
+-   [![](/images/heroes/terizla.webp)Terizla58.4%](https://boostmlbb.ru/en/heroes/terizla.html#build)
+-   [![](/images/heroes/edith.webp)Edith59.6%](https://boostmlbb.ru/en/heroes/edith.html#build)
+-   [![](/images/heroes/akai.webp)Akai54.0%](https://boostmlbb.ru/en/heroes/akai.html#build)
+-   [![](/images/heroes/kaja.webp)Kaja56.4%](https://boostmlbb.ru/en/heroes/kaja.html#build)
+-   [![](/images/heroes/lolita.webp)Lolita65.7%](https://boostmlbb.ru/en/heroes/lolita.html#build)
+-   [![](/images/heroes/jawhead.webp)Jawhead51.3%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
+-   [![](/images/heroes/franco.webp)Franco47.5%](https://boostmlbb.ru/en/heroes/franco.html#build)
 -   [![](/images/heroes/x-borg.webp)X.Borg54.6%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
--   [![](/images/heroes/tigreal.webp)Tigreal47.9%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
--   [![](/images/heroes/kaja.webp)Kaja56.3%](https://boostmlbb.ru/en/heroes/kaja.html#build)
--   [![](/images/heroes/sun.webp)Sun59.4%](https://boostmlbb.ru/en/heroes/sun.html#build)
+-   [![](/images/heroes/tigreal.webp)Tigreal47.5%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
 
 ## Patch changes
 
@@ -134,4 +133,4 @@ What does Dominance Ice give?
 
 Which heroes build Dominance Ice?
 
-It is in the popular ranked builds of 30 heroes, among them Marcel, Kalea, Carmilla, Atlas, Esmeralda and Uranus.
+It is in the popular ranked builds of 29 heroes, among them Marcel, Kalea, Carmilla, Atlas, Uranus and Esmeralda.

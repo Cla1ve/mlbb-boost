@@ -1,6 +1,6 @@
 ---
 title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 40.51% win rate, tier D."
+description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 41.02% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-40.5%
+41.0%
 
 Pick rate
 
@@ -30,8 +30,8 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#126**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#31**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#29**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#32**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#30**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Aurora build
 
@@ -329,7 +329,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/kaja.webp)Kaja+2.8%](https://boostmlbb.ru/en/heroes/kaja.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+1.7%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/roger.webp)Roger+0.9%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/sun.webp)Sun+0.9%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Aurora skins
 
@@ -483,7 +483,7 @@ Level "Hailstone Blast" first and take the ultimate whenever it is available. Ev
 
 What is Aurora’s win rate right now?
 
-40.51% at Mythical Glory over the last 7 days and 48.57% across all ranks over 30 days, as of 23 December 2026.
+41.02% at Mythical Glory over the last 7 days and 48.57% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Aurora play?
 
@@ -491,11 +491,11 @@ Mage, played in the Mid Lane.
 
 Is Aurora strong in the current meta?
 
-Tier D, #126 of 134 heroes and #31 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.0%) and wins 40.5%.
+Tier D, #126 of 134 heroes and #32 among mages. In professional games over the last month Aurora is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.0%) and wins 41.0%.
 
 What is the best build for Aurora?
 
-A full build: Rapid Boots, Glowing Wand, Lightning Truncheon, Blood Wings, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Blood Wings and Divine Glaive first win 55.14% of matches.
+A full build: Rapid Boots, Glowing Wand, Lightning Truncheon, Blood Wings, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Blood Wings and Divine Glaive first win 54.43% of matches.
 
 When was Aurora last changed?
 

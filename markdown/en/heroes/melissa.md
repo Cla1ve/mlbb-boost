@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 58.34% win rate, tier A."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 57.51% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -17,19 +17,19 @@ A
 
 Win rate
 
-58.3%
+57.5%
 
 Pick rate
 
-0.9%
+0.8%
 
 Ban rate
 
-0.8%
+0.7%
 
 Mythical Glory, 7 days
 
--   [**#28**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#4**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.7%**![](/images/ranks/Epic.webp)Epic
-2.  **52.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **52.7%**![](/images/ranks/Legend.webp)Legend
+3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Melissa[All counters](https://boostmlbb.ru/#draft)
@@ -375,10 +375,10 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/dori.webp)Dori+2.2%](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/harith.webp)Harith+2.0%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/lancelot.webp)Lancelot+1.8%](https://boostmlbb.ru/en/heroes/lancelot.html)
--   [![](/images/heroes/fanny.webp)Fanny+1.4%](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/harith.webp)Harith+2.2%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/fanny.webp)Fanny+1.5%](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/dori.webp)Dori+1.3%](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Melissa skins
 
@@ -462,7 +462,7 @@ Level "Falling!" first and take the ultimate whenever it is available. Stronger 
 
 What is Melissa’s win rate right now?
 
-58.34% at Mythical Glory over the last 7 days and 52.08% across all ranks over 30 days, as of 23 December 2026.
+57.51% at Mythical Glory over the last 7 days and 52.18% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Melissa play?
 
@@ -470,11 +470,11 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier A, #28 of 134 heroes and #4 among marksmen. In professional games over the last month Melissa is picked or banned in 33.3% of them; at Mythical Glory over 7 days the hero is in the draft of 10.1% of matches (banned in 0.8%) and wins 58.3%.
+Tier A, #27 of 134 heroes and #4 among marksmen. In professional games over the last month Melissa is picked or banned in 35.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.2% of matches (banned in 0.7%) and wins 57.5%.
 
 What is the best build for Melissa?
 
-A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 63.05% of matches.
+A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 62.95% of matches.
 
 When was Melissa last changed?
 

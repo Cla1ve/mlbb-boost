@@ -49,10 +49,9 @@ Starlium Scythe
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/selena.webp)Селена55,9%](https://boostmlbb.ru/heroes/selena.html#build)
--   [![](/images/heroes/harith.webp)Харит55,4%](https://boostmlbb.ru/heroes/harith.html#build)
--   [![](/images/heroes/guinevere.webp)Гвиневра56,1%](https://boostmlbb.ru/heroes/guinevere.html#build)
--   [![](/images/heroes/karina.webp)Карина56,2%](https://boostmlbb.ru/heroes/karina.html#build)
+-   [![](/images/heroes/selena.webp)Селена57,1%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/harith.webp)Харит55,7%](https://boostmlbb.ru/heroes/harith.html#build)
+-   [![](/images/heroes/karina.webp)Карина55,9%](https://boostmlbb.ru/heroes/karina.html#build)
 
 ## Изменения в патчах
 
@@ -102,4 +101,4 @@ Starlium Scythe
 
 Каким героям собирать предмет «Старлиумовая коса»?
 
-Предмет есть в популярных сборках 4 героев в рейтинге, среди них Селена, Харит, Гвиневра и Карина.
+Предмет есть в популярных сборках 3 героев в рейтинге, среди них Селена, Харит и Карина.

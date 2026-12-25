@@ -1,6 +1,6 @@
 ---
 title: "Phoveus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.70% win rate, tier B."
+description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 48.56% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/phoveus.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.7%
+48.6%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-1.8%
+1.4%
 
 Mythical Glory, 7 days
 
--   [**#41**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#11**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
-3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Phoveus[All counters](https://boostmlbb.ru/#draft)
@@ -329,10 +329,10 @@ Phoveus is strong in the early and mid game but struggles in the late game. We h
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/dori.webp)Dori+2.5%](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/lukas.webp)Lukas+1.6%](https://boostmlbb.ru/en/heroes/lukas.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.5%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/dori.webp)Dori+1.4%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/lukas.webp)Lukas+1.3%](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ## Phoveus skins
 
@@ -414,7 +414,7 @@ Level "Demonic Impact" first and take the ultimate whenever it is available. Eve
 
 What is Phoveus’s win rate right now?
 
-48.70% at Mythical Glory over the last 7 days and 49.32% across all ranks over 30 days, as of 23 December 2026.
+48.56% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Phoveus play?
 
@@ -422,11 +422,11 @@ Fighter, played in the EXP Lane.
 
 Is Phoveus strong in the current meta?
 
-Tier B, #41 of 134 heroes and #11 among fighters. In professional games over the last month Phoveus is picked or banned in 20.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 1.8%) and wins 48.7%.
+Tier B, #42 of 134 heroes and #11 among fighters. In professional games over the last month Phoveus is picked or banned in 19.9% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 1.4%) and wins 48.6%.
 
 What is the best build for Phoveus?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Antique Cuirass and Athena's Shield, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Antique Cuirass first win 56.16% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Oracle, Antique Cuirass and Athena's Shield, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Antique Cuirass first win 56.23% of matches.
 
 When was Phoveus last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Obsidia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 40.32% win rate, tier A."
+description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 40.81% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/obsidia.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-40.3%
+40.8%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-9.8%
+10.8%
 
 Mythical Glory, 7 days
 
--   [**#20**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#21**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#2**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **52.8%**![](/images/ranks/Epic.webp)Epic
 2.  **50.7%**![](/images/ranks/Legend.webp)Legend
-3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Obsidia[All counters](https://boostmlbb.ru/#draft)
@@ -376,10 +376,10 @@ We aim to improve Obsidia's fighting capability when her Ultimate hits in the ea
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.0%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.8%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/harith.webp)Harith+2.6%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+0.9%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 -   [![](/images/heroes/vexana.webp)Vexana+0.9%](https://boostmlbb.ru/en/heroes/vexana.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+0.8%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## Obsidia skins
 
@@ -457,7 +457,7 @@ Level "Abyssal Bone Needle" first and take the ultimate whenever it is available
 
 What is Obsidia’s win rate right now?
 
-40.32% at Mythical Glory over the last 7 days and 52.35% across all ranks over 30 days, as of 23 December 2026.
+40.81% at Mythical Glory over the last 7 days and 52.28% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Obsidia play?
 
@@ -465,11 +465,11 @@ Marksman, played in the Gold Lane.
 
 Is Obsidia strong in the current meta?
 
-Tier A, #20 of 134 heroes and #2 among marksmen. In professional games over the last month Obsidia is picked or banned in 34.2% of them; at Mythical Glory over 7 days the hero is in the draft of 22.5% of matches (banned in 9.8%) and wins 40.3%.
+Tier A, #21 of 134 heroes and #2 among marksmen. In professional games over the last month Obsidia is picked or banned in 32.8% of them; at Mythical Glory over 7 days the hero is in the draft of 23.9% of matches (banned in 10.8%) and wins 40.8%.
 
 What is the best build for Obsidia?
 
-A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sky Piercer, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Sky Piercer and Demon Hunter Sword first win 56.26% of matches.
+A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sky Piercer, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Sky Piercer and Demon Hunter Sword first win 56.00% of matches.
 
 When was Obsidia last changed?
 

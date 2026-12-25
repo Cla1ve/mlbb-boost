@@ -1,6 +1,6 @@
 ---
 title: "Saber MLBB guide: build, combos and counters | MLBB Boost"
-description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 54.32% win rate, tier C."
+description: "Saber in Mobile Legends: ranked build, skill combos, how to play and who counters Saber. Assassin, 55.02% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/saber.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-54.3%
+55.0%
 
 Pick rate
 
@@ -25,14 +25,14 @@ Pick rate
 
 Ban rate
 
-13.6%
+14.4%
 
 Mythical Glory, 7 days
 
--   [**#58**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#60**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#11**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#11**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#18**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#19**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **48.6%**![](/images/ranks/Epic.webp)Epic
 2.  **50.4%**![](/images/ranks/Legend.webp)Legend
-3.  **51.3%**![](/images/ranks/Mythic.webp)Mythic
+3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -316,10 +316,10 @@ Fixed an issue where the piercing damage of Saber's Skill 1 was too low against 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+9.1%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/diggie.webp)Diggie+8.5%](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/marcel.webp)Marcel+4.0%](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/estes.webp)Estes+3.9%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/floryn.webp)Floryn+3.6%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.5%](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## Saber skins
 
@@ -381,7 +381,7 @@ Level "Orbiting Swords" first and take the ultimate whenever it is available. St
 
 What is Saber’s win rate right now?
 
-54.32% at Mythical Glory over the last 7 days and 51.02% across all ranks over 30 days, as of 23 December 2026.
+55.02% at Mythical Glory over the last 7 days and 50.97% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Saber play?
 
@@ -389,11 +389,11 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier C, #58 of 134 heroes and #11 among assassins. In professional games over the last month Saber is picked or banned in 2.4% of them; at Mythical Glory over 7 days the hero is in the draft of 23.5% of matches (banned in 13.6%) and wins 54.3%.
+Tier C, #60 of 134 heroes and #11 among assassins. In professional games over the last month Saber is picked or banned in 2.3% of them; at Mythical Glory over 7 days the hero is in the draft of 24.6% of matches (banned in 14.4%) and wins 55.0%.
 
 What is the best build for Saber?
 
-A full build: Magic Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 59.82% of matches.
+A full build: Magic Boots, Hunter Strike, War Axe, Endless Battle, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Thrill, Seasoned Hunter and Temporal Reign and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 59.78% of matches.
 
 When was Saber last changed?
 

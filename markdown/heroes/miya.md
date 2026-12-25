@@ -1,6 +1,6 @@
 ---
 title: "Мия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 44,91% побед, тир C."
+description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 46,44% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/miya.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-44,9%
+46,4%
 
 Выбор
 
@@ -62,7 +62,7 @@ C
 1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мию[Все контрпики](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ C
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 -   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
--   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -333,7 +333,7 @@ C
 
 ### Кто контрит Мию
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Кого контрит Мия
 
@@ -343,10 +343,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/gloo.webp)Глу+2,0%](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/atlas.webp)Атлас+1,6%](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/roger.webp)Роджер+1,4%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/gloo.webp)Глу+1,9%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/atlas.webp)Атлас+1,5%](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/johnson.webp)Джонсон+1,4%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/belerick.webp)Белерик+1,3%](https://boostmlbb.ru/heroes/belerick.html)
 
 ## Скины Мии
 
@@ -426,7 +426,7 @@ C
 
 Кто контрит Мию в MLBB?
 
-За последние 30 дней Мию чаще всего обыгрывают Сабер, Иритель, Москов, Харит и Калеа.
+За последние 30 дней Мию чаще всего обыгрывают Сабер, Иритель, Москов, Калеа и Харит.
 
 Как играть за Мию?
 
@@ -434,7 +434,7 @@ C
 
 Какой процент побед у Мии сейчас?
 
-44,91% в Мифической славе за последние 7 дней и 49,16% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+46,44% в Мифической славе за последние 7 дней и 49,12% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Мии?
 
@@ -442,11 +442,11 @@ C
 
 Стоит ли брать Мию в текущей мете?
 
-Тир C, 79-е место из 134 героев и 15-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 3,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,9% матчей (бан 0,2%) и выигрывает 44,9%.
+Тир C, 79-е место из 134 героев и 15-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 2,8% игр; в Мифической славе за 7 дней герой попадает в драфт 4,3% матчей (бан 0,2%) и выигрывает 46,4%.
 
 Какая сборка на Мию лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Злобный рык» и «Трезубец»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 56,03% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Злобный рык» и «Трезубец»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Ярость берсерка» и «Когти Хааса» выигрывают 56,05% матчей.
 
 Когда последний раз меняли Мию?
 

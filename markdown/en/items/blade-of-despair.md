@@ -1,6 +1,6 @@
 ---
 title: "Blade of Despair MLBB: 3,010 gold, recipe and effect | MLBB Boost"
-description: "Blade of Despair in Mobile Legends: 3,010 gold, +160 Physical Attack, +5% Movement Speed. Builds from Legion Sword ×2. Built by Chou, Beatrix and Lesley."
+description: "Blade of Despair in Mobile Legends: 3,010 gold, +160 Physical Attack, +5% Movement Speed. Builds from Legion Sword ×2. Built by Chou, Lesley and Beatrix."
 canonical: https://boostmlbb.ru/en/items/blade-of-despair.html
 language: en
 ---
@@ -45,12 +45,12 @@ Parts cost 1,820, assembly adds 1,190 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/chou.webp)Chou53.9%](https://boostmlbb.ru/en/heroes/chou.html#build)
--   [![](/images/heroes/beatrix.webp)Beatrix55.6%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
--   [![](/images/heroes/lesley.webp)Lesley57.0%](https://boostmlbb.ru/en/heroes/lesley.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa55.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/alucard.webp)Alucard60.8%](https://boostmlbb.ru/en/heroes/alucard.html#build)
+-   [![](/images/heroes/chou.webp)Chou53.4%](https://boostmlbb.ru/en/heroes/chou.html#build)
+-   [![](/images/heroes/lesley.webp)Lesley56.8%](https://boostmlbb.ru/en/heroes/lesley.html#build)
+-   [![](/images/heroes/beatrix.webp)Beatrix51.7%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa56.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
 -   [![](/images/heroes/bane.webp)Bane54.7%](https://boostmlbb.ru/en/heroes/bane.html#build)
+-   [![](/images/heroes/alucard.webp)Alucard60.4%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 
 ## Story
 
@@ -76,4 +76,4 @@ What does Blade of Despair give?
 
 Which heroes build Blade of Despair?
 
-It is in the popular ranked builds of 6 heroes, among them Chou, Beatrix, Lesley, Popol and Kupa, Alucard and Bane.
+It is in the popular ranked builds of 6 heroes, among them Chou, Lesley, Beatrix, Popol and Kupa, Bane and Alucard.

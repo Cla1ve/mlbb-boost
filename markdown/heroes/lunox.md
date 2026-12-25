@@ -1,6 +1,6 @@
 ---
 title: "Люнокс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 52,00% побед, тир A."
+description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 52,16% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/lunox.html
 language: ru
 ---
@@ -17,11 +17,11 @@ A
 
 Победы
 
-52,0%
+52,2%
 
 Выбор
 
-2,0%
+1,9%
 
 Баны
 
@@ -29,8 +29,8 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№27**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№8**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№26**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№7**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№8**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№6**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -61,16 +61,16 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,5%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Люнокс[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
@@ -81,7 +81,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Люнокс
 
@@ -328,20 +328,20 @@ A
 
 ### Кто контрит Люнокс
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ### Кого контрит Люнокс
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
 
 ### С кем Люнокс выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+5,7%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+4,0%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/kalea.webp)Калеа+2,2%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/dori.webp)Дори+2,1%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/chip.webp)Чип+5,3%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+3,5%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,1%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+1,9%](https://boostmlbb.ru/heroes/granger.html)
 
 ## Скины Люнокс
 
@@ -369,7 +369,7 @@ A
 
 Кто контрит Люнокс в MLBB?
 
-За последние 30 дней Люнокс чаще всего обыгрывают Глу, Ванван, Кайя, Карина и Эсмеральда.
+За последние 30 дней Люнокс чаще всего обыгрывают Ванван, Глу, Кайя, Карина и Эсмеральда.
 
 Как играть за Люнокс?
 
@@ -377,7 +377,7 @@ A
 
 Какой процент побед у Люнокс сейчас?
 
-52,00% в Мифической славе за последние 7 дней и 52,13% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+52,16% в Мифической славе за последние 7 дней и 52,12% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Люнокс?
 
@@ -385,11 +385,11 @@ A
 
 Стоит ли брать Люнокс в текущей мете?
 
-Тир A, 27-е место из 134 героев и 8-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 27,6% игр; в Мифической славе за 7 дней герой попадает в драфт 23,9% матчей (бан 3,9%) и выигрывает 52,0%.
+Тир A, 26-е место из 134 героев и 8-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 29,9% игр; в Мифической славе за 7 дней герой попадает в драфт 22,9% матчей (бан 3,9%) и выигрывает 52,2%.
 
 Какая сборка на Люнокс лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Пронзающий небеса», «Палочка гения», «Священный кристалл», «Божественный меч» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Божественный меч» выигрывают 56,49% матчей.
+Полная сборка: «Сапоги заклинателя», «Пронзающий небеса», «Палочка гения», «Священный кристалл», «Божественный меч» и «Фонарь желаний»; эмблема убийцы с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Божественный меч» выигрывают 56,05% матчей.
 
 Когда последний раз меняли Люнокс?
 

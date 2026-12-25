@@ -1,6 +1,6 @@
 ---
 title: "Атлас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 55,14% побед, тир S."
+description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 54,08% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/atlas.html
 language: ru
 ---
@@ -17,15 +17,15 @@ S
 
 Победы
 
-55,1%
+54,1%
 
 Выбор
 
-1,1%
+1,0%
 
 Баны
 
-9,7%
+8,3%
 
 Мифическая слава, 7 дней
 
@@ -62,9 +62,9 @@ S
 
 1.  **53,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **51,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Атласа[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -353,16 +353,16 @@ S
 
 ### Кого контрит Атлас
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 
 ### С кем Атлас выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+7,1%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Эстес+4,7%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/angela.webp)Ангела+2,8%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль+2,8%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/floryn.webp)Флорин+6,2%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Эстес+4,2%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+2,6%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,6%](https://boostmlbb.ru/heroes/angela.html)
 
 ## Скины Атласа
 
@@ -408,7 +408,7 @@ S
 
 Какой процент побед у Атласа сейчас?
 
-55,14% в Мифической славе за последние 7 дней и 50,51% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+54,08% в Мифической славе за последние 7 дней и 50,53% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Атласа?
 
@@ -416,11 +416,11 @@ S
 
 Стоит ли брать Атласа в текущей мете?
 
-Тир S, 6-е место из 134 героев и 2-е среди танков. В турнирах за последний месяц Атласа берут или банят в 79,7% игр; в Мифической славе за 7 дней герой попадает в драфт 20,3% матчей (бан 9,7%) и выигрывает 55,1%.
+Тир S, 6-е место из 134 героев и 2-е среди танков. В турнирах за последний месяц Атласа берут или банят в 81,2% игр; в Мифической славе за 7 дней герой попадает в драфт 17,9% матчей (бан 8,3%) и выигрывает 54,1%.
 
 Какая сборка на Атласа лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Наплечник наказания», «Древняя кираса», «Щит валькирии» и «Защитный шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Господство льда», «Наплечник наказания» и «Древняя кираса» выигрывают 55,60% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Наплечник наказания», «Древняя кираса», «Щит валькирии» и «Защитный шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Господство льда», «Наплечник наказания» и «Древняя кираса» выигрывают 55,35% матчей.
 
 Когда последний раз меняли Атласа?
 

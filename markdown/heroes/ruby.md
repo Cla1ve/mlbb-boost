@@ -1,6 +1,6 @@
 ---
 title: "Руби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 49,15% побед, тир D."
+description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 49,50% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ruby.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-49,1%
+49,5%
 
 Выбор
 
-0,7%
+0,6%
 
 Баны
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№83**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№24**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№81**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№23**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ D
 
 1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
--   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -313,7 +313,7 @@ D
 
 ### Кто контрит Руби
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### Кого контрит Руби
 
@@ -323,10 +323,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/estes.webp)Эстес+1,5%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,5%](https://boostmlbb.ru/heroes/bane.html)
 -   [![](/images/heroes/floryn.webp)Флорин+1,5%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/faramis.webp)Фарамис+1,4%](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,5%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,4%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/alice.webp)Алиса+1,2%](https://boostmlbb.ru/heroes/alice.html)
 
 ## Скины Руби
 
@@ -360,7 +360,7 @@ D
 
 Кто контрит Руби в MLBB?
 
-За последние 30 дней Руби чаще всего обыгрывают Сан, Глу, Карина, Аргус и Джой.
+За последние 30 дней Руби чаще всего обыгрывают Сан, Глу, Карина, Аргус и Люнокс.
 
 Как играть за Руби?
 
@@ -368,7 +368,7 @@ D
 
 Какой процент побед у Руби сейчас?
 
-49,15% в Мифической славе за последние 7 дней и 49,90% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+49,50% в Мифической славе за последние 7 дней и 49,96% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Руби?
 
@@ -376,11 +376,11 @@ D
 
 Стоит ли брать Руби в текущей мете?
 
-Тир D, 83-е место из 134 героев и 24-е среди бойцов. В турнирах за последний месяц Руби берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 6,7% матчей (бан 0,2%) и выигрывает 49,1%.
+Тир D, 81-е место из 134 героев и 23-е среди бойцов. В турнирах за последний месяц Руби берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 6,6% матчей (бан 0,2%) и выигрывает 49,5%.
 
 Какая сборка на Руби лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Бесконечная битва», «Удар охотника» и «Кираса грубой силы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Оракул» выигрывают 57,43% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Бесконечная битва», «Удар охотника» и «Кираса грубой силы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Удар охотника» и «Крылья королевы» выигрывают 54,24% матчей.
 
 Когда последний раз меняли Руби?
 

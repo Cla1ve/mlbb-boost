@@ -1,6 +1,6 @@
 ---
 title: "Selena MLBB guide: build, combos and counters | MLBB Boost"
-description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 54.89% win rate, tier A."
+description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 54.70% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/selena.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-54.9%
+54.7%
 
 Pick rate
 
@@ -25,14 +25,14 @@ Pick rate
 
 Ban rate
 
-3.3%
+3.0%
 
 Mythical Glory, 7 days
 
--   [**#21**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#5**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#24**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#6**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#5**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#3**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#4**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **50.5%**![](/images/ranks/Epic.webp)Epic
 2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -312,10 +312,10 @@ Adjusted the hero to align with Mage Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.7%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.6%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/harley.webp)Harley+1.2%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.6%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+1.3%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/harley.webp)Harley+1.3%](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## Selena skins
 
@@ -349,7 +349,7 @@ Level "Abyssal Trap" first and take the ultimate whenever it is available. Even 
 
 What is Selena’s win rate right now?
 
-54.89% at Mythical Glory over the last 7 days and 49.08% across all ranks over 30 days, as of 23 December 2026.
+54.70% at Mythical Glory over the last 7 days and 49.13% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Selena play?
 
@@ -357,11 +357,11 @@ Assassin and mage, played in the Mid Lane.
 
 Is Selena strong in the current meta?
 
-Tier A, #21 of 134 heroes and #5 among assassins. In professional games over the last month Selena is picked or banned in 36.9% of them; at Mythical Glory over 7 days the hero is in the draft of 19.7% of matches (banned in 3.3%) and wins 54.9%.
+Tier A, #24 of 134 heroes and #5 among assassins. In professional games over the last month Selena is picked or banned in 34.7% of them; at Mythical Glory over 7 days the hero is in the draft of 19.0% of matches (banned in 3.0%) and wins 54.7%.
 
 What is the best build for Selena?
 
-A full build: Magic Boots, Lightning Truncheon, Wishing Lantern, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Glowing Wand, Enchanted Talisman and Wishing Lantern first win 53.44% of matches.
+A full build: Magic Boots, Lightning Truncheon, Wishing Lantern, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Starlium Scythe, Lightning Truncheon and Divine Glaive first win 57.06% of matches.
 
 When was Selena last changed?
 

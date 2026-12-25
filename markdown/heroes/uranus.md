@@ -1,6 +1,6 @@
 ---
 title: "Уранус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 55,88% побед, тир A."
+description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 54,79% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/uranus.html
 language: ru
 ---
@@ -11,26 +11,26 @@ language: ru
 
 # Уранус
 
-A
+S
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/exp.webp)Линия опыта
 
 Победы
 
-55,9%
+54,8%
 
 Выбор
 
-0,8%
+0,7%
 
 Баны
 
-1,3%
+1,1%
 
 Мифическая слава, 7 дней
 
 -   [**№9**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№4**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№3**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -58,9 +58,9 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **50,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -300,16 +300,16 @@ A
 
 ### Кого контрит Уранус
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 ### С кем Уранус выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/angela.webp)Ангела+3,7%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,8%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/dori.webp)Дори+1,5%](https://boostmlbb.ru/heroes/dori.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+1,5%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/angela.webp)Ангела+3,6%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,7%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+1,3%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/diggie.webp)Дигги+1,2%](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Скины Урануса
 
@@ -339,7 +339,7 @@ A
 
 Какой процент побед у Урануса сейчас?
 
-55,88% в Мифической славе за последние 7 дней и 50,39% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+54,79% в Мифической славе за последние 7 дней и 50,48% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Урануса?
 
@@ -347,11 +347,11 @@ A
 
 Стоит ли брать Урануса в текущей мете?
 
-Тир A, 9-е место из 134 героев и 4-е среди танков. В турнирах за последний месяц Урануса берут или банят в 66,9% игр; в Мифической славе за 7 дней герой попадает в драфт 9,4% матчей (бан 1,3%) и выигрывает 55,9%.
+Тир S, 9-е место из 134 героев и 3-е среди танков. В турнирах за последний месяц Урануса берут или банят в 68,7% игр; в Мифической славе за 7 дней герой попадает в драфт 8,5% матчей (бан 1,1%) и выигрывает 54,8%.
 
 Какая сборка на Урануса лучшая?
 
-Полная сборка: «Прочные сапоги», «Зачарованный талисман», «Оракул», «Штормовой пояс», «Древняя кираса» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Стойкость» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Оракул», «Господство льда» и «Наплечник наказания» выигрывают 57,79% матчей.
+Полная сборка: «Прочные сапоги», «Зачарованный талисман», «Оракул», «Штормовой пояс», «Древняя кираса» и «Защитный шлем»; обычная эмблема с талантами «Ловкость», «Стойкость» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Оракул», «Господство льда» и «Наплечник наказания» выигрывают 57,70% матчей.
 
 Когда последний раз меняли Урануса?
 

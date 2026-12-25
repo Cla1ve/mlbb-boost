@@ -50,19 +50,20 @@ Parts cost 1,280, assembly adds 900 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/obsidia.webp)Obsidia56.3%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
--   [![](/images/heroes/melissa.webp)Melissa55.0%](https://boostmlbb.ru/en/heroes/melissa.html#build)
--   [![](/images/heroes/claude.webp)Claude53.7%](https://boostmlbb.ru/en/heroes/claude.html#build)
--   [![](/images/heroes/argus.webp)Argus63.0%](https://boostmlbb.ru/en/heroes/argus.html#build)
--   [![](/images/heroes/moskov.webp)Moskov56.8%](https://boostmlbb.ru/en/heroes/moskov.html#build)
--   [![](/images/heroes/badang.webp)Badang55.5%](https://boostmlbb.ru/en/heroes/badang.html#build)
--   [![](/images/heroes/hanabi.webp)Hanabi58.7%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
--   [![](/images/heroes/miya.webp)Miya56.3%](https://boostmlbb.ru/en/heroes/miya.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa54.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan53.2%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
--   [![](/images/heroes/helcurt.webp)Helcurt53.7%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
--   [![](/images/heroes/hanzo.webp)Hanzo57.1%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
--   [![](/images/heroes/karrie.webp)Karrie56.0%](https://boostmlbb.ru/en/heroes/karrie.html#build)
+-   [![](/images/heroes/obsidia.webp)Obsidia56.0%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
+-   [![](/images/heroes/melissa.webp)Melissa55.4%](https://boostmlbb.ru/en/heroes/melissa.html#build)
+-   [![](/images/heroes/claude.webp)Claude54.2%](https://boostmlbb.ru/en/heroes/claude.html#build)
+-   [![](/images/heroes/argus.webp)Argus63.4%](https://boostmlbb.ru/en/heroes/argus.html#build)
+-   [![](/images/heroes/badang.webp)Badang55.3%](https://boostmlbb.ru/en/heroes/badang.html#build)
+-   [![](/images/heroes/moskov.webp)Moskov56.9%](https://boostmlbb.ru/en/heroes/moskov.html#build)
+-   [![](/images/heroes/hanabi.webp)Hanabi58.2%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
+-   [![](/images/heroes/miya.webp)Miya55.7%](https://boostmlbb.ru/en/heroes/miya.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa54.6%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/helcurt.webp)Helcurt53.5%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan54.0%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/hanzo.webp)Hanzo57.3%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
+-   [![](/images/heroes/karrie.webp)Karrie55.7%](https://boostmlbb.ru/en/heroes/karrie.html#build)
+-   [![](/images/heroes/sun.webp)Sun55.9%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar59.0%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
 
 ## Patch changes
@@ -109,4 +110,4 @@ What does Demon Hunter Sword give?
 
 Which heroes build Demon Hunter Sword?
 
-It is in the popular ranked builds of 14 heroes, among them Obsidia, Melissa, Claude, Argus, Moskov and Badang.
+It is in the popular ranked builds of 15 heroes, among them Obsidia, Melissa, Claude, Argus, Badang and Moskov.

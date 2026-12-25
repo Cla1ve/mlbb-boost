@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 53.90% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 53.65% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-53.9%
+53.6%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-17.0%
+17.6%
 
 Mythical Glory, 7 days
 
@@ -60,17 +60,17 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **56.1%**![](/images/ranks/Epic.webp)Epic
+1.  **56.0%**![](/images/ranks/Epic.webp)Epic
 2.  **56.9%**![](/images/ranks/Legend.webp)Legend
-3.  **55.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **55.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **55.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **55.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Khufra[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 -   [![](/images/heroes/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
@@ -297,7 +297,7 @@ Improved Khufra's poke capability in the early to mid game.
 
 ### Who counters Khufra
 
-[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ### Who Khufra counters
 
@@ -307,10 +307,10 @@ Improved Khufra's poke capability in the early to mid game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+3.9%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/saber.webp)Saber+2.9%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/natalia.webp)Natalia+4.0%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.8%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## Khufra skins
 
@@ -342,7 +342,7 @@ However, hundreds of years later, a cataclysmic event occurred in the Western De
 
 Who counters Khufra in MLBB?
 
-Over the last 30 days the toughest opponents are Silvanna, Wanwan, Alucard, Paquito and Guinevere.
+Over the last 30 days the toughest opponents are Silvanna, Alucard, Wanwan, Paquito and Guinevere.
 
 How do you play Khufra?
 
@@ -350,7 +350,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Stro
 
 What is Khufra’s win rate right now?
 
-53.90% at Mythical Glory over the last 7 days and 55.73% across all ranks over 30 days, as of 23 December 2026.
+53.65% at Mythical Glory over the last 7 days and 55.79% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Khufra play?
 
@@ -358,11 +358,11 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #53 of 134 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 31.5% of matches (banned in 17.0%) and wins 53.9%.
+Tier C, #53 of 134 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.3% of them; at Mythical Glory over 7 days the hero is in the draft of 31.9% of matches (banned in 17.6%) and wins 53.6%.
 
 What is the best build for Khufra?
 
-A full build: Tough Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.57% of matches.
+A full build: Tough Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.39% of matches.
 
 When was Khufra last changed?
 

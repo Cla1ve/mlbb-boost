@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 41.15% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 38.12% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-41.1%
+38.1%
 
 Pick rate
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.9%**![](/images/ranks/Epic.webp)Epic
-2.  **47.1%**![](/images/ranks/Legend.webp)Legend
-3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
+2.  **46.9%**![](/images/ranks/Legend.webp)Legend
+3.  **47.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Nana build
 
@@ -318,7 +318,7 @@ Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) a
 
 ### Who Nana counters
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ### Best teammates for Nana
 
@@ -327,7 +327,7 @@ Win rate gain with this hero on the team, 30 days.
 -   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+1.6%](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.5%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/zilong.webp)Zilong+1.5%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/alpha.webp)Alpha+1.5%](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Nana skins
 
@@ -397,7 +397,7 @@ Level "Magic Boomerang" first and take the ultimate whenever it is available. Ev
 
 What is Nana’s win rate right now?
 
-41.15% at Mythical Glory over the last 7 days and 46.93% across all ranks over 30 days, as of 23 December 2026.
+38.12% at Mythical Glory over the last 7 days and 46.91% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Nana play?
 
@@ -405,11 +405,11 @@ Mage, played in the Mid Lane.
 
 Is Nana strong in the current meta?
 
-Tier D, #133 of 134 heroes and #33 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.2%) and wins 41.1%.
+Tier D, #133 of 134 heroes and #33 among mages. In professional games over the last month Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.4% of matches (banned in 0.2%) and wins 38.1%.
 
 What is the best build for Nana?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Glowing Wand, Divine Glaive and Wishing Lantern first win 50.79% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Glowing Wand, Divine Glaive and Wishing Lantern first win 50.51% of matches.
 
 When was Nana last changed?
 

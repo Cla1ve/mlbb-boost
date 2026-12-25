@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 52.25% win rate, tier B."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 54.76% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-52.3%
+54.8%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-54.5%
+56.8%
 
 Mythical Glory, 7 days
 
--   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#41**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,15 +61,15 @@ Mythical Glory, 7 days
 
 1.  **53.5%**![](/images/ranks/Epic.webp)Epic
 2.  **56.6%**![](/images/ranks/Legend.webp)Legend
-3.  **53.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **54.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **54.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **54.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Diggie[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
@@ -296,7 +296,7 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 ### Who counters Diggie
 
-[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
+[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
 ### Who Diggie counters
 
@@ -306,10 +306,10 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/baxia.webp)Baxia+10.9%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/kalea.webp)Kalea+9.6%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+9.1%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/ixia.webp)Ixia+7.7%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/baxia.webp)Baxia+10.5%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+9.7%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+8.5%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/ixia.webp)Ixia+7.5%](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## Diggie skins
 
@@ -333,7 +333,7 @@ Through, the use of his "Time Nest," Diggie can control the flow of time. He is 
 
 Who counters Diggie in MLBB?
 
-Over the last 30 days the toughest opponents are Alice, Zhuxin, Guinevere, Obsidia and Valir.
+Over the last 30 days the toughest opponents are Alice, Guinevere, Zhuxin, Obsidia and Valir.
 
 How do you play Diggie?
 
@@ -341,7 +341,7 @@ Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. St
 
 What is Diggie’s win rate right now?
 
-52.25% at Mythical Glory over the last 7 days and 55.41% across all ranks over 30 days, as of 23 December 2026.
+54.76% at Mythical Glory over the last 7 days and 55.45% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Diggie play?
 
@@ -349,11 +349,11 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier B, #42 of 134 heroes and #8 among supports. In professional games over the last month Diggie is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 58.3% of matches (banned in 54.5%) and wins 52.3%.
+Tier B, #41 of 134 heroes and #8 among supports. In professional games over the last month Diggie is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 60.9% of matches (banned in 56.8%) and wins 54.8%.
 
 What is the best build for Diggie?
 
-A full build: Demon Boots, Flask of the Oasis, Fleeting Time, Guardian Helmet, Athena's Shield and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 63.14% of matches.
+A full build: Demon Boots, Flask of the Oasis, Fleeting Time, Guardian Helmet, Athena's Shield and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 62.95% of matches.
 
 When was Diggie last changed?
 

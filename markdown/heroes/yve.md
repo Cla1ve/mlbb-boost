@@ -1,6 +1,6 @@
 ---
 title: "Ив MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 55,00% побед, тир B."
+description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 52,63% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/yve.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-55,0%
+52,6%
 
 Выбор
 
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№45**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№46**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№15**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№14**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -62,7 +62,7 @@ B
 
 1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
+3.  **51,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Ив
 
@@ -313,16 +313,16 @@ B
 
 ### Кого контрит Ив
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
 ### С кем Ив выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+11,1%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/valentina.webp)Валентина+8,0%](https://boostmlbb.ru/heroes/valentina.html)
--   [![](/images/heroes/freya.webp)Фрейя+3,7%](https://boostmlbb.ru/heroes/freya.html)
--   [![](/images/heroes/kalea.webp)Калеа+3,5%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+9,6%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+7,5%](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/freya.webp)Фрейя+3,8%](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+2,7%](https://boostmlbb.ru/heroes/granger.html)
 
 ## Скины Ив
 
@@ -382,7 +382,7 @@ B
 
 Какой процент побед у Ив сейчас?
 
-55,00% в Мифической славе за последние 7 дней и 51,39% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+52,63% в Мифической славе за последние 7 дней и 51,42% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Ив?
 
@@ -390,11 +390,11 @@ B
 
 Стоит ли брать Ив в текущей мете?
 
-Тир B, 45-е место из 134 героев и 15-е среди магов. В турнирах за последний месяц Ив берут или банят в 13,4% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,0%) и выигрывает 55,0%.
+Тир B, 46-е место из 134 героев и 15-е среди магов. В турнирах за последний месяц Ив берут или банят в 13,4% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,0%) и выигрывает 52,6%.
 
 Какая сборка на Ив лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Кровавые крылья», «Божественный меч», «Фонарь желаний» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Фонарь желаний» и «Божественный меч» выигрывают 53,68% матчей.
+Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Кровавые крылья», «Божественный меч», «Фонарь желаний» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Фонарь желаний» и «Божественный меч» выигрывают 53,73% матчей.
 
 Когда последний раз меняли Ив?
 

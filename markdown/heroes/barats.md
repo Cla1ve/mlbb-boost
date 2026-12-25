@@ -1,6 +1,6 @@
 ---
 title: "Бартс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бартс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бартса. Танк и боец, 48,80% побед, тир A."
+description: "Бартс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бартса. Танк и боец, 48,53% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/barats.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-48,8%
+48,5%
 
 Выбор
 
@@ -25,12 +25,12 @@ A
 
 Баны
 
-0,6%
+0,5%
 
 Мифическая слава, 7 дней
 
 -   [**№22**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№6**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№7**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№9**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
+1.  **50,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ## Сборка на Бартса
 
@@ -317,8 +317,8 @@ A
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/estes.webp)Эстес+2,3%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/floryn.webp)Флорин+2,1%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Ангела+1,5%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,2%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Ангела+1,6%](https://boostmlbb.ru/heroes/angela.html)
 -   [![](/images/heroes/sun.webp)Сан+1,4%](https://boostmlbb.ru/heroes/sun.html)
 
 ## Скины Бартса
@@ -383,7 +383,7 @@ A
 
 Какой процент побед у Бартса сейчас?
 
-48,80% в Мифической славе за последние 7 дней и 51,56% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+48,53% в Мифической славе за последние 7 дней и 51,51% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Бартса?
 
@@ -391,11 +391,11 @@ A
 
 Стоит ли брать Бартса в текущей мете?
 
-Тир A, 22-е место из 134 героев и 9-е среди танков. В турнирах за последний месяц Бартса берут или банят в 38,6% игр; в Мифической славе за 7 дней герой попадает в драфт 5,7% матчей (бан 0,6%) и выигрывает 48,8%.
+Тир A, 22-е место из 134 героев и 9-е среди танков. В турнирах за последний месяц Бартса берут или банят в 38,4% игр; в Мифической славе за 7 дней герой попадает в драфт 5,6% матчей (бан 0,5%) и выигрывает 48,5%.
 
 Какая сборка на Бартса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Штормовой пояс», «Кираса грубой силы», «Защитный шлем» и «Бессмертие»; обычная эмблема с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Крылья королевы» выигрывают 58,81% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Штормовой пояс», «Кираса грубой силы», «Защитный шлем» и «Бессмертие»; обычная эмблема с талантами «Трепет», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Крылья королевы» выигрывают 58,07% матчей.
 
 Когда последний раз меняли Бартса?
 

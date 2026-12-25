@@ -1,6 +1,6 @@
 ---
 title: "Gloo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 51.26% win rate, tier B."
+description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.84% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gloo.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-51.3%
+50.8%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-3.3%
+3.5%
 
 Mythical Glory, 7 days
 
--   [**#39**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#40**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#9**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#10**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.5%**![](/images/ranks/Epic.webp)Epic
-2.  **51.8%**![](/images/ranks/Legend.webp)Legend
-3.  **53.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **51.7%**![](/images/ranks/Legend.webp)Legend
+3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gloo[All counters](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
--   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## Gloo build
 
@@ -324,20 +324,20 @@ Gloo was exceptionally durable given his high damage, making him frustrating to 
 
 ### Who counters Gloo
 
-[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
 ### Who Gloo counters
 
-[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+[![](/images/heroes/art/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 
 ### Best teammates for Gloo
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/helcurt.webp)Helcurt+2.7%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.7%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/zilong.webp)Zilong+2.4%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.6%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/saber.webp)Saber+2.2%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/zilong.webp)Zilong+2.1%](https://boostmlbb.ru/en/heroes/zilong.html)
 
 ## Gloo skins
 
@@ -407,7 +407,7 @@ When the fates of all the peoples become interlinked together, where will the ge
 
 Who counters Gloo in MLBB?
 
-Over the last 30 days the toughest opponents are Aamon, Johnson, Jawhead, Nana and Yin.
+Over the last 30 days the toughest opponents are Aamon, Johnson, Jawhead, Yin and Nana.
 
 How do you play Gloo?
 
@@ -415,7 +415,7 @@ Level "Slam, Slam" first and take the ultimate whenever it is available. Even th
 
 What is Gloo’s win rate right now?
 
-51.26% at Mythical Glory over the last 7 days and 51.84% across all ranks over 30 days, as of 23 December 2026.
+50.84% at Mythical Glory over the last 7 days and 51.85% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Gloo play?
 
@@ -423,11 +423,11 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier B, #39 of 134 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 21.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.5% of matches (banned in 3.3%) and wins 51.3%.
+Tier B, #40 of 134 heroes and #10 among tanks. In professional games over the last month Gloo is picked or banned in 20.9% of them; at Mythical Glory over 7 days the hero is in the draft of 9.8% of matches (banned in 3.5%) and wins 50.8%.
 
 What is the best build for Gloo?
 
-A full build: Rapid Boots, Cursed Helmet, Glowing Wand, Oracle, Antique Cuirass and Immortality, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Flicker. Ranked players who build Cursed Helmet, Glowing Wand and Oracle first win 57.37% of matches.
+A full build: Rapid Boots, Cursed Helmet, Glowing Wand, Oracle, Antique Cuirass and Immortality, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Flicker. Ranked players who build Cursed Helmet, Glowing Wand and Oracle first win 57.21% of matches.
 
 When was Gloo last changed?
 

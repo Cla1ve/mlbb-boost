@@ -1,6 +1,6 @@
 ---
 title: "Aldous MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 53.79% win rate, tier D."
+description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 54.35% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aldous.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-53.8%
+54.4%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#93**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#27**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#88**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#25**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -379,10 +379,10 @@ Exp Lane heroes need to serve as a primary force in early-game skirmishes. Aldou
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.4%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+2.2%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/alice.webp)Alice+2.5%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+2.0%](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/gloo.webp)Gloo+1.9%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.9%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.7%](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## Aldous skins
 
@@ -418,7 +418,7 @@ Level "Contract: Soul Steal" first and take the ultimate whenever it is availabl
 
 What is Aldous’s win rate right now?
 
-53.79% at Mythical Glory over the last 7 days and 53.05% across all ranks over 30 days, as of 23 December 2026.
+54.35% at Mythical Glory over the last 7 days and 53.02% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Aldous play?
 
@@ -426,11 +426,11 @@ Fighter, played in the EXP Lane.
 
 Is Aldous strong in the current meta?
 
-Tier D, #93 of 134 heroes and #27 among fighters. In professional games over the last month Aldous is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.4%) and wins 53.8%.
+Tier D, #88 of 134 heroes and #25 among fighters. In professional games over the last month Aldous is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.4%) and wins 54.4%.
 
 What is the best build for Aldous?
 
-A full build: Rapid Boots, Dominance Ice, Endless Battle, Rose Gold Meteor, Malefic Roar and Immortality, the Assassin emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Endless Battle and Malefic Roar first win 58.07% of matches.
+A full build: Rapid Boots, Dominance Ice, Endless Battle, Rose Gold Meteor, Malefic Roar and Immortality, the Assassin emblem with Agility, Wilderness Blessing and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Endless Battle and Malefic Roar first win 57.95% of matches.
 
 When was Aldous last changed?
 

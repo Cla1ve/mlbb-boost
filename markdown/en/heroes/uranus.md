@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 55.88% win rate, tier A."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 54.79% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -11,26 +11,26 @@ language: en
 
 # Uranus
 
-A
+S
 
 ![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/exp.webp)EXP Lane
 
 Win rate
 
-55.9%
+54.8%
 
 Pick rate
 
-0.8%
+0.7%
 
 Ban rate
 
-1.3%
+1.1%
 
 Mythical Glory, 7 days
 
 -   [**#9**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#4**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#3**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -58,9 +58,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.2%**![](/images/ranks/Epic.webp)Epic
+1.  **52.3%**![](/images/ranks/Epic.webp)Epic
 2.  **51.2%**![](/images/ranks/Legend.webp)Legend
-3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -300,16 +300,16 @@ Changed Basic Attack's Splash Damage to Magic Damage.
 
 ### Who Uranus counters
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ### Best teammates for Uranus
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+3.7%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/dori.webp)Dori+1.5%](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/angela.webp)Angela+3.6%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.3%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/diggie.webp)Diggie+1.2%](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Uranus skins
 
@@ -339,7 +339,7 @@ Level "Ionic Edge" first and take the ultimate whenever it is available. Stronge
 
 What is Uranus’s win rate right now?
 
-55.88% at Mythical Glory over the last 7 days and 50.39% across all ranks over 30 days, as of 23 December 2026.
+54.79% at Mythical Glory over the last 7 days and 50.48% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Uranus play?
 
@@ -347,11 +347,11 @@ Tank, played in the EXP Lane.
 
 Is Uranus strong in the current meta?
 
-Tier A, #9 of 134 heroes and #4 among tanks. In professional games over the last month Uranus is picked or banned in 66.9% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 1.3%) and wins 55.9%.
+Tier S, #9 of 134 heroes and #3 among tanks. In professional games over the last month Uranus is picked or banned in 68.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 1.1%) and wins 54.8%.
 
 What is the best build for Uranus?
 
-A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cuirass and Guardian Helmet, the Common emblem with Agility, Tenacity and Concussive Blast and Revitalize. Ranked players who build Oracle, Dominance Ice and Chastise Pauldron first win 57.79% of matches.
+A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cuirass and Guardian Helmet, the Common emblem with Agility, Tenacity and Concussive Blast and Revitalize. Ranked players who build Oracle, Dominance Ice and Chastise Pauldron first win 57.70% of matches.
 
 When was Uranus last changed?
 

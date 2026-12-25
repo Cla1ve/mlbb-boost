@@ -1,6 +1,6 @@
 ---
 title: "Lancelot MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 47.55% win rate, tier D."
+description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 46.43% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lancelot.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.5%
+46.4%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-2.2%
+1.9%
 
 Mythical Glory, 7 days
 
--   [**#73**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#75**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#14**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#15**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.1%**![](/images/ranks/Epic.webp)Epic
-2.  **46.4%**![](/images/ranks/Legend.webp)Legend
-3.  **43.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **43.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **46.5%**![](/images/ranks/Legend.webp)Legend
+3.  **43.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **43.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lancelot[All counters](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
--   [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -300,16 +300,16 @@ Lancelot’s dash skills come back faster and his mid-game damage goes up.
 
 ### Who counters Lancelot
 
-[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ### Best teammates for Lancelot
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+2.6%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/dori.webp)Dori+2.5%](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/wanwan.webp)Wanwan+1.9%](https://boostmlbb.ru/en/heroes/wanwan.html)
--   [![](/images/heroes/melissa.webp)Melissa+1.8%](https://boostmlbb.ru/en/heroes/melissa.html)
+-   [![](/images/heroes/angela.webp)Angela+2.5%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/dori.webp)Dori+1.3%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/melissa.webp)Melissa+1.2%](https://boostmlbb.ru/en/heroes/melissa.html)
+-   [![](/images/heroes/wanwan.webp)Wanwan+1.1%](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 ## Lancelot skins
 
@@ -377,7 +377,7 @@ As brutal wars were waged throughout the Land of Dawn, the Blade of Roses was ab
 
 Who counters Lancelot in MLBB?
 
-Over the last 30 days the toughest opponents are Yin, Atlas, Alpha, Johnson and Dori.
+Over the last 30 days the toughest opponents are Yin, Atlas, Alpha, Johnson and Eudora.
 
 How do you play Lancelot?
 
@@ -385,7 +385,7 @@ Level "Thorned Rose" first and take the ultimate whenever it is available. Stron
 
 What is Lancelot’s win rate right now?
 
-47.55% at Mythical Glory over the last 7 days and 44.94% across all ranks over 30 days, as of 23 December 2026.
+46.43% at Mythical Glory over the last 7 days and 45.08% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Lancelot play?
 
@@ -393,11 +393,11 @@ Assassin, played in the jungle.
 
 Is Lancelot strong in the current meta?
 
-Tier D, #73 of 134 heroes and #14 among assassins. In professional games over the last month Lancelot is picked or banned in 3.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 2.2%) and wins 47.5%.
+Tier D, #75 of 134 heroes and #15 among assassins. In professional games over the last month Lancelot is picked or banned in 3.2% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 1.9%) and wins 46.4%.
 
 What is the best build for Lancelot?
 
-A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Blade of Despair and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 49.66% of matches.
+A full build: Tough Boots, War Axe, Endless Battle, Brute Force Breastplate, Blade of Despair and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Hunter Strike, War Axe and Endless Battle first win 50.50% of matches.
 
 When was Lancelot last changed?
 

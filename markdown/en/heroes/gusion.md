@@ -1,6 +1,6 @@
 ---
 title: "Gusion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 50.23% win rate, tier D."
+description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 49.92% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gusion.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.2%
+49.9%
 
 Pick rate
 
@@ -25,14 +25,14 @@ Pick rate
 
 Ban rate
 
-0.6%
+0.7%
 
 Mythical Glory, 7 days
 
--   [**#87**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#21**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#85**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#20**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#20**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#21**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#20**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -77,14 +77,14 @@ Mythical Glory, 7 days
 
 ### Best teammates for Gusion
 
--   [![](/images/heroes/change.webp)Chang'e+1.4%](https://boostmlbb.ru/en/heroes/change.html)
 -   [![](/images/heroes/zhask.webp)Zhask+1.4%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/minotaur.webp)Minotaur+1.2%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.3%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ## Gusion build
 
@@ -305,10 +305,10 @@ Gusion has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/change.webp)Chang'e+1.4%](https://boostmlbb.ru/en/heroes/change.html)
 -   [![](/images/heroes/zhask.webp)Zhask+1.4%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/minotaur.webp)Minotaur+1.2%](https://boostmlbb.ru/en/heroes/minotaur.html)
+-   [![](/images/heroes/change.webp)Chang'e+1.3%](https://boostmlbb.ru/en/heroes/change.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Gusion skins
 
@@ -382,7 +382,7 @@ Level "Shadowblade Slaughter" first and take the ultimate whenever it is availab
 
 What is Gusion’s win rate right now?
 
-50.23% at Mythical Glory over the last 7 days and 48.62% across all ranks over 30 days, as of 23 December 2026.
+49.92% at Mythical Glory over the last 7 days and 48.62% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Gusion play?
 
@@ -390,8 +390,8 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier D, #87 of 134 heroes and #20 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 0.6%) and wins 50.2%.
+Tier D, #85 of 134 heroes and #20 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 0.7%) and wins 49.9%.
 
 What is the best build for Gusion?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Lightning Truncheon and Holy Crystal first win 54.99% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Sky Piercer and Holy Crystal first win 55.06% of matches.

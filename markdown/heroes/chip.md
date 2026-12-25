@@ -1,6 +1,6 @@
 ---
 title: "Чип MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 62,59% побед, тир C."
+description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 61,96% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/chip.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-62,6%
+62,0%
 
 Выбор
 
@@ -25,13 +25,13 @@ C
 
 Баны
 
-6,9%
+5,4%
 
 Мифическая слава, 7 дней
 
--   [**№60**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№63**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№13**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№19**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№20**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,19 +60,19 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **46,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чипа[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -299,7 +299,7 @@ C
 
 ### Кто контрит Чипа
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
 ### Кого контрит Чип
 
@@ -309,10 +309,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+8,0%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/lunox.webp)Люнокс+5,7%](https://boostmlbb.ru/heroes/lunox.html)
--   [![](/images/heroes/odette.webp)Одетта+5,5%](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/arlott.webp)Арлотт+4,1%](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/floryn.webp)Флорин+6,4%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/odette.webp)Одетта+5,4%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/lunox.webp)Люнокс+5,3%](https://boostmlbb.ru/heroes/lunox.html)
+-   [![](/images/heroes/arlott.webp)Арлотт+4,4%](https://boostmlbb.ru/heroes/arlott.html)
 
 ## Скины Чипа
 
@@ -374,7 +374,7 @@ C
 
 Кто контрит Чипа в MLBB?
 
-За последние 30 дней Чипа чаще всего обыгрывают Лолита, Селена, Хелкарт, Флорин и Валентина.
+За последние 30 дней Чипа чаще всего обыгрывают Лолита, Хелкарт, Селена, Рафаэль и Флорин.
 
 Как играть за Чипа?
 
@@ -382,7 +382,7 @@ C
 
 Какой процент побед у Чипа сейчас?
 
-62,59% в Мифической славе за последние 7 дней и 47,96% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+61,96% в Мифической славе за последние 7 дней и 47,97% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Чипа?
 
@@ -390,11 +390,11 @@ C
 
 Стоит ли брать Чипа в текущей мете?
 
-Тир C, 60-е место из 134 героев и 13-е среди танков. В турнирах за последний месяц Чипа берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 6,9%) и выигрывает 62,6%.
+Тир C, 63-е место из 134 героев и 13-е среди танков. В турнирах за последний месяц Чипа берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 5,4%) и выигрывает 62,0%.
 
 Какая сборка на Чипа лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Наплечник наказания», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Наплечник наказания» и «Древняя кираса» выигрывают 54,75% матчей.
+Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Наплечник наказания», «Древняя кираса», «Сияющая броня» и «Бессмертие»; эмблема поддержки с талантами «Вдохновение», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Мимолетное время», «Наплечник наказания» и «Древняя кираса» выигрывают 52,12% матчей.
 
 Когда последний раз меняли Чипа?
 

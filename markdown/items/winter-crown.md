@@ -1,6 +1,6 @@
 ---
 title: "Зимняя корона в MLBB: цена 1910, сборка и эффект | MLBB Boost"
-description: "Зимняя корона (Winter Crown) в Mobile Legends: 1 910 золота, +45 адаптивная атака, +400 ОЗ, +5% сокращение перезарядки. Собирают Гвиневра, Одетта и Франко."
+description: "Зимняя корона (Winter Crown) в Mobile Legends: 1 910 золота, +45 адаптивная атака, +400 ОЗ, +5% сокращение перезарядки. Собирают Одетта и Франко."
 canonical: https://boostmlbb.ru/items/winter-crown.html
 language: ru
 ---
@@ -45,9 +45,8 @@ Winter Crown
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/guinevere.webp)Гвиневра56,1%](https://boostmlbb.ru/heroes/guinevere.html#build)
--   [![](/images/heroes/odette.webp)Одетта51,3%](https://boostmlbb.ru/heroes/odette.html#build)
--   [![](/images/heroes/franco.webp)Франко47,6%](https://boostmlbb.ru/heroes/franco.html#build)
+-   [![](/images/heroes/odette.webp)Одетта50,8%](https://boostmlbb.ru/heroes/odette.html#build)
+-   [![](/images/heroes/franco.webp)Франко47,5%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## История
 
@@ -73,4 +72,4 @@ Winter Crown
 
 Каким героям собирать предмет «Зимняя корона»?
 
-Предмет есть в популярных сборках 3 героев в рейтинге, среди них Гвиневра, Одетта и Франко.
+Предмет есть в популярных сборках 2 героев в рейтинге, среди них Одетта и Франко.

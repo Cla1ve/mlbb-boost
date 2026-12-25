@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 58.13% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 57.20% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -17,20 +17,20 @@ A
 
 Win rate
 
-58.1%
+57.2%
 
 Pick rate
 
-1.3%
+1.2%
 
 Ban rate
 
-13.6%
+11.2%
 
 Mythical Glory, 7 days
 
 -   [**#17**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#5**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#6**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#4**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **43.8%**![](/images/ranks/Epic.webp)Epic
+1.  **43.7%**![](/images/ranks/Epic.webp)Epic
 2.  **44.3%**![](/images/ranks/Legend.webp)Legend
-3.  **42.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **42.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **42.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -76,10 +76,10 @@ Mythical Glory, 7 days
 
 ### Best teammates for Fanny
 
--   [![](/images/heroes/bruno.webp)Bruno+2.1%](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/dori.webp)Dori+2.0%](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/natan.webp)Natan+2.0%](https://boostmlbb.ru/en/heroes/natan.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.8%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/bruno.webp)Bruno+2.0%](https://boostmlbb.ru/en/heroes/bruno.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.9%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/natan.webp)Natan+1.8%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/freya.webp)Freya+1.7%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ### More assassins on this lane
 
@@ -292,10 +292,10 @@ Fanny has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bruno.webp)Bruno+2.1%](https://boostmlbb.ru/en/heroes/bruno.html)
--   [![](/images/heroes/dori.webp)Dori+2.0%](https://boostmlbb.ru/en/heroes/dori.html)
--   [![](/images/heroes/natan.webp)Natan+2.0%](https://boostmlbb.ru/en/heroes/natan.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.8%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/bruno.webp)Bruno+2.0%](https://boostmlbb.ru/en/heroes/bruno.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.9%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/natan.webp)Natan+1.8%](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/freya.webp)Freya+1.7%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## Fanny skins
 
@@ -341,7 +341,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-58.13% at Mythical Glory over the last 7 days and 43.14% across all ranks over 30 days, as of 23 December 2026.
+57.20% at Mythical Glory over the last 7 days and 43.18% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Fanny play?
 
@@ -349,8 +349,8 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier A, #17 of 134 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 50.6% of them; at Mythical Glory over 7 days the hero is in the draft of 26.2% of matches (banned in 13.6%) and wins 58.1%.
+Tier A, #17 of 134 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 51.0% of them; at Mythical Glory over 7 days the hero is in the draft of 22.9% of matches (banned in 11.2%) and wins 57.2%.
 
 What is the best build for Fanny?
 
-A full build: Tough Boots, Blade of the Heptaseas, War Axe, Malefic Roar, Queen's Wings and Rose Gold Meteor, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Roar first win 51.44% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, War Axe, Malefic Roar, Queen's Wings and Rose Gold Meteor, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Roar first win 52.00% of matches.

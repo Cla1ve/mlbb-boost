@@ -1,6 +1,6 @@
 ---
 title: "Чу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 49,44% побед, тир B."
+description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 48,10% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/chou.html
 language: ru
 ---
@@ -11,13 +11,13 @@ language: ru
 
 # Чу
 
-B
+C
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роум![](/images/mlbb/filters/gold.webp)Линия золотав турнирах
 
 Победы
 
-49,4%
+48,1%
 
 Выбор
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№48**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№13**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№13**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№50**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№14**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **45,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **45,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **45,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **44,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **44,9%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -320,10 +320,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/minotaur.webp)Минотавр+1,9%](https://boostmlbb.ru/heroes/minotaur.html)
+-   [![](/images/heroes/lolita.webp)Лолита+1,9%](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/bane.webp)Бэйн+1,8%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/lolita.webp)Лолита+1,7%](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/estes.webp)Эстес+1,5%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/minotaur.webp)Минотавр+1,7%](https://boostmlbb.ru/heroes/minotaur.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,4%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Чу
 
@@ -357,7 +357,7 @@ B
 
 Какой процент побед у Чу сейчас?
 
-49,44% в Мифической славе за последние 7 дней и 44,85% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+48,10% в Мифической славе за последние 7 дней и 44,86% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Чу?
 
@@ -365,11 +365,11 @@ B
 
 Стоит ли брать Чу в текущей мете?
 
-Тир B, 48-е место из 134 героев и 13-е среди бойцов. В турнирах за последний месяц Чу берут или банят в 15,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,6% матчей (бан 0,3%) и выигрывает 49,4%.
+Тир C, 50-е место из 134 героев и 14-е среди бойцов. В турнирах за последний месяц Чу берут или банят в 14,3% игр; в Мифической славе за 7 дней герой попадает в драфт 6,7% матчей (бан 0,3%) и выигрывает 48,1%.
 
 Какая сборка на Чу лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Клинок отчаяния», «Бесконечная битва», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Бесконечная битва» выигрывают 51,01% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Клинок отчаяния», «Бесконечная битва», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Бесконечная битва» выигрывают 50,71% матчей.
 
 Когда последний раз меняли Чу?
 

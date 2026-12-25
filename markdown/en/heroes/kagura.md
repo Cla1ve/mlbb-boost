@@ -1,6 +1,6 @@
 ---
 title: "Kagura MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 52.40% win rate, tier C."
+description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 52.83% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kagura.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-52.4%
+52.8%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-3.0%
+2.6%
 
 Mythical Glory, 7 days
 
--   [**#65**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#66**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#16**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Kagura build
 
@@ -329,10 +329,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+11.2%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.0%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/odette.webp)Odette+1.8%](https://boostmlbb.ru/en/heroes/odette.html)
--   [![](/images/heroes/harley.webp)Harley+1.8%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+10.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/odette.webp)Odette+1.9%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/granger.webp)Granger+1.7%](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## Kagura skins
 
@@ -398,7 +398,7 @@ Level "Seimei Umbrella Open " first and take the ultimate whenever it is availab
 
 What is Kagura’s win rate right now?
 
-52.40% at Mythical Glory over the last 7 days and 51.13% across all ranks over 30 days, as of 23 December 2026.
+52.83% at Mythical Glory over the last 7 days and 51.16% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Kagura play?
 
@@ -406,11 +406,11 @@ Mage, played in the Mid Lane.
 
 Is Kagura strong in the current meta?
 
-Tier C, #65 of 134 heroes and #18 among mages. In professional games over the last month Kagura is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 21.4% of matches (banned in 3.0%) and wins 52.4%.
+Tier C, #66 of 134 heroes and #18 among mages. In professional games over the last month Kagura is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 20.2% of matches (banned in 2.6%) and wins 52.8%.
 
 What is the best build for Kagura?
 
-A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Genius Wand, Divine Glaive and Lightning Truncheon first win 55.39% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Genius Wand, Divine Glaive and Lightning Truncheon first win 55.41% of matches.
 
 When was Kagura last changed?
 

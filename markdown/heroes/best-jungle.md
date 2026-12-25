@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие лесники MLBB
 
-37 героев · Обновлено 23 декабря
+37 героев · Обновлено 24 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди лесников сейчас лидируют Хирара, Аулус и Нолан. Хирара: 47,7% побед и бан в 61,2% матчей Мифической славы за 7 дней. В списке 37 героев, из них 8 в тире S или A.
+Среди лесников сейчас лидируют Хирара, Аулус и Нолан. Хирара: 46,7% побед и бан в 63,7% матчей Мифической славы за 7 дней. В списке 37 героев, из них 8 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,15 +27,15 @@ S
 
 Победы
 
-47,7%
+46,7%
 
 Выбор
 
-1,8%
+1,7%
 
 Баны
 
-61,2%
+63,7%
 
 [
 
@@ -81,15 +81,15 @@ S
 
 Победы
 
-53,4%
+53,6%
 
 Выбор
 
-1,1%
+1,0%
 
 Баны
 
-5,1%
+4,9%
 
 [
 
@@ -135,15 +135,15 @@ A
 
 Победы
 
-47,1%
+47,3%
 
 Выбор
 
-1,3%
+1,2%
 
 Баны
 
-12,1%
+11,9%
 
 [
 
@@ -203,13 +203,13 @@ A
 
 S
 
-47,7%
+46,7%
 
-1,8%
+1,7%
 
-61,2%
+63,7%
 
-75,6%
+75,5%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 S
 
-53,4%
+53,6%
 
-1,1%
+1,0%
 
-5,1%
+4,9%
 
-79,3%
+80,0%
 
 3
 
@@ -231,13 +231,13 @@ S
 
 A
 
-47,1%
+47,3%
 
-1,3%
+1,2%
 
-12,1%
+11,9%
 
-54,7%
+52,7%
 
 4
 
@@ -245,69 +245,69 @@ A
 
 A
 
-48,3%
+48,4%
 
 1,2%
 
-1,7%
+1,9%
 
-57,0%
+55,4%
 
 5
-
-[![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
-
-A
-
-58,1%
-
-1,3%
-
-13,6%
-
-50,6%
-
-6
 
 [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 
 A
 
-49,1%
+49,4%
 
 1,1%
 
-3,3%
+3,2%
 
-50,8%
+50,0%
 
-7
+6
 
-[![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
+[![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 
 A
 
-49,9%
+57,2%
 
-2,4%
+1,2%
 
-3,1%
+11,2%
 
-26,6%
+51,0%
 
-8
+7
 
 [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 A
 
-52,0%
+52,2%
 
-2,0%
+1,9%
 
 3,9%
 
-27,6%
+29,9%
+
+8
+
+[![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
+
+A
+
+49,6%
+
+2,4%
+
+3,4%
+
+25,9%
 
 9
 
@@ -315,13 +315,13 @@ A
 
 B
 
-49,7%
+50,6%
 
 1,6%
 
-23,2%
+23,9%
 
-27,1%
+28,5%
 
 10
 
@@ -329,13 +329,13 @@ B
 
 B
 
-48,5%
+48,8%
 
 0,2%
 
 0,1%
 
-18,3%
+19,2%
 
 11
 
@@ -343,41 +343,41 @@ B
 
 C
 
-54,3%
+55,0%
 
 1,0%
 
-13,6%
+14,4%
 
-2,4%
+2,3%
 
 12
+
+[![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+
+C
+
+52,9%
+
+1,3%
+
+4,5%
+
+1,3%
+
+13
 
 [![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
 
 C
 
-45,6%
+47,1%
 
 0,3%
 
 0,2%
 
-6,4%
-
-13
-
-[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
-
-C
-
-52,5%
-
-1,9%
-
-2,8%
-
-3,4%
+6,3%
 
 14
 
@@ -385,27 +385,27 @@ C
 
 C
 
-45,3%
+45,5%
 
 0,3%
 
 0,1%
 
-2,9%
+2,8%
 
 15
 
-[![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
-D
+C
 
-52,4%
+52,3%
 
-1,3%
+1,8%
 
-4,5%
+2,7%
 
-0,1%
+3,1%
 
 16
 
@@ -413,21 +413,91 @@ D
 
 D
 
-47,5%
+46,4%
 
 0,7%
 
-2,2%
+1,9%
 
-3,0%
+3,2%
 
 17
+
+[![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+
+D
+
+42,5%
+
+0,3%
+
+0,1%
+
+2,5%
+
+18
+
+[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+
+D
+
+49,3%
+
+0,7%
+
+1,1%
+
+0,5%
+
+19
+
+[![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+
+D
+
+49,4%
+
+0,8%
+
+0,6%
+
+0,2%
+
+20
+
+[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+
+D
+
+49,9%
+
+0,8%
+
+0,7%
+
+0,1%
+
+21
+
+[![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+
+D
+
+48,7%
+
+0,1%
+
+0,1%
+
+1,8%
+
+22
 
 [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 D
 
-57,7%
+55,5%
 
 0,3%
 
@@ -435,69 +505,13 @@ D
 
 —
 
-18
-
-[![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
-
-D
-
-42,4%
-
-0,2%
-
-0,1%
-
-2,7%
-
-19
-
-[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
-
-D
-
-48,9%
-
-0,6%
-
-1,1%
-
-0,6%
-
-20
-
-[![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
-
-D
-
-49,3%
-
-0,8%
-
-0,6%
-
-0,2%
-
-21
-
-[![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
-
-D
-
-50,2%
-
-0,8%
-
-0,6%
-
-0,1%
-
-22
+23
 
 [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 D
 
-56,5%
+56,2%
 
 0,2%
 
@@ -505,13 +519,13 @@ D
 
 —
 
-23
+24
 
 [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
 D
 
-52,8%
+52,7%
 
 0,6%
 
@@ -519,47 +533,33 @@ D
 
 —
 
-24
-
-[![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
-
-D
-
-47,9%
-
-0,1%
-
-0,1%
-
-1,3%
-
 25
 
 [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 D
 
-35,2%
+37,4%
 
 0,1%
 
 0,0%
 
-1,4%
+1,3%
 
 26
 
-[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+[![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 D
 
-47,9%
-
-0,3%
+46,8%
 
 0,2%
 
-—
+0,2%
+
+0,6%
 
 27
 
@@ -567,7 +567,7 @@ D
 
 D
 
-50,4%
+49,6%
 
 0,3%
 
@@ -577,11 +577,25 @@ D
 
 28
 
+[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+
+D
+
+48,0%
+
+0,3%
+
+0,2%
+
+—
+
+29
+
 [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 D
 
-54,7%
+53,6%
 
 0,2%
 
@@ -589,13 +603,41 @@ D
 
 —
 
-29
+30
+
+[![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+
+D
+
+45,1%
+
+0,2%
+
+0,3%
+
+0,0%
+
+31
+
+[![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
+
+D
+
+44,7%
+
+0,3%
+
+0,3%
+
+0,9%
+
+32
 
 [![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
 
 D
 
-47,0%
+44,9%
 
 0,2%
 
@@ -603,35 +645,7 @@ D
 
 0,0%
 
-30
-
-[![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
-
-D
-
-43,9%
-
-0,2%
-
-0,2%
-
-0,7%
-
-31
-
-[![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
-
-D
-
-44,7%
-
-0,2%
-
-0,2%
-
-0,0%
-
-32
+33
 
 [![](/images/heroes/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
 
@@ -645,29 +659,15 @@ D
 
 —
 
-33
-
-[![](/images/heroes/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)
-
-D
-
-43,0%
-
-0,3%
-
-0,3%
-
-0,9%
-
 34
 
 [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
 D
 
-31,5%
+31,1%
 
-0,0%
+0,1%
 
 0,1%
 
@@ -679,11 +679,11 @@ D
 
 D
 
-39,2%
+40,0%
 
 0,5%
 
-11,2%
+13,0%
 
 0,1%
 
@@ -693,11 +693,11 @@ D
 
 D
 
-44,6%
+44,4%
 
 0,5%
 
-3,9%
+4,3%
 
 0,1%
 
@@ -707,7 +707,7 @@ D
 
 D
 
-43,3%
+42,4%
 
 0,2%
 
@@ -718,11 +718,11 @@ D
 ## Что собирают чаще всего
 
 -   [![](/images/mlbb/items/2013.webp)Топор войныу 14 из 37](https://boostmlbb.ru/items/war-axe.html)
--   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 13 из 37](https://boostmlbb.ru/items/sky-piercer.html)
--   [![](/images/mlbb/items/3009.webp)Удар охотникау 11 из 37](https://boostmlbb.ru/items/hunter-strike.html)
--   [![](/images/mlbb/items/3001.webp)Злобный рыку 6 из 37](https://boostmlbb.ru/items/malefic-roar.html)
+-   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 14 из 37](https://boostmlbb.ru/items/sky-piercer.html)
+-   [![](/images/mlbb/items/3009.webp)Удар охотникау 10 из 37](https://boostmlbb.ru/items/hunter-strike.html)
 -   [![](/images/mlbb/items/3004.webp)Бесконечная битвау 6 из 37](https://boostmlbb.ru/items/endless-battle.html)
 -   [![](/images/mlbb/items/2208.webp)Крылья королевыу 5 из 37](https://boostmlbb.ru/items/queens-wings.html)
+-   [![](/images/mlbb/items/3001.webp)Злобный рыку 5 из 37](https://boostmlbb.ru/items/malefic-roar.html)
 
 Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Возмездие» у 20 и «Вспышка» у 5. Эмблема убийцы у 22, эмблема мага у 4.
 
@@ -730,10 +730,10 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/sun.webp)Сан53,8%](https://boostmlbb.ru/heroes/sun.html)
+1.  [![](/images/heroes/sun.webp)Сан53,5%](https://boostmlbb.ru/heroes/sun.html)
 2.  [![](/images/heroes/ling.webp)Линг53,3%](https://boostmlbb.ru/heroes/ling.html)
-3.  [![](/images/heroes/aulus.webp)Аулус52,8%](https://boostmlbb.ru/heroes/aulus.html)
-4.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа52,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+3.  [![](/images/heroes/aulus.webp)Аулус52,9%](https://boostmlbb.ru/heroes/aulus.html)
+4.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа52,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 5.  [![](/images/heroes/bane.webp)Бэйн52,3%](https://boostmlbb.ru/heroes/bane.html)
 6.  [![](/images/heroes/lunox.webp)Люнокс52,0%](https://boostmlbb.ru/heroes/lunox.html)
 
@@ -752,7 +752,7 @@ D
 
 Кто лучший лесник в MLBB сейчас?
 
-Хирара: тир S, 47,7% побед, бан в 61,2% матчей Мифической славы за 7 дней. Следом идут Аулус и Нолан. Данные на 23 декабря 2026 года.
+Хирара: тир S, 46,7% побед, бан в 63,7% матчей Мифической славы за 7 дней. Следом идут Аулус и Нолан. Данные на 24 декабря 2026 года.
 
 Что выбрать новичку среди лесников?
 
@@ -760,12 +760,12 @@ D
 
 Каких лесников чаще всего банят?
 
-Хирара (61,2%), Лукас (23,2%) и Фанни (13,6%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Хирара (63,7%), Лукас (23,9%) и Сабер (14,4%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько лесников в Mobile Legends?
 
-37 из 134 героев на 23 декабря 2026 года. В списке все, кто играет в лесу по данным игры.
+37 из 134 героев на 24 декабря 2026 года. В списке все, кто играет в лесу по данным игры.
 
 Какие предметы чаще всего собирают на лесниках?
 
-В самой частой сборке героя чаще всего встречаются «Топор войны» (у 14 из 37), «Пронзающий небеса» (у 13 из 37) и «Удар охотника» (у 11 из 37). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Топор войны» (у 14 из 37), «Пронзающий небеса» (у 14 из 37) и «Удар охотника» (у 10 из 37). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».

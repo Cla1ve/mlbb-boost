@@ -1,6 +1,6 @@
 ---
 title: "Эйдора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эйдора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эйдору. Маг, 47,06% побед, тир A."
+description: "Эйдора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эйдору. Маг, 47,90% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/eudora.html
 language: ru
 ---
@@ -11,13 +11,13 @@ language: ru
 
 # Эйдора
 
-A
+B
 
 ![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия
 
 Победы
 
-47,1%
+47,9%
 
 Выбор
 
@@ -25,7 +25,7 @@ A
 
 Баны
 
-2,8%
+3,1%
 
 Мифическая слава, 7 дней
 
@@ -61,7 +61,7 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -69,8 +69,8 @@ A
 ### Кто контрит Эйдору[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 
@@ -80,7 +80,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Эйдору
 
@@ -354,20 +354,20 @@ A
 
 ### Кто контрит Эйдору
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 
 ### Кого контрит Эйдора
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### С кем Эйдора выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+1,9%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,8%](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп+1,8%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,7%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/harley.webp)Харли+1,7%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+1,6%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/harley.webp)Харли+1,6%](https://boostmlbb.ru/heroes/harley.html)
 
 ## Скины Эйдоры
 
@@ -419,7 +419,7 @@ A
 
 Кто контрит Эйдору в MLBB?
 
-За последние 30 дней Эйдору чаще всего обыгрывают Хелкарт, Флорин, Наталья, Зилонг и Иритель.
+За последние 30 дней Эйдору чаще всего обыгрывают Хелкарт, Наталья, Флорин, Зилонг и Иритель.
 
 Как играть за Эйдору?
 
@@ -427,7 +427,7 @@ A
 
 Какой процент побед у Эйдоры сейчас?
 
-47,06% в Мифической славе за последние 7 дней и 50,26% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+47,90% в Мифической славе за последние 7 дней и 50,25% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Эйдоры?
 
@@ -435,11 +435,11 @@ A
 
 Стоит ли брать Эйдору в текущей мете?
 
-Тир A, 31-е место из 134 героев и 11-е среди магов. В турнирах за последний месяц Эйдору берут или банят в 29,5% игр; в Мифической славе за 7 дней герой попадает в драфт 9,6% матчей (бан 2,8%) и выигрывает 47,1%.
+Тир B, 31-е место из 134 героев и 11-е среди магов. В турнирах за последний месяц Эйдору берут или банят в 29,2% игр; в Мифической славе за 7 дней герой попадает в драфт 10,4% матчей (бан 3,1%) и выигрывает 47,9%.
 
 Какая сборка на Эйдору лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Божественный меч», «Кровавые крылья» и «Пылающий жезл»; эмблема убийцы с талантами «Разрыв», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Пылающий жезл» и «Кровавые крылья» выигрывают 56,23% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Божественный меч», «Кровавые крылья» и «Пылающий жезл»; эмблема убийцы с талантами «Разрыв», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Палочка гения», «Пылающий жезл» и «Кровавые крылья» выигрывают 55,94% матчей.
 
 Когда последний раз меняли Эйдору?
 

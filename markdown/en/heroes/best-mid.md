@@ -1,6 +1,6 @@
 ---
 title: "Best MLBB mid laners: ranking for December 2026 | MLBB Boost"
-description: "Ranking of mid laners in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Zhuxin, Xavier and Selena lead."
+description: "Ranking of mid laners in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Zhuxin, Xavier and Valir lead."
 canonical: https://boostmlbb.ru/en/heroes/best-mid.html
 language: en
 ---
@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB mid laners
 
-31 heroes · Updated 23 December
+31 heroes · Updated 24 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Zhuxin, Xavier and Selena lead the mid laners right now. Zhuxin wins 53.3% of Mythical Glory games over 7 days and is banned in 3.0% of them. The list has 31 heroes, 8 of them in tier S or A.
+Zhuxin, Xavier and Valir lead the mid laners right now. Zhuxin wins 53.5% of Mythical Glory games over 7 days and is banned in 2.4% of them. The list has 31 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,15 +27,15 @@ A
 
 Win rate
 
-53.3%
+53.5%
 
 Pick rate
 
-1.1%
+1.0%
 
 Ban rate
 
-3.0%
+2.4%
 
 [
 
@@ -81,7 +81,7 @@ A
 
 Win rate
 
-52.7%
+52.4%
 
 Pick rate
 
@@ -89,61 +89,7 @@ Pick rate
 
 Ban rate
 
-10.9%
-
-[
-
-![](/images/mlbb/items/3111.webp)
-
-Genius Wand
-
-
-
-](https://boostmlbb.ru/en/items/genius-wand.html)[
-
-![](/images/mlbb/items/2014.webp)
-
-Sky Piercer
-
-
-
-](https://boostmlbb.ru/en/items/sky-piercer.html)[
-
-![](/images/mlbb/items/3110.webp)
-
-Lightning Truncheon
-
-
-
-](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-[![](/images/heroes/art/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html)
-
-3
-
-### [Selena](https://boostmlbb.ru/en/heroes/selena.html)
-
-A
-
-Win rate
-
-54.9%
-
-Pick rate
-
-1.6%
-
-Ban rate
-
-3.3%
+10.8%
 
 [
 
@@ -179,6 +125,60 @@ Mage
 
 Flicker
 
+[![](/images/heroes/art/valir.webp)](https://boostmlbb.ru/en/heroes/valir.html)
+
+3
+
+### [Valir](https://boostmlbb.ru/en/heroes/valir.html)
+
+A
+
+Win rate
+
+48.8%
+
+Pick rate
+
+0.8%
+
+Ban rate
+
+5.0%
+
+[
+
+![](/images/mlbb/items/3105.webp)
+
+Glowing Wand
+
+
+
+](https://boostmlbb.ru/en/items/glowing-wand.html)[
+
+![](/images/mlbb/items/3104.webp)
+
+Ice Queen Wand
+
+
+
+](https://boostmlbb.ru/en/items/ice-queen-wand.html)[
+
+![](/images/mlbb/items/2112.webp)
+
+Wishing Lantern
+
+
+
+](https://boostmlbb.ru/en/items/wishing-lantern.html)
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## All mid laners ranked
 
 Mythical Glory, 7 days. “Pro”: the share of professional games over the last month in which the hero was picked or banned.
@@ -203,13 +203,13 @@ Pro
 
 A
 
-53.3%
+53.5%
 
-1.1%
+1.0%
 
-3.0%
+2.4%
 
-60.8%
+58.1%
 
 2
 
@@ -217,55 +217,55 @@ A
 
 A
 
-52.7%
+52.4%
 
 4.0%
 
-10.9%
+10.8%
 
-28.3%
+30.2%
 
 3
-
-[![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
-
-A
-
-54.9%
-
-1.6%
-
-3.3%
-
-36.9%
-
-4
-
-[![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
-
-A
-
-48.4%
-
-0.7%
-
-0.4%
-
-40.5%
-
-5
 
 [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 
 A
 
-48.4%
+48.8%
 
 0.8%
 
-5.5%
+5.0%
 
-35.8%
+37.6%
+
+4
+
+[![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
+
+A
+
+54.7%
+
+1.6%
+
+3.0%
+
+34.7%
+
+5
+
+[![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+
+A
+
+48.6%
+
+0.7%
+
+0.3%
+
+38.9%
 
 6
 
@@ -273,55 +273,55 @@ A
 
 A
 
-52.0%
+52.2%
 
-2.0%
+1.9%
 
 3.9%
 
-27.6%
+29.9%
 
 7
-
-[![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
-
-B
-
-52.5%
-
-0.5%
-
-0.3%
-
-34.4%
-
-8
 
 [![](/images/heroes/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)
 
 A
 
-45.3%
+45.1%
 
 0.4%
 
 0.1%
 
-35.3%
+36.8%
+
+8
+
+[![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+
+B
+
+50.6%
+
+0.5%
+
+0.3%
+
+32.7%
 
 9
 
 [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
-A
+B
 
-47.1%
+47.9%
 
 0.7%
 
-2.8%
+3.1%
 
-29.5%
+29.2%
 
 10
 
@@ -329,13 +329,13 @@ A
 
 B
 
-52.7%
+53.1%
 
 1.5%
 
-9.3%
+9.5%
 
-16.7%
+17.6%
 
 11
 
@@ -343,7 +343,7 @@ B
 
 B
 
-40.1%
+41.4%
 
 0.8%
 
@@ -357,13 +357,13 @@ B
 
 B
 
-50.4%
+51.2%
 
 0.7%
 
-41.9%
+43.3%
 
-6.5%
+6.3%
 
 13
 
@@ -371,11 +371,11 @@ B
 
 B
 
-51.7%
+51.2%
 
-1.9%
+1.7%
 
-41.0%
+39.7%
 
 —
 
@@ -385,7 +385,7 @@ B
 
 B
 
-55.0%
+52.6%
 
 0.2%
 
@@ -399,13 +399,13 @@ B
 
 C
 
-48.3%
+47.6%
 
 0.7%
 
 0.2%
 
-8.4%
+8.9%
 
 16
 
@@ -413,11 +413,11 @@ C
 
 C
 
-52.4%
+52.8%
 
 1.8%
 
-3.0%
+2.6%
 
 0.1%
 
@@ -427,29 +427,15 @@ C
 
 C
 
-46.9%
+47.4%
 
 0.6%
 
 0.1%
 
-5.0%
+4.7%
 
 18
-
-[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
-
-D
-
-56.3%
-
-0.7%
-
-0.6%
-
-0.1%
-
-19
 
 [![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
@@ -459,37 +445,51 @@ D
 
 1.2%
 
-1.9%
+1.8%
 
 0.5%
 
-20
+19
 
-[![](/images/heroes/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
+[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 D
 
-50.6%
+55.7%
+
+0.7%
+
+0.4%
 
 0.1%
 
-0.0%
-
-2.7%
-
-21
+20
 
 [![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
 D
 
-50.2%
+49.9%
 
 0.8%
 
-0.6%
+0.7%
 
 0.1%
+
+21
+
+[![](/images/heroes/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
+
+D
+
+50.7%
+
+0.2%
+
+0.0%
+
+2.4%
 
 22
 
@@ -497,9 +497,9 @@ D
 
 D
 
-50.7%
+49.6%
 
-0.2%
+0.3%
 
 0.0%
 
@@ -511,13 +511,13 @@ D
 
 D
 
-46.7%
+43.9%
 
 0.1%
 
 0.0%
 
-0.8%
+0.7%
 
 24
 
@@ -525,7 +525,7 @@ D
 
 D
 
-43.1%
+42.5%
 
 0.1%
 
@@ -535,11 +535,11 @@ D
 
 25
 
-[![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
+[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 
 D
 
-45.7%
+48.4%
 
 0.1%
 
@@ -549,11 +549,11 @@ D
 
 26
 
-[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+[![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
 
 D
 
-47.2%
+44.8%
 
 0.1%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-45.5%
+45.4%
 
 0.1%
 
@@ -577,45 +577,45 @@ D
 
 28
 
-[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
+[![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 D
 
-36.2%
+44.4%
 
 0.2%
 
 0.0%
 
-0.4%
+0.0%
 
 29
+
+[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
+
+D
+
+38.1%
+
+0.2%
+
+0.0%
+
+0.3%
+
+30
 
 [![](/images/heroes/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)
 
 D
 
-40.5%
+41.0%
 
 0.2%
 
 0.0%
 
 0.2%
-
-30
-
-[![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
-
-D
-
-42.0%
-
-0.1%
-
-0.0%
-
-0.0%
 
 31
 
@@ -623,7 +623,7 @@ D
 
 D
 
-41.1%
+38.1%
 
 0.1%
 
@@ -633,24 +633,24 @@ D
 
 ## What they build most
 
--   [![](/images/mlbb/items/3105.webp)Glowing Wand20 of 31](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [![](/images/mlbb/items/3101.webp)Divine Glaive13 of 31](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [![](/images/mlbb/items/3110.webp)Lightning Truncheon10 of 31](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [![](/images/mlbb/items/2014.webp)Sky Piercer8 of 31](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [![](/images/mlbb/items/3111.webp)Genius Wand8 of 31](https://boostmlbb.ru/en/items/genius-wand.html)
--   [![](/images/mlbb/items/2106.webp)Enchanted Talisman7 of 31](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+-   [![](/images/mlbb/items/3105.webp)Glowing Wand23 of 31](https://boostmlbb.ru/en/items/glowing-wand.html)
+-   [![](/images/mlbb/items/3101.webp)Divine Glaive16 of 31](https://boostmlbb.ru/en/items/divine-glaive.html)
+-   [![](/images/mlbb/items/2106.webp)Enchanted Talisman8 of 31](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+-   [![](/images/mlbb/items/3110.webp)Lightning Truncheon8 of 31](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+-   [![](/images/mlbb/items/2014.webp)Sky Piercer7 of 31](https://boostmlbb.ru/en/items/sky-piercer.html)
+-   [![](/images/mlbb/items/2112.webp)Wishing Lantern6 of 31](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
-The three core items of every hero’s most common build. Spell: Flicker on 21 and Flameshot on 5. Mage on 16, Assassin on 9.
+The three core items of every hero’s most common build. Spell: Flicker on 21 and Flameshot on 5. Mage on 17, Assassin on 8.
 
 ## Who to pick solo
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/rafaela.webp)Rafaela54.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
+1.  [![](/images/heroes/rafaela.webp)Rafaela54.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
 2.  [![](/images/heroes/valir.webp)Valir53.7%](https://boostmlbb.ru/en/heroes/valir.html)
-3.  [![](/images/heroes/zhask.webp)Zhask53.0%](https://boostmlbb.ru/en/heroes/zhask.html)
-4.  [![](/images/heroes/gord.webp)Gord52.4%](https://boostmlbb.ru/en/heroes/gord.html)
-5.  [![](/images/heroes/xavier.webp)Xavier52.2%](https://boostmlbb.ru/en/heroes/xavier.html)
+3.  [![](/images/heroes/zhask.webp)Zhask52.9%](https://boostmlbb.ru/en/heroes/zhask.html)
+4.  [![](/images/heroes/xavier.webp)Xavier52.4%](https://boostmlbb.ru/en/heroes/xavier.html)
+5.  [![](/images/heroes/gord.webp)Gord52.3%](https://boostmlbb.ru/en/heroes/gord.html)
 6.  [![](/images/heroes/lunox.webp)Lunox52.0%](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Who beats mid laners
@@ -668,7 +668,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mid laner in MLBB right now?
 
-Zhuxin: tier A, 53.3% win rate, banned in 3.0% of Mythical Glory games over 7 days. Xavier and Selena follow. Data as of 23 December 2026.
+Zhuxin: tier A, 53.5% win rate, banned in 2.4% of Mythical Glory games over 7 days. Xavier and Valir follow. Data as of 24 December 2026.
 
 Which of the mid laners should a beginner pick?
 
@@ -676,12 +676,12 @@ Zetian, Dori and Vale are the easiest to play: their difficulty on the in-game h
 
 Which mid laners get banned most?
 
-Estes (41.9%), Dori (41.0%) and Xavier (10.9%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Estes (43.3%), Dori (39.7%) and Xavier (10.8%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mid laners are there in Mobile Legends?
 
-31 of 134 heroes as of 23 December 2026. The list has every hero that plays the mid lane, according to the game.
+31 of 134 heroes as of 24 December 2026. The list has every hero that plays the mid lane, according to the game.
 
 Which items do mid laners build most often?
 
-The most common builds most often include Glowing Wand (20 of 31), Divine Glaive (13 of 31) and Lightning Truncheon (10 of 31). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Glowing Wand (23 of 31), Divine Glaive (16 of 31) and Enchanted Talisman (8 of 31). Every hero’s full build is on its page, in the Build tab.

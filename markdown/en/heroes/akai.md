@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB guide: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 43.85% win rate, tier D."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 47.23% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -17,21 +17,21 @@ D
 
 Win rate
 
-43.9%
+47.2%
 
 Pick rate
 
-0.1%
+0.2%
 
 Ban rate
 
-0.4%
+0.3%
 
 Mythical Glory, 7 days
 
--   [**#109**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#23**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#31**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#107**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#30**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.4%**![](/images/ranks/Epic.webp)Epic
-2.  **50.4%**![](/images/ranks/Legend.webp)Legend
-3.  **51.3%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.3%**![](/images/ranks/Legend.webp)Legend
+3.  **51.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+-   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -317,20 +317,20 @@ Slightly increased Akai's early-to-mid game survivability to adapt to the Roamin
 
 ### Who counters Akai
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ### Who Akai counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ### Best teammates for Akai
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+3.7%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/angela.webp)Angela+3.5%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.9%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+2.5%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.9%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/angela.webp)Angela+3.6%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.7%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/estes.webp)Estes+2.6%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Akai skins
 
@@ -438,7 +438,7 @@ Once the threat was settled and done, the master and disciple fish together by t
 
 Who counters Akai in MLBB?
 
-Over the last 30 days the toughest opponents are Granger, Harith, Alucard, Silvanna and Nana.
+Over the last 30 days the toughest opponents are Granger, Harith, Alucard, Silvanna and Beatrix.
 
 How do you play Akai?
 
@@ -446,7 +446,7 @@ Level "Body Slam" first and take the ultimate whenever it is available. Even thr
 
 What is Akai’s win rate right now?
 
-43.85% at Mythical Glory over the last 7 days and 50.27% across all ranks over 30 days, as of 23 December 2026.
+47.23% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Akai play?
 
@@ -454,11 +454,11 @@ Tank, played on roam.
 
 Is Akai strong in the current meta?
 
-Tier D, #109 of 134 heroes and #23 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.4%) and wins 43.9%.
+Tier D, #107 of 134 heroes and #22 among tanks. In professional games over the last month Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.9% of matches (banned in 0.3%) and wins 47.2%.
 
 What is the best build for Akai?
 
-A full build: Rapid Boots, Dominance Ice, Fleeting Time, Guardian Helmet, Cursed Helmet and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Petrify. Ranked players who build Fleeting Time, Dominance Ice and Guardian Helmet first win 54.45% of matches.
+A full build: Rapid Boots, Dominance Ice, Fleeting Time, Guardian Helmet, Cursed Helmet and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Petrify. Ranked players who build Fleeting Time, Dominance Ice and Guardian Helmet first win 54.03% of matches.
 
 When was Akai last changed?
 

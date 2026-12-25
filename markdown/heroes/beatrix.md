@@ -1,6 +1,6 @@
 ---
 title: "Беатрис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Беатрис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Беатрис. Стрелок, 51,85% побед, тир C."
+description: "Беатрис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Беатрис. Стрелок, 51,50% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/beatrix.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,9%
+51,5%
 
 Выбор
 
@@ -25,12 +25,12 @@ C
 
 Баны
 
-8,8%
+8,2%
 
 Мифическая слава, 7 дней
 
--   [**№59**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№9**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№62**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **50,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **50,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Беатрис[Все контрпики](https://boostmlbb.ru/#draft)
@@ -320,16 +320,16 @@ C
 
 ### Кого контрит Беатрис
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### С кем Беатрис выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+5,5%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/diggie.webp)Дигги+5,2%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/saber.webp)Сабер+2,1%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/baxia.webp)Баксий+2,0%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/harith.webp)Харит+5,7%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/diggie.webp)Дигги+4,7%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,9%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Беатрис
 
@@ -389,7 +389,7 @@ C
 
 Какой процент побед у Беатрис сейчас?
 
-51,85% в Мифической славе за последние 7 дней и 50,27% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+51,50% в Мифической славе за последние 7 дней и 50,27% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Беатрис?
 
@@ -397,11 +397,11 @@ C
 
 Стоит ли брать Беатрис в текущей мете?
 
-Тир C, 59-е место из 134 героев и 9-е среди стрелков. В турнирах за последний месяц Беатрис берут или банят в 2,0% игр; в Мифической славе за 7 дней герой попадает в драфт 24,2% матчей (бан 8,8%) и выигрывает 51,9%.
+Тир C, 62-е место из 134 героев и 10-е среди стрелков. В турнирах за последний месяц Беатрис берут или банят в 1,7% игр; в Мифической славе за 7 дней герой попадает в драфт 23,4% матчей (бан 8,2%) и выигрывает 51,5%.
 
 Какая сборка на Беатрис лучшая?
 
-Полная сборка: «Сапоги спешки», «Клинок отчаяния», «Губительный пулемет», «Трезубец», «Золотой метеор» и «Ветер природы»; эмблема стрелка с талантами «Проворность», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок отчаяния», «Губительный пулемет» и «Трезубец» выигрывают 55,63% матчей.
+Полная сборка: «Сапоги спешки», «Клинок отчаяния», «Губительный пулемет», «Трезубец», «Золотой метеор» и «Ветер природы»; эмблема стрелка с талантами «Проворность», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок отчаяния», «Губительный пулемет» и «Трезубец» выигрывают 51,66% матчей.
 
 Когда последний раз меняли Беатрис?
 

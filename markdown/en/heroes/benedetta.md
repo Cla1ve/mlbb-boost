@@ -1,6 +1,6 @@
 ---
 title: "Benedetta MLBB guide: build, combos and counters | MLBB Boost"
-description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 53.84% win rate, tier D."
+description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 52.84% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/benedetta.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-53.8%
+52.8%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#74**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#76**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#15**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#16**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.5%**![](/images/ranks/Epic.webp)Epic
-2.  **52.2%**![](/images/ranks/Legend.webp)Legend
-3.  **52.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **52.1%**![](/images/ranks/Legend.webp)Legend
+3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Benedetta[All counters](https://boostmlbb.ru/#draft)
@@ -315,10 +315,10 @@ When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.6%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Alice+2.5%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/thamuz.webp)Thamuz+2.3%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/julian.webp)Julian+1.8%](https://boostmlbb.ru/en/heroes/julian.html)
--   [![](/images/heroes/sun.webp)Sun+1.6%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/julian.webp)Julian+1.7%](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/sun.webp)Sun+1.5%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Benedetta skins
 
@@ -380,7 +380,7 @@ Level "Phantom Slash" first and take the ultimate whenever it is available. Stro
 
 What is Benedetta’s win rate right now?
 
-53.84% at Mythical Glory over the last 7 days and 52.06% across all ranks over 30 days, as of 23 December 2026.
+52.84% at Mythical Glory over the last 7 days and 52.06% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Benedetta play?
 
@@ -388,11 +388,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Benedetta strong in the current meta?
 
-Tier D, #74 of 134 heroes and #22 among fighters. In professional games over the last month Benedetta is picked or banned in 1.2% of them; at Mythical Glory over 7 days the hero is in the draft of 9.1% of matches (banned in 0.9%) and wins 53.8%.
+Tier D, #76 of 134 heroes and #22 among fighters. In professional games over the last month Benedetta is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 0.9%) and wins 52.8%.
 
 What is the best build for Benedetta?
 
-A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Malefic Roar, Blade of Despair and Sea Halberd, the Fighter emblem with Thrill, Festival of Blood and Lethal Ignition and Petrify. Ranked players who build Blade of the Heptaseas, Malefic Roar and Hunter Strike first win 55.34% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Malefic Roar, Blade of Despair and Sea Halberd, the Fighter emblem with Thrill, Festival of Blood and Lethal Ignition and Petrify. Ranked players who build Blade of the Heptaseas, Hunter Strike, Malefic Roar and Sea Halberd first win 52.19% of matches.
 
 When was Benedetta last changed?
 

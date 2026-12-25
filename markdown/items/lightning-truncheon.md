@@ -46,23 +46,23 @@ Lightning Truncheon
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/xavier.webp)Ксавьер53,4%](https://boostmlbb.ru/heroes/xavier.html#build)
--   [![](/images/heroes/selena.webp)Селена55,9%](https://boostmlbb.ru/heroes/selena.html#build)
--   [![](/images/heroes/valentina.webp)Валентина48,4%](https://boostmlbb.ru/heroes/valentina.html#build)
--   [![](/images/heroes/eudora.webp)Эйдора55,8%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/zetian.webp)Цзэтянь57,7%](https://boostmlbb.ru/heroes/zetian.html#build)
--   [![](/images/heroes/dori.webp)Дори50,4%](https://boostmlbb.ru/heroes/dori.html#build)
--   [![](/images/heroes/yve.webp)Ив53,9%](https://boostmlbb.ru/heroes/yve.html#build)
--   [![](/images/heroes/novaria.webp)Новария53,5%](https://boostmlbb.ru/heroes/novaria.html#build)
+-   [![](/images/heroes/xavier.webp)Ксавьер61,6%](https://boostmlbb.ru/heroes/xavier.html#build)
+-   [![](/images/heroes/selena.webp)Селена57,1%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/valentina.webp)Валентина50,5%](https://boostmlbb.ru/heroes/valentina.html#build)
+-   [![](/images/heroes/eudora.webp)Эйдора55,4%](https://boostmlbb.ru/heroes/eudora.html#build)
+-   [![](/images/heroes/zetian.webp)Цзэтянь57,6%](https://boostmlbb.ru/heroes/zetian.html#build)
+-   [![](/images/heroes/harley.webp)Харли48,1%](https://boostmlbb.ru/heroes/harley.html#build)
+-   [![](/images/heroes/dori.webp)Дори51,1%](https://boostmlbb.ru/heroes/dori.html#build)
+-   [![](/images/heroes/novaria.webp)Новария52,7%](https://boostmlbb.ru/heroes/novaria.html#build)
 -   [![](/images/heroes/kagura.webp)Кагура55,4%](https://boostmlbb.ru/heroes/kagura.html#build)
--   [![](/images/heroes/kadita.webp)Кадита57,4%](https://boostmlbb.ru/heroes/kadita.html#build)
+-   [![](/images/heroes/kadita.webp)Кадита57,3%](https://boostmlbb.ru/heroes/kadita.html#build)
+-   [![](/images/heroes/gusion.webp)Госсен55,3%](https://boostmlbb.ru/heroes/gusion.html#build)
 -   [![](/images/heroes/pharsa.webp)Фаша51,6%](https://boostmlbb.ru/heroes/pharsa.html#build)
--   [![](/images/heroes/gusion.webp)Госсен55,0%](https://boostmlbb.ru/heroes/gusion.html#build)
--   [![](/images/heroes/faramis.webp)Фарамис58,5%](https://boostmlbb.ru/heroes/faramis.html#build)
--   [![](/images/heroes/change.webp)Чан'Э56,1%](https://boostmlbb.ru/heroes/change.html#build)
--   [![](/images/heroes/vexana.webp)Вексана54,6%](https://boostmlbb.ru/heroes/vexana.html#build)
--   [![](/images/heroes/aurora.webp)Аврора53,6%](https://boostmlbb.ru/heroes/aurora.html#build)
--   [![](/images/heroes/nana.webp)Нана51,8%](https://boostmlbb.ru/heroes/nana.html#build)
+-   [![](/images/heroes/faramis.webp)Фарамис58,1%](https://boostmlbb.ru/heroes/faramis.html#build)
+-   [![](/images/heroes/change.webp)Чан'Э55,8%](https://boostmlbb.ru/heroes/change.html#build)
+-   [![](/images/heroes/vexana.webp)Вексана54,2%](https://boostmlbb.ru/heroes/vexana.html#build)
+-   [![](/images/heroes/aurora.webp)Аврора53,4%](https://boostmlbb.ru/heroes/aurora.html#build)
+-   [![](/images/heroes/nana.webp)Нана51,3%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История
 
@@ -88,4 +88,4 @@ Lightning Truncheon
 
 Каким героям собирать предмет «Жезл молний»?
 
-Предмет есть в популярных сборках 17 героев в рейтинге, среди них Ксавьер, Селена, Валентина, Эйдора, Цзэтянь и Дори.
+Предмет есть в популярных сборках 17 героев в рейтинге, среди них Ксавьер, Селена, Валентина, Эйдора, Цзэтянь и Харли.

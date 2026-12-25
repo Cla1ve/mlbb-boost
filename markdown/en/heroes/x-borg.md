@@ -1,6 +1,6 @@
 ---
 title: "X.Borg MLBB guide: build, combos and counters | MLBB Boost"
-description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 43.19% win rate, tier D."
+description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 42.87% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/x-borg.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-43.2%
+42.9%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#36**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#121**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#39**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **51.2%**![](/images/ranks/Epic.webp)Epic
 2.  **50.3%**![](/images/ranks/Legend.webp)Legend
-3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -311,10 +311,10 @@ New: Damage Dealt +4%
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/sun.webp)Sun+2.6%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/aldous.webp)Aldous+2.2%](https://boostmlbb.ru/en/heroes/aldous.html)
--   [![](/images/heroes/cici.webp)Cici+1.9%](https://boostmlbb.ru/en/heroes/cici.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.8%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/cici.webp)Cici+2.5%](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/sun.webp)Sun+2.5%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/aldous.webp)Aldous+1.9%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.7%](https://boostmlbb.ru/en/heroes/hilda.html)
 
 ## X.Borg skins
 
@@ -388,7 +388,7 @@ Level "Fire Missiles" first and take the ultimate whenever it is available. Stro
 
 What is X.Borg’s win rate right now?
 
-43.19% at Mythical Glory over the last 7 days and 49.97% across all ranks over 30 days, as of 23 December 2026.
+42.87% at Mythical Glory over the last 7 days and 49.99% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does X.Borg play?
 
@@ -396,11 +396,11 @@ Fighter, played in the EXP Lane.
 
 Is X.Borg strong in the current meta?
 
-Tier D, #114 of 134 heroes and #36 among fighters. In professional games over the last month X.Borg is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.1%) and wins 43.2%.
+Tier D, #121 of 134 heroes and #39 among fighters. In professional games over the last month X.Borg is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.1%) and wins 42.9%.
 
 What is the best build for X.Borg?
 
-A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Tank emblem with Agility, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.57% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Tank emblem with Agility, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.65% of matches.
 
 When was X.Borg last changed?
 

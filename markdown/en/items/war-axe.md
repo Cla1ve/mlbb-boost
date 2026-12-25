@@ -47,33 +47,32 @@ Parts cost 1,550, assembly adds 550 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/freya.webp)Freya60.0%](https://boostmlbb.ru/en/heroes/freya.html#build)
--   [![](/images/heroes/hirara.webp)Hirara57.8%](https://boostmlbb.ru/en/heroes/hirara.html#build)
--   [![](/images/heroes/aulus.webp)Aulus52.1%](https://boostmlbb.ru/en/heroes/aulus.html#build)
--   [![](/images/heroes/fanny.webp)Fanny45.3%](https://boostmlbb.ru/en/heroes/fanny.html#build)
--   [![](/images/heroes/barats.webp)Barats58.8%](https://boostmlbb.ru/en/heroes/barats.html#build)
+-   [![](/images/heroes/hirara.webp)Hirara58.7%](https://boostmlbb.ru/en/heroes/hirara.html#build)
+-   [![](/images/heroes/aulus.webp)Aulus51.9%](https://boostmlbb.ru/en/heroes/aulus.html#build)
+-   [![](/images/heroes/fanny.webp)Fanny45.9%](https://boostmlbb.ru/en/heroes/fanny.html#build)
 -   [![](/images/heroes/lukas.webp)Lukas55.3%](https://boostmlbb.ru/en/heroes/lukas.html#build)
--   [![](/images/heroes/suyou.webp)Suyou53.7%](https://boostmlbb.ru/en/heroes/suyou.html#build)
--   [![](/images/heroes/sora.webp)Sora53.1%](https://boostmlbb.ru/en/heroes/sora.html#build)
--   [![](/images/heroes/cici.webp)Cici57.2%](https://boostmlbb.ru/en/heroes/cici.html#build)
--   [![](/images/heroes/phoveus.webp)Phoveus58.0%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong57.1%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
+-   [![](/images/heroes/barats.webp)Barats58.1%](https://boostmlbb.ru/en/heroes/barats.html#build)
+-   [![](/images/heroes/suyou.webp)Suyou54.2%](https://boostmlbb.ru/en/heroes/suyou.html#build)
+-   [![](/images/heroes/sora.webp)Sora52.8%](https://boostmlbb.ru/en/heroes/sora.html#build)
+-   [![](/images/heroes/cici.webp)Cici56.8%](https://boostmlbb.ru/en/heroes/cici.html#build)
+-   [![](/images/heroes/phoveus.webp)Phoveus57.9%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong61.5%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
 -   [![](/images/heroes/saber.webp)Saber59.8%](https://boostmlbb.ru/en/heroes/saber.html#build)
--   [![](/images/heroes/dyrroth.webp)Dyrroth54.1%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
--   [![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin53.8%](https://boostmlbb.ru/en/heroes/yi-sun-shin.html#build)
--   [![](/images/heroes/leomord.webp)Leomord56.2%](https://boostmlbb.ru/en/heroes/leomord.html#build)
--   [![](/images/heroes/lancelot.webp)Lancelot49.7%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu55.3%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
--   [![](/images/heroes/hayabusa.webp)Hayabusa51.4%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
--   [![](/images/heroes/ruby.webp)Ruby57.4%](https://boostmlbb.ru/en/heroes/ruby.html#build)
--   [![](/images/heroes/alpha.webp)Alpha53.9%](https://boostmlbb.ru/en/heroes/alpha.html#build)
--   [![](/images/heroes/alucard.webp)Alucard60.8%](https://boostmlbb.ru/en/heroes/alucard.html#build)
--   [![](/images/heroes/yin.webp)Yin52.6%](https://boostmlbb.ru/en/heroes/yin.html#build)
--   [![](/images/heroes/terizla.webp)Terizla58.5%](https://boostmlbb.ru/en/heroes/terizla.html#build)
+-   [![](/images/heroes/leomord.webp)Leomord56.0%](https://boostmlbb.ru/en/heroes/leomord.html#build)
+-   [![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin54.4%](https://boostmlbb.ru/en/heroes/yi-sun-shin.html#build)
+-   [![](/images/heroes/lancelot.webp)Lancelot50.5%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
+-   [![](/images/heroes/hayabusa.webp)Hayabusa51.6%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
+-   [![](/images/heroes/ruby.webp)Ruby54.2%](https://boostmlbb.ru/en/heroes/ruby.html#build)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu55.8%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
+-   [![](/images/heroes/alpha.webp)Alpha53.1%](https://boostmlbb.ru/en/heroes/alpha.html#build)
 -   [![](/images/heroes/bane.webp)Bane54.7%](https://boostmlbb.ru/en/heroes/bane.html#build)
+-   [![](/images/heroes/yin.webp)Yin51.9%](https://boostmlbb.ru/en/heroes/yin.html#build)
+-   [![](/images/heroes/alucard.webp)Alucard60.4%](https://boostmlbb.ru/en/heroes/alucard.html#build)
+-   [![](/images/heroes/terizla.webp)Terizla58.4%](https://boostmlbb.ru/en/heroes/terizla.html#build)
+-   [![](/images/heroes/thamuz.webp)Thamuz55.4%](https://boostmlbb.ru/en/heroes/thamuz.html#build)
 -   [![](/images/heroes/x-borg.webp)X.Borg54.6%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
--   [![](/images/heroes/thamuz.webp)Thamuz55.5%](https://boostmlbb.ru/en/heroes/thamuz.html#build)
--   [![](/images/heroes/balmond.webp)Balmond51.6%](https://boostmlbb.ru/en/heroes/balmond.html#build)
--   [![](/images/heroes/martis.webp)Martis56.5%](https://boostmlbb.ru/en/heroes/martis.html#build)
+-   [![](/images/heroes/balmond.webp)Balmond52.1%](https://boostmlbb.ru/en/heroes/balmond.html#build)
+-   [![](/images/heroes/martis.webp)Martis56.0%](https://boostmlbb.ru/en/heroes/martis.html#build)
 
 ## Patch changes
 
@@ -105,4 +104,4 @@ What does War Axe give?
 
 Which heroes build War Axe?
 
-It is in the popular ranked builds of 28 heroes, among them Freya, Hirara, Aulus, Fanny, Barats and Lukas.
+It is in the popular ranked builds of 27 heroes, among them Freya, Hirara, Aulus, Fanny, Lukas and Barats.

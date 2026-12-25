@@ -1,6 +1,6 @@
 ---
 title: "Lesley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 50.47% win rate, tier C."
+description: "Lesley in Mobile Legends: ranked build, skill combos, how to play and who counters Lesley. Assassin and marksman, 50.09% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lesley.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.5%
+50.1%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-3.9%
+4.0%
 
 Mythical Glory, 7 days
 
--   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#11**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#61**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.3%**![](/images/ranks/Epic.webp)Epic
-2.  **48.2%**![](/images/ranks/Legend.webp)Legend
+2.  **48.3%**![](/images/ranks/Legend.webp)Legend
 3.  **48.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -303,10 +303,10 @@ Adjusted the hero to align with Marksman attribute adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+3.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/harith.webp)Harith+2.9%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.8%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/roger.webp)Roger+1.9%](https://boostmlbb.ru/en/heroes/roger.html)
--   [![](/images/heroes/edith.webp)Edith+1.2%](https://boostmlbb.ru/en/heroes/edith.html)
+-   [![](/images/heroes/roger.webp)Roger+1.5%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/bane.webp)Bane+1.2%](https://boostmlbb.ru/en/heroes/bane.html)
 
 ## Lesley skins
 
@@ -342,7 +342,7 @@ Level "Master of Camouflage" first and take the ultimate whenever it is availabl
 
 What is Lesley’s win rate right now?
 
-50.47% at Mythical Glory over the last 7 days and 48.34% across all ranks over 30 days, as of 23 December 2026.
+50.09% at Mythical Glory over the last 7 days and 48.36% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Lesley play?
 
@@ -350,11 +350,11 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier C, #64 of 134 heroes and #12 among assassins. In professional games over the last month Lesley is picked or banned in 4.2% of them; at Mythical Glory over 7 days the hero is in the draft of 15.8% of matches (banned in 3.9%) and wins 50.5%.
+Tier C, #61 of 134 heroes and #12 among assassins. In professional games over the last month Lesley is picked or banned in 5.5% of them; at Mythical Glory over 7 days the hero is in the draft of 16.2% of matches (banned in 4.0%) and wins 50.1%.
 
 What is the best build for Lesley?
 
-A full build: Rapid Boots, Berserker's Fury, Endless Battle, Blade of Despair, Malefic Gun and Sea Halberd, the Marksman emblem with Fatal, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Berserker's Fury, Malefic Gun and Blade of Despair first win 57.02% of matches.
+A full build: Rapid Boots, Berserker's Fury, Endless Battle, Blade of Despair, Malefic Gun and Sea Halberd, the Marksman emblem with Fatal, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Berserker's Fury, Malefic Gun and Blade of Despair first win 56.78% of matches.
 
 When was Lesley last changed?
 

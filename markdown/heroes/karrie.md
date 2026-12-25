@@ -1,6 +1,6 @@
 ---
 title: "Кэрри MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 40,41% побед, тир D."
+description: "Кэрри, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кэрри. Стрелок, 40,97% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karrie.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-40,4%
+41,0%
 
 Выбор
 
@@ -25,12 +25,12 @@ D
 
 Баны
 
-0,2%
+0,3%
 
 Мифическая слава, 7 дней
 
--   [**№119**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№21**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№120**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,17 +60,17 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кэрри[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -319,7 +319,7 @@ D
 
 ### Кто контрит Кэрри
 
-[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
 ### Кого контрит Кэрри
 
@@ -329,10 +329,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+2,9%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг+1,6%](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/hanzo.webp)Ханзо+1,4%](https://boostmlbb.ru/heroes/hanzo.html)
--   [![](/images/heroes/alice.webp)Алиса+1,0%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/harith.webp)Харит+2,0%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+1,7%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо+1,3%](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/alice.webp)Алиса+1,1%](https://boostmlbb.ru/heroes/alice.html)
 
 ## Скины Кэрри
 
@@ -356,7 +356,7 @@ D
 
 Кто контрит Кэрри в MLBB?
 
-За последние 30 дней Кэрри чаще всего обыгрывают Алиса, Эсмеральда, Баксий, Уранус и Бальмонд.
+За последние 30 дней Кэрри чаще всего обыгрывают Алиса, Эсмеральда, Баксий, Фредрин и Бальмонд.
 
 Как играть за Кэрри?
 
@@ -364,7 +364,7 @@ D
 
 Какой процент побед у Кэрри сейчас?
 
-40,41% в Мифической славе за последние 7 дней и 49,40% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+40,97% в Мифической славе за последние 7 дней и 49,42% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Кэрри?
 
@@ -372,11 +372,11 @@ D
 
 Стоит ли брать Кэрри в текущей мете?
 
-Тир D, 119-е место из 134 героев и 21-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,2%) и выигрывает 40,4%.
+Тир D, 120-е место из 134 героев и 20-е среди стрелков. В турнирах за последний месяц Кэрри берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,3%) и выигрывает 41,0%.
 
 Какая сборка на Кэрри лучшая?
 
-Полная сборка: «Сапоги воина», «Меч охотника на демонов», «Коса коррозии», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Кровавое пиршество» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Золотой посох» и «Меч охотника на демонов» выигрывают 56,02% матчей.
+Полная сборка: «Сапоги воина», «Меч охотника на демонов», «Коса коррозии», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема бойца с талантами «Проворность», «Кровавое пиршество» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Золотой посох» и «Меч охотника на демонов» выигрывают 55,71% матчей.
 
 Когда последний раз меняли Кэрри?
 

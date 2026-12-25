@@ -1,6 +1,6 @@
 ---
 title: "Фанни MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 58,13% побед, тир A."
+description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 57,20% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/fanny.html
 language: ru
 ---
@@ -17,20 +17,20 @@ A
 
 Победы
 
-58,1%
+57,2%
 
 Выбор
 
-1,3%
+1,2%
 
 Баны
 
-13,6%
+11,2%
 
 Мифическая слава, 7 дней
 
 -   [**№17**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№5**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№6**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№4**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **43,8%**![](/images/ranks/Epic.webp)Эпик
+1.  **43,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **44,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **42,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **42,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -76,10 +76,10 @@ A
 
 ### С кем Фанни выигрывает чаще
 
--   [![](/images/heroes/bruno.webp)Бруно+2,1%](https://boostmlbb.ru/heroes/bruno.html)
--   [![](/images/heroes/dori.webp)Дори+2,0%](https://boostmlbb.ru/heroes/dori.html)
--   [![](/images/heroes/natan.webp)Натан+2,0%](https://boostmlbb.ru/heroes/natan.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,8%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/bruno.webp)Бруно+2,0%](https://boostmlbb.ru/heroes/bruno.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,9%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/natan.webp)Натан+1,8%](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,7%](https://boostmlbb.ru/heroes/freya.html)
 
 ### Другие убийцы этой линии
 
@@ -292,10 +292,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bruno.webp)Бруно+2,1%](https://boostmlbb.ru/heroes/bruno.html)
--   [![](/images/heroes/dori.webp)Дори+2,0%](https://boostmlbb.ru/heroes/dori.html)
--   [![](/images/heroes/natan.webp)Натан+2,0%](https://boostmlbb.ru/heroes/natan.html)
--   [![](/images/heroes/khufra.webp)Хуфра+1,8%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/bruno.webp)Бруно+2,0%](https://boostmlbb.ru/heroes/bruno.html)
+-   [![](/images/heroes/khufra.webp)Хуфра+1,9%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/natan.webp)Натан+1,8%](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,7%](https://boostmlbb.ru/heroes/freya.html)
 
 ## Скины Фанни
 
@@ -341,7 +341,7 @@ A
 
 Какой процент побед у Фанни сейчас?
 
-58,13% в Мифической славе за последние 7 дней и 43,14% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+57,20% в Мифической славе за последние 7 дней и 43,18% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Фанни?
 
@@ -349,8 +349,8 @@ A
 
 Стоит ли брать Фанни в текущей мете?
 
-Тир A, 17-е место из 134 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 50,6% игр; в Мифической славе за 7 дней герой попадает в драфт 26,2% матчей (бан 13,6%) и выигрывает 58,1%.
+Тир A, 17-е место из 134 героев и 4-е среди убийц. В турнирах за последний месяц Фанни берут или банят в 51,0% игр; в Мифической славе за 7 дней герой попадает в драфт 22,9% матчей (бан 11,2%) и выигрывает 57,2%.
 
 Какая сборка на Фанни лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Топор войны», «Злобный рык», «Крылья королевы» и «Золотой метеор»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Злобный рык» выигрывают 51,44% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Топор войны», «Злобный рык», «Крылья королевы» и «Золотой метеор»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Злобный рык» выигрывают 52,00% матчей.

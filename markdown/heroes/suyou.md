@@ -1,6 +1,6 @@
 ---
 title: "Су Ё MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Су Ё, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Су Ё. Боец и убийца, 49,85% побед, тир A."
+description: "Су Ё, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Су Ё. Боец и убийца, 49,64% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/suyou.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-49,9%
+49,6%
 
 Выбор
 
@@ -25,12 +25,12 @@ A
 
 Баны
 
-3,1%
+3,4%
 
 Мифическая слава, 7 дней
 
--   [**№26**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№7**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№29**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№8**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -62,8 +62,8 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **52,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -81,7 +81,7 @@ A
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 ## Сборка на Су Ё
 
@@ -318,10 +318,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/dori.webp)Дори+2,3%](https://boostmlbb.ru/heroes/dori.html)
--   [![](/images/heroes/freya.webp)Фрейя+1,1%](https://boostmlbb.ru/heroes/freya.html)
--   [![](/images/heroes/odette.webp)Одетта+1,1%](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/harith.webp)Харит+1,1%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/dori.webp)Дори+1,6%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,2%](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/harith.webp)Харит+1,0%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/odette.webp)Одетта+1,0%](https://boostmlbb.ru/heroes/odette.html)
 
 ## Скины Су Ё
 
@@ -381,7 +381,7 @@ A
 
 Какой процент побед у Су Ё сейчас?
 
-49,85% в Мифической славе за последние 7 дней и 49,91% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+49,64% в Мифической славе за последние 7 дней и 49,97% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Су Ё?
 
@@ -389,11 +389,11 @@ A
 
 Стоит ли брать Су Ё в текущей мете?
 
-Тир A, 26-е место из 134 героев и 8-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 26,6% игр; в Мифической славе за 7 дней герой попадает в драфт 27,2% матчей (бан 3,1%) и выигрывает 49,9%.
+Тир A, 29-е место из 134 героев и 8-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 25,9% игр; в Мифической славе за 7 дней герой попадает в драфт 26,9% матчей (бан 3,4%) и выигрывает 49,6%.
 
 Какая сборка на Су Ё лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Кираса грубой силы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 53,74% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Крылья королевы», «Кираса грубой силы» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 54,21% матчей.
 
 Когда последний раз меняли Су Ё?
 

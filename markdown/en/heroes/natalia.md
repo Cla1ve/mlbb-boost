@@ -1,6 +1,6 @@
 ---
 title: "Natalia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natalia in Mobile Legends: ranked build, skill combos, how to play and who counters Natalia. Assassin, 56.54% win rate, tier D."
+description: "Natalia in Mobile Legends: ranked build, skill combos, how to play and who counters Natalia. Assassin, 56.19% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natalia.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-56.5%
+56.2%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#88**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#22**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#90**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#21**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#23**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#24**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.3%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
-3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
+1.  **50.4%**![](/images/ranks/Epic.webp)Epic
+2.  **51.1%**![](/images/ranks/Legend.webp)Legend
+3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -307,16 +307,16 @@ Natalia has not changed on the live server since November 4, 2025.
 
 ### Who Natalia counters
 
-[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)
+[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 
 ### Best teammates for Natalia
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/khufra.webp)Khufra+3.9%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/floryn.webp)Floryn+3.7%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/akai.webp)Akai+3.7%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/hylos.webp)Hylos+3.5%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/khufra.webp)Khufra+4.0%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/akai.webp)Akai+3.9%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.8%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/hylos.webp)Hylos+3.8%](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## Natalia skins
 
@@ -348,7 +348,7 @@ Level "Claw Dash" first and take the ultimate whenever it is available. Stronger
 
 What is Natalia’s win rate right now?
 
-56.54% at Mythical Glory over the last 7 days and 50.84% across all ranks over 30 days, as of 23 December 2026.
+56.19% at Mythical Glory over the last 7 days and 50.82% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Natalia play?
 
@@ -356,11 +356,11 @@ Assassin, played in the jungle or on roam.
 
 Is Natalia strong in the current meta?
 
-Tier D, #88 of 134 heroes and #21 among assassins. In professional games over the last month Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 1.1%) and wins 56.5%.
+Tier D, #90 of 134 heroes and #21 among assassins. In professional games over the last month Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 1.1%) and wins 56.2%.
 
 What is the best build for Natalia?
 
-A full build: Rapid Boots, Blade of the Heptaseas, Berserker's Fury, Malefic Roar, Great Dragon Spear and Blade of Despair, the Assassin emblem with Fatal, Master Assassin and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Berserker's Fury and Sea Halberd first win 55.97% of matches.
+A full build: Rapid Boots, Blade of the Heptaseas, Berserker's Fury, Malefic Roar, Great Dragon Spear and Blade of Despair, the Assassin emblem with Fatal, Master Assassin and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Berserker's Fury and Sea Halberd first win 56.30% of matches.
 
 When was Natalia last changed?
 

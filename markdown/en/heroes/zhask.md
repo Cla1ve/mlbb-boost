@@ -1,6 +1,6 @@
 ---
 title: "Zhask MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 47.21% win rate, tier D."
+description: "Zhask in Mobile Legends: ranked build, skill combos, how to play and who counters Zhask. Mage, 48.43% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zhask.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.2%
+48.4%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#115**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#28**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#26**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#110**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#25**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.4%**![](/images/ranks/Epic.webp)Epic
-2.  **52.4%**![](/images/ranks/Legend.webp)Legend
-3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
+2.  **52.3%**![](/images/ranks/Legend.webp)Legend
+3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhask[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Zhask build
 
@@ -331,10 +331,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harley.webp)Harley+2.7%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+2.6%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.9%](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/natalia.webp)Natalia+1.9%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.8%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Zhask skins
 
@@ -396,7 +396,7 @@ Level "Nightmaric Spawn" first and take the ultimate whenever it is available. S
 
 What is Zhask’s win rate right now?
 
-47.21% at Mythical Glory over the last 7 days and 52.42% across all ranks over 30 days, as of 23 December 2026.
+48.43% at Mythical Glory over the last 7 days and 52.39% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Zhask play?
 
@@ -404,11 +404,11 @@ Mage, played in the Mid Lane.
 
 Is Zhask strong in the current meta?
 
-Tier D, #115 of 134 heroes and #28 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.0%) and wins 47.2%.
+Tier D, #110 of 134 heroes and #27 among mages. In professional games over the last month Zhask is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.0% of matches (banned in 0.0%) and wins 48.4%.
 
 What is the best build for Zhask?
 
-A full build: Arcane Boots, Glowing Wand, Genius Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Sky Piercer, Glowing Wand and Holy Crystal first win 57.06% of matches.
+A full build: Arcane Boots, Glowing Wand, Genius Wand, Wishing Lantern, Holy Crystal and Divine Glaive, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Sky Piercer, Glowing Wand and Holy Crystal first win 56.78% of matches.
 
 When was Zhask last changed?
 

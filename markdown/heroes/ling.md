@@ -1,6 +1,6 @@
 ---
 title: "Линг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 49,25% побед, тир D."
+description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 49,39% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ling.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,3%
+49,4%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№86**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№20**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№84**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№19**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ D
 1.  **54,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **52,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Линга[Все контрпики](https://boostmlbb.ru/#draft)
@@ -304,15 +304,15 @@ D
 
 ### Кого контрит Линг
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 ### С кем Линг выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/dyrroth.webp)Дариус+1,8%](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/dori.webp)Дори+1,3%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,5%](https://boostmlbb.ru/heroes/dyrroth.html)
 -   [![](/images/heroes/odette.webp)Одетта+1,0%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/dori.webp)Дори+0,9%](https://boostmlbb.ru/heroes/dori.html)
 -   [![](/images/heroes/pharsa.webp)Фаша+0,8%](https://boostmlbb.ru/heroes/pharsa.html)
 
 ## Скины Линга
@@ -357,7 +357,7 @@ D
 
 Какой процент побед у Линга сейчас?
 
-49,25% в Мифической славе за последние 7 дней и 52,60% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+49,39% в Мифической славе за последние 7 дней и 52,65% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Линга?
 
@@ -365,11 +365,11 @@ D
 
 Стоит ли брать Линга в текущей мете?
 
-Тир D, 86-е место из 134 героев и 19-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,6%) и выигрывает 49,3%.
+Тир D, 84-е место из 134 героев и 19-е среди убийц. В турнирах за последний месяц Линга берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 8,6% матчей (бан 0,6%) и выигрывает 49,4%.
 
 Какая сборка на Линга лучшая?
 
-Полная сборка: «Прочные сапоги», «Ярость берсерка», «Когти Хааса», «Бесконечная битва», «Клинок отчаяния» и «Злобный рык»; эмблема убийцы с талантами «Фатальность», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Ярость берсерка», «Когти Хааса» и «Бесконечная битва» выигрывают 58,06% матчей.
+Полная сборка: «Прочные сапоги», «Ярость берсерка», «Когти Хааса», «Бесконечная битва», «Клинок отчаяния» и «Злобный рык»; эмблема убийцы с талантами «Фатальность», «Опытный охотник» и «Боевой клич»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Ярость берсерка», «Когти Хааса» и «Бесконечная битва» выигрывают 58,58% матчей.
 
 Когда последний раз меняли Линга?
 

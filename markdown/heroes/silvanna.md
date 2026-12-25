@@ -1,6 +1,6 @@
 ---
 title: "Сильвана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сильвана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сильвану. Боец, 44,61% побед, тир D."
+description: "Сильвана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сильвану. Боец, 44,23% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/silvanna.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,6%
+44,2%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№116**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№111**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№34**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,8 +59,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,7%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ D
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
--   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -297,20 +297,20 @@ D
 
 ### Кто контрит Сильвану
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Сильвана
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### С кем Сильвана выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/hilda.webp)Хильда+2,4%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/khaleed.webp)Халид+2,2%](https://boostmlbb.ru/heroes/khaleed.html)
--   [![](/images/heroes/lolita.webp)Лолита+2,1%](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/hylos.webp)Хилос+2,0%](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/khaleed.webp)Халид+2,0%](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/hylos.webp)Хилос+1,9%](https://boostmlbb.ru/heroes/hylos.html)
+-   [![](/images/heroes/lolita.webp)Лолита+1,9%](https://boostmlbb.ru/heroes/lolita.html)
 
 ## Скины Сильваны
 
@@ -346,7 +346,7 @@ D
 
 Кто контрит Сильвану в MLBB?
 
-За последние 30 дней Сильвану чаще всего обыгрывают Эймон, Флорин, Ангела, Рафаэль и Валентина.
+За последние 30 дней Сильвану чаще всего обыгрывают Эймон, Флорин, Ангела, Чичи и Рафаэль.
 
 Как играть за Сильвану?
 
@@ -354,7 +354,7 @@ D
 
 Какой процент побед у Сильваны сейчас?
 
-44,61% в Мифической славе за последние 7 дней и 51,79% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+44,23% в Мифической славе за последние 7 дней и 51,81% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Сильваны?
 
@@ -362,11 +362,11 @@ D
 
 Стоит ли брать Сильвану в текущей мете?
 
-Тир D, 116-е место из 134 героев и 37-е среди бойцов. В турнирах за последний месяц Сильвану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,0% матчей (бан 0,1%) и выигрывает 44,6%.
+Тир D, 111-е место из 134 героев и 34-е среди бойцов. В турнирах за последний месяц Сильвану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 44,2%.
 
 Какая сборка на Сильвану лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Райское перо», «Концентрированная энергия», «Зимняя корона» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Райское перо», «Палочка гения» и «Концентрированная энергия» выигрывают 56,93% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Райское перо», «Концентрированная энергия», «Зимняя корона» и «Священный кристалл»; эмблема мага с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Палочка гения», «Райское перо» и «Концентрированная энергия» выигрывают 56,70% матчей.
 
 Когда последний раз меняли Сильвану?
 

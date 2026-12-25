@@ -1,6 +1,6 @@
 ---
 title: "Zhuxin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 53.32% win rate, tier A."
+description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 53.47% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zhuxin.html
 language: en
 ---
@@ -17,19 +17,19 @@ A
 
 Win rate
 
-53.3%
+53.5%
 
 Pick rate
 
-1.1%
+1.0%
 
 Ban rate
 
-3.0%
+2.4%
 
 Mythical Glory, 7 days
 
--   [**#12**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#13**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#2**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#1**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
-2.  **50.7%**![](/images/ranks/Legend.webp)Legend
-3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
+3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhuxin[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Zhuxin build
 
@@ -349,10 +349,10 @@ Reduced Zhuxin's excessive sustained control capabilities, but increased her dam
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kagura.webp)Kagura+11.2%](https://boostmlbb.ru/en/heroes/kagura.html)
--   [![](/images/heroes/yve.webp)Yve+11.1%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/valentina.webp)Valentina+9.7%](https://boostmlbb.ru/en/heroes/valentina.html)
--   [![](/images/heroes/odette.webp)Odette+9.4%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/kagura.webp)Kagura+10.0%](https://boostmlbb.ru/en/heroes/kagura.html)
+-   [![](/images/heroes/odette.webp)Odette+9.7%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/yve.webp)Yve+9.6%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/valentina.webp)Valentina+8.3%](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ## Zhuxin skins
 
@@ -436,7 +436,7 @@ Level "Lantern Flare" first and take the ultimate whenever it is available. Stro
 
 What is Zhuxin’s win rate right now?
 
-53.32% at Mythical Glory over the last 7 days and 49.90% across all ranks over 30 days, as of 23 December 2026.
+53.47% at Mythical Glory over the last 7 days and 49.94% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Zhuxin play?
 
@@ -444,11 +444,11 @@ Mage, played in the Mid Lane.
 
 Is Zhuxin strong in the current meta?
 
-Tier A, #12 of 134 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 60.8% of them; at Mythical Glory over 7 days the hero is in the draft of 14.2% of matches (banned in 3.0%) and wins 53.3%.
+Tier A, #13 of 134 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 58.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.4% of matches (banned in 2.4%) and wins 53.5%.
 
 What is the best build for Zhuxin?
 
-A full build: Rapid Boots, Clock of Destiny, Glowing Wand, Ice Queen Wand, Brute Force Breastplate and Chastise Pauldron, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 56.70% of matches.
+A full build: Rapid Boots, Clock of Destiny, Glowing Wand, Ice Queen Wand, Brute Force Breastplate and Chastise Pauldron, the Common emblem with Agility, Wilderness Blessing and Brave Smite and Purify. Ranked players who build Clock of Destiny, Glowing Wand and Ice Queen Wand first win 57.05% of matches.
 
 When was Zhuxin last changed?
 

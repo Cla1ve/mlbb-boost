@@ -91,53 +91,53 @@ Party
 
 ![](/images/ranks/Legend.webp)Legend
 
-100 ₽
+95 ₽
 
-110 ₽
+105 ₽
 
-125 ₽
+120 ₽
 
-195 ₽
+190 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic placement
 
-175 ₽
+170 ₽
 
 195 ₽
 
-225 ₽
+215 ₽
 
-410 ₽
+395 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
-125 ₽
+120 ₽
 
 140 ₽
 
-160 ₽
+155 ₽
 
-290 ₽
+280 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
-140 ₽
+135 ₽
 
 150 ₽
 
-170 ₽
+165 ₽
 
-310 ₽
+305 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
-160 ₽
+155 ₽
 
 170 ₽
 
-210 ₽
+205 ₽
 
-360 ₽
+355 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Immortal
 

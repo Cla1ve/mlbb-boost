@@ -1,6 +1,6 @@
 ---
 title: "Moskov MLBB guide: build, combos and counters | MLBB Boost"
-description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 47.47% win rate, tier C."
+description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 47.98% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/moskov.html
 language: en
 ---
@@ -17,11 +17,11 @@ C
 
 Win rate
 
-47.5%
+48.0%
 
 Pick rate
 
-0.9%
+1.0%
 
 Ban rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#62**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#10**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.5%**![](/images/ranks/Legend.webp)Legend
-3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
+1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
+3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -309,10 +309,10 @@ To match the Mana Cost adjustments for Marksmen, we've enhanced his early-game d
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/faramis.webp)Faramis+1.9%](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/masha.webp)Masha+1.4%](https://boostmlbb.ru/en/heroes/masha.html)
--   [![](/images/heroes/phoveus.webp)Phoveus+1.1%](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/marcel.webp)Marcel+1.1%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/faramis.webp)Faramis+1.8%](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/masha.webp)Masha+1.3%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.2%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/marcel.webp)Marcel+1.2%](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ## Moskov skins
 
@@ -392,7 +392,7 @@ Level "Abyss Walker" first and take the ultimate whenever it is available. Stron
 
 What is Moskov’s win rate right now?
 
-47.47% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 23 December 2026.
+47.98% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Moskov play?
 
@@ -400,11 +400,11 @@ Marksman, played in the Gold Lane.
 
 Is Moskov strong in the current meta?
 
-Tier C, #62 of 134 heroes and #10 among marksmen. In professional games over the last month Moskov is picked or banned in 8.6% of them; at Mythical Glory over 7 days the hero is in the draft of 9.6% of matches (banned in 0.2%) and wins 47.5%.
+Tier C, #64 of 134 heroes and #11 among marksmen. In professional games over the last month Moskov is picked or banned in 8.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.9% of matches (banned in 0.2%) and wins 48.0%.
 
 What is the best build for Moskov?
 
-A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.76% of matches.
+A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.94% of matches.
 
 When was Moskov last changed?
 

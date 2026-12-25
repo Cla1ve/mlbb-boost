@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 41.39% win rate, tier C."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 41.80% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -17,20 +17,20 @@ C
 
 Win rate
 
-41.4%
+41.8%
 
 Pick rate
 
-1.9%
+2.0%
 
 Ban rate
 
-17.4%
+18.4%
 
 Mythical Glory, 7 days
 
--   [**#51**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#15**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#52**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **51.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Angela[All counters](https://boostmlbb.ru/#draft)
@@ -331,10 +331,10 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
--   [![](/images/heroes/uranus.webp)Uranus+3.7%](https://boostmlbb.ru/en/heroes/uranus.html)
--   [![](/images/heroes/akai.webp)Akai+3.5%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/kaja.webp)Kaja+3.4%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+4.0%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/kaja.webp)Kaja+3.8%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/akai.webp)Akai+3.6%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/uranus.webp)Uranus+3.6%](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ## Angela skins
 
@@ -370,7 +370,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-41.39% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 23 December 2026.
+41.80% at Mythical Glory over the last 7 days and 49.97% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Angela play?
 
@@ -378,11 +378,11 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier C, #51 of 134 heroes and #9 among supports. In professional games over the last month Angela is picked or banned in 2.3% of them; at Mythical Glory over 7 days the hero is in the draft of 36.2% of matches (banned in 17.4%) and wins 41.4%.
+Tier C, #52 of 134 heroes and #10 among supports. In professional games over the last month Angela is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 38.3% of matches (banned in 18.4%) and wins 41.8%.
 
 What is the best build for Angela?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.55% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.30% of matches.
 
 When was Angela last changed?
 

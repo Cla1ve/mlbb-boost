@@ -1,6 +1,6 @@
 ---
 title: "Wanwan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 44.21% win rate, tier D."
+description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 43.83% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/wanwan.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.2%
+43.8%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#101**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#104**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.1%**![](/images/ranks/Epic.webp)Epic
-2.  **49.2%**![](/images/ranks/Legend.webp)Legend
-3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
+1.  **51.2%**![](/images/ranks/Epic.webp)Epic
+2.  **49.3%**![](/images/ranks/Legend.webp)Legend
+3.  **47.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -311,10 +311,10 @@ Slightly increased the hero's early-game laning capability.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+3.8%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.2%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/angela.webp)Angela+1.9%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/lancelot.webp)Lancelot+1.9%](https://boostmlbb.ru/en/heroes/lancelot.html)
+-   [![](/images/heroes/harith.webp)Harith+2.9%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/angela.webp)Angela+1.6%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.6%](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## Wanwan skins
 
@@ -350,7 +350,7 @@ Level "Swallow’s Path" first and take the ultimate whenever it is available. S
 
 What is Wanwan’s win rate right now?
 
-44.21% at Mythical Glory over the last 7 days and 48.72% across all ranks over 30 days, as of 23 December 2026.
+43.83% at Mythical Glory over the last 7 days and 48.84% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Wanwan play?
 
@@ -358,11 +358,11 @@ Marksman, played in the Gold Lane.
 
 Is Wanwan strong in the current meta?
 
-Tier D, #101 of 134 heroes and #17 among marksmen. In professional games over the last month Wanwan is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 1.4% of matches (banned in 0.1%) and wins 44.2%.
+Tier D, #104 of 134 heroes and #17 among marksmen. In professional games over the last month Wanwan is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 1.6% of matches (banned in 0.1%) and wins 43.8%.
 
 What is the best build for Wanwan?
 
-A full build: Corrosion Scythe, Windtalker, Malefic Gun, Haas's Claws, Rose Gold Meteor and Berserker's Fury, the Marksman emblem with Swift, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Sky Piercer and Demon Hunter Sword first win 53.22% of matches.
+A full build: Corrosion Scythe, Windtalker, Malefic Gun, Haas's Claws, Rose Gold Meteor and Berserker's Fury, the Marksman emblem with Swift, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Sky Piercer and Demon Hunter Sword first win 54.01% of matches.
 
 When was Wanwan last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 54.00% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 53.12% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -17,20 +17,20 @@ C
 
 Win rate
 
-54.0%
+53.1%
 
 Pick rate
 
-1.1%
+1.0%
 
 Ban rate
 
-1.9%
+1.7%
 
 Mythical Glory, 7 days
 
--   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#10**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **48.6%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
-3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -306,16 +306,16 @@ Arlott's damage was too high with the defense build, so we've slightly reduced h
 
 ### Who Arlott counters
 
-[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ### Best teammates for Arlott
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+4.1%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/bane.webp)Bane+2.7%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/chip.webp)Chip+4.4%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/bane.webp)Bane+2.6%](https://boostmlbb.ru/en/heroes/bane.html)
 -   [![](/images/heroes/alice.webp)Alice+2.2%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/aulus.webp)Aulus+2.1%](https://boostmlbb.ru/en/heroes/aulus.html)
+-   [![](/images/heroes/aulus.webp)Aulus+1.9%](https://boostmlbb.ru/en/heroes/aulus.html)
 
 ## Arlott skins
 
@@ -415,7 +415,7 @@ Level "Vengeance" first and take the ultimate whenever it is available. Stronger
 
 What is Arlott’s win rate right now?
 
-54.00% at Mythical Glory over the last 7 days and 47.92% across all ranks over 30 days, as of 23 December 2026.
+53.12% at Mythical Glory over the last 7 days and 47.96% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Arlott play?
 
@@ -423,11 +423,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Arlott strong in the current meta?
 
-Tier C, #55 of 134 heroes and #15 among fighters. In professional games over the last month Arlott is picked or banned in 7.6% of them; at Mythical Glory over 7 days the hero is in the draft of 12.9% of matches (banned in 1.9%) and wins 54.0%.
+Tier C, #57 of 134 heroes and #16 among fighters. In professional games over the last month Arlott is picked or banned in 7.7% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 1.7%) and wins 53.1%.
 
 What is the best build for Arlott?
 
-A full build: Tough Boots, War Axe, Dominance Ice, Oracle, Chastise Pauldron and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Petrify. Ranked players who build Sea Halberd, Sky Piercer and Malefic Roar first win 53.28% of matches.
+A full build: Tough Boots, War Axe, Dominance Ice, Oracle, Chastise Pauldron and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Petrify. Ranked players who build Sea Halberd, Sky Piercer and Malefic Roar first win 53.36% of matches.
 
 When was Arlott last changed?
 

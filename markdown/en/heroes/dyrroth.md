@@ -1,6 +1,6 @@
 ---
 title: "Dyrroth MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 45.65% win rate, tier C."
+description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 47.06% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/dyrroth.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-45.6%
+47.1%
 
 Pick rate
 
@@ -30,8 +30,8 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#67**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#12**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#19**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#13**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#20**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -378,10 +378,10 @@ Experience optimization: To save Dyrroth the trouble of intentionally accumulati
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/sun.webp)Sun+1.9%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/ling.webp)Ling+1.8%](https://boostmlbb.ru/en/heroes/ling.html)
--   [![](/images/heroes/lolita.webp)Lolita+1.7%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/sun.webp)Sun+2.1%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/masha.webp)Masha+1.9%](https://boostmlbb.ru/en/heroes/masha.html)
 -   [![](/images/heroes/atlas.webp)Atlas+1.6%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/ling.webp)Ling+1.5%](https://boostmlbb.ru/en/heroes/ling.html)
 
 ## Dyrroth skins
 
@@ -445,7 +445,7 @@ Level "Burst Strike" first and take the ultimate whenever it is available. Stron
 
 What is Dyrroth’s win rate right now?
 
-45.65% at Mythical Glory over the last 7 days and 48.77% across all ranks over 30 days, as of 23 December 2026.
+47.06% at Mythical Glory over the last 7 days and 48.66% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Dyrroth play?
 
@@ -453,11 +453,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Dyrroth strong in the current meta?
 
-Tier C, #67 of 134 heroes and #19 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.4% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.2%) and wins 45.6%.
+Tier C, #67 of 134 heroes and #20 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.2%) and wins 47.1%.
 
 What is the best build for Dyrroth?
 
-A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Sky Piercer, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Blade of the Heptaseas, Hunter Strike and Malefic Roar first win 56.86% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Sky Piercer, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Rupture, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sea Halberd, Rose Gold Meteor and Blade of the Heptaseas first win 57.43% of matches.
 
 When was Dyrroth last changed?
 

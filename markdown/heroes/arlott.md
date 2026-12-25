@@ -1,6 +1,6 @@
 ---
 title: "Арлотт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 54,00% побед, тир C."
+description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 53,12% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/arlott.html
 language: ru
 ---
@@ -17,20 +17,20 @@ C
 
 Победы
 
-54,0%
+53,1%
 
 Выбор
 
-1,1%
+1,0%
 
 Баны
 
-1,9%
+1,7%
 
 Мифическая слава, 7 дней
 
--   [**№55**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№57**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№10**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,7 +62,7 @@ C
 
 1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,0%**![](/images/ranks/Mythic.webp)Мифик
+3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -306,16 +306,16 @@ C
 
 ### Кого контрит Арлотт
 
-[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### С кем Арлотт выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+4,1%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/bane.webp)Бэйн+2,7%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/chip.webp)Чип+4,4%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,6%](https://boostmlbb.ru/heroes/bane.html)
 -   [![](/images/heroes/alice.webp)Алиса+2,2%](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/aulus.webp)Аулус+2,1%](https://boostmlbb.ru/heroes/aulus.html)
+-   [![](/images/heroes/aulus.webp)Аулус+1,9%](https://boostmlbb.ru/heroes/aulus.html)
 
 ## Скины Арлотта
 
@@ -415,7 +415,7 @@ C
 
 Какой процент побед у Арлотта сейчас?
 
-54,00% в Мифической славе за последние 7 дней и 47,92% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+53,12% в Мифической славе за последние 7 дней и 47,96% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 
@@ -423,11 +423,11 @@ C
 
 Стоит ли брать Арлотта в текущей мете?
 
-Тир C, 55-е место из 134 героев и 15-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,6% игр; в Мифической славе за 7 дней герой попадает в драфт 12,9% матчей (бан 1,9%) и выигрывает 54,0%.
+Тир C, 57-е место из 134 героев и 16-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,7% игр; в Мифической славе за 7 дней герой попадает в драфт 12,1% матчей (бан 1,7%) и выигрывает 53,1%.
 
 Какая сборка на Арлотта лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Господство льда», «Оракул», «Наплечник наказания» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Злобный рык» выигрывают 53,28% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Господство льда», «Оракул», «Наплечник наказания» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Злобный рык» выигрывают 53,36% матчей.
 
 Когда последний раз меняли Арлотта?
 

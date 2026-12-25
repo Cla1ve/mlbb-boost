@@ -1,6 +1,6 @@
 ---
 title: "Маша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 48,64% побед, тир S."
+description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 48,35% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/masha.html
 language: ru
 ---
@@ -11,13 +11,13 @@ language: ru
 
 # Маша
 
-S
+A
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роумв турнирах
 
 Победы
 
-48,6%
+48,4%
 
 Выбор
 
@@ -25,14 +25,14 @@ S
 
 Баны
 
-13,1%
+12,0%
 
 Мифическая слава, 7 дней
 
--   [**№11**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№12**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№4**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№5**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№5**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№6**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№6**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -63,16 +63,16 @@ S
 
 1.  **54,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **54,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **56,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **58,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **56,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **58,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **59,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Машу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
--   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -81,7 +81,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
 
 ## Сборка на Машу
 
@@ -339,20 +339,20 @@ S
 
 ### Кто контрит Машу
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Кого контрит Маша
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ### С кем Маша выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bane.webp)Бэйн+2,0%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/saber.webp)Сабер+2,0%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/xavier.webp)Ксавьер+1,7%](https://boostmlbb.ru/heroes/xavier.html)
--   [![](/images/heroes/freya.webp)Фрейя+1,7%](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/freya.webp)Фрейя+2,2%](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,1%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+1,9%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,7%](https://boostmlbb.ru/heroes/bane.html)
 
 ## Скины Маши
 
@@ -380,7 +380,7 @@ S
 
 Кто контрит Машу в MLBB?
 
-За последние 30 дней Машу чаще всего обыгрывают Лесли, Эймон, Эйдора, Чичи и Джонсон.
+За последние 30 дней Машу чаще всего обыгрывают Лесли, Эймон, Чичи, Эйдора и Джонсон.
 
 Как играть за Машу?
 
@@ -388,7 +388,7 @@ S
 
 Какой процент побед у Маши сейчас?
 
-48,64% в Мифической славе за последние 7 дней и 58,00% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+48,35% в Мифической славе за последние 7 дней и 57,89% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Маши?
 
@@ -396,11 +396,11 @@ S
 
 Стоит ли брать Машу в текущей мете?
 
-Тир S, 11-е место из 134 героев и 5-е среди танков. В турнирах за последний месяц Машу берут или банят в 61,0% игр; в Мифической славе за 7 дней герой попадает в драфт 17,8% матчей (бан 13,1%) и выигрывает 48,6%.
+Тир A, 12-е место из 134 героев и 6-е среди танков. В турнирах за последний месяц Машу берут или банят в 57,6% игр; в Мифической славе за 7 дней герой попадает в драфт 16,6% матчей (бан 12,0%) и выигрывает 48,4%.
 
 Какая сборка на Машу лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Штормовой пояс», «Защитный шлем», «Трезубец» и «Меч охотника на демонов»; эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Штормовой пояс», «Коса коррозии» и «Защитный шлем» выигрывают 60,73% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Штормовой пояс», «Защитный шлем», «Трезубец» и «Меч охотника на демонов»; эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Штормовой пояс», «Коса коррозии» и «Защитный шлем» выигрывают 59,60% матчей.
 
 Когда последний раз меняли Машу?
 

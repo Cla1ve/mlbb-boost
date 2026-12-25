@@ -1,6 +1,6 @@
 ---
 title: "Джой MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джой, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джой. Убийца, 48,94% побед, тир D."
+description: "Джой, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джой. Убийца, 49,31% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/joy.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-48,9%
+49,3%
 
 Выбор
 
-0,6%
+0,7%
 
 Баны
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№85**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№19**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№83**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№18**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№18**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,9 +62,9 @@ D
 
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джой[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -288,16 +288,16 @@ D
 
 ### Кого контрит Джой
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 ### С кем Джой выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/leomord.webp)Леоморд+3,3%](https://boostmlbb.ru/heroes/leomord.html)
--   [![](/images/heroes/nolan.webp)Нолан+3,0%](https://boostmlbb.ru/heroes/nolan.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин+2,8%](https://boostmlbb.ru/heroes/fredrinn.html)
--   [![](/images/heroes/hayabusa.webp)Хаябуса+1,4%](https://boostmlbb.ru/heroes/hayabusa.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин+3,1%](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/nolan.webp)Нолан+2,7%](https://boostmlbb.ru/heroes/nolan.html)
+-   [![](/images/heroes/hayabusa.webp)Хаябуса+1,8%](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ## Скины Джой
 
@@ -397,7 +397,7 @@ D
 
 Какой процент побед у Джой сейчас?
 
-48,94% в Мифической славе за последние 7 дней и 50,31% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+49,31% в Мифической славе за последние 7 дней и 50,38% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Джой?
 
@@ -405,11 +405,11 @@ D
 
 Стоит ли брать Джой в текущей мете?
 
-Тир D, 85-е место из 134 героев и 18-е среди убийц. В турнирах за последний месяц Джой берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 7,4% матчей (бан 1,1%) и выигрывает 48,9%.
+Тир D, 83-е место из 134 героев и 18-е среди убийц. В турнирах за последний месяц Джой берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 7,7% матчей (бан 1,1%) и выигрывает 49,3%.
 
 Какая сборка на Джой лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Концентрированная энергия», «Священный кристалл», «Божественный меч» и «Фонарь желаний»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Концентрированная энергия» и «Священный кристалл» выигрывают 52,88% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Концентрированная энергия», «Священный кристалл», «Божественный меч» и «Фонарь желаний»; эмблема мага с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Концентрированная энергия» и «Священный кристалл» выигрывают 58,07% матчей.
 
 Когда последний раз меняли Джой?
 

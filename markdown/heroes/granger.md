@@ -1,6 +1,6 @@
 ---
 title: "Грейнджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 52,22% побед, тир C."
+description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 51,42% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/granger.html
 language: ru
 ---
@@ -17,15 +17,15 @@ C
 
 Победы
 
-52,2%
+51,4%
 
 Выбор
 
-2,7%
+2,6%
 
 Баны
 
-18,5%
+17,9%
 
 Мифическая слава, 7 дней
 
@@ -61,15 +61,15 @@ C
 
 1.  **42,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **44,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **41,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **41,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **42,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **42,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Грейнджера[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
--   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
@@ -295,20 +295,20 @@ C
 
 ### Кто контрит Грейнджера
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 ### Кого контрит Грейнджер
 
-[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### С кем Грейнджер выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/baxia.webp)Баксий+7,6%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/floryn.webp)Флорин+6,1%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/harith.webp)Харит+4,3%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин+3,1%](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/baxia.webp)Баксий+7,4%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/floryn.webp)Флорин+5,7%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Харит+4,7%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/fredrinn.webp)Фредрин+3,0%](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Скины Грейнджера
 
@@ -380,7 +380,7 @@ C
 
 Кто контрит Грейнджера в MLBB?
 
-За последние 30 дней Грейнджера чаще всего обыгрывают Карина, Дигги, Беатрис, Натан и Люнокс.
+За последние 30 дней Грейнджера чаще всего обыгрывают Карина, Беатрис, Дигги, Натан и Люнокс.
 
 Как играть за Грейнджера?
 
@@ -388,7 +388,7 @@ C
 
 Какой процент побед у Грейнджера сейчас?
 
-52,22% в Мифической славе за последние 7 дней и 43,36% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+51,42% в Мифической славе за последние 7 дней и 43,38% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 
@@ -396,11 +396,11 @@ C
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир C, 49-е место из 134 героев и 8-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 45,4% матчей (бан 18,5%) и выигрывает 52,2%.
+Тир C, 49-е место из 134 героев и 8-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 44,3% матчей (бан 17,9%) и выигрывает 51,4%.
 
 Какая сборка на Грейнджера лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Злобный рык», «Клинок отчаяния» и «Клинок семи морей»; эмблема убийцы с талантами «Трепет», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 47,76% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Злобный рык», «Клинок отчаяния» и «Клинок семи морей»; эмблема убийцы с талантами «Трепет», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 47,58% матчей.
 
 Когда последний раз меняли Грейнджера?
 

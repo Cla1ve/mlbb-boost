@@ -1,6 +1,6 @@
 ---
 title: "Tigreal MLBB guide: build, combos and counters | MLBB Boost"
-description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 45.25% win rate, tier D."
+description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 44.32% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/tigreal.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.3%
+44.3%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.5%
+0.6%
 
 Mythical Glory, 7 days
 
--   [**#121**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#122**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#34**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#35**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **45.9%**![](/images/ranks/Epic.webp)Epic
-2.  **44.5%**![](/images/ranks/Legend.webp)Legend
-3.  **45.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **45.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **44.3%**![](/images/ranks/Legend.webp)Legend
+3.  **45.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **45.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Tigreal[All counters](https://boostmlbb.ru/#draft)
@@ -320,10 +320,10 @@ Slightly increased the hero's ability to secure kills and Ultimate damage.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+6.0%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.3%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.1%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/floryn.webp)Floryn+5.4%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.5%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/alucard.webp)Alucard+2.1%](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ## Tigreal skins
 
@@ -369,7 +369,7 @@ Level "Attack Wave" first and take the ultimate whenever it is available. Strong
 
 What is Tigreal’s win rate right now?
 
-45.25% at Mythical Glory over the last 7 days and 45.28% across all ranks over 30 days, as of 23 December 2026.
+44.32% at Mythical Glory over the last 7 days and 45.23% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Tigreal play?
 
@@ -377,11 +377,11 @@ Tank, played on roam.
 
 Is Tigreal strong in the current meta?
 
-Tier D, #121 of 134 heroes and #25 among tanks. In professional games over the last month Tigreal is picked or banned in 0.8% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 0.5%) and wins 45.3%.
+Tier D, #122 of 134 heroes and #25 among tanks. In professional games over the last month Tigreal is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 0.6%) and wins 44.3%.
 
 What is the best build for Tigreal?
 
-A full build: Tough Boots, Dominance Ice, Antique Cuirass, Athena's Shield, Chastise Pauldron and Immortality, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Athena's Shield first win 47.91% of matches.
+A full build: Tough Boots, Dominance Ice, Antique Cuirass, Athena's Shield, Chastise Pauldron and Immortality, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Athena's Shield first win 47.46% of matches.
 
 When was Tigreal last changed?
 

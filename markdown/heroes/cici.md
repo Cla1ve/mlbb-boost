@@ -1,6 +1,6 @@
 ---
 title: "Чичи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 46,05% побед, тир B."
+description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 45,69% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/cici.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-46,0%
+45,7%
 
 Выбор
 
@@ -333,15 +333,15 @@ B
 
 ### Кого контрит Чичи
 
-[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
+[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### С кем Чичи выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/alice.webp)Алиса+2,7%](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/sun.webp)Сан+2,4%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг+1,9%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,6%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+2,5%](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/sun.webp)Сан+2,5%](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/alpha.webp)Альфа+1,6%](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Скины Чичи
@@ -470,19 +470,19 @@ B
 
 Какой процент побед у Чичи сейчас?
 
-46,05% в Мифической славе за последние 7 дней и 48,58% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+45,69% в Мифической славе за последние 7 дней и 48,56% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Чичи?
 
-Боец, играет на линии опыта. В турнирах героя ставят ещё и на линии золота (53%) — доля от всех выходов героя за 60 дней.
+Боец, играет на линии опыта. В турнирах героя ставят ещё и на линии золота (54%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Чичи в текущей мете?
 
-Тир B, 34-е место из 134 героев и 10-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 28,5% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,1%) и выигрывает 46,0%.
+Тир B, 34-е место из 134 героев и 10-е среди бойцов. В турнирах за последний месяц Чичи берут или банят в 27,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,1%) и выигрывает 45,7%.
 
 Какая сборка на Чичи лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Топор войны», «Кираса грубой силы», «Удар охотника», «Оракул» и «Злобный рык»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Удар охотника» выигрывают 57,17% матчей.
+Полная сборка: «Сапоги-скороходы», «Топор войны», «Кираса грубой силы», «Удар охотника», «Оракул» и «Злобный рык»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Удар охотника» выигрывают 56,77% матчей.
 
 Когда последний раз меняли Чичи?
 

@@ -1,6 +1,6 @@
 ---
 title: "Валентина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 52,46% побед, тир B."
+description: "Валентина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валентину. Маг, 50,60% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/valentina.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-52,5%
+50,6%
 
 Выбор
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№29**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№9**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№7**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№30**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№8**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ B
 
 1.  **44,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **44,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **43,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **43,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **43,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **43,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Валентину[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Валентину
 
@@ -311,16 +311,16 @@ B
 
 ### Кого контрит Валентина
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### С кем Валентина выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+9,7%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/yve.webp)Ив+8,0%](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/granger.webp)Грейнджер+2,6%](https://boostmlbb.ru/heroes/granger.html)
--   [![](/images/heroes/floryn.webp)Флорин+2,5%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+8,3%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Ив+7,5%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/xavier.webp)Ксавьер+2,9%](https://boostmlbb.ru/heroes/xavier.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,3%](https://boostmlbb.ru/heroes/floryn.html)
 
 ## Скины Валентины
 
@@ -396,7 +396,7 @@ B
 
 Какой процент побед у Валентины сейчас?
 
-52,46% в Мифической славе за последние 7 дней и 44,25% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+50,60% в Мифической славе за последние 7 дней и 44,27% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Валентины?
 
@@ -404,11 +404,11 @@ B
 
 Стоит ли брать Валентину в текущей мете?
 
-Тир B, 29-е место из 134 героев и 9-е среди магов. В турнирах за последний месяц Валентину берут или банят в 34,4% игр; в Мифической славе за 7 дней герой попадает в драфт 5,1% матчей (бан 0,3%) и выигрывает 52,5%.
+Тир B, 30-е место из 134 героев и 10-е среди магов. В турнирах за последний месяц Валентину берут или банят в 32,7% игр; в Мифической славе за 7 дней герой попадает в драфт 5,0% матчей (бан 0,3%) и выигрывает 50,6%.
 
 Какая сборка на Валентину лучшая?
 
-Полная сборка: «Магические ботинки», «Жезл молний», «Пылающий жезл», «Божественный меч», «Кровавые крылья» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 48,39% матчей.
+Полная сборка: «Магические ботинки», «Жезл молний», «Пылающий жезл», «Божественный меч», «Кровавые крылья» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 50,55% матчей.
 
 Когда последний раз меняли Валентину?
 

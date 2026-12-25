@@ -1,6 +1,6 @@
 ---
 title: "Helcurt MLBB guide: build, combos and counters | MLBB Boost"
-description: "Helcurt in Mobile Legends: ranked build, skill combos, how to play and who counters Helcurt. Assassin, 54.74% win rate, tier D."
+description: "Helcurt in Mobile Legends: ranked build, skill combos, how to play and who counters Helcurt. Assassin, 53.60% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/helcurt.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-54.7%
+53.6%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#102**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#28**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#103**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#29**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#25**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#29**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.1%**![](/images/ranks/Epic.webp)Epic
-2.  **47.4%**![](/images/ranks/Legend.webp)Legend
-3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
+1.  **47.2%**![](/images/ranks/Epic.webp)Epic
+2.  **47.2%**![](/images/ranks/Legend.webp)Legend
+3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -78,8 +78,8 @@ Mythical Glory, 7 days
 ### Best teammates for Helcurt
 
 -   [![](/images/heroes/belerick.webp)Belerick+3.0%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/hylos.webp)Hylos+2.9%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/hylos.webp)Hylos+3.0%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/akai.webp)Akai+2.7%](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/gloo.webp)Gloo+2.7%](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ### More assassins on this lane
@@ -303,8 +303,8 @@ Helcurt has not changed on the live server since November 4, 2025.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/belerick.webp)Belerick+3.0%](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/akai.webp)Akai+2.9%](https://boostmlbb.ru/en/heroes/akai.html)
--   [![](/images/heroes/hylos.webp)Hylos+2.9%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/hylos.webp)Hylos+3.0%](https://boostmlbb.ru/en/heroes/hylos.html)
+-   [![](/images/heroes/akai.webp)Akai+2.7%](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/gloo.webp)Gloo+2.7%](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## Helcurt skins
@@ -389,7 +389,7 @@ Level "Deadly Stinger" first and take the ultimate whenever it is available. Str
 
 What is Helcurt’s win rate right now?
 
-54.74% at Mythical Glory over the last 7 days and 47.37% across all ranks over 30 days, as of 23 December 2026.
+53.60% at Mythical Glory over the last 7 days and 47.33% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Helcurt play?
 
@@ -397,8 +397,8 @@ Assassin, played in the jungle or on roam.
 
 Is Helcurt strong in the current meta?
 
-Tier D, #102 of 134 heroes and #25 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.4%) and wins 54.7%.
+Tier D, #103 of 134 heroes and #25 among assassins. In professional games over the last month Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.4%) and wins 53.6%.
 
 What is the best build for Helcurt?
 
-A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Corrosion Scythe, Blade of the Heptaseas and Demon Hunter Sword first win 53.68% of matches.
+A full build: Rapid Boots, Blade of the Heptaseas, Demon Hunter Sword, Hunter Strike, Malefic Roar and Immortality, the Assassin emblem with Rupture, Seasoned Hunter and Lethal Ignition and Retribution. Ranked players who build Corrosion Scythe, Blade of the Heptaseas and Demon Hunter Sword first win 53.49% of matches.

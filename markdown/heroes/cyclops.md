@@ -1,6 +1,6 @@
 ---
 title: "Циклоп MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Циклоп, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Циклопа. Маг, 42,02% побед, тир D."
+description: "Циклоп, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Циклопа. Маг, 44,40% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/cyclops.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-42,0%
+44,4%
 
 Выбор
 
-0,1%
+0,2%
 
 Баны
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№130**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№32**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№30**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№117**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№30**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№28**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ D
 
 1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **52,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Циклопа
 
@@ -298,16 +298,16 @@ D
 
 ### Кого контрит Циклоп
 
-[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### С кем Циклоп выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/vale.webp)Вэйл+2,4%](https://boostmlbb.ru/heroes/vale.html)
--   [![](/images/heroes/novaria.webp)Новария+2,2%](https://boostmlbb.ru/heroes/novaria.html)
+-   [![](/images/heroes/zetian.webp)Цзэтянь+2,3%](https://boostmlbb.ru/heroes/zetian.html)
+-   [![](/images/heroes/vale.webp)Вэйл+2,2%](https://boostmlbb.ru/heroes/vale.html)
+-   [![](/images/heroes/zhask.webp)Заск+2,2%](https://boostmlbb.ru/heroes/zhask.html)
 -   [![](/images/heroes/gord.webp)Горд+2,2%](https://boostmlbb.ru/heroes/gord.html)
--   [![](/images/heroes/zhask.webp)Заск+2,1%](https://boostmlbb.ru/heroes/zhask.html)
 
 ## Скины Циклопа
 
@@ -339,7 +339,7 @@ D
 
 Какой процент побед у Циклопа сейчас?
 
-42,02% в Мифической славе за последние 7 дней и 51,73% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+44,40% в Мифической славе за последние 7 дней и 51,72% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Циклопа?
 
@@ -347,11 +347,11 @@ D
 
 Стоит ли брать Циклопа в текущей мете?
 
-Тир D, 130-е место из 134 героев и 32-е среди магов. В турнирах за последний месяц Циклопа берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,0%) и выигрывает 42,0%.
+Тир D, 117-е место из 134 героев и 30-е среди магов. В турнирах за последний месяц Циклопа берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,0%) и выигрывает 44,4%.
 
 Какая сборка на Циклопа лучшая?
 
-Полная сборка: «Магические ботинки», «Зачарованный талисман», «Концентрированная энергия», «Часы судьбы», «Божественный меч» и «Пылающий жезл»; эмблема мага с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Концентрированная энергия» и «Пылающий жезл» выигрывают 57,73% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Концентрированная энергия», «Часы судьбы», «Божественный меч» и «Пылающий жезл»; эмблема мага с талантами «Вдохновение», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Концентрированная энергия» и «Пылающий жезл» выигрывают 57,72% матчей.
 
 Когда последний раз меняли Циклопа?
 

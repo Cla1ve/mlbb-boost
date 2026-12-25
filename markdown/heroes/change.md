@@ -1,6 +1,6 @@
 ---
 title: "Чан'Э MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 45,72% побед, тир D."
+description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 44,84% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/change.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,7%
+44,8%
 
 Выбор
 
@@ -30,8 +30,8 @@ D
 Мифическая слава, 7 дней
 
 -   [**№113**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№27**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№25**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№28**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№26**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Чан'Э
 
@@ -328,10 +328,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harley.webp)Харли+1,9%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,7%](https://boostmlbb.ru/heroes/johnson.html)
--   [![](/images/heroes/silvanna.webp)Сильвана+1,5%](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/hilda.webp)Хильда+1,5%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/harley.webp)Харли+2,0%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,6%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/hilda.webp)Хильда+1,6%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/tigreal.webp)Тигрил+1,5%](https://boostmlbb.ru/heroes/tigreal.html)
 
 ## Скины Чан'Э
 
@@ -371,7 +371,7 @@ D
 
 Какой процент побед у Чан'Э сейчас?
 
-45,72% в Мифической славе за последние 7 дней и 47,96% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+44,84% в Мифической славе за последние 7 дней и 47,93% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Чан'Э?
 
@@ -379,11 +379,11 @@ D
 
 Стоит ли брать Чан'Э в текущей мете?
 
-Тир D, 113-е место из 134 героев и 27-е среди магов. В турнирах за последний месяц Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,0% матчей (бан 0,0%) и выигрывает 45,7%.
+Тир D, 113-е место из 134 героев и 28-е среди магов. В турнирах за последний месяц Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,1% матчей (бан 0,0%) и выигрывает 44,8%.
 
 Какая сборка на Чан'Э лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Пронзающий небеса»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Божественный меч» выигрывают 52,18% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Пронзающий небеса»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Божественный меч» выигрывают 52,13% матчей.
 
 Когда последний раз меняли Чан'Э?
 

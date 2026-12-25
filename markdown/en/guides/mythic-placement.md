@@ -11,7 +11,7 @@ Placement
 
 # Mythic placement in Mobile Legends
 
-10 matches where a win gives two stars and a loss removes none. A boost costs 175 ₽ per win.
+10 matches where a win gives two stars and a loss removes none. A boost costs 170 ₽ per win.
 
 [Calculate the price](https://boostmlbb.ru/en/order.html)[Ask a question](https://t.me/Cla1ve)
 
@@ -29,7 +29,7 @@ Mythic**8⭐**
 
 **up to 10**Mythic stars
 
-**175 ₽**per win, account boost
+**170 ₽**per win, account boost
 
 ## How placement works
 
@@ -70,13 +70,13 @@ Party
 
 ![](/images/ranks/Mythic.webp)Mythic placement
 
-175 ₽
+170 ₽
 
 195 ₽
 
-225 ₽
+215 ₽
 
-410 ₽
+395 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=standard)
 
@@ -94,11 +94,11 @@ From Legend V it is 25 stars to Mythic. Prices for them and for stars after plac
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-V
+A
 
 Booster
 
-VlapTzy
+AiMinG
 
 Verified booster
 
@@ -106,19 +106,23 @@ Verified booster
 
 Client rating
 
-Standard
+On a hero
 
-Start![](/images/ranks/Mythic.webp)Мифик, 0⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 10⭐
 
-Target![](/images/ranks/Mythic.webp)Мифик, 5⭐
+Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
 
-Четенький бустер
+все хорошо! Бустер вежливый,сделали все быстро 🙏
 
-Time2ч 5м после оплаты
+Heroселена
+
+Time2ч 18м после оплаты
+
+[Calculate · Selena](https://boostmlbb.ru/en/order.html?type=hero&hero=selena&hn=Selena)
 
 24 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2476)
+[Open review](https://t.me/Cla1ve_boost/2485)
 
 A
 
@@ -190,7 +194,7 @@ Up to 10 Mythic stars — five wins.
 
 How much is a placement boost?
 
-It is priced per win: 175 ₽ for an account boost and 410 ₽ in a party. The calculator shows the total for the matches you have played.
+It is priced per win: 170 ₽ for an account boost and 395 ₽ in a party. The calculator shows the total for the matches you have played.
 
 Related
 

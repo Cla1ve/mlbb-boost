@@ -1,6 +1,6 @@
 ---
 title: "Эстес MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эстес, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эстеса. Поддержка, 50,36% побед, тир B."
+description: "Эстес, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эстеса. Поддержка, 51,24% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/estes.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-50,4%
+51,2%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-41,9%
+43,3%
 
 Мифическая слава, 7 дней
 
@@ -61,8 +61,8 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -322,15 +322,15 @@ B
 
 ### Кого контрит Эстес
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Эстес выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+5,1%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/atlas.webp)Атлас+4,7%](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+4,0%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/kalea.webp)Калеа+5,2%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/atlas.webp)Атлас+4,2%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/baxia.webp)Баксий+3,9%](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/saber.webp)Сабер+3,9%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Эстеса
@@ -367,7 +367,7 @@ B
 
 Какой процент побед у Эстеса сейчас?
 
-50,36% в Мифической славе за последние 7 дней и 52,41% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+51,24% в Мифической славе за последние 7 дней и 52,38% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Эстеса?
 
@@ -375,11 +375,11 @@ B
 
 Стоит ли брать Эстеса в текущей мете?
 
-Тир B, 38-е место из 134 героев и 6-е среди героев поддержки. В турнирах за последний месяц Эстеса берут или банят в 6,5% игр; в Мифической славе за 7 дней герой попадает в драфт 48,6% матчей (бан 41,9%) и выигрывает 50,4%.
+Тир B, 38-е место из 134 героев и 6-е среди героев поддержки. В турнирах за последний месяц Эстеса берут или банят в 6,3% игр; в Мифической славе за 7 дней герой попадает в драфт 50,4% матчей (бан 43,3%) и выигрывает 51,2%.
 
 Какая сборка на Эстеса лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Фляга Оазиса», «Зачарованный талисман», «Священный кристалл», «Мимолетное время» и «Зимняя корона»; эмблема поддержки с талантами «Вдохновение», «Стойкость» и «Фокус-метка»; заклинание «Очищение». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Мимолетное время» выигрывают 57,77% матчей.
+Полная сборка: «Сапоги-скороходы», «Фляга Оазиса», «Зачарованный талисман», «Священный кристалл», «Мимолетное время» и «Зимняя корона»; эмблема поддержки с талантами «Вдохновение», «Стойкость» и «Фокус-метка»; заклинание «Очищение». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Мимолетное время» выигрывают 56,99% матчей.
 
 Когда последний раз меняли Эстеса?
 

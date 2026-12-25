@@ -1,6 +1,6 @@
 ---
 title: "Дори MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дори, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дори. Маг, 51,68% побед, тир B."
+description: "Дори, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дори. Маг, 51,23% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/dori.html
 language: ru
 ---
@@ -17,20 +17,20 @@ B
 
 Победы
 
-51,7%
+51,2%
 
 Выбор
 
-1,9%
+1,7%
 
 Баны
 
-41,0%
+39,7%
 
 Мифическая слава, 7 дней
 
--   [**№43**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№13**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№44**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№14**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№13**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[История](https://boostmlbb.ru/#lore)
@@ -61,10 +61,10 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **44,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дори[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Дори
 
@@ -334,18 +334,14 @@ B
 
 [![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)
 
-### Кого контрит Дори
-
-[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
-
 ### С кем Дори выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+3,3%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+2,7%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/harith.webp)Харит+2,7%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+2,6%](https://boostmlbb.ru/heroes/lapu-lapu.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+3,0%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,6%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Харит+2,1%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+2,1%](https://boostmlbb.ru/heroes/rafaela.html)
 
 ## История Дори
 
@@ -365,7 +361,7 @@ B
 
 Какой процент побед у Дори сейчас?
 
-51,68% в Мифической славе за последние 7 дней и 46,61% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+51,23% в Мифической славе за последние 7 дней и 46,79% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Дори?
 
@@ -373,11 +369,11 @@ B
 
 Стоит ли брать Дори в текущей мете?
 
-Тир B, 43-е место из 134 героев и 13-е среди магов. В турнирах за последний месяц Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 59,7% матчей (бан 41,0%) и выигрывает 51,7%.
+Тир B, 44-е место из 134 героев и 14-е среди магов. В турнирах за последний месяц Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 57,1% матчей (бан 39,7%) и выигрывает 51,2%.
 
 Какая сборка на Дори лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Жезл молний», «Божественный меч», «Священный кристалл» и «Кровавые крылья»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Жезл молний», «Палочка гения» и «Священный кристалл» выигрывают 50,39% матчей.
+Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Жезл молний», «Божественный меч», «Священный кристалл» и «Кровавые крылья»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Божественный меч» выигрывают 50,57% матчей.
 
 Когда последний раз меняли Дори?
 

@@ -45,8 +45,8 @@ Blade Armor
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/johnson.webp)Джонсон55,8%](https://boostmlbb.ru/heroes/johnson.html#build)
--   [![](/images/heroes/grock.webp)Грок53,8%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон55,2%](https://boostmlbb.ru/heroes/johnson.html#build)
+-   [![](/images/heroes/grock.webp)Грок53,5%](https://boostmlbb.ru/heroes/grock.html#build)
 
 ## История
 

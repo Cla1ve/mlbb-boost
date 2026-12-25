@@ -46,12 +46,10 @@ Parts cost 1,400, assembly adds 640 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin56.7%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
--   [![](/images/heroes/valir.webp)Valir59.0%](https://boostmlbb.ru/en/heroes/valir.html#build)
--   [![](/images/heroes/lylia.webp)Lylia53.4%](https://boostmlbb.ru/en/heroes/lylia.html#build)
--   [![](/images/heroes/rafaela.webp)Rafaela59.1%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
--   [![](/images/heroes/gord.webp)Gord55.4%](https://boostmlbb.ru/en/heroes/gord.html#build)
--   [![](/images/heroes/x-borg.webp)X.Borg58.5%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin57.0%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
+-   [![](/images/heroes/valir.webp)Valir58.8%](https://boostmlbb.ru/en/heroes/valir.html#build)
+-   [![](/images/heroes/gord.webp)Gord55.1%](https://boostmlbb.ru/en/heroes/gord.html#build)
+-   [![](/images/heroes/x-borg.webp)X.Borg58.9%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
 
 ## Patch changes
 
@@ -91,4 +89,4 @@ What does Ice Queen Wand give?
 
 Which heroes build Ice Queen Wand?
 
-It is in the popular ranked builds of 6 heroes, among them Zhuxin, Valir, Lylia, Rafaela, Gord and X.Borg.
+It is in the popular ranked builds of 4 heroes, among them Zhuxin, Valir, Gord and X.Borg.

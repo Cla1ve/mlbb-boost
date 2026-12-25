@@ -1,6 +1,6 @@
 ---
 title: "Бальмонд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 31,48% побед, тир D."
+description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 31,15% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/balmond.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-31,5%
+31,1%
 
 Выбор
 
-0,0%
+0,1%
 
 Баны
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **45,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **45,7%**![](/images/ranks/Legend.webp)Легенда
+2.  **45,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,3%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 -   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
--   [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+-   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -309,7 +309,7 @@ D
 
 ### Кто контрит Бальмонда
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 
 ### Кого контрит Бальмонд
 
@@ -319,9 +319,9 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/sun.webp)Сан+2,4%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/sun.webp)Сан+2,5%](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/angela.webp)Ангела+2,2%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/hanabi.webp)Ханаби+1,9%](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби+2,0%](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/johnson.webp)Джонсон+1,7%](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Скины Бальмонда
@@ -388,7 +388,7 @@ D
 
 Кто контрит Бальмонда в MLBB?
 
-За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Бартс, Лукас, Фредрин и Мартис.
+За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Бартс, Лукас, Калеа и Грейнджер.
 
 Как играть за Бальмонда?
 
@@ -396,7 +396,7 @@ D
 
 Какой процент побед у Бальмонда сейчас?
 
-31,48% в Мифической славе за последние 7 дней и 45,72% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+31,15% в Мифической славе за последние 7 дней и 45,64% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Бальмонда?
 
@@ -404,11 +404,11 @@ D
 
 Стоит ли брать Бальмонда в текущей мете?
 
-Тир D, 125-е место из 134 героев и 40-е среди бойцов. В турнирах за последний месяц Бальмонда берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 0,5% матчей (бан 0,1%) и выигрывает 31,5%.
+Тир D, 125-е место из 134 героев и 40-е среди бойцов. В турнирах за последний месяц Бальмонда берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 0,6% матчей (бан 0,1%) и выигрывает 31,1%.
 
 Какая сборка на Бальмонда лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Господство льда», «Оракул» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Оракул» выигрывают 51,33% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Господство льда», «Оракул» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Оракул» выигрывают 50,72% матчей.
 
 Когда последний раз меняли Бальмонда?
 

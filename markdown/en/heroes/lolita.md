@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 58.92% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 58.17% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-58.9%
+58.2%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-0.5%
+0.4%
 
 Mythical Glory, 7 days
 
--   [**#111**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#24**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#109**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#32**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.7%**![](/images/ranks/Epic.webp)Epic
+1.  **55.8%**![](/images/ranks/Epic.webp)Epic
 2.  **55.5%**![](/images/ranks/Legend.webp)Legend
-3.  **55.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **55.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lolita[All counters](https://boostmlbb.ru/#draft)
 
@@ -316,10 +316,10 @@ To balance this, we've reduced the shield effect granted to allies.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/saber.webp)Saber+3.0%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.2%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/silvanna.webp)Silvanna+2.1%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/zilong.webp)Zilong+1.8%](https://boostmlbb.ru/en/heroes/zilong.html)
+-   [![](/images/heroes/saber.webp)Saber+2.9%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.4%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.0%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/jawhead.webp)Jawhead+2.0%](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## Lolita skins
 
@@ -421,7 +421,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Stron
 
 What is Lolita’s win rate right now?
 
-58.92% at Mythical Glory over the last 7 days and 54.45% across all ranks over 30 days, as of 23 December 2026.
+58.17% at Mythical Glory over the last 7 days and 54.53% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Lolita play?
 
@@ -429,11 +429,11 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #111 of 134 heroes and #24 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.5%) and wins 58.9%.
+Tier D, #109 of 134 heroes and #23 among tanks. In professional games over the last month Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.2% of matches (banned in 0.4%) and wins 58.2%.
 
 What is the best build for Lolita?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Radiant Armor, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Dominance Ice, Flask of the Oasis and Chastise Pauldron first win 65.21% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Radiant Armor, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Dominance Ice, Flask of the Oasis and Chastise Pauldron first win 65.71% of matches.
 
 When was Lolita last changed?
 

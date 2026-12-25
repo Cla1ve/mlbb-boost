@@ -1,6 +1,6 @@
 ---
 title: "Марсель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 51,03% побед, тир S."
+description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 50,17% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/marcel.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-51,0%
+50,2%
 
 Выбор
 
@@ -25,7 +25,7 @@ S
 
 Баны
 
-80,8%
+81,6%
 
 Мифическая слава, 7 дней
 
@@ -59,10 +59,10 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **58,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **59,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **57,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **57,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **58,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **59,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **57,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **57,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **56,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Марселя[Все контрпики](https://boostmlbb.ru/#draft)
@@ -70,8 +70,8 @@ S
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
--   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -369,7 +369,7 @@ S
 
 ### Кто контрит Марселя
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Кого контрит Марсель
 
@@ -379,10 +379,10 @@ S
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+5,2%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/kalea.webp)Калеа+4,9%](https://boostmlbb.ru/heroes/kalea.html)
 -   [![](/images/heroes/saber.webp)Сабер+4,0%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/natalia.webp)Наталья+2,9%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/carmilla.webp)Кармилла+1,8%](https://boostmlbb.ru/heroes/carmilla.html)
+-   [![](/images/heroes/natalia.webp)Наталья+3,1%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/jawhead.webp)Кусака+1,7%](https://boostmlbb.ru/heroes/jawhead.html)
 
 ## Скины Марселя
 
@@ -478,7 +478,7 @@ S
 
 Кто контрит Марселя в MLBB?
 
-За последние 30 дней Марселя чаще всего обыгрывают Атлас, Сан, Акай, Белерик и Чип.
+За последние 30 дней Марселя чаще всего обыгрывают Атлас, Сан, Акай, Чип и Белерик.
 
 Как играть за Марселя?
 
@@ -486,7 +486,7 @@ S
 
 Какой процент побед у Марселя сейчас?
 
-51,03% в Мифической славе за последние 7 дней и 57,77% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+50,17% в Мифической славе за последние 7 дней и 57,85% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Марселя?
 
@@ -494,11 +494,11 @@ S
 
 Стоит ли брать Марселя в текущей мете?
 
-Тир S, 1-е место из 134 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 88,4% игр; в Мифической славе за 7 дней герой попадает в драфт 85,9% матчей (бан 80,8%) и выигрывает 51,0%.
+Тир S, 1-е место из 134 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 88,5% игр; в Мифической славе за 7 дней герой попадает в драфт 86,4% матчей (бан 81,6%) и выигрывает 50,2%.
 
 Какая сборка на Марселя лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Фляга Оазиса», «Оракул» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Фляга Оазиса» выигрывают 58,09% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Фляга Оазиса», «Оракул» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Фляга Оазиса» выигрывают 58,54% матчей.
 
 Когда последний раз меняли Марселя?
 

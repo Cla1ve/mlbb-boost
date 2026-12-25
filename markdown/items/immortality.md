@@ -1,6 +1,6 @@
 ---
 title: "Бессмертие в MLBB: цена 2120, сборка и эффект | MLBB Boost"
-description: "Бессмертие (Immortality) в Mobile Legends: 2 120 золота, +850 ОЗ, +15 физическая защита. Собирается из: Пояс Ареса, Кристалл здоровья и Кожаная броня. Собирают Чип."
+description: "Бессмертие (Immortality) в Mobile Legends: 2 120 золота, +850 ОЗ, +15 физическая защита. Собирается из: Пояс Ареса, Кристалл здоровья и Кожаная броня."
 canonical: https://boostmlbb.ru/items/immortality.html
 language: ru
 ---
@@ -45,7 +45,8 @@ Immortality
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/chip.webp)Чип52,8%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/chip.webp)Чип50,8%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг55,4%](https://boostmlbb.ru/heroes/x-borg.html#build)
 
 ## История
 
@@ -71,4 +72,4 @@ Immortality
 
 Каким героям собирать предмет «Бессмертие»?
 
-Предмет есть в популярных сборках 1 героя в рейтинге, среди них Чип.
+Предмет есть в популярных сборках 2 героев в рейтинге, среди них Чип и Икс.Борг.

@@ -1,6 +1,6 @@
 ---
 title: "Harith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harith in Mobile Legends: ranked build, skill combos, how to play and who counters Harith. Mage, 49.26% win rate, tier C."
+description: "Harith in Mobile Legends: ranked build, skill combos, how to play and who counters Harith. Mage, 51.13% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/harith.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-49.3%
+51.1%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#54**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#16**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#56**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.9%**![](/images/ranks/Epic.webp)Epic
+1.  **48.8%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
-3.  **46.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Harith[All counters](https://boostmlbb.ru/#draft)
@@ -331,10 +331,10 @@ Harith has been crowding out other Marksmen in the Gold Lane. To address this, h
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/beatrix.webp)Beatrix+5.5%](https://boostmlbb.ru/en/heroes/beatrix.html)
--   [![](/images/heroes/ixia.webp)Ixia+4.4%](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/granger.webp)Granger+4.3%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/clint.webp)Clint+4.2%](https://boostmlbb.ru/en/heroes/clint.html)
+-   [![](/images/heroes/beatrix.webp)Beatrix+5.7%](https://boostmlbb.ru/en/heroes/beatrix.html)
+-   [![](/images/heroes/granger.webp)Granger+4.7%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/ixia.webp)Ixia+4.5%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/clint.webp)Clint+3.8%](https://boostmlbb.ru/en/heroes/clint.html)
 
 ## Harith skins
 
@@ -368,7 +368,7 @@ Level "Synchro Fission" first and take the ultimate whenever it is available. St
 
 What is Harith’s win rate right now?
 
-49.26% at Mythical Glory over the last 7 days and 48.43% across all ranks over 30 days, as of 23 December 2026.
+51.13% at Mythical Glory over the last 7 days and 48.50% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Harith play?
 
@@ -376,11 +376,11 @@ Mage, played in the Gold Lane.
 
 Is Harith strong in the current meta?
 
-Tier C, #54 of 134 heroes and #16 among mages. In professional games over the last month Harith is picked or banned in 10.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.0% of matches (banned in 0.2%) and wins 49.3%.
+Tier C, #56 of 134 heroes and #17 among mages. In professional games over the last month Harith is picked or banned in 9.5% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.2%) and wins 51.1%.
 
 What is the best build for Harith?
 
-A full build: Magic Boots, Starlium Scythe, Feather of Heaven, Holy Crystal, Divine Glaive and Enchanted Talisman, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Purify. Ranked players who build Starlium Scythe, Feather of Heaven and Holy Crystal first win 55.40% of matches.
+A full build: Magic Boots, Starlium Scythe, Feather of Heaven, Holy Crystal, Divine Glaive and Enchanted Talisman, the Mage emblem with Inspire, Bargain Hunter and Impure Rage and Purify. Ranked players who build Starlium Scythe, Feather of Heaven and Holy Crystal first win 55.70% of matches.
 
 When was Harith last changed?
 

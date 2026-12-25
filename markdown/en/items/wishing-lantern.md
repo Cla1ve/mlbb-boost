@@ -45,17 +45,16 @@ Parts cost 1,490, assembly adds 760 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/xavier.webp)Xavier55.1%](https://boostmlbb.ru/en/heroes/xavier.html#build)
--   [![](/images/heroes/selena.webp)Selena53.4%](https://boostmlbb.ru/en/heroes/selena.html#build)
--   [![](/images/heroes/valir.webp)Valir59.0%](https://boostmlbb.ru/en/heroes/valir.html#build)
+-   [![](/images/heroes/valir.webp)Valir58.8%](https://boostmlbb.ru/en/heroes/valir.html#build)
+-   [![](/images/heroes/selena.webp)Selena53.9%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/lylia.webp)Lylia52.0%](https://boostmlbb.ru/en/heroes/lylia.html#build)
--   [![](/images/heroes/zetian.webp)Zetian56.5%](https://boostmlbb.ru/en/heroes/zetian.html#build)
+-   [![](/images/heroes/zetian.webp)Zetian56.3%](https://boostmlbb.ru/en/heroes/zetian.html#build)
 -   [![](/images/heroes/yve.webp)Yve53.7%](https://boostmlbb.ru/en/heroes/yve.html#build)
--   [![](/images/heroes/kagura.webp)Kagura52.8%](https://boostmlbb.ru/en/heroes/kagura.html#build)
--   [![](/images/heroes/cecilion.webp)Cecilion54.1%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
--   [![](/images/heroes/odette.webp)Odette53.6%](https://boostmlbb.ru/en/heroes/odette.html#build)
--   [![](/images/heroes/gord.webp)Gord55.4%](https://boostmlbb.ru/en/heroes/gord.html#build)
--   [![](/images/heroes/aurora.webp)Aurora53.6%](https://boostmlbb.ru/en/heroes/aurora.html#build)
--   [![](/images/heroes/nana.webp)Nana50.8%](https://boostmlbb.ru/en/heroes/nana.html#build)
+-   [![](/images/heroes/cecilion.webp)Cecilion53.7%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
+-   [![](/images/heroes/odette.webp)Odette53.4%](https://boostmlbb.ru/en/heroes/odette.html#build)
+-   [![](/images/heroes/cyclops.webp)Cyclops56.8%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
+-   [![](/images/heroes/aurora.webp)Aurora53.4%](https://boostmlbb.ru/en/heroes/aurora.html#build)
+-   [![](/images/heroes/nana.webp)Nana50.5%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
 ## Story
 
@@ -81,4 +80,4 @@ What does Wishing Lantern give?
 
 Which heroes build Wishing Lantern?
 
-It is in the popular ranked builds of 12 heroes, among them Xavier, Selena, Valir, Lylia, Zetian and Yve.
+It is in the popular ranked builds of 11 heroes, among them Xavier, Valir, Selena, Lylia, Zetian and Yve.

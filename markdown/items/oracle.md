@@ -46,24 +46,23 @@ Oracle
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/kalea.webp)Калеа54,9%](https://boostmlbb.ru/heroes/kalea.html#build)
+-   [![](/images/heroes/kalea.webp)Калеа54,6%](https://boostmlbb.ru/heroes/kalea.html#build)
+-   [![](/images/heroes/uranus.webp)Уранус57,7%](https://boostmlbb.ru/heroes/uranus.html#build)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда55,1%](https://boostmlbb.ru/heroes/esmeralda.html#build)
--   [![](/images/heroes/uranus.webp)Уранус57,8%](https://boostmlbb.ru/heroes/uranus.html#build)
--   [![](/images/heroes/belerick.webp)Белерик57,5%](https://boostmlbb.ru/heroes/belerick.html#build)
--   [![](/images/heroes/alice.webp)Алиса56,7%](https://boostmlbb.ru/heroes/alice.html#build)
--   [![](/images/heroes/sora.webp)Сора54,3%](https://boostmlbb.ru/heroes/sora.html#build)
--   [![](/images/heroes/gloo.webp)Глу57,4%](https://boostmlbb.ru/heroes/gloo.html#build)
--   [![](/images/heroes/phoveus.webp)Фовиус58,0%](https://boostmlbb.ru/heroes/phoveus.html#build)
--   [![](/images/heroes/fredrinn.webp)Фредрин60,9%](https://boostmlbb.ru/heroes/fredrinn.html#build)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу57,6%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
--   [![](/images/heroes/ruby.webp)Руби57,4%](https://boostmlbb.ru/heroes/ruby.html#build)
--   [![](/images/heroes/hilda.webp)Хильда58,0%](https://boostmlbb.ru/heroes/hilda.html#build)
--   [![](/images/heroes/alpha.webp)Альфа55,9%](https://boostmlbb.ru/heroes/alpha.html#build)
--   [![](/images/heroes/khaleed.webp)Халид55,8%](https://boostmlbb.ru/heroes/khaleed.html#build)
--   [![](/images/heroes/terizla.webp)Тэризла57,5%](https://boostmlbb.ru/heroes/terizla.html#build)
--   [![](/images/heroes/thamuz.webp)Тамуз55,5%](https://boostmlbb.ru/heroes/thamuz.html#build)
--   [![](/images/heroes/balmond.webp)Бальмонд51,3%](https://boostmlbb.ru/heroes/balmond.html#build)
--   [![](/images/heroes/sun.webp)Сан59,4%](https://boostmlbb.ru/heroes/sun.html#build)
+-   [![](/images/heroes/belerick.webp)Белерик57,0%](https://boostmlbb.ru/heroes/belerick.html#build)
+-   [![](/images/heroes/alice.webp)Алиса56,6%](https://boostmlbb.ru/heroes/alice.html#build)
+-   [![](/images/heroes/sora.webp)Сора54,2%](https://boostmlbb.ru/heroes/sora.html#build)
+-   [![](/images/heroes/gloo.webp)Глу57,2%](https://boostmlbb.ru/heroes/gloo.html#build)
+-   [![](/images/heroes/phoveus.webp)Фовиус57,9%](https://boostmlbb.ru/heroes/phoveus.html#build)
+-   [![](/images/heroes/fredrinn.webp)Фредрин61,0%](https://boostmlbb.ru/heroes/fredrinn.html#build)
+-   [![](/images/heroes/ruby.webp)Руби58,0%](https://boostmlbb.ru/heroes/ruby.html#build)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу58,2%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
+-   [![](/images/heroes/hilda.webp)Хильда57,3%](https://boostmlbb.ru/heroes/hilda.html#build)
+-   [![](/images/heroes/alpha.webp)Альфа55,2%](https://boostmlbb.ru/heroes/alpha.html#build)
+-   [![](/images/heroes/khaleed.webp)Халид55,7%](https://boostmlbb.ru/heroes/khaleed.html#build)
+-   [![](/images/heroes/terizla.webp)Тэризла57,4%](https://boostmlbb.ru/heroes/terizla.html#build)
+-   [![](/images/heroes/thamuz.webp)Тамуз55,4%](https://boostmlbb.ru/heroes/thamuz.html#build)
+-   [![](/images/heroes/balmond.webp)Бальмонд50,7%](https://boostmlbb.ru/heroes/balmond.html#build)
 
 ## Изменения в патчах
 
@@ -99,4 +98,4 @@ Oracle
 
 Каким героям собирать предмет «Оракул»?
 
-Предмет есть в популярных сборках 18 героев в рейтинге, среди них Калеа, Эсмеральда, Уранус, Белерик, Алиса и Сора.
+Предмет есть в популярных сборках 17 героев в рейтинге, среди них Калеа, Уранус, Эсмеральда, Белерик, Алиса и Сора.

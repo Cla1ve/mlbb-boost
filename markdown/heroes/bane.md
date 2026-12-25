@@ -1,6 +1,6 @@
 ---
 title: "Бэйн MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 43,88% побед, тир D."
+description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 46,75% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/bane.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-43,9%
+46,8%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№107**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№30**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№26**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№34**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№96**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№26**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№23**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№30**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **52,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,8%**![](/images/ranks/Mythic.webp)Мифик
+2.  **52,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ D
 
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
--   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -301,7 +301,7 @@ D
 
 ### Кто контрит Бэйна
 
-[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Кого контрит Бэйн
 
@@ -311,10 +311,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/arlott.webp)Арлотт+2,7%](https://boostmlbb.ru/heroes/arlott.html)
--   [![](/images/heroes/sora.webp)Сора+2,7%](https://boostmlbb.ru/heroes/sora.html)
--   [![](/images/heroes/kaja.webp)Кайя+2,1%](https://boostmlbb.ru/heroes/kaja.html)
--   [![](/images/heroes/masha.webp)Маша+2,0%](https://boostmlbb.ru/heroes/masha.html)
+-   [![](/images/heroes/arlott.webp)Арлотт+2,6%](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/sora.webp)Сора+2,4%](https://boostmlbb.ru/heroes/sora.html)
+-   [![](/images/heroes/kaja.webp)Кайя+2,3%](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/esmeralda.webp)Эсмеральда+2,0%](https://boostmlbb.ru/heroes/esmeralda.html)
 
 ## Скины Бэйна
 
@@ -362,7 +362,7 @@ D
 
 Кто контрит Бэйна в MLBB?
 
-За последние 30 дней Бэйна чаще всего обыгрывают Фовиус, Хуфра, Одетта, Баксий и Белерик.
+За последние 30 дней Бэйна чаще всего обыгрывают Фовиус, Хуфра, Баксий, Одетта и Белерик.
 
 Как играть за Бэйна?
 
@@ -370,7 +370,7 @@ D
 
 Какой процент побед у Бэйна сейчас?
 
-43,88% в Мифической славе за последние 7 дней и 52,07% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+46,75% в Мифической славе за последние 7 дней и 52,11% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Бэйна?
 
@@ -378,11 +378,11 @@ D
 
 Стоит ли брать Бэйна в текущей мете?
 
-Тир D, 107-е место из 134 героев и 34-е среди бойцов. В турнирах за последний месяц Бэйна берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,2%) и выигрывает 43,9%.
+Тир D, 96-е место из 134 героев и 30-е среди бойцов. В турнирах за последний месяц Бэйна берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 2,4% матчей (бан 0,2%) и выигрывает 46,8%.
 
 Какая сборка на Бэйна лучшая?
 
-Полная сборка: «Прочные сапоги», «Бесконечная битва», «Топор войны», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Клинок отчаяния» выигрывают 54,74% матчей.
+Полная сборка: «Прочные сапоги», «Бесконечная битва», «Топор войны», «Клинок отчаяния», «Злобный рык» и «Трезубец»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Клинок отчаяния» выигрывают 54,68% матчей.
 
 Когда последний раз меняли Бэйна?
 

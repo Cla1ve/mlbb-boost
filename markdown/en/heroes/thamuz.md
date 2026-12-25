@@ -1,6 +1,6 @@
 ---
 title: "Thamuz MLBB guide: build, combos and counters | MLBB Boost"
-description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 42.98% win rate, tier D."
+description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 44.72% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/thamuz.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-43.0%
+44.7%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#120**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#33**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#39**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#31**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#36**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **48.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.3%**![](/images/ranks/Legend.webp)Legend
 3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Thamuz[All counters](https://boostmlbb.ru/#draft)
@@ -324,9 +324,9 @@ Thamuz currently takes too long to scale, making him unable to fulfill the Fight
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/benedetta.webp)Benedetta+2.3%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+2.0%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong+1.8%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
--   [![](/images/heroes/guinevere.webp)Guinevere+1.5%](https://boostmlbb.ru/en/heroes/guinevere.html)
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong+1.5%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+1.5%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.5%](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Thamuz skins
 
@@ -382,7 +382,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-42.98% at Mythical Glory over the last 7 days and 48.56% across all ranks over 30 days, as of 23 December 2026.
+44.72% at Mythical Glory over the last 7 days and 48.52% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Thamuz play?
 
@@ -390,11 +390,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Thamuz strong in the current meta?
 
-Tier D, #120 of 134 heroes and #39 among fighters. In professional games over the last month Thamuz is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.3%) and wins 43.0%.
+Tier D, #114 of 134 heroes and #36 among fighters. In professional games over the last month Thamuz is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.3%) and wins 44.7%.
 
 What is the best build for Thamuz?
 
-A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.51% of matches.
+A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.37% of matches.
 
 When was Thamuz last changed?
 

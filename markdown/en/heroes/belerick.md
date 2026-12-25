@@ -1,6 +1,6 @@
 ---
 title: "Belerick MLBB guide: build, combos and counters | MLBB Boost"
-description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 44.01% win rate, tier A."
+description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 45.08% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/belerick.html
 language: en
 ---
@@ -17,21 +17,21 @@ A
 
 Win rate
 
-44.0%
+45.1%
 
 Pick rate
 
-1.7%
+1.6%
 
 Ban rate
 
-25.9%
+26.6%
 
 Mythical Glory, 7 days
 
--   [**#13**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#6**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#6**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#11**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#5**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#5**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.9%**![](/images/ranks/Epic.webp)Epic
-2.  **52.2%**![](/images/ranks/Legend.webp)Legend
-3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **54.0%**![](/images/ranks/Epic.webp)Epic
+2.  **52.0%**![](/images/ranks/Legend.webp)Legend
+3.  **53.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Belerick[All counters](https://boostmlbb.ru/#draft)
@@ -306,7 +306,7 @@ Compared to similar skills, Belerick's Skill 1 has a long delay. We've slightly 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+3.2%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.4%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt+3.0%](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/saber.webp)Saber+2.8%](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/zilong.webp)Zilong+2.2%](https://boostmlbb.ru/en/heroes/zilong.html)
@@ -361,19 +361,19 @@ Level "Ancient Seed" first and take the ultimate whenever it is available. Stron
 
 What is Belerick’s win rate right now?
 
-44.01% at Mythical Glory over the last 7 days and 52.12% across all ranks over 30 days, as of 23 December 2026.
+45.08% at Mythical Glory over the last 7 days and 52.11% across all ranks over 30 days, as of 24 December 2026.
 
 What role and lane does Belerick play?
 
-Tank, played on roam. In professional games the hero also goes in the EXP Lane (32%) of the hero's picks over 60 days.
+Tank, played on roam. In professional games the hero also goes in the EXP Lane (30%) of the hero's picks over 60 days.
 
 Is Belerick strong in the current meta?
 
-Tier A, #13 of 134 heroes and #6 among tanks. In professional games over the last month Belerick is picked or banned in 49.8% of them; at Mythical Glory over 7 days the hero is in the draft of 42.8% of matches (banned in 25.9%) and wins 44.0%.
+Tier A, #11 of 134 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 50.6% of them; at Mythical Glory over 7 days the hero is in the draft of 42.7% of matches (banned in 26.6%) and wins 45.1%.
 
 What is the best build for Belerick?
 
-A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Thunder Belt, Oracle and Chastise Pauldron first win 57.52% of matches.
+A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Thunder Belt, Oracle and Chastise Pauldron first win 57.03% of matches.
 
 When was Belerick last changed?
 

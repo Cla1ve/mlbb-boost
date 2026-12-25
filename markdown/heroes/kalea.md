@@ -1,6 +1,6 @@
 ---
 title: "Калеа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 59,28% побед, тир S."
+description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 58,29% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/kalea.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-59,3%
+58,3%
 
 Выбор
 
@@ -25,7 +25,7 @@ S
 
 Баны
 
-50,5%
+48,6%
 
 Мифическая слава, 7 дней
 
@@ -62,8 +62,8 @@ S
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Калеа[Все контрпики](https://boostmlbb.ru/#draft)
@@ -382,16 +382,16 @@ S
 
 ### Кого контрит Калеа
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
 ### С кем Калеа выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+9,6%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/floryn.webp)Флорин+7,0%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/marcel.webp)Марсель+5,2%](https://boostmlbb.ru/heroes/marcel.html)
--   [![](/images/heroes/estes.webp)Эстес+5,1%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/diggie.webp)Дигги+9,7%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/floryn.webp)Флорин+6,8%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Эстес+5,2%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/marcel.webp)Марсель+4,9%](https://boostmlbb.ru/heroes/marcel.html)
 
 ## Скины Калеа
 
@@ -467,7 +467,7 @@ S
 
 Какой процент побед у Калеа сейчас?
 
-59,28% в Мифической славе за последние 7 дней и 51,53% на всех рангах за 30 дней, данные на 23 декабря 2026 года.
+58,29% в Мифической славе за последние 7 дней и 51,54% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
 
 Какая роль и линия у Калеа?
 
@@ -475,11 +475,11 @@ S
 
 Стоит ли брать Калеа в текущей мете?
 
-Тир S, 3-е место из 134 героев и 2-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 82,3% игр; в Мифической славе за 7 дней герой попадает в драфт 64,7% матчей (бан 50,5%) и выигрывает 59,3%.
+Тир S, 3-е место из 134 героев и 2-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 83,2% игр; в Мифической славе за 7 дней герой попадает в драфт 62,1% матчей (бан 48,6%) и выигрывает 58,3%.
 
 Какая сборка на Калеа лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Второе дыхание» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Оракул», «Фляга Оазиса» и «Защитный шлем» выигрывают 54,91% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Мимолетное время», «Оракул», «Наплечник наказания» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Второе дыхание» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Оракул», «Фляга Оазиса» и «Защитный шлем» выигрывают 54,61% матчей.
 
 Когда последний раз меняли Калеа?
 

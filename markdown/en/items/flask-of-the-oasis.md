@@ -45,16 +45,16 @@ Parts cost 1,570, assembly adds 280 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/marcel.webp)Marcel58.1%](https://boostmlbb.ru/en/heroes/marcel.html#build)
--   [![](/images/heroes/kalea.webp)Kalea54.9%](https://boostmlbb.ru/en/heroes/kalea.html#build)
--   [![](/images/heroes/minotaur.webp)Minotaur60.3%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
--   [![](/images/heroes/rafaela.webp)Rafaela61.0%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
--   [![](/images/heroes/estes.webp)Estes57.8%](https://boostmlbb.ru/en/heroes/estes.html#build)
--   [![](/images/heroes/floryn.webp)Floryn54.9%](https://boostmlbb.ru/en/heroes/floryn.html#build)
--   [![](/images/heroes/diggie.webp)Diggie63.1%](https://boostmlbb.ru/en/heroes/diggie.html#build)
--   [![](/images/heroes/angela.webp)Angela56.5%](https://boostmlbb.ru/en/heroes/angela.html#build)
--   [![](/images/heroes/mathilda.webp)Mathilda53.7%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
--   [![](/images/heroes/lolita.webp)Lolita65.2%](https://boostmlbb.ru/en/heroes/lolita.html#build)
+-   [![](/images/heroes/marcel.webp)Marcel58.5%](https://boostmlbb.ru/en/heroes/marcel.html#build)
+-   [![](/images/heroes/kalea.webp)Kalea54.6%](https://boostmlbb.ru/en/heroes/kalea.html#build)
+-   [![](/images/heroes/minotaur.webp)Minotaur60.1%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
+-   [![](/images/heroes/rafaela.webp)Rafaela60.7%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
+-   [![](/images/heroes/estes.webp)Estes57.0%](https://boostmlbb.ru/en/heroes/estes.html#build)
+-   [![](/images/heroes/floryn.webp)Floryn55.5%](https://boostmlbb.ru/en/heroes/floryn.html#build)
+-   [![](/images/heroes/diggie.webp)Diggie63.0%](https://boostmlbb.ru/en/heroes/diggie.html#build)
+-   [![](/images/heroes/mathilda.webp)Mathilda54.4%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/angela.webp)Angela56.3%](https://boostmlbb.ru/en/heroes/angela.html#build)
+-   [![](/images/heroes/lolita.webp)Lolita65.7%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
 ## Story
 
