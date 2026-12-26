@@ -29,7 +29,7 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№8**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№3**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -78,7 +78,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Урануса
 
@@ -347,7 +347,7 @@ S
 
 Стоит ли брать Урануса в текущей мете?
 
-Тир S, 8-е место из 134 героев и 3-е среди танков. В турнирах за последний месяц Урануса берут или банят в 70,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 0,9%) и выигрывает 53,9%.
+Тир S, 9-е место из 134 героев и 3-е среди танков. По взвешенной статистике турниров Урануса берут или банят в 77,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 0,9%) и выигрывает 53,9%.
 
 Какая сборка на Урануса лучшая?
 

@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#94**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#24**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#130**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#35**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#41**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## Alpha build
 
@@ -404,7 +404,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Alpha strong in the current meta?
 
-Tier D, #94 of 134 heroes and #28 among fighters. In professional games over the last month Alpha is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 1.0% of matches (banned in 0.0%) and wins 37.0%.
+Tier D, #130 of 134 heroes and #41 among fighters. In weighted tournament drafts Alpha is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.0% of matches (banned in 0.0%) and wins 37.0%.
 
 What is the best build for Alpha?
 

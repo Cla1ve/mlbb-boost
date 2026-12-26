@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#12**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#19**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#13**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#51**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#12**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -458,7 +458,7 @@ Tank and fighter, played in the jungle.
 
 Is Fredrinn strong in the current meta?
 
-Tier C, #64 of 134 heroes and #13 among tanks. In professional games over the last month Fredrinn is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 17.0% of matches (banned in 4.3%) and wins 53.2%.
+Tier C, #51 of 134 heroes and #12 among tanks. In weighted tournament drafts Fredrinn is picked or banned in 7.0% of them; at Mythical Glory over 7 days the hero is in the draft of 17.0% of matches (banned in 4.3%) and wins 53.2%.
 
 What is the best build for Fredrinn?
 

@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№38**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№33**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№9**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -79,7 +79,7 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 ## Сборка на Флорин
 
@@ -393,7 +393,7 @@ B
 
 Стоит ли брать Флорин в текущей мете?
 
-Тир B, 38-е место из 134 героев и 6-е среди героев поддержки. В турнирах за последний месяц Флорин берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 70,8% матчей (бан 53,7%) и выигрывает 52,4%.
+Тир B, 33-е место из 134 героев и 7-е среди героев поддержки. По взвешенной статистике турниров Флорин берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 70,8% матчей (бан 53,7%) и выигрывает 52,4%.
 
 Какая сборка на Флорин лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Мия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 46,63% побед, тир C."
+description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 46,63% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/miya.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Мия
 
-C
+D
 
 ![](/images/mlbb/filters/marksman.webp)Стрелок![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№79**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№15**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№91**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -79,7 +79,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 
 ## Сборка на Мию
 
@@ -442,7 +442,7 @@ C
 
 Стоит ли брать Мию в текущей мете?
 
-Тир C, 79-е место из 134 героев и 15-е среди стрелков. В турнирах за последний месяц Мию берут или банят в 2,6% игр; в Мифической славе за 7 дней герой попадает в драфт 4,8% матчей (бан 0,2%) и выигрывает 46,6%.
+Тир D, 91-е место из 134 героев и 16-е среди стрелков. По взвешенной статистике турниров Мию берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 4,8% матчей (бан 0,2%) и выигрывает 46,6%.
 
 Какая сборка на Мию лучшая?
 

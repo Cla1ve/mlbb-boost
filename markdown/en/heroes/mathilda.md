@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 48.94% win rate, tier C."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 48.94% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Mathilda
 
-C
+B
 
 ![](/images/mlbb/filters/assassin.webp)Assassin![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#51**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#9**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#15**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#31**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#7**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#7**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -385,7 +385,7 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier C, #51 of 134 heroes and #9 among assassins. In professional games over the last month Mathilda is picked or banned in 13.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 2.8%) and wins 48.9%.
+Tier B, #31 of 134 heroes and #7 among assassins. In weighted tournament drafts Mathilda is picked or banned in 24.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 2.8%) and wins 48.9%.
 
 What is the best build for Mathilda?
 

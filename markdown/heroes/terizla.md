@@ -30,8 +30,8 @@ D
 Мифическая слава, 7 дней
 
 -   [**№102**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№34**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№20**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№32**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№21**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ## Сборка на Тэризлу
 
@@ -398,7 +398,7 @@ D
 
 Стоит ли брать Тэризлу в текущей мете?
 
-Тир D, 102-е место из 134 героев и 20-е среди танков. В турнирах за последний месяц Тэризлу берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,0%) и выигрывает 44,8%.
+Тир D, 102-е место из 134 героев и 21-е среди танков. По взвешенной статистике турниров Тэризлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,0%) и выигрывает 44,8%.
 
 Какая сборка на Тэризлу лучшая?
 

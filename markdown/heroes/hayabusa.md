@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№81**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№17**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№17**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№117**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№30**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№26**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ## Сборка на Хаябусу
 
@@ -427,7 +427,7 @@ D
 
 Стоит ли брать Хаябусу в текущей мете?
 
-Тир D, 81-е место из 134 героев и 17-е среди убийц. В турнирах за последний месяц Хаябусу берут или банят в 2,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,1%) и выигрывает 43,5%.
+Тир D, 117-е место из 134 героев и 26-е среди убийц. По взвешенной статистике турниров Хаябусу берут или банят в 1,6% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,1%) и выигрывает 43,5%.
 
 Какая сборка на Хаябусу лучшая?
 

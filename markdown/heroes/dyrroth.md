@@ -1,6 +1,6 @@
 ---
 title: "Дариус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 46,91% побед, тир C."
+description: "Дариус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дариуса. Боец, 46,91% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/dyrroth.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Дариус
 
-C
+D
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/jungle.webp)Лес
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№67**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№13**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№20**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№85**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№23**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 ## Сборка на Дариуса
 
@@ -453,7 +453,7 @@ C
 
 Стоит ли брать Дариуса в текущей мете?
 
-Тир C, 67-е место из 134 героев и 20-е среди бойцов. В турнирах за последний месяц Дариуса берут или банят в 5,9% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,2%) и выигрывает 46,9%.
+Тир D, 85-е место из 134 героев и 23-е среди бойцов. По взвешенной статистике турниров Дариуса берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,2%) и выигрывает 46,9%.
 
 Какая сборка на Дариуса лучшая?
 

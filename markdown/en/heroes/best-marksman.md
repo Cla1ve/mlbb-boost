@@ -1,6 +1,6 @@
 ---
 title: "Best MLBB marksmen: ranking for December 2026 | MLBB Boost"
-description: "Ranking of marksmen in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Bruno, Obsidia and Kimmy lead."
+description: "Ranking of marksmen in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Bruno, Melissa and Clint lead."
 canonical: https://boostmlbb.ru/en/heroes/best-marksman.html
 language: en
 ---
@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Bruno, Obsidia and Kimmy lead the marksmen right now. Bruno wins 56.0% of Mythical Glory games over 7 days and is banned in 20.2% of them. The list has 23 heroes, 4 of them in tier S or A.
+Bruno, Melissa and Clint lead the marksmen right now. Bruno wins 56.0% of Mythical Glory games over 7 days and is banned in 20.2% of them. The list has 23 heroes, 3 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -71,25 +71,25 @@ Fighter
 
 Flicker
 
-[![](/images/heroes/art/obsidia.webp)](https://boostmlbb.ru/en/heroes/obsidia.html)
+[![](/images/heroes/art/melissa.webp)](https://boostmlbb.ru/en/heroes/melissa.html)
 
 2
 
-### [Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+### [Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
 A
 
 Win rate
 
-41.5%
+57.0%
 
 Pick rate
 
-1.4%
+0.8%
 
 Ban rate
 
-11.7%
+0.7%
 
 [
 
@@ -101,87 +101,95 @@ Corrosion Scythe
 
 ](https://boostmlbb.ru/en/items/corrosion-scythe.html)[
 
-![](/images/mlbb/items/2014.webp)
+![](/images/mlbb/items/3005.webp)
 
-Sky Piercer
-
-
-
-](https://boostmlbb.ru/en/items/sky-piercer.html)[
-
-![](/images/mlbb/items/2006.webp)
-
-Demon Hunter Sword
+Windtalker
 
 
 
-](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+](https://boostmlbb.ru/en/items/windtalker.html)[
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/items/3002.webp)
 
-Fighter
+Haas's Claws
 
-![](/images/mlbb/spells/20100.webp)
 
-Flicker
 
-[![](/images/heroes/art/kimmy.webp)](https://boostmlbb.ru/en/heroes/kimmy.html)
+](https://boostmlbb.ru/en/items/haas-claws.html)[
+
+![](/images/mlbb/items/3003.webp)
+
+Berserker's Fury
+
+
+
+](https://boostmlbb.ru/en/items/berserkers-fury.html)
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+![](/images/mlbb/spells/20030.webp)
+
+Inspire
+
+[![](/images/heroes/art/clint.webp)](https://boostmlbb.ru/en/heroes/clint.html)
 
 3
 
-### [Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+### [Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
 A
 
 Win rate
 
-48.2%
+49.2%
 
 Pick rate
 
-0.6%
+1.3%
 
 Ban rate
 
-0.3%
+0.4%
 
 [
 
-![](/images/mlbb/items/2108.webp)
+![](/images/mlbb/items/3009.webp)
 
-Feather of Heaven
-
-
-
-](https://boostmlbb.ru/en/items/feather-of-heaven.html)[
-
-![](/images/mlbb/items/2014.webp)
-
-Sky Piercer
+Hunter Strike
 
 
 
-](https://boostmlbb.ru/en/items/sky-piercer.html)[
+](https://boostmlbb.ru/en/items/hunter-strike.html)[
 
-![](/images/mlbb/items/3103.webp)
+![](/images/mlbb/items/3004.webp)
 
-Concentrated Energy
+Endless Battle
 
 
 
-](https://boostmlbb.ru/en/items/concentrated-energy.html)
+](https://boostmlbb.ru/en/items/endless-battle.html)[
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/items/3015.webp)
 
-Mage
+Malefic Gun
 
-![](/images/mlbb/spells/20080.webp)
 
-Purify
+
+](https://boostmlbb.ru/en/items/malefic-gun.html)
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 ## All marksmen ranked
 
-Mythical Glory, 7 days. “Pro”: the share of professional games over the last month in which the hero was picked or banned.
+Mythical Glory, 7 days. “Pro”: the weighted share of tournament games in which the hero was picked or banned.
 
 №
 
@@ -209,37 +217,9 @@ S
 
 20.2%
 
-54.9%
+77.6%
 
 2
-
-[![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
-
-A
-
-41.5%
-
-1.4%
-
-11.7%
-
-31.9%
-
-3
-
-[![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
-
-A
-
-48.2%
-
-0.6%
-
-0.3%
-
-38.1%
-
-4
 
 [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
@@ -251,13 +231,13 @@ A
 
 0.7%
 
-35.2%
+50.4%
 
-5
+3
 
 [![](/images/heroes/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
-B
+A
 
 49.2%
 
@@ -265,9 +245,9 @@ B
 
 0.4%
 
-25.6%
+46.9%
 
-6
+4
 
 [![](/images/heroes/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)
 
@@ -279,9 +259,9 @@ B
 
 0.0%
 
-23.6%
+26.0%
 
-7
+5
 
 [![](/images/heroes/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)
 
@@ -293,9 +273,23 @@ B
 
 0.3%
 
-14.8%
+18.8%
 
-8
+6
+
+[![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+
+C
+
+48.2%
+
+0.6%
+
+0.3%
+
+15.4%
+
+7
 
 [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 
@@ -307,9 +301,9 @@ C
 
 16.5%
 
-0.5%
+0.1%
 
-9
+8
 
 [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
 
@@ -321,9 +315,9 @@ C
 
 4.0%
 
-6.9%
+8.4%
 
-10
+9
 
 [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
 
@@ -335,7 +329,21 @@ C
 
 7.5%
 
-1.6%
+2.8%
+
+10
+
+[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+
+C
+
+51.7%
+
+1.8%
+
+2.5%
+
+2.8%
 
 11
 
@@ -349,37 +357,23 @@ C
 
 0.1%
 
-8.1%
+4.0%
 
 12
 
-[![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
-C
+D
 
-51.7%
+48.6%
 
-1.8%
-
-2.5%
-
-3.4%
-
-13
-
-[![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
-
-C
-
-46.5%
-
-0.3%
+0.2%
 
 0.1%
 
-4.6%
+5.7%
 
-14
+13
 
 [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 
@@ -391,23 +385,23 @@ D
 
 1.9%
 
-0.8%
+0.7%
+
+14
+
+[![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+
+D
+
+46.5%
+
+0.3%
+
+0.1%
+
+2.9%
 
 15
-
-[![](/images/heroes/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
-
-C
-
-46.6%
-
-0.5%
-
-0.2%
-
-2.6%
-
-16
 
 [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
@@ -421,19 +415,33 @@ D
 
 —
 
-17
+16
 
-[![](/images/heroes/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+[![](/images/heroes/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 D
 
-48.6%
+46.6%
+
+0.5%
 
 0.2%
 
-0.1%
+0.3%
 
-—
+17
+
+[![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+
+D
+
+41.5%
+
+1.4%
+
+11.7%
+
+2.5%
 
 18
 
@@ -447,7 +455,7 @@ D
 
 0.1%
 
-0.5%
+0.0%
 
 19
 
@@ -475,7 +483,7 @@ D
 
 0.4%
 
-1.0%
+1.4%
 
 21
 
@@ -489,7 +497,7 @@ D
 
 0.3%
 
-0.2%
+0.0%
 
 22
 
@@ -503,7 +511,7 @@ D
 
 0.0%
 
-0.0%
+—
 
 23
 
@@ -556,7 +564,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best marksman in MLBB right now?
 
-Bruno: tier S, 56.0% win rate, banned in 20.2% of Mythical Glory games over 7 days. Obsidia and Kimmy follow. Data as of 26 December 2026.
+Bruno: tier S, 56.0% win rate, banned in 20.2% of Mythical Glory games over 7 days. Melissa and Clint follow. Data as of 26 December 2026.
 
 Which of the marksmen should a beginner pick?
 

@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#52**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#12**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#16**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#43**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#14**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Khufra build
 
@@ -358,7 +358,7 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #52 of 134 heroes and #12 among tanks. In professional games over the last month Khufra is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 32.0% of matches (banned in 17.9%) and wins 53.9%.
+Tier C, #43 of 134 heroes and #11 among tanks. In weighted tournament drafts Khufra is picked or banned in 5.0% of them; at Mythical Glory over 7 days the hero is in the draft of 32.0% of matches (banned in 17.9%) and wins 53.9%.
 
 What is the best build for Khufra?
 

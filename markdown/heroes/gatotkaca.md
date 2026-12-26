@@ -1,6 +1,6 @@
 ---
 title: "Гатоткача MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 49,63% побед, тир C."
+description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 49,63% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Гатоткача
 
-C
+B
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роум
 
@@ -29,10 +29,10 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№49**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№11**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№14**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№42**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№10**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№13**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Сборка на Гатоткачу
 
@@ -356,7 +356,7 @@ C
 
 Стоит ли брать Гатоткачу в текущей мете?
 
-Тир C, 49-е место из 134 героев и 11-е среди танков. В турнирах за последний месяц Гатоткачу берут или банят в 20,5% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 49,6%.
+Тир B, 42-е место из 134 героев и 10-е среди танков. По взвешенной статистике турниров Гатоткачу берут или банят в 16,1% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 49,6%.
 
 Какая сборка на Гатоткачу лучшая?
 

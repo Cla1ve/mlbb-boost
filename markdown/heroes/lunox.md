@@ -29,10 +29,10 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№24**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№7**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№22**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№4**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№6**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№4**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№5**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Сборка на Люнокс
 
@@ -381,11 +381,11 @@ A
 
 Какая роль и линия у Люнокс?
 
-Маг, играет на средней линии. В турнирах героя ставят ещё и в лесу (47%) — доля от всех выходов героя за 60 дней.
+Маг, играет на средней линии. В турнирах героя ставят ещё и в лесу (46%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Люнокс в текущей мете?
 
-Тир A, 24-е место из 134 героев и 6-е среди магов. В турнирах за последний месяц Люнокс берут или банят в 31,2% игр; в Мифической славе за 7 дней герой попадает в драфт 21,8% матчей (бан 3,7%) и выигрывает 52,3%.
+Тир A, 22-е место из 134 героев и 6-е среди магов. По взвешенной статистике турниров Люнокс берут или банят в 30,0% игр; в Мифической славе за 7 дней герой попадает в драфт 21,8% матчей (бан 3,7%) и выигрывает 52,3%.
 
 Какая сборка на Люнокс лучшая?
 

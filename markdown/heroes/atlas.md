@@ -29,9 +29,9 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№6**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№2**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№4**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№11**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№4**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№5**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Сборка на Атласа
 
@@ -416,7 +416,7 @@ S
 
 Стоит ли брать Атласа в текущей мете?
 
-Тир S, 6-е место из 134 героев и 2-е среди танков. В турнирах за последний месяц Атласа берут или банят в 79,5% игр; в Мифической славе за 7 дней герой попадает в драфт 16,3% матчей (бан 7,4%) и выигрывает 53,8%.
+Тир S, 11-е место из 134 героев и 4-е среди танков. По взвешенной статистике турниров Атласа берут или банят в 70,4% игр; в Мифической славе за 7 дней герой попадает в драфт 16,3% матчей (бан 7,4%) и выигрывает 53,8%.
 
 Какая сборка на Атласа лучшая?
 

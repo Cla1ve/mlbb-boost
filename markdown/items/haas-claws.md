@@ -1,6 +1,6 @@
 ---
 title: "Когти Хааса в MLBB: цена 2020, сборка и эффект | MLBB Boost"
-description: "Когти Хааса (Haas's Claws) в Mobile Legends: 2 020 золота, +20% вампиризм, +40 физическая атака, +15% скорость атаки. Собирают Бруно, Маша и Мелисса."
+description: "Когти Хааса (Haas's Claws) в Mobile Legends: 2 020 золота, +20% вампиризм, +40 физическая атака, +15% скорость атаки. Собирают Бруно, Мелисса и Маша."
 canonical: https://boostmlbb.ru/items/haas-claws.html
 language: ru
 ---
@@ -49,10 +49,10 @@ Haas's Claws
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/bruno.webp)Бруно63,3%](https://boostmlbb.ru/heroes/bruno.html#build)
--   [![](/images/heroes/masha.webp)Маша60,3%](https://boostmlbb.ru/heroes/masha.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса63,0%](https://boostmlbb.ru/heroes/melissa.html#build)
--   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
+-   [![](/images/heroes/masha.webp)Маша60,3%](https://boostmlbb.ru/heroes/masha.html#build)
 -   [![](/images/heroes/ling.webp)Линг58,6%](https://boostmlbb.ru/heroes/ling.html#build)
+-   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван60,6%](https://boostmlbb.ru/heroes/wanwan.html#build)
 -   [![](/images/heroes/roger.webp)Роджер56,3%](https://boostmlbb.ru/heroes/roger.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,5%](https://boostmlbb.ru/heroes/irithel.html#build)
@@ -83,4 +83,4 @@ Haas's Claws
 
 Каким героям собирать предмет «Когти Хааса»?
 
-Предмет есть в популярных сборках 10 героев в рейтинге, среди них Бруно, Маша, Мелисса, Мия, Линг и Ванван.
+Предмет есть в популярных сборках 10 героев в рейтинге, среди них Бруно, Мелисса, Маша, Линг, Мия и Ванван.

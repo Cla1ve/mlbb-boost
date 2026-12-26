@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№113**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№120**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Икс.Борга
 
@@ -396,7 +396,7 @@ D
 
 Стоит ли брать Икс.Борга в текущей мете?
 
-Тир D, 113-е место из 134 героев и 38-е среди бойцов. В турнирах за последний месяц Икс.Борга берут или банят в 0,9% игр; в Мифической славе за 7 дней герой попадает в драфт 2,1% матчей (бан 0,1%) и выигрывает 43,9%.
+Тир D, 120-е место из 134 героев и 37-е среди бойцов. По взвешенной статистике турниров Икс.Борга берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,1% матчей (бан 0,1%) и выигрывает 43,9%.
 
 Какая сборка на Икс.Борга лучшая?
 

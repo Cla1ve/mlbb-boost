@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№74**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№22**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№70**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№15**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Бенедетту
 
@@ -388,7 +388,7 @@ D
 
 Стоит ли брать Бенедетту в текущей мете?
 
-Тир D, 74-е место из 134 героев и 22-е среди бойцов. В турнирах за последний месяц Бенедетту берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 8,6% матчей (бан 0,8%) и выигрывает 52,5%.
+Тир D, 70-е место из 134 героев и 20-е среди бойцов. По взвешенной статистике турниров Бенедетту берут или банят в 3,6% игр; в Мифической славе за 7 дней герой попадает в драфт 8,6% матчей (бан 0,8%) и выигрывает 52,5%.
 
 Какая сборка на Бенедетту лучшая?
 

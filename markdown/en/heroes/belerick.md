@@ -1,6 +1,6 @@
 ---
 title: "Belerick MLBB guide: build, combos and counters | MLBB Boost"
-description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 45.10% win rate, tier A."
+description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 45.10% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/belerick.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Belerick
 
-A
+S
 
 ![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/roam.webp)Roam![](/images/mlbb/filters/exp.webp)EXP Lanepro
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#11**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#5**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#5**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#8**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#2**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#4**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Belerick build
 
@@ -365,11 +365,11 @@ What is Belerick’s win rate right now?
 
 What role and lane does Belerick play?
 
-Tank, played on roam. In professional games the hero also goes in the EXP Lane (31%) of the hero's picks over 60 days.
+Tank, played on roam. In professional games the hero also goes in the EXP Lane (29%) of the hero's picks over 60 days.
 
 Is Belerick strong in the current meta?
 
-Tier A, #11 of 134 heroes and #5 among tanks. In professional games over the last month Belerick is picked or banned in 51.7% of them; at Mythical Glory over 7 days the hero is in the draft of 43.6% of matches (banned in 28.0%) and wins 45.1%.
+Tier S, #8 of 134 heroes and #2 among tanks. In weighted tournament drafts Belerick is picked or banned in 67.3% of them; at Mythical Glory over 7 days the hero is in the draft of 43.6% of matches (banned in 28.0%) and wins 45.1%.
 
 What is the best build for Belerick?
 

@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№89**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№22**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№17**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№69**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№15**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№16**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№21**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Сборка на Баксия
 
@@ -349,7 +349,7 @@ D
 
 Стоит ли брать Баксия в текущей мете?
 
-Тир D, 89-е место из 134 героев и 17-е среди танков. В турнирах за последний месяц Баксия берут или банят в 2,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,1%) и выигрывает 49,1%.
+Тир D, 69-е место из 134 героев и 16-е среди танков. По взвешенной статистике турниров Баксия берут или банят в 5,9% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,1%) и выигрывает 49,1%.
 
 Какая сборка на Баксия лучшая?
 

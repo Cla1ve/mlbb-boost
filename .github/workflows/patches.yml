@@ -72,7 +72,10 @@ jobs:
 
       - name: Build and validate
         if: steps.change.outputs.changed == 'true'
-        run: npm run site:prepare
+        run: |
+          node scripts/pro-meta.mjs --cached
+          node scripts/tier-history.mjs
+          npm run site:prepare
 
       - name: Publish
         if: steps.change.outputs.changed == 'true'
@@ -85,7 +88,7 @@ jobs:
           NEW_URLS=$(git diff --name-only --diff-filter=A -- patches | sed -e 's#^#https://boostmlbb.ru/#' -e 's#/index.html$#/#' | tr '\n' ' ')
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- content/patches images/patches patches en/patches heroes en/heroes items en/items markdown sitemap.xml sitemap-google-en.xml news-sitemap.xml content/site-pages.json content/translation-gaps.json llms.txt llms-full.txt .well-known
+          git add -- content/pro-meta.json content/tier-history.json m8 en/m8 content/patches images/patches patches en/patches heroes en/heroes items en/items markdown sitemap.xml sitemap-google-en.xml news-sitemap.xml content/site-pages.json content/translation-gaps.json llms.txt llms-full.txt .well-known
           if git diff --cached --quiet; then
             echo "The build produced no change."
             exit 0

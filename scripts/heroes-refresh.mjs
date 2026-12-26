@@ -88,7 +88,7 @@ for (const [key, value] of Object.entries(RANKS)) {
   tables[key] = await readTable();
 }
 // Current meta: the last 7 days at all ranks and at Mythic, Honor and Glory (the ranks where drafts are contested).
-// A failure here must not lose the 30-day refresh, so these tables are optional.
+// Keep the previous complete snapshot if the entire Glory feed failed.
 const recent = {};
 try {
   if (await choose('period', '7') === 'ok') {
@@ -97,6 +97,9 @@ try {
     }
   }
 } catch (error) { console.warn(`heroes-refresh: 7-day tables skipped (${error.message})`); }
+const gloryRows = recent.glory?.rows || [];
+const validGlory = new Set(gloryRows.filter(row => heroByHash[row.hash] && row.pick > 0 && row.win > 0 && row.win <= 100 && row.ban >= 0 && row.ban <= 100).map(row => row.hash));
+if (!recent.glory?.updated || validGlory.size < data.heroes.length * 0.9) await fail('incomplete seven-day Glory feed, keeping previous snapshot');
 await browser.close();
 
 const all = tables.all;
@@ -143,7 +146,12 @@ for (const row of known) {
 }
 for (const hero of data.heroes) {
   const index = known.findIndex(row => heroByHash[row.hash] === hero.en);
-  if (index < 0) continue;
+  if (index < 0) {
+    delete hero.recent;
+    delete hero.top;
+    hero.r7 = {};
+    continue;
+  }
   const row = known[index];
   Object.assign(hero, { rank: index + 1, pick: row.pick, win: row.win, ban: row.ban, tier: tier(row.win), lowPick: row.pick < 0.5 });
   const counters = row.counters.map(hash => slugByEn[heroByHash[hash]]).filter(Boolean);
@@ -153,6 +161,8 @@ for (const hero of data.heroes) {
   if (glory) Object.assign(hero, { gloryWin: glory.win, gloryBan: glory.ban });
   // recent: 7 days, all ranks. top: 7 days, mean of Mythic, Honor and Glory.
   const round = value => Math.round(value * 100) / 100;
+  delete hero.recent;
+  delete hero.top;
   const recentAll = recent.all && rowFor2('all', hero.en);
   if (recentAll) hero.recent = { win: recentAll.win, pick: recentAll.pick, ban: recentAll.ban };
   const topRows = ['mythic', 'honor', 'glory'].map(key => recent[key] && rowFor2(key, hero.en)).filter(Boolean);
@@ -167,7 +177,7 @@ for (const hero of data.heroes) {
 data.heroes.sort((a, b) => a.rank - b.rank);
 data.updated = all.updated;
 data.period = '30 days, all ranks';
-if (recent.all?.updated) data.recentUpdated = recent.all.updated;
+data.recentUpdated = recent.glory.updated;
 const next = JSON.stringify(data, null, 1) + '\n';
 const before = await readFile('content/heroes.json', 'utf8');
 if (next === before) console.log('heroes-refresh: no changes');

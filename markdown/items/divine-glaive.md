@@ -43,18 +43,18 @@ Divine Glaive
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/lunox.webp)Люнокс56,0%](https://boostmlbb.ru/heroes/lunox.html#build)
 -   [![](/images/heroes/selena.webp)Селена57,1%](https://boostmlbb.ru/heroes/selena.html#build)
--   [![](/images/heroes/kimmy.webp)Кимми48,7%](https://boostmlbb.ru/heroes/kimmy.html#build)
+-   [![](/images/heroes/lunox.webp)Люнокс56,0%](https://boostmlbb.ru/heroes/lunox.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина50,5%](https://boostmlbb.ru/heroes/valentina.html#build)
--   [![](/images/heroes/zetian.webp)Цзэтянь57,6%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/dori.webp)Дори50,6%](https://boostmlbb.ru/heroes/dori.html#build)
+-   [![](/images/heroes/kimmy.webp)Кимми48,7%](https://boostmlbb.ru/heroes/kimmy.html#build)
 -   [![](/images/heroes/yve.webp)Ив53,7%](https://boostmlbb.ru/heroes/yve.html#build)
 -   [![](/images/heroes/novaria.webp)Новария52,7%](https://boostmlbb.ru/heroes/novaria.html#build)
+-   [![](/images/heroes/zetian.webp)Цзэтянь57,6%](https://boostmlbb.ru/heroes/zetian.html#build)
+-   [![](/images/heroes/pharsa.webp)Фаша51,6%](https://boostmlbb.ru/heroes/pharsa.html#build)
 -   [![](/images/heroes/kagura.webp)Кагура55,4%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Кадита52,5%](https://boostmlbb.ru/heroes/kadita.html#build)
 -   [![](/images/heroes/odette.webp)Одетта50,8%](https://boostmlbb.ru/heroes/odette.html#build)
--   [![](/images/heroes/pharsa.webp)Фаша51,6%](https://boostmlbb.ru/heroes/pharsa.html#build)
 -   [![](/images/heroes/aamon.webp)Эймон53,5%](https://boostmlbb.ru/heroes/aamon.html#build)
 -   [![](/images/heroes/zhask.webp)Заск57,4%](https://boostmlbb.ru/heroes/zhask.html#build)
 -   [![](/images/heroes/vale.webp)Вэйл55,1%](https://boostmlbb.ru/heroes/vale.html#build)
@@ -87,4 +87,4 @@ Divine Glaive
 
 Каким героям собирать предмет «Божественный меч»?
 
-Предмет есть в популярных сборках 19 героев в рейтинге, среди них Люнокс, Селена, Кимми, Валентина, Цзэтянь и Дори.
+Предмет есть в популярных сборках 19 героев в рейтинге, среди них Селена, Люнокс, Валентина, Дори, Кимми и Ив.

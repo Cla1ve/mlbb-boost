@@ -120,7 +120,7 @@ export function itemGuides(itemsData, heroesData, academy, { patches = null } = 
       if (!list.some(row => row.slug === slug)) list.push({ slug, win: build.win, pick: build.pick, lane: ac.lane });
     }
   }
-  for (const list of Object.values(carriers)) list.sort((a, b) => heroBySlug[a.slug].rank - heroBySlug[b.slug].rank);
+  for (const list of Object.values(carriers)) list.sort((a, b) => (heroBySlug[a.slug].rank ?? Infinity) - (heroBySlug[b.slug].rank ?? Infinity));
   const carriersOf = item => carriers[item.id] || [];
 
   // A shop card: round icon with the price under it, name and the short line from the game.

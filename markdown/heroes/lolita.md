@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№114**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№109**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№23**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№33**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ## Сборка на Лолиту
 
@@ -429,7 +429,7 @@ D
 
 Стоит ли брать Лолиту в текущей мете?
 
-Тир D, 114-е место из 134 героев и 23-е среди танков. В турнирах за последний месяц Лолиту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,2% матчей (бан 0,4%) и выигрывает 54,9%.
+Тир D, 109-е место из 134 героев и 23-е среди танков. По взвешенной статистике турниров Лолиту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,2% матчей (бан 0,4%) и выигрывает 54,9%.
 
 Какая сборка на Лолиту лучшая?
 

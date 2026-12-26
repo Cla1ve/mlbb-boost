@@ -30,8 +30,8 @@ C
 Мифическая слава, 7 дней
 
 -   [**№66**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№18**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№16**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№19**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№17**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Кагуру
 
@@ -406,7 +406,7 @@ C
 
 Стоит ли брать Кагуру в текущей мете?
 
-Тир C, 66-е место из 134 героев и 18-е среди магов. В турнирах за последний месяц Кагуру берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 18,7% матчей (бан 2,2%) и выигрывает 53,0%.
+Тир C, 66-е место из 134 героев и 19-е среди магов. По взвешенной статистике турниров Кагуру берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 18,7% матчей (бан 2,2%) и выигрывает 53,0%.
 
 Какая сборка на Кагуру лучшая?
 

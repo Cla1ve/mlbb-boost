@@ -1,6 +1,6 @@
 ---
 title: "Сияющая броня в MLBB: цена 1880, сборка и эффект | MLBB Boost"
-description: "Сияющая броня (Radiant Armor) в Mobile Legends: 1 880 золота, +950 ОЗ, +40 магическая защита, +12 регенерация ОЗ. Собирают Атлас, Хилос и Баксий."
+description: "Сияющая броня (Radiant Armor) в Mobile Legends: 1 880 золота, +950 ОЗ, +40 магическая защита, +12 регенерация ОЗ. Собирают Атлас, Баксий и Эдит."
 canonical: https://boostmlbb.ru/items/radiant-armor.html
 language: ru
 ---
@@ -48,10 +48,10 @@ Radiant Armor
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/atlas.webp)Атлас52,5%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/hylos.webp)Хилос54,2%](https://boostmlbb.ru/heroes/hylos.html#build)
 -   [![](/images/heroes/baxia.webp)Баксий54,5%](https://boostmlbb.ru/heroes/baxia.html#build)
--   [![](/images/heroes/grock.webp)Грок50,7%](https://boostmlbb.ru/heroes/grock.html#build)
 -   [![](/images/heroes/edith.webp)Эдит59,6%](https://boostmlbb.ru/heroes/edith.html#build)
+-   [![](/images/heroes/grock.webp)Грок50,7%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/hylos.webp)Хилос54,2%](https://boostmlbb.ru/heroes/hylos.html#build)
 -   [![](/images/heroes/lolita.webp)Лолита60,8%](https://boostmlbb.ru/heroes/lolita.html#build)
 -   [![](/images/heroes/tigreal.webp)Тигрил48,3%](https://boostmlbb.ru/heroes/tigreal.html#build)
 
@@ -79,4 +79,4 @@ Radiant Armor
 
 Каким героям собирать предмет «Сияющая броня»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Атлас, Хилос, Баксий, Грок, Эдит и Лолита.
+Предмет есть в популярных сборках 7 героев в рейтинге, среди них Атлас, Баксий, Эдит, Грок, Хилос и Лолита.

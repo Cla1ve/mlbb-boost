@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№93**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№27**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№87**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№25**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№19**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№26**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Сборка на Хильду
 
@@ -437,7 +437,7 @@ D
 
 Стоит ли брать Хильду в текущей мете?
 
-Тир D, 93-е место из 134 героев и 19-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,6% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,1%) и выигрывает 41,4%.
+Тир D, 87-е место из 134 героев и 19-е среди танков. По взвешенной статистике турниров Хильду берут или банят в 2,1% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,1%) и выигрывает 41,4%.
 
 Какая сборка на Хильду лучшая?
 

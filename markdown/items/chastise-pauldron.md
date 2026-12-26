@@ -52,18 +52,18 @@ Chastise Pauldron
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/carmilla.webp)Кармилла58,4%](https://boostmlbb.ru/heroes/carmilla.html#build)
--   [![](/images/heroes/atlas.webp)Атлас55,4%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/uranus.webp)Уранус57,7%](https://boostmlbb.ru/heroes/uranus.html#build)
 -   [![](/images/heroes/belerick.webp)Белерик57,0%](https://boostmlbb.ru/heroes/belerick.html#build)
+-   [![](/images/heroes/uranus.webp)Уранус57,7%](https://boostmlbb.ru/heroes/uranus.html#build)
+-   [![](/images/heroes/atlas.webp)Атлас55,4%](https://boostmlbb.ru/heroes/atlas.html#build)
 -   [![](/images/heroes/minotaur.webp)Минотавр63,1%](https://boostmlbb.ru/heroes/minotaur.html#build)
 -   [![](/images/heroes/khufra.webp)Хуфра61,0%](https://boostmlbb.ru/heroes/khufra.html#build)
 -   [![](/images/heroes/fredrinn.webp)Фредрин58,9%](https://boostmlbb.ru/heroes/fredrinn.html#build)
 -   [![](/images/heroes/chip.webp)Чип52,1%](https://boostmlbb.ru/heroes/chip.html#build)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу55,8%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/baxia.webp)Баксий54,5%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу55,8%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/grock.webp)Грок50,7%](https://boostmlbb.ru/heroes/grock.html#build)
--   [![](/images/heroes/khaleed.webp)Халид55,5%](https://boostmlbb.ru/heroes/khaleed.html#build)
 -   [![](/images/heroes/akai.webp)Акай54,6%](https://boostmlbb.ru/heroes/akai.html#build)
+-   [![](/images/heroes/khaleed.webp)Халид55,5%](https://boostmlbb.ru/heroes/khaleed.html#build)
 -   [![](/images/heroes/lolita.webp)Лолита65,7%](https://boostmlbb.ru/heroes/lolita.html#build)
 -   [![](/images/heroes/balmond.webp)Бальмонд50,7%](https://boostmlbb.ru/heroes/balmond.html#build)
 
@@ -101,4 +101,4 @@ Chastise Pauldron
 
 Каким героям собирать предмет «Наплечник наказания»?
 
-Предмет есть в популярных сборках 15 героев в рейтинге, среди них Кармилла, Атлас, Уранус, Белерик, Минотавр и Хуфра.
+Предмет есть в популярных сборках 15 героев в рейтинге, среди них Кармилла, Белерик, Уранус, Атлас, Минотавр и Хуфра.

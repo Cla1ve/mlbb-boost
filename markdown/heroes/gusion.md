@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№86**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№19**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№81**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№17**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№18**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№21**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -84,7 +84,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Госсена
 
@@ -390,7 +390,7 @@ D
 
 Стоит ли брать Госсена в текущей мете?
 
-Тир D, 86-е место из 134 героев и 19-е среди убийц. В турнирах за последний месяц Госсена берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,4% матчей (бан 0,7%) и выигрывает 50,2%.
+Тир D, 81-е место из 134 героев и 18-е среди убийц. По взвешенной статистике турниров Госсена берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,4% матчей (бан 0,7%) и выигрывает 50,2%.
 
 Какая сборка на Госсена лучшая?
 

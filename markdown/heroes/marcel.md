@@ -29,7 +29,7 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№1**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№2**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№1**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -79,7 +79,7 @@ S
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 ## Сборка на Марселя
 
@@ -494,7 +494,7 @@ S
 
 Стоит ли брать Марселя в текущей мете?
 
-Тир S, 1-е место из 134 героев и 1-е среди героев поддержки. В турнирах за последний месяц Марселя берут или банят в 88,6% игр; в Мифической славе за 7 дней герой попадает в драфт 86,7% матчей (бан 82,2%) и выигрывает 49,7%.
+Тир S, 2-е место из 134 героев и 1-е среди героев поддержки. По взвешенной статистике турниров Марселя берут или банят в 94,8% игр; в Мифической славе за 7 дней герой попадает в драфт 86,7% матчей (бан 82,2%) и выигрывает 49,7%.
 
 Какая сборка на Марселя лучшая?
 

@@ -45,15 +45,15 @@ Parts cost 1,480, assembly adds 470 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/nolan.webp)Nolan51.2%](https://boostmlbb.ru/en/heroes/nolan.html#build)
 -   [![](/images/heroes/fanny.webp)Fanny52.0%](https://boostmlbb.ru/en/heroes/fanny.html#build)
 -   [![](/images/heroes/clint.webp)Clint52.5%](https://boostmlbb.ru/en/heroes/clint.html#build)
 -   [![](/images/heroes/brody.webp)Brody55.7%](https://boostmlbb.ru/en/heroes/brody.html#build)
+-   [![](/images/heroes/nolan.webp)Nolan51.2%](https://boostmlbb.ru/en/heroes/nolan.html#build)
 -   [![](/images/heroes/chou.webp)Chou50.7%](https://boostmlbb.ru/en/heroes/chou.html#build)
--   [![](/images/heroes/dyrroth.webp)Dyrroth57.4%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta52.2%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
--   [![](/images/heroes/aldous.webp)Aldous58.0%](https://boostmlbb.ru/en/heroes/aldous.html#build)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth57.4%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
 -   [![](/images/heroes/grock.webp)Grock46.2%](https://boostmlbb.ru/en/heroes/grock.html#build)
+-   [![](/images/heroes/aldous.webp)Aldous58.0%](https://boostmlbb.ru/en/heroes/aldous.html#build)
 -   [![](/images/heroes/natalia.webp)Natalia56.3%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Yin52.2%](https://boostmlbb.ru/en/heroes/yin.html#build)
 -   [![](/images/heroes/helcurt.webp)Helcurt53.5%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
@@ -83,4 +83,4 @@ What does Blade of the Heptaseas give?
 
 Which heroes build Blade of the Heptaseas?
 
-It is in the popular ranked builds of 13 heroes, among them Nolan, Fanny, Clint, Brody, Chou and Dyrroth.
+It is in the popular ranked builds of 13 heroes, among them Fanny, Clint, Brody, Nolan, Chou and Benedetta.

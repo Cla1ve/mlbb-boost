@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№109**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№104**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№22**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№31**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№29**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ## Сборка на Акая
 
@@ -454,7 +454,7 @@ D
 
 Стоит ли брать Акая в текущей мете?
 
-Тир D, 109-е место из 134 героев и 22-е среди танков. В турнирах за последний месяц Акая берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,9% матчей (бан 0,3%) и выигрывает 46,8%.
+Тир D, 104-е место из 134 героев и 22-е среди танков. По взвешенной статистике турниров Акая берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,9% матчей (бан 0,3%) и выигрывает 46,8%.
 
 Какая сборка на Акая лучшая?
 

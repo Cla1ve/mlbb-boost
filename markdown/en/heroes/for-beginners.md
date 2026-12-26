@@ -662,8 +662,8 @@ Easy heroes
 Difficulty 80 out of 100 or higher.
 
 1.  [![](/images/heroes/fanny.webp)Fanny100](https://boostmlbb.ru/en/heroes/fanny.html)
-2.  [![](/images/heroes/paquito.webp)Paquito90](https://boostmlbb.ru/en/heroes/paquito.html)
-3.  [![](/images/heroes/lunox.webp)Lunox90](https://boostmlbb.ru/en/heroes/lunox.html)
+2.  [![](/images/heroes/lunox.webp)Lunox90](https://boostmlbb.ru/en/heroes/lunox.html)
+3.  [![](/images/heroes/paquito.webp)Paquito90](https://boostmlbb.ru/en/heroes/paquito.html)
 4.  [![](/images/heroes/kagura.webp)Kagura90](https://boostmlbb.ru/en/heroes/kagura.html)
 5.  [![](/images/heroes/joy.webp)Joy90](https://boostmlbb.ru/en/heroes/joy.html)
 6.  [![](/images/heroes/natalia.webp)Natalia90](https://boostmlbb.ru/en/heroes/natalia.html)
@@ -690,4 +690,4 @@ Heroes of roam have the lowest average difficulty, 42 out of 100. Heroes of the 
 
 Which heroes should a beginner avoid?
 
-Those rated 80 out of 100 or more: there are 12 now, including Fanny, Paquito, Lunox and Kagura.
+Those rated 80 out of 100 or more: there are 12 now, including Fanny, Lunox, Paquito and Kagura.

@@ -7,7 +7,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { rateHeroes } from './hero-pages.mjs';
+import { rateHeroes, TIER_MODEL } from './hero-pages.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const OUT = path.join(root, 'content/tier-history.json');
@@ -19,7 +19,7 @@ export function snapshot(heroesFile, proMeta, previous = null) {
   heroes.proGames = proMeta?.games || 0;
   heroes.previousTiers = previous?.tiers || null;
   const date = String(heroesFile.recentUpdated || heroesFile.updated).slice(0, 10);
-  return { date, tiers: Object.fromEntries(rateHeroes(heroes).map(hero => [hero.slug, [hero.tier, hero.score, hero.laneTiers]])) };
+  return { date, model: TIER_MODEL, tiers: Object.fromEntries(rateHeroes(heroes).map(hero => [hero.slug, [hero.tier, hero.score, hero.laneTiers]])) };
 }
 const before = (history, date) => history.snapshots.filter(item => item.date < date).at(-1) || null;
 

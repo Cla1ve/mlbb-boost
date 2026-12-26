@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№92**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№86**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№24**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ## Сборка на Грока
 
@@ -371,7 +371,7 @@ D
 
 Стоит ли брать Грока в текущей мете?
 
-Тир D, 92-е место из 134 героев и 18-е среди танков. В турнирах за последний месяц Грока берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,2% матчей (бан 0,2%) и выигрывает 45,4%.
+Тир D, 86-е место из 134 героев и 18-е среди танков. По взвешенной статистике турниров Грока берут или банят в 1,5% игр; в Мифической славе за 7 дней герой попадает в драфт 2,2% матчей (бан 0,2%) и выигрывает 45,4%.
 
 Какая сборка на Грока лучшая?
 

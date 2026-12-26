@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№50**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№8**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№46**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№7**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -79,7 +79,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 
 ## Сборка на Грейнджера
 
@@ -396,7 +396,7 @@ C
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир C, 50-е место из 134 героев и 8-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 42,4% матчей (бан 16,5%) и выигрывает 51,7%.
+Тир C, 46-е место из 134 героев и 7-е среди стрелков. По взвешенной статистике турниров Грейнджера берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 42,4% матчей (бан 16,5%) и выигрывает 51,7%.
 
 Какая сборка на Грейнджера лучшая?
 

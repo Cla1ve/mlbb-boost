@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№45**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№13**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№40**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№12**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№11**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Сборка на Дори
 
@@ -369,7 +369,7 @@ B
 
 Стоит ли брать Дори в текущей мете?
 
-Тир B, 45-е место из 134 героев и 14-е среди магов. В турнирах за последний месяц Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 54,8% матчей (бан 38,5%) и выигрывает 51,1%.
+Тир B, 40-е место из 134 героев и 12-е среди магов. По взвешенной статистике турниров Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 54,8% матчей (бан 38,5%) и выигрывает 51,1%.
 
 Какая сборка на Дори лучшая?
 

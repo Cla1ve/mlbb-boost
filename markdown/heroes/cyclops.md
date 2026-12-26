@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№106**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№27**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№25**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№103**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№26**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№24**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Циклопа
 
@@ -347,7 +347,7 @@ D
 
 Стоит ли брать Циклопа в текущей мете?
 
-Тир D, 106-е место из 134 героев и 27-е среди магов. В турнирах за последний месяц Циклопа берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,0%) и выигрывает 45,4%.
+Тир D, 103-е место из 134 героев и 26-е среди магов. По взвешенной статистике турниров Циклопа берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,0%) и выигрывает 45,4%.
 
 Какая сборка на Циклопа лучшая?
 

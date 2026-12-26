@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#15**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#2**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#1**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#25**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#7**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## Zhuxin build
 
@@ -444,7 +444,7 @@ Mage, played in the Mid Lane.
 
 Is Zhuxin strong in the current meta?
 
-Tier A, #15 of 134 heroes and #2 among mages. In professional games over the last month Zhuxin is picked or banned in 56.5% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 1.9%) and wins 53.6%.
+Tier A, #25 of 134 heroes and #9 among mages. In weighted tournament drafts Zhuxin is picked or banned in 33.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 1.9%) and wins 53.6%.
 
 What is the best build for Zhuxin?
 

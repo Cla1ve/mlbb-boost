@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#5**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#7**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#1**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#3**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Carmilla build
 
@@ -357,11 +357,11 @@ What is Carmilla’s win rate right now?
 
 What role and lane does Carmilla play?
 
-Tank and support, played on roam. In professional games the hero also goes in the EXP Lane (31%) of the hero's picks over 60 days.
+Tank and support, played on roam. In professional games the hero also goes in the EXP Lane (32%) of the hero's picks over 60 days.
 
 Is Carmilla strong in the current meta?
 
-Tier S, #5 of 134 heroes and #1 among tanks. In professional games over the last month Carmilla is picked or banned in 66.3% of them; at Mythical Glory over 7 days the hero is in the draft of 56.6% of matches (banned in 40.5%) and wins 47.5%.
+Tier S, #7 of 134 heroes and #1 among tanks. In weighted tournament drafts Carmilla is picked or banned in 65.9% of them; at Mythical Glory over 7 days the hero is in the draft of 56.6% of matches (banned in 40.5%) and wins 47.5%.
 
 What is the best build for Carmilla?
 

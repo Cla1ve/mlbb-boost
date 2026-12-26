@@ -1,6 +1,6 @@
 ---
 title: "Пакито MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 48,86% побед, тир A."
+description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 48,86% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/paquito.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Пакито
 
-A
+B
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/jungle.webp)Лес![](/images/mlbb/filters/gold.webp)Линия золотав турнирах
 
@@ -29,10 +29,10 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№14**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№4**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№5**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№3**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№29**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№8**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№9**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ A
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Пакито
 
@@ -425,11 +425,11 @@ A
 
 Какая роль и линия у Пакито?
 
-Боец и убийца, играет на линии опыта или в лесу. В турнирах героя ставят ещё и на линии золота (42%) — доля от всех выходов героя за 60 дней.
+Боец и убийца, играет на линии опыта или в лесу. В турнирах героя ставят ещё и на линии золота (38%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Пакито в текущей мете?
 
-Тир A, 14-е место из 134 героев и 5-е среди бойцов. В турнирах за последний месяц Пакито берут или банят в 53,8% игр; в Мифической славе за 7 дней герой попадает в драфт 14,6% матчей (бан 2,0%) и выигрывает 48,9%.
+Тир B, 29-е место из 134 героев и 9-е среди бойцов. По взвешенной статистике турниров Пакито берут или банят в 24,9% игр; в Мифической славе за 7 дней герой попадает в драфт 14,6% матчей (бан 2,0%) и выигрывает 48,9%.
 
 Какая сборка на Пакито лучшая?
 

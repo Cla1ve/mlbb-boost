@@ -1,6 +1,6 @@
 ---
 title: "Мимолетное время в MLBB: цена 2050, сборка и эффект | MLBB Boost"
-description: "Мимолетное время (Fleeting Time) в Mobile Legends: 2 050 золота, +30 адаптивная атака, +600 ОЗ, +15% сокращение перезарядки. Собирают Калеа, Атлас и Цзэтянь."
+description: "Мимолетное время (Fleeting Time) в Mobile Legends: 2 050 золота, +30 адаптивная атака, +600 ОЗ, +15% сокращение перезарядки. Собирают Калеа, Атлас и Флорин."
 canonical: https://boostmlbb.ru/items/fleeting-time.html
 language: ru
 ---
@@ -47,17 +47,17 @@ Fleeting Time
 
 -   [![](/images/heroes/kalea.webp)Калеа53,1%](https://boostmlbb.ru/heroes/kalea.html#build)
 -   [![](/images/heroes/atlas.webp)Атлас52,5%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/zetian.webp)Цзэтянь56,7%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/floryn.webp)Флорин55,5%](https://boostmlbb.ru/heroes/floryn.html#build)
--   [![](/images/heroes/estes.webp)Эстес57,0%](https://boostmlbb.ru/heroes/estes.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги63,0%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/angela.webp)Ангела55,9%](https://boostmlbb.ru/heroes/angela.html#build)
+-   [![](/images/heroes/estes.webp)Эстес57,0%](https://boostmlbb.ru/heroes/estes.html#build)
+-   [![](/images/heroes/zetian.webp)Цзэтянь56,7%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/chip.webp)Чип52,1%](https://boostmlbb.ru/heroes/chip.html#build)
--   [![](/images/heroes/kaja.webp)Кайя54,0%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/johnson.webp)Джонсон51,0%](https://boostmlbb.ru/heroes/johnson.html#build)
+-   [![](/images/heroes/kaja.webp)Кайя54,0%](https://boostmlbb.ru/heroes/kaja.html#build)
+-   [![](/images/heroes/angela.webp)Ангела55,9%](https://boostmlbb.ru/heroes/angela.html#build)
 -   [![](/images/heroes/akai.webp)Акай54,0%](https://boostmlbb.ru/heroes/akai.html#build)
--   [![](/images/heroes/franco.webp)Франко47,5%](https://boostmlbb.ru/heroes/franco.html#build)
 -   [![](/images/heroes/tigreal.webp)Тигрил47,5%](https://boostmlbb.ru/heroes/tigreal.html#build)
+-   [![](/images/heroes/franco.webp)Франко47,5%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## История
 
@@ -83,4 +83,4 @@ Fleeting Time
 
 Каким героям собирать предмет «Мимолетное время»?
 
-Предмет есть в популярных сборках 13 героев в рейтинге, среди них Калеа, Атлас, Цзэтянь, Флорин, Эстес и Дигги.
+Предмет есть в популярных сборках 13 героев в рейтинге, среди них Калеа, Атлас, Флорин, Дигги, Эстес и Цзэтянь.

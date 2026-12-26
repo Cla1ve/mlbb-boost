@@ -56,7 +56,7 @@ const heroesData = JSON.parse(await read('content/heroes.json'));
 const orderHeroes = heroesData.heroes.map(({slug, ru, en}) => ({slug, ru, en}));
 // Professional draft statistics (scripts/pro-meta.mjs) feed the tier calculation; the pages still build without them.
 const proMeta = await read('content/pro-meta.json').then(JSON.parse).catch(() => null);
-if (proMeta) { for (const hero of heroesData.heroes) hero.pro = proMeta.heroes[hero.slug]; heroesData.heroes.proGames = proMeta.games; heroesData.proUpdated = proMeta.updated; }
+if (proMeta) { for (const hero of heroesData.heroes) hero.pro = proMeta.heroes[hero.slug]; heroesData.heroes.proGames = proMeta.games; heroesData.proUpdated = proMeta.updated; heroesData.proMeta = proMeta; }
 // Tiers keep a margin at the edges against the previous day's snapshot (scripts/tier-history.mjs).
 {
   const history = await read('content/tier-history.json').then(JSON.parse).catch(() => null);
@@ -528,11 +528,14 @@ function schema(document, file, lang, title, description, url) {
   const page = { '@type': isArticle ? 'Article' : file === 'about.html' ? 'AboutPage' : (isHeroIndex || isList || file === 'reviews.html') ? 'CollectionPage' : 'WebPage', '@id': `${url}#page`, url, name: title, description, inLanguage: lang, isPartOf: { '@id': web['@id'] }, publisher: { '@id': org['@id'] } };
   if (guide) { page.headline = heading; page.author = { '@id': org['@id'] }; page.image = guide.ogImage ? origin + guide.ogImage : guide.image ? `${origin}/images/guides/${guide.image}.jpg` : `${origin}/images/social-${lang}.png`; page.datePublished = guide.published || '2026-10-05'; page.dateModified = guide.updated || guide.published || '2026-10-05'; }
   if (['patch', 'esports'].includes(guide?.kind)) page.about = { '@type': 'VideoGame', name: 'Mobile Legends: Bang Bang', publisher: { '@type': 'Organization', name: 'MOONTON' } };
-  if (isHeroIndex) page.mainEntity = {
-    '@type': 'ItemList', numberOfItems: heroesData.heroes.length,
-    itemListElement: rateHeroes(heroesData.heroes).map(hero => ({ '@type': 'ListItem', position: hero.rank,
-      name: hero[lang], url: origin + localized(`/heroes/${hero.slug}.html`, lang) }))
-  };
+  if (isHeroIndex) {
+    const ranked = rateHeroes(heroesData.heroes).filter(hero => hero.rank);
+    page.mainEntity = {
+      '@type': 'ItemList', numberOfItems: ranked.length,
+      itemListElement: ranked.map(hero => ({ '@type': 'ListItem', position: hero.rank,
+        name: hero[lang], url: origin + localized(`/heroes/${hero.slug}.html`, lang) }))
+    };
+  }
   if (guide?.itemList) page.mainEntity = { '@type': 'ItemList', numberOfItems: guide.itemList(lang).length, itemListElement: guide.itemList(lang).map((entry, index) => ({ '@type': 'ListItem', position: index + 1, name: entry.name, url: origin + localized(entry.url, lang) })) };
   if (guide?.list) {
     const named = Object.fromEntries(heroesData.heroes.map(hero => [hero.slug, hero]));
@@ -736,7 +739,7 @@ for (const file of [...pageFiles, ...config.guides.map(g => g.file)]) {
     if (['hero', 'item', 'skin', 'patch'].includes(guideOf(file)?.kind)) {
       const arenaStyle = document.createElement('link'); arenaStyle.rel = 'stylesheet'; arenaStyle.href = '/styles/arena.css?v=9';
       document.head.append(arenaStyle);
-      const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = '/styles/heroes.css?v=20';
+      const heroStyle = document.createElement('link'); heroStyle.rel = 'stylesheet'; heroStyle.href = file === 'heroes/index.html' || main.querySelector('[data-grade="?"]') ? '/styles/heroes.css?v=21' : '/styles/heroes.css?v=20';
       document.head.append(heroStyle);
       document.querySelectorAll('link[type="application/rss+xml"][href="/patches/rss.xml"]').forEach(node => node.remove());
       if (guideOf(file).kind === 'patch' && lang === 'ru') { const feed = document.createElement('link'); feed.rel = 'alternate'; feed.type = 'application/rss+xml'; feed.title = 'Патчи MLBB'; feed.href = '/patches/rss.xml'; document.head.append(feed); }

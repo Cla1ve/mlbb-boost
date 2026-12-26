@@ -1,6 +1,6 @@
 ---
 title: "Obsidia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 41.47% win rate, tier A."
+description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 41.47% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/obsidia.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Obsidia
 
-A
+D
 
 ![](/images/mlbb/filters/marksman.webp)Marksman![](/images/mlbb/filters/gold.webp)Gold Lane
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#22**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#2**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#98**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -465,7 +465,7 @@ Marksman, played in the Gold Lane.
 
 Is Obsidia strong in the current meta?
 
-Tier A, #22 of 134 heroes and #2 among marksmen. In professional games over the last month Obsidia is picked or banned in 31.9% of them; at Mythical Glory over 7 days the hero is in the draft of 25.3% of matches (banned in 11.7%) and wins 41.5%.
+Tier D, #98 of 134 heroes and #17 among marksmen. In weighted tournament drafts Obsidia is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 25.3% of matches (banned in 11.7%) and wins 41.5%.
 
 What is the best build for Obsidia?
 

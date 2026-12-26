@@ -1,6 +1,6 @@
 ---
 title: "Эсмеральда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 48,46% побед, тир S."
+description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 48,46% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/esmeralda.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Эсмеральда
 
-S
+A
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/exp.webp)Линия опыта
 
@@ -29,9 +29,9 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№10**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№1**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№4**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№15**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№3**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№5**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Эсмеральду
 
@@ -367,7 +367,7 @@ S
 
 Стоит ли брать Эсмеральду в текущей мете?
 
-Тир S, 10-е место из 134 героев и 4-е среди танков. В турнирах за последний месяц Эсмеральду берут или банят в 68,7% игр; в Мифической славе за 7 дней герой попадает в драфт 12,0% матчей (бан 2,2%) и выигрывает 48,5%.
+Тир A, 15-е место из 134 героев и 5-е среди танков. По взвешенной статистике турниров Эсмеральду берут или банят в 54,9% игр; в Мифической славе за 7 дней герой попадает в драфт 12,0% матчей (бан 2,2%) и выигрывает 48,5%.
 
 Какая сборка на Эсмеральду лучшая?
 

@@ -50,20 +50,20 @@ Malefic Roar
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/aulus.webp)Аулус51,9%](https://boostmlbb.ru/heroes/aulus.html#build)
--   [![](/images/heroes/nolan.webp)Нолан51,2%](https://boostmlbb.ru/heroes/nolan.html#build)
--   [![](/images/heroes/paquito.webp)Пакито55,9%](https://boostmlbb.ru/heroes/paquito.html#build)
 -   [![](/images/heroes/fanny.webp)Фанни52,0%](https://boostmlbb.ru/heroes/fanny.html#build)
--   [![](/images/heroes/chou.webp)Чу48,4%](https://boostmlbb.ru/heroes/chou.html#build)
+-   [![](/images/heroes/paquito.webp)Пакито55,9%](https://boostmlbb.ru/heroes/paquito.html#build)
+-   [![](/images/heroes/nolan.webp)Нолан51,2%](https://boostmlbb.ru/heroes/nolan.html#build)
 -   [![](/images/heroes/granger.webp)Грейнджер47,6%](https://boostmlbb.ru/heroes/granger.html#build)
 -   [![](/images/heroes/badang.webp)Баданг55,3%](https://boostmlbb.ru/heroes/badang.html#build)
 -   [![](/images/heroes/arlott.webp)Арлотт53,4%](https://boostmlbb.ru/heroes/arlott.html#build)
--   [![](/images/heroes/dyrroth.webp)Дариус56,5%](https://boostmlbb.ru/heroes/dyrroth.html#build)
+-   [![](/images/heroes/chou.webp)Чу48,4%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/benedetta.webp)Бенедетта52,2%](https://boostmlbb.ru/heroes/benedetta.html#build)
--   [![](/images/heroes/hayabusa.webp)Хаябуса51,6%](https://boostmlbb.ru/heroes/hayabusa.html#build)
+-   [![](/images/heroes/dyrroth.webp)Дариус56,5%](https://boostmlbb.ru/heroes/dyrroth.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос58,0%](https://boostmlbb.ru/heroes/aldous.html#build)
 -   [![](/images/heroes/natalia.webp)Наталья59,2%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Инь52,2%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака58,0%](https://boostmlbb.ru/heroes/jawhead.html#build)
+-   [![](/images/heroes/hayabusa.webp)Хаябуса51,6%](https://boostmlbb.ru/heroes/hayabusa.html#build)
 
 ## История
 
@@ -89,4 +89,4 @@ Malefic Roar
 
 Каким героям собирать предмет «Злобный рык»?
 
-Предмет есть в популярных сборках 15 героев в рейтинге, среди них Аулус, Нолан, Пакито, Фанни, Чу и Грейнджер.
+Предмет есть в популярных сборках 15 героев в рейтинге, среди них Аулус, Фанни, Пакито, Нолан, Грейнджер и Баданг.

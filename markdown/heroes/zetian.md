@@ -1,6 +1,6 @@
 ---
 title: "Цзэтянь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 42,53% побед, тир B."
+description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 42,53% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/zetian.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Цзэтянь
 
-B
+C
 
 ![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/mid.webp)Средняя линия
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№36**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№11**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№54**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№17**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№15**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Цзэтянь
 
@@ -421,7 +421,7 @@ B
 
 Стоит ли брать Цзэтянь в текущей мете?
 
-Тир B, 36-е место из 134 героев и 12-е среди магов. В турнирах за последний месяц Цзэтянь берут или банят в 21,9% игр; в Мифической славе за 7 дней герой попадает в драфт 9,1% матчей (бан 0,3%) и выигрывает 42,5%.
+Тир C, 54-е место из 134 героев и 17-е среди магов. По взвешенной статистике турниров Цзэтянь берут или банят в 9,7% игр; в Мифической славе за 7 дней герой попадает в драфт 9,1% матчей (бан 0,3%) и выигрывает 42,5%.
 
 Какая сборка на Цзэтянь лучшая?
 

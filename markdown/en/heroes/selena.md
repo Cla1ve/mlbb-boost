@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#25**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#7**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#5**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#5**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#18**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#4**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#3**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#3**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -357,7 +357,7 @@ Assassin and mage, played in the Mid Lane.
 
 Is Selena strong in the current meta?
 
-Tier A, #25 of 134 heroes and #5 among assassins. In professional games over the last month Selena is picked or banned in 35.4% of them; at Mythical Glory over 7 days the hero is in the draft of 18.0% of matches (banned in 2.7%) and wins 53.7%.
+Tier A, #18 of 134 heroes and #3 among assassins. In weighted tournament drafts Selena is picked or banned in 44.9% of them; at Mythical Glory over 7 days the hero is in the draft of 18.0% of matches (banned in 2.7%) and wins 53.7%.
 
 What is the best build for Selena?
 

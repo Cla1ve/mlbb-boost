@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№105**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№26**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№30**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
--   [**№24**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№108**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№27**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№32**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№25**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Фарамиса
 
@@ -409,7 +409,7 @@ D
 
 Стоит ли брать Фарамиса в текущей мете?
 
-Тир D, 105-е место из 134 героев и 26-е среди магов. В турнирах за последний месяц Фарамиса берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,0% матчей (бан 0,1%) и выигрывает 45,8%.
+Тир D, 108-е место из 134 героев и 27-е среди магов. По взвешенной статистике турниров Фарамиса берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 1,0% матчей (бан 0,1%) и выигрывает 45,8%.
 
 Какая сборка на Фарамиса лучшая?
 

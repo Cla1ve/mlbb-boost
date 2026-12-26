@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№96**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№25**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№22**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№28**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№93**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№24**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№21**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№26**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 ## Сборка на Наталью
 
@@ -356,7 +356,7 @@ D
 
 Стоит ли брать Наталью в текущей мете?
 
-Тир D, 96-е место из 134 героев и 22-е среди убийц. В турнирах за последний месяц Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 1,1%) и выигрывает 55,0%.
+Тир D, 93-е место из 134 героев и 21-е среди убийц. По взвешенной статистике турниров Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 1,1%) и выигрывает 55,0%.
 
 Какая сборка на Наталью лучшая?
 

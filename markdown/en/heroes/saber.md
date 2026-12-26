@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#59**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#11**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#11**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#18**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#12**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#16**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 
 ## Saber build
 
@@ -389,7 +389,7 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier C, #59 of 134 heroes and #11 among assassins. In professional games over the last month Saber is picked or banned in 2.2% of them; at Mythical Glory over 7 days the hero is in the draft of 25.5% of matches (banned in 15.2%) and wins 55.6%.
+Tier C, #55 of 134 heroes and #12 among assassins. In weighted tournament drafts Saber is picked or banned in 0.4% of them; at Mythical Glory over 7 days the hero is in the draft of 25.5% of matches (banned in 15.2%) and wins 55.6%.
 
 What is the best build for Saber?
 

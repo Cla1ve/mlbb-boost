@@ -29,7 +29,7 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№4**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№3**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№2**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№2**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -80,7 +80,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 
 ## Сборка на Калеа
 
@@ -475,7 +475,7 @@ S
 
 Стоит ли брать Калеа в текущей мете?
 
-Тир S, 4-е место из 134 героев и 2-е среди бойцов. В турнирах за последний месяц Калеа берут или банят в 84,2% игр; в Мифической славе за 7 дней герой попадает в драфт 59,8% матчей (бан 47,0%) и выигрывает 57,9%.
+Тир S, 3-е место из 134 героев и 2-е среди бойцов. По взвешенной статистике турниров Калеа берут или банят в 100,0% игр; в Мифической славе за 7 дней герой попадает в драфт 59,8% матчей (бан 47,0%) и выигрывает 57,9%.
 
 Какая сборка на Калеа лучшая?
 

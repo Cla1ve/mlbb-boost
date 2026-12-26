@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№122**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№24**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№34**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№119**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№25**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№35**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ## Сборка на Франко
 
@@ -381,7 +381,7 @@ D
 
 Стоит ли брать Франко в текущей мете?
 
-Тир D, 122-е место из 134 героев и 24-е среди танков. В турнирах за последний месяц Франко берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,6%) и выигрывает 39,8%.
+Тир D, 119-е место из 134 героев и 25-е среди танков. По взвешенной статистике турниров Франко берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,6%) и выигрывает 39,8%.
 
 Какая сборка на Франко лучшая?
 

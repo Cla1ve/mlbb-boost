@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№21**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№6**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№9**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№20**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№5**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№6**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Бартса
 
@@ -391,7 +391,7 @@ A
 
 Стоит ли брать Бартса в текущей мете?
 
-Тир A, 21-е место из 134 героев и 9-е среди танков. В турнирах за последний месяц Бартса берут или банят в 39,4% игр; в Мифической славе за 7 дней герой попадает в драфт 5,6% матчей (бан 0,5%) и выигрывает 48,8%.
+Тир A, 20-е место из 134 героев и 6-е среди танков. По взвешенной статистике турниров Бартса берут или банят в 41,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,6% матчей (бан 0,5%) и выигрывает 48,8%.
 
 Какая сборка на Бартса лучшая?
 

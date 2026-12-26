@@ -30,8 +30,8 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#39**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#11**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
--   [**#12**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#12**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#10**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Estes build
 
@@ -371,11 +371,11 @@ What is Estes’s win rate right now?
 
 What role and lane does Estes play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (80%) of the hero's picks over 60 days.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (79%) of the hero's picks over 60 days.
 
 Is Estes strong in the current meta?
 
-Tier B, #39 of 134 heroes and #7 among supports. In professional games over the last month Estes is picked or banned in 6.2% of them; at Mythical Glory over 7 days the hero is in the draft of 50.7% of matches (banned in 43.4%) and wins 51.2%.
+Tier B, #39 of 134 heroes and #9 among supports. In weighted tournament drafts Estes is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 50.7% of matches (banned in 43.4%) and wins 51.2%.
 
 What is the best build for Estes?
 

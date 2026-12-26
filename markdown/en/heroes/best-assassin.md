@@ -1,6 +1,6 @@
 ---
 title: "Best MLBB assassins: ranking for December 2026 | MLBB Boost"
-description: "Ranking of assassins in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Hirara, Nolan and Paquito lead."
+description: "Ranking of assassins in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Hirara, Fanny and Selena lead."
 canonical: https://boostmlbb.ru/en/heroes/best-assassin.html
 language: en
 ---
@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Hirara, Nolan and Paquito lead the assassins right now. Hirara wins 46.7% of Mythical Glory games over 7 days and is banned in 66.0% of them. The list has 29 heroes, 6 of them in tier S or A.
+Hirara, Fanny and Selena lead the assassins right now. Hirara wins 46.7% of Mythical Glory games over 7 days and is banned in 66.0% of them. The list has 29 heroes, 5 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -71,35 +71,27 @@ Assassin
 
 Retribution
 
-[![](/images/heroes/art/nolan.webp)](https://boostmlbb.ru/en/heroes/nolan.html)
+[![](/images/heroes/art/fanny.webp)](https://boostmlbb.ru/en/heroes/fanny.html)
 
 2
 
-### [Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
+### [Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 
 A
 
 Win rate
 
-47.4%
+55.8%
 
 Pick rate
 
-1.2%
+1.1%
 
 Ban rate
 
-12.0%
+9.4%
 
 [
-
-![](/images/mlbb/items/3009.webp)
-
-Hunter Strike
-
-
-
-](https://boostmlbb.ru/en/items/hunter-strike.html)[
 
 ![](/images/mlbb/items/3007.webp)
 
@@ -108,52 +100,6 @@ Blade of the Heptaseas
 
 
 ](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)[
-
-![](/images/mlbb/items/3001.webp)
-
-Malefic Roar
-
-
-
-](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-[![](/images/heroes/art/paquito.webp)](https://boostmlbb.ru/en/heroes/paquito.html)
-
-3
-
-### [Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
-
-A
-
-Win rate
-
-48.9%
-
-Pick rate
-
-1.3%
-
-Ban rate
-
-2.0%
-
-[
-
-![](/images/mlbb/items/3009.webp)
-
-Hunter Strike
-
-
-
-](https://boostmlbb.ru/en/items/hunter-strike.html)[
 
 ![](/images/mlbb/items/2014.webp)
 
@@ -175,13 +121,67 @@ Malefic Roar
 
 Assassin
 
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+[![](/images/heroes/art/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html)
+
+3
+
+### [Selena](https://boostmlbb.ru/en/heroes/selena.html)
+
+A
+
+Win rate
+
+53.7%
+
+Pick rate
+
+1.5%
+
+Ban rate
+
+2.7%
+
+[
+
+![](/images/mlbb/items/3106.webp)
+
+Starlium Scythe
+
+
+
+](https://boostmlbb.ru/en/items/starlium-scythe.html)[
+
+![](/images/mlbb/items/3110.webp)
+
+Lightning Truncheon
+
+
+
+](https://boostmlbb.ru/en/items/lightning-truncheon.html)[
+
+![](/images/mlbb/items/3101.webp)
+
+Divine Glaive
+
+
+
+](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
 
 ## All assassins ranked
 
-Mythical Glory, 7 days. “Pro”: the share of professional games over the last month in which the hero was picked or banned.
+Mythical Glory, 7 days. “Pro”: the weighted share of tournament games in which the hero was picked or banned.
 
 №
 
@@ -209,37 +209,9 @@ S
 
 66.0%
 
-76.3%
+82.4%
 
 2
-
-[![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
-
-A
-
-47.4%
-
-1.2%
-
-12.0%
-
-51.3%
-
-3
-
-[![](/images/heroes/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
-
-A
-
-48.9%
-
-1.3%
-
-2.0%
-
-53.8%
-
-4
 
 [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 
@@ -251,9 +223,9 @@ A
 
 9.4%
 
-52.0%
+48.9%
 
-5
+3
 
 [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 
@@ -265,9 +237,23 @@ A
 
 2.7%
 
-35.4%
+44.9%
 
-6
+4
+
+[![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+
+A
+
+48.5%
+
+1.3%
+
+1.7%
+
+38.0%
+
+5
 
 [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 
@@ -279,21 +265,35 @@ A
 
 3.5%
 
-26.6%
+26.2%
 
-7
+6
 
-[![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+[![](/images/heroes/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
 
 B
 
-48.5%
+48.9%
 
 1.3%
 
-1.7%
+2.0%
 
-26.4%
+24.9%
+
+7
+
+[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+
+B
+
+48.9%
+
+0.6%
+
+2.8%
+
+24.3%
 
 8
 
@@ -307,21 +307,21 @@ B
 
 0.1%
 
-19.2%
+24.3%
 
 9
 
-[![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
 
-C
+B
 
-48.9%
+47.4%
 
-0.6%
+1.2%
 
-2.8%
+12.0%
 
-13.0%
+10.4%
 
 10
 
@@ -335,23 +335,9 @@ C
 
 4.0%
 
-6.9%
+8.4%
 
 11
-
-[![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
-
-C
-
-55.6%
-
-1.0%
-
-15.2%
-
-2.2%
-
-12
 
 [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 
@@ -363,9 +349,37 @@ C
 
 1.5%
 
-7.2%
+9.8%
+
+12
+
+[![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+
+C
+
+55.6%
+
+1.0%
+
+15.2%
+
+0.4%
 
 13
+
+[![](/images/heroes/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)
+
+C
+
+45.6%
+
+0.7%
+
+1.7%
+
+10.5%
+
+14
 
 [![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
@@ -377,21 +391,7 @@ C
 
 2.5%
 
-3.4%
-
-14
-
-[![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
-
-D
-
-51.9%
-
-1.3%
-
-1.8%
-
-0.5%
+2.8%
 
 15
 
@@ -405,37 +405,9 @@ D
 
 0.8%
 
-1.9%
+3.6%
 
 16
-
-[![](/images/heroes/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)
-
-D
-
-45.6%
-
-0.7%
-
-1.7%
-
-3.4%
-
-17
-
-[![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
-
-D
-
-43.5%
-
-0.3%
-
-0.1%
-
-2.5%
-
-18
 
 [![](/images/heroes/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 
@@ -447,9 +419,23 @@ D
 
 0.6%
 
+2.6%
+
+17
+
+[![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
+
+D
+
+51.9%
+
+1.3%
+
+1.8%
+
 0.1%
 
-19
+18
 
 [![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
@@ -461,9 +447,9 @@ D
 
 0.7%
 
-0.1%
+—
 
-20
+19
 
 [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
@@ -475,9 +461,9 @@ D
 
 1.1%
 
-0.5%
+0.1%
 
-21
+20
 
 [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 
@@ -491,7 +477,7 @@ D
 
 —
 
-22
+21
 
 [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
@@ -505,7 +491,7 @@ D
 
 —
 
-23
+22
 
 [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
@@ -519,7 +505,7 @@ D
 
 —
 
-24
+23
 
 [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
@@ -533,7 +519,7 @@ D
 
 —
 
-25
+24
 
 [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
@@ -547,7 +533,7 @@ D
 
 —
 
-26
+25
 
 [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 
@@ -559,7 +545,21 @@ D
 
 4.6%
 
+—
+
+26
+
+[![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+
+D
+
+43.5%
+
+0.3%
+
 0.1%
+
+1.6%
 
 27
 
@@ -573,7 +573,7 @@ D
 
 0.3%
 
-0.0%
+—
 
 28
 
@@ -587,7 +587,7 @@ D
 
 0.1%
 
-0.0%
+—
 
 29
 
@@ -640,7 +640,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best assassin in MLBB right now?
 
-Hirara: tier S, 46.7% win rate, banned in 66.0% of Mythical Glory games over 7 days. Nolan and Paquito follow. Data as of 26 December 2026.
+Hirara: tier S, 46.7% win rate, banned in 66.0% of Mythical Glory games over 7 days. Fanny and Selena follow. Data as of 26 December 2026.
 
 Which of the assassins should a beginner pick?
 

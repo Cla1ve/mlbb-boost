@@ -1,6 +1,6 @@
 ---
 title: "Бесконечная битва в MLBB: цена 2330, сборка и эффект | MLBB Boost"
-description: "Бесконечная битва (Endless Battle) в Mobile Legends: 2 330 золота, +60 физическая атака, +250 ОЗ, +10% сокращение перезарядки. Собирают Фрейя, Клинт и Чу."
+description: "Бесконечная битва (Endless Battle) в Mobile Legends: 2 330 золота, +60 физическая атака, +250 ОЗ, +10% сокращение перезарядки. Собирают Фрейя, Клинт и Сабер."
 canonical: https://boostmlbb.ru/items/endless-battle.html
 language: ru
 ---
@@ -53,18 +53,18 @@ Endless Battle
 
 -   [![](/images/heroes/freya.webp)Фрейя60,0%](https://boostmlbb.ru/heroes/freya.html#build)
 -   [![](/images/heroes/clint.webp)Клинт52,0%](https://boostmlbb.ru/heroes/clint.html#build)
--   [![](/images/heroes/chou.webp)Чу50,7%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/saber.webp)Сабер59,8%](https://boostmlbb.ru/heroes/saber.html#build)
--   [![](/images/heroes/leomord.webp)Леоморд56,0%](https://boostmlbb.ru/heroes/leomord.html#build)
--   [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син56,0%](https://boostmlbb.ru/heroes/yi-sun-shin.html#build)
 -   [![](/images/heroes/lancelot.webp)Ланселот50,5%](https://boostmlbb.ru/heroes/lancelot.html#build)
--   [![](/images/heroes/hayabusa.webp)Хаябуса53,5%](https://boostmlbb.ru/heroes/hayabusa.html#build)
+-   [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син56,0%](https://boostmlbb.ru/heroes/yi-sun-shin.html#build)
+-   [![](/images/heroes/chou.webp)Чу50,7%](https://boostmlbb.ru/heroes/chou.html#build)
 -   [![](/images/heroes/ruby.webp)Руби61,0%](https://boostmlbb.ru/heroes/ruby.html#build)
 -   [![](/images/heroes/ling.webp)Линг58,6%](https://boostmlbb.ru/heroes/ling.html#build)
+-   [![](/images/heroes/leomord.webp)Леоморд56,0%](https://boostmlbb.ru/heroes/leomord.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос58,0%](https://boostmlbb.ru/heroes/aldous.html#build)
 -   [![](/images/heroes/bane.webp)Бэйн55,4%](https://boostmlbb.ru/heroes/bane.html#build)
 -   [![](/images/heroes/yin.webp)Инь56,5%](https://boostmlbb.ru/heroes/yin.html#build)
 -   [![](/images/heroes/alucard.webp)Алукард60,4%](https://boostmlbb.ru/heroes/alucard.html#build)
+-   [![](/images/heroes/hayabusa.webp)Хаябуса53,5%](https://boostmlbb.ru/heroes/hayabusa.html#build)
 
 ## История
 
@@ -90,4 +90,4 @@ Endless Battle
 
 Каким героям собирать предмет «Бесконечная битва»?
 
-Предмет есть в популярных сборках 14 героев в рейтинге, среди них Фрейя, Клинт, Чу, Сабер, Леоморд и Ли Сун-Син.
+Предмет есть в популярных сборках 14 героев в рейтинге, среди них Фрейя, Клинт, Сабер, Ланселот, Ли Сун-Син и Чу.

@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№87**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№20**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№20**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№82**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№18**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ## Сборка на Джой
 
@@ -405,7 +405,7 @@ D
 
 Стоит ли брать Джой в текущей мете?
 
-Тир D, 87-е место из 134 героев и 20-е среди убийц. В турнирах за последний месяц Джой берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,1%) и выигрывает 49,3%.
+Тир D, 82-е место из 134 героев и 19-е среди убийц. По взвешенной статистике турниров Джой берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,1%) и выигрывает 49,3%.
 
 Какая сборка на Джой лучшая?
 

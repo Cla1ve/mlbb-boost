@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№72**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№73**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№20**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№14**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№17**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№18**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -427,7 +427,7 @@ D
 
 Стоит ли брать Кадиту в текущей мете?
 
-Тир D, 72-е место из 134 героев и 14-е среди убийц. В турнирах за последний месяц Кадиту берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 14,9% матчей (бан 1,8%) и выигрывает 51,9%.
+Тир D, 73-е место из 134 героев и 17-е среди убийц. По взвешенной статистике турниров Кадиту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,9% матчей (бан 1,8%) и выигрывает 51,9%.
 
 Какая сборка на Кадиту лучшая?
 

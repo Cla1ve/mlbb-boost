@@ -1,6 +1,6 @@
 ---
 title: "Проклятый шлем в MLBB: цена 1910, сборка и эффект | MLBB Boost"
-description: "Проклятый шлем (Cursed Helmet) в Mobile Legends: 1 910 золота, +1200 ОЗ, +20 магическая защита. Собирают Кармилла, Глу и Хуфра."
+description: "Проклятый шлем (Cursed Helmet) в Mobile Legends: 1 910 золота, +1200 ОЗ, +20 магическая защита. Собирают Кармилла, Хуфра и Глу."
 canonical: https://boostmlbb.ru/items/cursed-helmet.html
 language: ru
 ---
@@ -53,8 +53,8 @@ Cursed Helmet
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/carmilla.webp)Кармилла56,6%](https://boostmlbb.ru/heroes/carmilla.html#build)
--   [![](/images/heroes/gloo.webp)Глу57,2%](https://boostmlbb.ru/heroes/gloo.html#build)
 -   [![](/images/heroes/khufra.webp)Хуфра61,4%](https://boostmlbb.ru/heroes/khufra.html#build)
+-   [![](/images/heroes/gloo.webp)Глу57,2%](https://boostmlbb.ru/heroes/gloo.html#build)
 -   [![](/images/heroes/baxia.webp)Баксий54,5%](https://boostmlbb.ru/heroes/baxia.html#build)
 -   [![](/images/heroes/balmond.webp)Бальмонд50,7%](https://boostmlbb.ru/heroes/balmond.html#build)
 
@@ -82,4 +82,4 @@ Cursed Helmet
 
 Каким героям собирать предмет «Проклятый шлем»?
 
-Предмет есть в популярных сборках 5 героев в рейтинге, среди них Кармилла, Глу, Хуфра, Баксий и Бальмонд.
+Предмет есть в популярных сборках 5 героев в рейтинге, среди них Кармилла, Хуфра, Глу, Баксий и Бальмонд.

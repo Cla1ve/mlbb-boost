@@ -3,18 +3,9 @@
 // Source: Liquipedia Mobile Legends (CC BY-SA), public MediaWiki API with an identifying User-Agent, gzip and the
 // documented rate limit for cheap queries (one request per 2 s; this script never uses the 30 s "parse" action).
 //
-// What it does
-// 1. Finds tournaments of tier S, A and B ({{TournamentsList}}) with a prize pool of $10,000 or more that ended in the
-//    last 30 days. If too few games qualify, the prize threshold steps down (10k, 5k, 2.5k, 1k).
-// 2. Reads the wikitext of every stage page of those tournaments, one batched request per tournament, and extracts every
-//    played game: date, ten picks, ten bans, winner. The window is made of games, not tournaments: only games played in the
-//    last 30 days count.
-// 3. Caches every tournament in content/pro-meta/<id>.json. A finished tournament never changes, so it is fetched once;
-//    a running one (or one that ended in the last two days) is fetched again at most once a day.
-// 4. Writes content/pro-meta.json: per hero, the weighted share of games in which the hero was drafted (picked or banned).
-//    Game weight = tier of the tournament x recency (half-life 12 days).
-//
-// Usage: node scripts/pro-meta.mjs [--discover] [--force]
+// Two live balance patches, up to 90 days. The M8 schedule feed already has per-map drafts.
+// --cached rebuilds from committed data alone (including newly completed M8 maps).
+// Usage: node scripts/pro-meta.mjs [--discover] [--force] [--cached]
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -90,13 +81,46 @@ export function parseRange(text) {
   return { start: iso(startYear, startMonth, startDay), end: iso(endYear, endMonth, endDay) };
 }
 
+export function tournamentYears(today) {
+  const y = today.getUTCFullYear(), m = today.getUTCMonth();
+  return [y, ...(m < 3 ? [y - 1] : []), ...(m >= 9 ? [y + 1] : [])];
+}
+
+export function balancePatches(patches) {
+  return patches.filter(p => /^\d+\.\d+\.\d+$|^S\d+\b/i.test(p.version));
+}
+
+export function priors(patch) {
+  // A new season changes the map and economy even for untouched heroes.
+  return /^S\d+\b/i.test(patch?.version) || patch?.stats?.heroes >= 35
+    ? { base: 15, changed: 8 } : { base: PRIOR_GAMES, changed: PRIOR_CHANGED };
+}
+
+export function m8Drafts(event) {
+  const games = [], seen = new Set();
+  const rounds = [...event.wildcard.groups, ...event.wildcard.bracket.rounds, ...event.swiss.rounds, ...event.knockout.rounds];
+  for (const round of rounds) for (const match of round.matches || []) {
+    const d = match.day || match.at?.slice(0, 10);
+    if (!d || !match.id) continue;
+    for (const [i, map] of (match.games || []).entries()) {
+      const key = `${match.id}:${i}`;
+      const full = sides => sides?.length === 2 && sides.every(side => side.length === 5 && side.every(name => typeof name === 'string' && name.trim()));
+      if (seen.has(key) || ![1, 2].includes(map.w) || !full(map.picks) || !full(map.bans)) continue;
+      seen.add(key);
+      games.push({ d, a: match.a, z: match.b, w: map.w, p: map.picks.flat(), b: map.bans.flat() });
+    }
+  }
+  return { page: event.event, name: event.event, start: event.start, end: event.end, prize: event.prize, tier: 1, games };
+}
+
+export const tournamentRows = text => text.split(/<tr\b[^>]*class="[^"]*\btable2__row--body\b[^"]*"[^>]*>/i).slice(1);
 async function discover(today) {
   const found = new Map();
-  const years = today.getUTCMonth() < 2 ? [today.getUTCFullYear(), today.getUTCFullYear() - 1] : [today.getUTCFullYear()];
+  const years = tournamentYears(today);
   for (const year of years) {
     for (const tier of [1, 2, 3]) {
       const { expandtemplates } = await call({ action: 'expandtemplates', prop: 'wikitext', text: `{{TournamentsList|tier=${tier}|tiertype=none|year=${year}}}` });
-      for (const row of expandtemplates.wikitext.split('<tr class="table2__row--body">').slice(1)) {
+      for (const row of tournamentRows(expandtemplates.wikitext)) {
         const link = row.match(/column__tournament"[^>]*>\[\[([^\]|]+)\|([^\]]+)\]\]/);
         const cells = [...row.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(match => match[1]);
         const plain = cell => cell.replace(/<[^>]+>/g, '');
@@ -104,7 +128,7 @@ async function discover(today) {
         const prizeCell = cells.find(cell => /^\s*\$[\d,]+/.test(plain(cell)));
         if (!link || !dateCell) continue;
         const range = parseRange(dateCell);
-        const prize = prizeCell ? Number(plain(prizeCell).replace(/[^\d]/g, '')) : 0;
+        const prize = prizeCell ? Number(plain(prizeCell).match(/\$([\d,]+)/)[1].replace(/,/g, '')) : 0;
         if (!range || prize < PRIZE_STEPS.at(-1)) continue;
         const page = link[1].replace(/_/g, ' ');
         found.set(page, { page, name: link[2], tier, prize, ...range });
@@ -164,6 +188,10 @@ async function loadGames(item, today, todayIso) {
   const running = item.end >= todayIso || daysBetween(todayIso, item.end) <= 2;
   // Format 2: games carry both teams (for the aimed-ban measure); older cache files are read once more.
   const known = cached && cached.format === 2;
+  if (cached && cached.prize !== item.prize) {
+    cached.prize = item.prize;
+    await writeFile(file, JSON.stringify(cached) + '\n');
+  }
   if (cached && (flag('--recompute') || (known && !flag('--force') && !(running && cached.fetchedAt.slice(0, 10) !== todayIso)))) return cached;
   const { query: { prefixsearch } } = await call({ action: 'query', list: 'prefixsearch', pssearch: `${item.page}/`, pslimit: '30' });
   const titles = [item.page, ...prefixsearch.map(entry => entry.title)].filter((title, index, all) => all.indexOf(title) === index && !SKIP_PAGE.test(title.slice(item.page.length)));
@@ -192,23 +220,26 @@ async function main() {
   // Patches of the live server, newest first; "majors" are the balance patches (2.2.23), hotfixes (2.2.16a) belong to theirs.
   const patchIndex = await readJson(path.join(root, 'content/patches/index.json'), { patches: [] });
   const livePatches = patchIndex.patches.filter(patch => patch.server !== 'test' && patch.released <= todayIso).sort((a, b) => b.released.localeCompare(a.released));
-  const majors = livePatches.filter(patch => /^\d+\.\d+\.\d+$/.test(patch.version));
-  const current = majors[0] || null;
+  const majors = balancePatches(livePatches);
+  const current = majors[0];
+  if (!current) throw new Error('No live balance patch, keeping previous tournament data');
   // Once a day, and at once when a new patch is out (a running tournament changes every day, and so does the window).
-  if (!flag('--force') && !flag('--discover') && !flag('--recompute') && previous && previous.updated.slice(0, 10) === todayIso && previous.patch?.current === (current?.version || null)) {
+  if (!flag('--cached') && !flag('--force') && !flag('--discover') && !flag('--recompute') && previous && previous.refreshed === todayIso && previous.patch?.current === (current?.version || null)) {
     console.log(`pro-meta: already updated today for patch ${current?.version}, skipped`);
     return;
   }
-  // The current balance patch is the base; the previous one is a prior worth PRIOR_GAMES games (PRIOR_CHANGED for a hero
-  // changed in the current patch). The share of the current patch grows by itself with its games, without thresholds:
-  // 0 games (the day of a patch) -> the previous patch as it was, 115 effective games -> 59%, 300 -> 79%, 600 -> 88%.
-  // Every game gets its patch by date, corrected by the tournament's own range on Liquipedia (a league that kept the old
-  // client after a release stays on the old patch). Inside a patch a game loses half its weight every 21 days, and one
-  // tournament carries at most a third of a patch, so a single fresh event (or one region's league) cannot set the meta.
+  const prior = priors(current);
   const earlier = majors[1] || null;
   const limit = new Date(today.getTime() - MAX_DAYS * 864e5).toISOString().slice(0, 10);
   const widest = earlier && earlier.released > limit ? earlier.released : limit;
-  const candidates = (await discover(today)).filter(item => item.start <= todayIso && item.end >= widest);
+  const m8 = m8Drafts(await readJson(path.join(root, 'content/m8.json')));
+  const readCache = async () => Promise.all((await readdir(CACHE_DIR)).filter(f => f.endsWith('.json')).sort().map(f => readJson(path.join(CACHE_DIR, f))));
+  const cached = flag('--cached') ? await readCache() : null;
+  const isM8 = item => /^m8 world championship(?:\/|$)/i.test(item.page.replace(/_/g, ' '));
+  const sources = cached || await discover(today);
+  const candidates = [...sources.filter(item => !isM8(item)), m8]
+    .filter(item => item.start <= todayIso && item.end >= widest)
+    .sort((a, b) => b.end.localeCompare(a.end) || a.page.localeCompare(b.page));
   console.log(`pro-meta: ${candidates.length} tournaments ended since ${widest}`);
   if (flag('--discover')) { for (const item of candidates) console.log(`  T${item.tier} ${item.start}..${item.end}  $${item.prize}  ${item.name}`); return; }
   const majorOf = version => majors.find(patch => patch.version === String(version).replace(/[a-z]$/i, '')) || null;
@@ -225,9 +256,9 @@ async function main() {
     curGames = []; prevGames = [];
     const picked = new Map();
     for (const item of candidates.filter(candidate => candidate.prize >= step)) {
-      const entry = await loadGames(item, today, todayIso);
+      const entry = item.games ? item : await loadGames(item, today, todayIso);
       for (const game of entry.games) {
-        if (game.d < widest || game.d > todayIso) continue;
+        if (![1, 2].includes(game.w) || game.d < widest || game.d > todayIso) continue;
         const patch = patchOfGame(game, entry);
         const target = patch === current ? curGames : patch === earlier ? prevGames : null;
         if (!target) continue;
@@ -241,6 +272,7 @@ async function main() {
     if (curGames.length + prevGames.length >= MIN_GAMES) break;
   }
   const windowGames = [...curGames, ...prevGames];
+  if (!windowGames.length) throw new Error('Empty tournament window, retaining previous statistics');
   const cutoff = windowGames.map(game => game.d).sort()[0] || widest;
   const patchStart = current?.released || widest;
   const heroesFile = await readJson(path.join(root, 'content/heroes.json'));
@@ -260,7 +292,7 @@ async function main() {
   // new hero). Brawl-only tweaks (Zhuxin "DMG +16% >> +20%" in 2.2.23) and items or battlefield changes do not count.
   const changedNow = new Set();
   if (current) {
-    const source = await readJson(path.join(root, 'content/patches/source', `live-${current.version}.json`));
+    const source = await readJson(path.join(root, 'content/patches/source', `${current.id || `live-${current.version.toLowerCase()}`}.json`));
     for (const section of source?.sections || []) {
       const label = `${section.id || ''} ${section.title || ''}`;
       if (/brawl/i.test(label) || !/hero/i.test(label)) continue;
@@ -272,7 +304,7 @@ async function main() {
     }
     // A hotfix of the current patch (2.2.23a) changes heroes too.
     for (const patch of livePatches.filter(item => item.released >= current.released && item.version !== current.version)) {
-      const source = await readJson(path.join(root, 'content/patches/source', `live-${patch.version}.json`));
+      const source = await readJson(path.join(root, 'content/patches/source', `${patch.id || `live-${patch.version.toLowerCase()}`}.json`));
       for (const section of source?.sections || []) for (const entry of section.entries || section.items || []) {
         if (entry.link?.type === 'hero' && !/brawl/i.test(`${section.id || ''} ${section.title || ''}`)) { const slug = slugOf(entry.link.name || ''); if (slug) changedNow.add(slug); }
       }
@@ -344,7 +376,7 @@ async function main() {
   const pct = (value, total) => total > 0 ? value / total * 100 : 0;
   for (const hero of heroesFile.heroes) {
     const changed = changedNow.has(hero.slug);
-    const k = prev.W > 0 ? (changed ? PRIOR_CHANGED : PRIOR_GAMES) : 0;
+    const k = Math.min(prev.n, changed ? prior.changed : prior.base);
     const N = cur.n;
     const c = cur.heroes[hero.slug] || {}, b = prev.heroes[hero.slug] || {};
     const blend = (x, y) => N + k > 0 ? (N * x + k * y) / (N + k) : 0;
@@ -369,11 +401,11 @@ async function main() {
   const laneCutoff = new Date(today.getTime() - LANE_DAYS * 864e5).toISOString().slice(0, 10);
   const seen = new Set();
   let laneGames = 0;
-  for (const file of (await readdir(CACHE_DIR)).filter(name => name.endsWith('.json'))) {
-    const entry = await readJson(path.join(CACHE_DIR, file));
+  const laneSources = cached || await readCache();
+  for (const entry of [...laneSources.filter(item => !isM8(item)), m8]) {
     for (const game of entry?.games || []) {
       const key = game.d + game.p.join(',');
-      if (game.d < laneCutoff || game.d > todayIso || seen.has(key)) continue;
+      if (![1, 2].includes(game.w) || game.d < laneCutoff || game.d > todayIso || seen.has(key)) continue;
       seen.add(key);
       laneGames++;
       game.p.forEach((name, index) => {
@@ -386,9 +418,10 @@ async function main() {
   }
   const unused = Object.values(heroes).filter(hero => hero.presence === 0).length;
   const output = {
-    updated: today.toISOString(), source: 'Liquipedia Mobile Legends (CC BY-SA)', windowDays: Math.round(daysBetween(todayIso, cutoff)), windowStart: cutoff, halfLifeDays: HALF_LIFE_DAYS, patch: { current: current?.version || null, since: patchStart, previous: earlier?.version || null, games: { current: curGames.length, previous: prevGames.length }, effective: { current: Math.round(cur.n), previous: Math.round(prev.n) }, currentWeight: cur.n + PRIOR_GAMES > 0 ? Math.round(cur.n / (cur.n + PRIOR_GAMES) * 100) : 0, changed: [...changedNow] }, aimedBans: { overall: aim.overall, bans: aim.bans }, minPrize: prizeUsed,
+    updated: today.toISOString(), refreshed: flag('--cached') ? previous?.refreshed : todayIso, source: 'Liquipedia Mobile Legends (CC BY-SA)', windowDays: Math.round(daysBetween(todayIso, cutoff)), windowStart: cutoff, halfLifeDays: HALF_LIFE_DAYS, patch: { current: current?.version || null, since: patchStart, previous: earlier?.version || null, games: { current: curGames.length, previous: prevGames.length }, effective: { current: Math.round(cur.n), previous: Math.round(prev.n) }, prior, currentWeight: cur.n ? Math.round(cur.n / (cur.n + Math.min(prev.n, prior.base)) * 100) : 0, changed: [...changedNow] }, aimedBans: { overall: aim.overall, bans: aim.bans }, minPrize: prizeUsed,
     games: windowGames.length, laneDays: LANE_DAYS, laneGames, tournaments: chosen.map(item => ({ name: item.name, tier: item.tier, prize: item.prize, end: item.end, games: item.games })), unused, heroes
   };
+  if (flag('--cached') && previous && JSON.stringify({ ...output, updated: previous.updated }) === JSON.stringify(previous)) return;
   await writeFile(OUT, JSON.stringify(output, null, 1) + '\n');
   console.log(`pro-meta: ${windowGames.length} games from ${chosen.length} tournaments since ${cutoff}, ${unused} heroes never drafted`);
 }

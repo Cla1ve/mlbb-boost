@@ -36,10 +36,10 @@ export const listFile = def => `heroes/best-${def.key}.html`;
 export const listUrl = def => `/heroes/best-${def.key}.html`;
 // A lane list uses the lane's own tier and order (Aulus is a top jungler, not a top EXP laner); a role list uses the hero's tier.
 export const members = (def, heroes) => def.by === 'lane'
-  ? heroes.filter(hero => (hero.metaLanes || hero.lanes).includes(def.value))
+  ? heroes.filter(hero => hero.tier !== '?' && (hero.metaLanes || hero.lanes).includes(def.value))
     .map(hero => hero.laneScores ? { ...hero, tier: hero.laneTiers[def.value], score: hero.laneScores[def.value] } : hero)
-    .sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || a.rank - b.rank)
-  : heroes.filter(hero => hero.roles.includes(def.value));
+    .sort((a, b) => 'SABCD'.indexOf(a.tier) - 'SABCD'.indexOf(b.tier) || (b.score ?? 0) - (a.score ?? 0) || a.rank - b.rank)
+  : heroes.filter(hero => hero.tier !== '?' && hero.roles.includes(def.value));
 
 // "ноябрь 2026" / "November 2026" from a data stamp (2026-11-24 ...).
 export const monthLabelOf = (lang, stamp, monthsEn) => { const [y, mo] = stamp.slice(0, 10).split('-').map(Number); return lang === 'en' ? `${monthsEn[mo - 1]} ${y}` : `${MONTHS_NOM_RU[mo - 1]} ${y}`; };
@@ -126,7 +126,7 @@ export function rankingGuides(ctx) {
       const head = [['n', '№', 'col-n'], ['hero', t('Герой', 'Hero'), 'th-left'], ['tier', t('Тир', 'Tier')], ['win', t('Победы', 'Win')], ['pick', t('Выбор', 'Pick'), 'col-pick'], ['ban', t('Баны', 'Ban')], ...(hasPro ? [['pro', t('Турниры', 'Pro'), 'col-pro']] : [])];
       const rows = set.map((hero, i) => `<tr><td class="col-n">${i + 1}</td><th scope="row"><a class="row-hero" href="/heroes/${hero.slug}.html"><img src="/images/heroes/${hero.slug}.webp" width="40" height="40" alt="" loading="lazy" decoding="async"><span>${esc(name(hero, lang))}</span></a></th><td><span class="grade" data-grade="${hero.tier}">${hero.tier}</span></td><td>${pct1(m(hero).win, lang)}</td><td class="col-pick">${pct1(m(hero).pick, lang)}</td><td class="is-ban">${pct1(m(hero).ban, lang)}</td>${hasPro ? `<td class="col-pro is-pro">${hero.pro?.presence > 0 ? pct1(hero.pro.presence, lang) : '—'}</td>` : ''}</tr>`).join('');
       const table = section('table', t(`Все ${text.nom} по рейтингу`, `All ${text.nom} ranked`),
-        `<p class="atlas-caption">${t('Мифическая слава, 7 дней.', 'Mythical Glory, 7 days.')}${hasPro ? ' ' + t('«Турниры»: доля профессиональных катков за месяц, где героя взяли или забанили.', '“Pro”: the share of professional games over the last month in which the hero was picked or banned.') : ''}</p>
+        `<p class="atlas-caption">${t('Мифическая слава, 7 дней.', 'Mythical Glory, 7 days.')}${hasPro ? ' ' + t('«Турниры»: взвешенная доля карт на турнирах, где героя взяли или забанили.', '“Pro”: the weighted share of tournament games in which the hero was picked or banned.') : ''}</p>
         <div class="table-scroll"><table class="tier-stats rank-table"><thead><tr>${head.map(([, title, cls]) => `<th scope="col"${cls ? ` class="${cls}"` : ''}>${title}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`);
 
       const usage = items.length ? section('usage', t('Что собирают чаще всего', 'What they build most'),

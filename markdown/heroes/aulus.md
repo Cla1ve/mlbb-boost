@@ -29,7 +29,7 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№7**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№6**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№2**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№3**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -80,7 +80,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Аулуса
 
@@ -480,7 +480,7 @@ S
 
 Стоит ли брать Аулуса в текущей мете?
 
-Тир S, 7-е место из 134 героев и 3-е среди бойцов. В турнирах за последний месяц Аулуса берут или банят в 78,9% игр; в Мифической славе за 7 дней герой попадает в драфт 14,3% матчей (бан 4,7%) и выигрывает 53,5%.
+Тир S, 6-е место из 134 героев и 3-е среди бойцов. По взвешенной статистике турниров Аулуса берут или банят в 84,9% игр; в Мифической славе за 7 дней герой попадает в драфт 14,3% матчей (бан 4,7%) и выигрывает 53,5%.
 
 Какая сборка на Аулуса лучшая?
 

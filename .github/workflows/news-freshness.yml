@@ -50,8 +50,7 @@ jobs:
         timeout-minutes: 16
         run: npm run heroes:refresh
 
-      # Professional games of the last 30 days from Liquipedia (public API, identified client, 2.5 s between calls).
-      # Finished tournaments come from the committed cache; the script skips itself when its data is under six days old.
+      # Daily Liquipedia refresh across two live patches, with the local M8 feed.
       - name: Refresh professional draft statistics
         continue-on-error: true
         timeout-minutes: 10

@@ -29,7 +29,7 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№3**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№4**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№1**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№1**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -80,7 +80,7 @@ S
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Хирару
 
@@ -402,7 +402,7 @@ S
 
 Стоит ли брать Хирару в текущей мете?
 
-Тир S, 3-е место из 134 героев и 1-е среди убийц. В турнирах за последний месяц Хирару берут или банят в 76,3% игр; в Мифической славе за 7 дней герой попадает в драфт 82,0% матчей (бан 66,0%) и выигрывает 46,7%.
+Тир S, 4-е место из 134 героев и 1-е среди убийц. По взвешенной статистике турниров Хирару берут или банят в 82,4% игр; в Мифической славе за 7 дней герой попадает в драфт 82,0% матчей (бан 66,0%) и выигрывает 46,7%.
 
 Какая сборка на Хирару лучшая?
 

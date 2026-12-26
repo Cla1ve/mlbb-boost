@@ -17,6 +17,8 @@
 :where([data-grade="A"], [data-tier="A"]) { --grade: #f0a24d; }
 :where([data-grade="B"], [data-tier="B"]) { --grade: #e6cf4f; }
 :where([data-grade="C"], [data-tier="C"]) { --grade: #6cc38a; }
+:where([data-grade="?"], [data-tier="?"]) { --grade: #abb3bf; }
+.tier-pending { align-self: center; padding: 4px; color: #abb3bf; font-size: .85rem; }
 :where([data-grade="D"], [data-tier="D"]) { --grade: #5b9bd5; }
 /* The site hides horizontal overflow on body, which makes body a scroll container and stops position: sticky.
    clip cuts the same overflow without that side effect, so the tab bar can stick under the header. */

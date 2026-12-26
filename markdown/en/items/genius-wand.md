@@ -46,14 +46,14 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/xavier.webp)Xavier53.6%](https://boostmlbb.ru/en/heroes/xavier.html#build)
 -   [![](/images/heroes/lunox.webp)Lunox54.2%](https://boostmlbb.ru/en/heroes/lunox.html#build)
--   [![](/images/heroes/eudora.webp)Eudora55.9%](https://boostmlbb.ru/en/heroes/eudora.html#build)
--   [![](/images/heroes/harley.webp)Harley48.1%](https://boostmlbb.ru/en/heroes/harley.html#build)
--   [![](/images/heroes/dori.webp)Dori51.1%](https://boostmlbb.ru/en/heroes/dori.html#build)
 -   [![](/images/heroes/mathilda.webp)Mathilda53.5%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/harley.webp)Harley48.1%](https://boostmlbb.ru/en/heroes/harley.html#build)
+-   [![](/images/heroes/eudora.webp)Eudora55.9%](https://boostmlbb.ru/en/heroes/eudora.html#build)
+-   [![](/images/heroes/dori.webp)Dori51.1%](https://boostmlbb.ru/en/heroes/dori.html#build)
+-   [![](/images/heroes/pharsa.webp)Pharsa51.4%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/kagura.webp)Kagura55.4%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita52.5%](https://boostmlbb.ru/en/heroes/kadita.html#build)
 -   [![](/images/heroes/odette.webp)Odette50.8%](https://boostmlbb.ru/en/heroes/odette.html#build)
--   [![](/images/heroes/pharsa.webp)Pharsa51.4%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.1%](https://boostmlbb.ru/en/heroes/gusion.html#build)
 -   [![](/images/heroes/joy.webp)Joy58.1%](https://boostmlbb.ru/en/heroes/joy.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon53.5%](https://boostmlbb.ru/en/heroes/aamon.html#build)
@@ -86,4 +86,4 @@ What does Genius Wand give?
 
 Which heroes build Genius Wand?
 
-It is in the popular ranked builds of 17 heroes, among them Xavier, Lunox, Eudora, Harley, Dori and Mathilda.
+It is in the popular ranked builds of 17 heroes, among them Xavier, Lunox, Mathilda, Harley, Eudora and Dori.

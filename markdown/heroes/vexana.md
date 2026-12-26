@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№124**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№127**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№31**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№29**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Вексану
 
@@ -420,7 +420,7 @@ D
 
 Стоит ли брать Вексану в текущей мете?
 
-Тир D, 124-е место из 134 героев и 31-е среди магов. В турнирах за последний месяц Вексану берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,1% матчей (бан 0,0%) и выигрывает 38,1%.
+Тир D, 127-е место из 134 героев и 31-е среди магов. По взвешенной статистике турниров Вексану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,1% матчей (бан 0,0%) и выигрывает 38,1%.
 
 Какая сборка на Вексану лучшая?
 

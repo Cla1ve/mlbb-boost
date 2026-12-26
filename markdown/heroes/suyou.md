@@ -29,10 +29,10 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№29**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№8**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№27**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№6**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№7**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№5**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ A
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ## Сборка на Су Ё
 
@@ -389,7 +389,7 @@ A
 
 Стоит ли брать Су Ё в текущей мете?
 
-Тир A, 29-е место из 134 героев и 8-е среди бойцов. В турнирах за последний месяц Су Ё берут или банят в 26,6% игр; в Мифической славе за 7 дней герой попадает в драфт 26,4% матчей (бан 3,5%) и выигрывает 49,8%.
+Тир A, 27-е место из 134 героев и 7-е среди бойцов. По взвешенной статистике турниров Су Ё берут или банят в 26,2% игр; в Мифической славе за 7 дней герой попадает в драфт 26,4% матчей (бан 3,5%) и выигрывает 49,8%.
 
 Какая сборка на Су Ё лучшая?
 

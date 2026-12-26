@@ -1,6 +1,6 @@
 ---
 title: "Best MLBB tanks: ranking for December 2026 | MLBB Boost"
-description: "Ranking of tanks in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Carmilla, Atlas and Uranus lead."
+description: "Ranking of tanks in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Carmilla, Belerick and Uranus lead."
 canonical: https://boostmlbb.ru/en/heroes/best-tank.html
 language: en
 ---
@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Carmilla, Atlas and Uranus lead the tanks right now. Carmilla wins 47.5% of Mythical Glory games over 7 days and is banned in 40.5% of them. The list has 25 heroes, 9 of them in tier S or A.
+Carmilla, Belerick and Uranus lead the tanks right now. Carmilla wins 47.5% of Mythical Glory games over 7 days and is banned in 40.5% of them. The list has 25 heroes, 8 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -71,35 +71,43 @@ Tank
 
 Petrify
 
-[![](/images/heroes/art/atlas.webp)](https://boostmlbb.ru/en/heroes/atlas.html)
+[![](/images/heroes/art/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html)
 
 2
 
-### [Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+### [Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 S
 
 Win rate
 
-53.8%
+45.1%
 
 Pick rate
 
-0.9%
+1.6%
 
 Ban rate
 
-7.4%
+28.0%
 
 [
 
-![](/images/mlbb/items/3206.webp)
+![](/images/mlbb/items/2212.webp)
 
-Dominance Ice
+Thunder Belt
 
 
 
-](https://boostmlbb.ru/en/items/dominance-ice.html)[
+](https://boostmlbb.ru/en/items/thunder-belt.html)[
+
+![](/images/mlbb/items/3204.webp)
+
+Oracle
+
+
+
+](https://boostmlbb.ru/en/items/oracle.html)[
 
 ![](/images/mlbb/items/3212.webp)
 
@@ -107,19 +115,11 @@ Chastise Pauldron
 
 
 
-](https://boostmlbb.ru/en/items/chastise-pauldron.html)[
+](https://boostmlbb.ru/en/items/chastise-pauldron.html)
 
-![](/images/mlbb/items/3203.webp)
+![](/images/mlbb/emblems/20008.webp)
 
-Antique Cuirass
-
-
-
-](https://boostmlbb.ru/en/items/antique-cuirass.html)
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
+Support
 
 ![](/images/mlbb/spells/20100.webp)
 
@@ -181,7 +181,7 @@ Revitalize
 
 ## All tanks ranked
 
-Mythical Glory, 7 days. “Pro”: the share of professional games over the last month in which the hero was picked or banned.
+Mythical Glory, 7 days. “Pro”: the weighted share of tournament games in which the hero was picked or banned.
 
 №
 
@@ -209,21 +209,21 @@ S
 
 40.5%
 
-66.3%
+65.9%
 
 2
 
-[![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+[![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 S
 
-53.8%
+45.1%
 
-0.9%
+1.6%
 
-7.4%
+28.0%
 
-79.5%
+67.3%
 
 3
 
@@ -237,13 +237,27 @@ S
 
 0.9%
 
-70.3%
+77.4%
 
 4
 
-[![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
+[![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
 S
+
+53.8%
+
+0.9%
+
+7.4%
+
+70.4%
+
+5
+
+[![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
+
+A
 
 48.5%
 
@@ -251,35 +265,21 @@ S
 
 2.2%
 
-68.7%
-
-5
-
-[![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
-
-A
-
-45.1%
-
-1.6%
-
-28.0%
-
-51.7%
+54.9%
 
 6
 
-[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
+[![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
 A
 
-49.0%
+48.8%
 
 0.5%
 
-11.4%
+0.5%
 
-55.5%
+41.2%
 
 7
 
@@ -293,7 +293,7 @@ A
 
 3.2%
 
-50.4%
+34.5%
 
 8
 
@@ -307,41 +307,27 @@ A
 
 26.5%
 
-27.9%
+23.7%
 
 9
 
-[![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
-
-A
-
-48.8%
-
-0.5%
-
-0.5%
-
-39.4%
-
-10
-
-[![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 
 B
 
-50.2%
+49.0%
 
-0.6%
+0.5%
 
-4.0%
+11.4%
 
-20.0%
+16.3%
 
-11
+10
 
 [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
-C
+B
 
 49.6%
 
@@ -349,9 +335,9 @@ C
 
 0.1%
 
-20.5%
+16.1%
 
-12
+11
 
 [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 
@@ -363,9 +349,9 @@ C
 
 17.9%
 
-2.1%
+5.0%
 
-13
+12
 
 [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
@@ -377,9 +363,9 @@ C
 
 4.3%
 
-1.1%
+7.0%
 
-14
+13
 
 [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
@@ -391,23 +377,23 @@ C
 
 4.4%
 
-0.9%
+0.8%
+
+14
+
+[![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+
+C
+
+50.2%
+
+0.6%
+
+4.0%
+
+11.0%
 
 15
-
-[![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
-
-D
-
-46.6%
-
-0.1%
-
-0.1%
-
-3.9%
-
-16
 
 [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
@@ -421,7 +407,7 @@ C
 
 —
 
-17
+16
 
 [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
@@ -433,7 +419,21 @@ D
 
 0.1%
 
-2.0%
+5.9%
+
+17
+
+[![](/images/heroes/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+
+D
+
+48.6%
+
+0.2%
+
+0.1%
+
+5.7%
 
 18
 
@@ -447,7 +447,7 @@ D
 
 0.2%
 
-1.1%
+1.5%
 
 19
 
@@ -461,9 +461,23 @@ D
 
 0.1%
 
-1.6%
+2.1%
 
 20
+
+[![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+
+D
+
+46.6%
+
+0.1%
+
+0.1%
+
+0.9%
+
+21
 
 [![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
@@ -475,21 +489,7 @@ D
 
 0.0%
 
-0.4%
-
-21
-
-[![](/images/heroes/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
-
-D
-
-48.6%
-
-0.2%
-
-0.1%
-
-—
+0.0%
 
 22
 
@@ -521,20 +521,6 @@ D
 
 24
 
-[![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
-
-D
-
-39.8%
-
-0.3%
-
-0.6%
-
-1.0%
-
-25
-
 [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
 
 D
@@ -545,7 +531,21 @@ D
 
 0.6%
 
+2.0%
+
+25
+
+[![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
+
+D
+
+39.8%
+
+0.3%
+
 0.6%
+
+1.3%
 
 ## What they build most
 
@@ -584,7 +584,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best tank in MLBB right now?
 
-Carmilla: tier S, 47.5% win rate, banned in 40.5% of Mythical Glory games over 7 days. Atlas and Uranus follow. Data as of 26 December 2026.
+Carmilla: tier S, 47.5% win rate, banned in 40.5% of Mythical Glory games over 7 days. Belerick and Uranus follow. Data as of 26 December 2026.
 
 Which of the tanks should a beginner pick?
 

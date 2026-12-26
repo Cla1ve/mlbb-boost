@@ -1,6 +1,6 @@
 ---
 title: "Глу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,21% побед, тир B."
+description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,21% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/gloo.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Глу
 
-B
+C
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роум
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№41**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№10**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№12**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№67**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№14**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№19**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Сборка на Глу
 
@@ -423,7 +423,7 @@ B
 
 Стоит ли брать Глу в текущей мете?
 
-Тир B, 41-е место из 134 героев и 10-е среди танков. В турнирах за последний месяц Глу берут или банят в 20,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 4,0%) и выигрывает 50,2%.
+Тир C, 67-е место из 134 героев и 14-е среди танков. По взвешенной статистике турниров Глу берут или банят в 11,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 4,0%) и выигрывает 50,2%.
 
 Какая сборка на Глу лучшая?
 

@@ -50,10 +50,10 @@ Wishing Lantern
 -   [![](/images/heroes/valir.webp)Валир58,8%](https://boostmlbb.ru/heroes/valir.html#build)
 -   [![](/images/heroes/selena.webp)Селена53,9%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/lylia.webp)Лилия52,0%](https://boostmlbb.ru/heroes/lylia.html#build)
--   [![](/images/heroes/zetian.webp)Цзэтянь56,3%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/yve.webp)Ив53,7%](https://boostmlbb.ru/heroes/yve.html#build)
--   [![](/images/heroes/cecilion.webp)Сесилион53,7%](https://boostmlbb.ru/heroes/cecilion.html#build)
+-   [![](/images/heroes/zetian.webp)Цзэтянь56,3%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/odette.webp)Одетта53,4%](https://boostmlbb.ru/heroes/odette.html#build)
+-   [![](/images/heroes/cecilion.webp)Сесилион53,7%](https://boostmlbb.ru/heroes/cecilion.html#build)
 -   [![](/images/heroes/cyclops.webp)Циклоп56,8%](https://boostmlbb.ru/heroes/cyclops.html#build)
 -   [![](/images/heroes/aurora.webp)Аврора53,4%](https://boostmlbb.ru/heroes/aurora.html#build)
 -   [![](/images/heroes/nana.webp)Нана50,5%](https://boostmlbb.ru/heroes/nana.html#build)
@@ -82,4 +82,4 @@ Wishing Lantern
 
 Каким героям собирать предмет «Фонарь желаний»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Ксавьер, Валир, Селена, Лилия, Цзэтянь и Ив.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Ксавьер, Валир, Селена, Лилия, Ив и Цзэтянь.

@@ -1,6 +1,6 @@
 ---
 title: "Кимми MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 48,23% побед, тир A."
+description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 48,23% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/kimmy.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Кимми
 
-A
+C
 
 ![](/images/mlbb/filters/mage.webp)Маг![](/images/mlbb/filters/marksman.webp)Стрелок![](/images/mlbb/filters/gold.webp)Линия золота![](/images/mlbb/filters/mid.webp)Средняя линия
 
@@ -29,10 +29,10 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№26**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№3**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
--   [**№8**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№6**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№44**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№6**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№13**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№12**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Кимми
 
@@ -375,7 +375,7 @@ A
 
 Стоит ли брать Кимми в текущей мете?
 
-Тир A, 26-е место из 134 героев и 8-е среди магов. В турнирах за последний месяц Кимми берут или банят в 38,1% игр; в Мифической славе за 7 дней герой попадает в драфт 6,7% матчей (бан 0,3%) и выигрывает 48,2%.
+Тир C, 44-е место из 134 героев и 13-е среди магов. По взвешенной статистике турниров Кимми берут или банят в 15,4% игр; в Мифической славе за 7 дней герой попадает в драфт 6,7% матчей (бан 0,3%) и выигрывает 48,2%.
 
 Какая сборка на Кимми лучшая?
 

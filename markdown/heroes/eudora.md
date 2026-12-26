@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№31**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№38**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№11**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№9**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Сборка на Эйдору
 
@@ -435,7 +435,7 @@ B
 
 Стоит ли брать Эйдору в текущей мете?
 
-Тир B, 31-е место из 134 героев и 11-е среди магов. В турнирах за последний месяц Эйдору берут или банят в 28,6% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 3,4%) и выигрывает 48,3%.
+Тир B, 38-е место из 134 героев и 11-е среди магов. По взвешенной статистике турниров Эйдору берут или банят в 17,5% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 3,4%) и выигрывает 48,3%.
 
 Какая сборка на Эйдору лучшая?
 

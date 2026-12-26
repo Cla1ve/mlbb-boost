@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#72**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#73**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#14**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#17**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#18**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -427,7 +427,7 @@ Assassin and mage, played in the Mid Lane.
 
 Is Kadita strong in the current meta?
 
-Tier D, #72 of 134 heroes and #14 among assassins. In professional games over the last month Kadita is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 14.9% of matches (banned in 1.8%) and wins 51.9%.
+Tier D, #73 of 134 heroes and #17 among assassins. In weighted tournament drafts Kadita is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.9% of matches (banned in 1.8%) and wins 51.9%.
 
 What is the best build for Kadita?
 

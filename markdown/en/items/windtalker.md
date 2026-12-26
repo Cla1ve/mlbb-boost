@@ -1,6 +1,6 @@
 ---
 title: "Windtalker MLBB: 1,880 gold, recipe and effect | MLBB Boost"
-description: "Windtalker in Mobile Legends: 1,880 gold, +35% Attack Speed, +20% Crit Chance, +20 Movement Speed. Builds from Rogue Meteor and Knife. Built by Melissa, Argus and Miya."
+description: "Windtalker in Mobile Legends: 1,880 gold, +35% Attack Speed, +20% Crit Chance, +20 Movement Speed. Builds from Rogue Meteor and Knife."
 canonical: https://boostmlbb.ru/en/items/windtalker.html
 language: en
 ---
@@ -46,8 +46,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/melissa.webp)Melissa63.0%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/argus.webp)Argus63.4%](https://boostmlbb.ru/en/heroes/argus.html#build)
--   [![](/images/heroes/miya.webp)Miya56.0%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa56.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/miya.webp)Miya56.0%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/wanwan.webp)Wanwan54.0%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
 -   [![](/images/heroes/roger.webp)Roger55.5%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/natan.webp)Natan55.8%](https://boostmlbb.ru/en/heroes/natan.html#build)
@@ -81,4 +81,4 @@ What does Windtalker give?
 
 Which heroes build Windtalker?
 
-It is in the popular ranked builds of 12 heroes, among them Melissa, Argus, Miya, Popol and Kupa, Wanwan and Roger.
+It is in the popular ranked builds of 12 heroes, among them Melissa, Argus, Popol and Kupa, Miya, Wanwan and Roger.

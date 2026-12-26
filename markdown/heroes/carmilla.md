@@ -29,7 +29,7 @@ S
 
 Мифическая слава, 7 дней
 
--   [**№5**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№7**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№1**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№3**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -80,7 +80,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Сборка на Кармиллу
 
@@ -357,11 +357,11 @@ S
 
 Какая роль и линия у Кармиллы?
 
-Танк и поддержка, играет в роуме. В турнирах героя ставят ещё и на линии опыта (31%) — доля от всех выходов героя за 60 дней.
+Танк и поддержка, играет в роуме. В турнирах героя ставят ещё и на линии опыта (32%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Кармиллу в текущей мете?
 
-Тир S, 5-е место из 134 героев и 1-е среди танков. В турнирах за последний месяц Кармиллу берут или банят в 66,3% игр; в Мифической славе за 7 дней герой попадает в драфт 56,6% матчей (бан 40,5%) и выигрывает 47,5%.
+Тир S, 7-е место из 134 героев и 1-е среди танков. По взвешенной статистике турниров Кармиллу берут или банят в 65,9% игр; в Мифической славе за 7 дней герой попадает в драфт 56,6% матчей (бан 40,5%) и выигрывает 47,5%.
 
 Какая сборка на Кармиллу лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Маша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 49,04% побед, тир A."
+description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 49,04% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/masha.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Маша
 
-A
+B
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роумв турнирах
 
@@ -29,10 +29,10 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№12**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№4**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№6**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№6**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№36**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№9**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№11**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -81,7 +81,7 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 ## Сборка на Машу
 
@@ -392,11 +392,11 @@ A
 
 Какая роль и линия у Маши?
 
-Танк и боец, играет на линии опыта. В турнирах героя ставят ещё и в роуме (82%) — доля от всех выходов героя за 60 дней.
+Танк и боец, играет на линии опыта. В турнирах героя ставят ещё и в роуме (83%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Машу в текущей мете?
 
-Тир A, 12-е место из 134 героев и 6-е среди танков. В турнирах за последний месяц Машу берут или банят в 55,5% игр; в Мифической славе за 7 дней герой попадает в драфт 15,9% матчей (бан 11,4%) и выигрывает 49,0%.
+Тир B, 36-е место из 134 героев и 9-е среди танков. По взвешенной статистике турниров Машу берут или банят в 16,3% игр; в Мифической славе за 7 дней герой попадает в драфт 15,9% матчей (бан 11,4%) и выигрывает 49,0%.
 
 Какая сборка на Машу лучшая?
 

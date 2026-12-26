@@ -48,14 +48,14 @@ Genius Wand
 
 -   [![](/images/heroes/xavier.webp)Ксавьер53,6%](https://boostmlbb.ru/heroes/xavier.html#build)
 -   [![](/images/heroes/lunox.webp)Люнокс54,2%](https://boostmlbb.ru/heroes/lunox.html#build)
--   [![](/images/heroes/eudora.webp)Эйдора55,9%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/harley.webp)Харли48,1%](https://boostmlbb.ru/heroes/harley.html#build)
--   [![](/images/heroes/dori.webp)Дори51,1%](https://boostmlbb.ru/heroes/dori.html#build)
 -   [![](/images/heroes/mathilda.webp)Матильда53,5%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/harley.webp)Харли48,1%](https://boostmlbb.ru/heroes/harley.html#build)
+-   [![](/images/heroes/eudora.webp)Эйдора55,9%](https://boostmlbb.ru/heroes/eudora.html#build)
+-   [![](/images/heroes/dori.webp)Дори51,1%](https://boostmlbb.ru/heroes/dori.html#build)
+-   [![](/images/heroes/pharsa.webp)Фаша51,4%](https://boostmlbb.ru/heroes/pharsa.html#build)
 -   [![](/images/heroes/kagura.webp)Кагура55,4%](https://boostmlbb.ru/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Кадита52,5%](https://boostmlbb.ru/heroes/kadita.html#build)
 -   [![](/images/heroes/odette.webp)Одетта50,8%](https://boostmlbb.ru/heroes/odette.html#build)
--   [![](/images/heroes/pharsa.webp)Фаша51,4%](https://boostmlbb.ru/heroes/pharsa.html#build)
 -   [![](/images/heroes/gusion.webp)Госсен55,1%](https://boostmlbb.ru/heroes/gusion.html#build)
 -   [![](/images/heroes/joy.webp)Джой58,1%](https://boostmlbb.ru/heroes/joy.html#build)
 -   [![](/images/heroes/aamon.webp)Эймон53,5%](https://boostmlbb.ru/heroes/aamon.html#build)
@@ -88,4 +88,4 @@ Genius Wand
 
 Каким героям собирать предмет «Палочка гения»?
 
-Предмет есть в популярных сборках 17 героев в рейтинге, среди них Ксавьер, Люнокс, Эйдора, Харли, Дори и Матильда.
+Предмет есть в популярных сборках 17 героев в рейтинге, среди них Ксавьер, Люнокс, Матильда, Харли, Эйдора и Дори.

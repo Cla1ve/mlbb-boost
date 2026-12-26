@@ -49,11 +49,11 @@ Berserker's Fury
 
 -   [![](/images/heroes/bruno.webp)Бруно63,3%](https://boostmlbb.ru/heroes/bruno.html#build)
 -   [![](/images/heroes/melissa.webp)Мелисса63,0%](https://boostmlbb.ru/heroes/melissa.html#build)
--   [![](/images/heroes/argus.webp)Аргус62,8%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/lesley.webp)Лесли56,8%](https://boostmlbb.ru/heroes/lesley.html#build)
--   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
+-   [![](/images/heroes/argus.webp)Аргус62,8%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/ling.webp)Линг58,6%](https://boostmlbb.ru/heroes/ling.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа56,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/natalia.webp)Наталья56,3%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/roger.webp)Роджер56,3%](https://boostmlbb.ru/heroes/roger.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,5%](https://boostmlbb.ru/heroes/irithel.html#build)
@@ -101,4 +101,4 @@ Berserker's Fury
 
 Каким героям собирать предмет «Ярость берсерка»?
 
-Предмет есть в популярных сборках 12 героев в рейтинге, среди них Бруно, Мелисса, Аргус, Лесли, Мия и Линг.
+Предмет есть в популярных сборках 12 героев в рейтинге, среди них Бруно, Мелисса, Лесли, Аргус, Линг и Пополь и Купа.

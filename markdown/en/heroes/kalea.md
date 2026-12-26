@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#4**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#3**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#2**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#2**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## Kalea build
 
@@ -475,7 +475,7 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #4 of 134 heroes and #2 among fighters. In professional games over the last month Kalea is picked or banned in 84.2% of them; at Mythical Glory over 7 days the hero is in the draft of 59.8% of matches (banned in 47.0%) and wins 57.9%.
+Tier S, #3 of 134 heroes and #2 among fighters. In weighted tournament drafts Kalea is picked or banned in 100.0% of them; at Mythical Glory over 7 days the hero is in the draft of 59.8% of matches (banned in 47.0%) and wins 57.9%.
 
 What is the best build for Kalea?
 

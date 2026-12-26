@@ -662,8 +662,8 @@ A
 Сложность от 80 из 100 по шкале игры.
 
 1.  [![](/images/heroes/fanny.webp)Фанни100](https://boostmlbb.ru/heroes/fanny.html)
-2.  [![](/images/heroes/paquito.webp)Пакито90](https://boostmlbb.ru/heroes/paquito.html)
-3.  [![](/images/heroes/lunox.webp)Люнокс90](https://boostmlbb.ru/heroes/lunox.html)
+2.  [![](/images/heroes/lunox.webp)Люнокс90](https://boostmlbb.ru/heroes/lunox.html)
+3.  [![](/images/heroes/paquito.webp)Пакито90](https://boostmlbb.ru/heroes/paquito.html)
 4.  [![](/images/heroes/kagura.webp)Кагура90](https://boostmlbb.ru/heroes/kagura.html)
 5.  [![](/images/heroes/joy.webp)Джой90](https://boostmlbb.ru/heroes/joy.html)
 6.  [![](/images/heroes/natalia.webp)Наталья90](https://boostmlbb.ru/heroes/natalia.html)
@@ -690,4 +690,4 @@ A
 
 Каких героев лучше не брать в начале?
 
-Тех, у кого сложность от 80 из 100: сейчас таких 12, среди них Фанни, Пакито, Люнокс и Кагура.
+Тех, у кого сложность от 80 из 100: сейчас таких 12, среди них Фанни, Люнокс, Пакито и Кагура.

@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№56**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№9**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№49**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№8**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№10**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -350,7 +350,7 @@ C
 
 Стоит ли брать Лесли в текущей мете?
 
-Тир C, 56-е место из 134 героев и 10-е среди убийц. В турнирах за последний месяц Лесли берут или банят в 6,9% игр; в Мифической славе за 7 дней герой попадает в драфт 16,3% матчей (бан 4,0%) и выигрывает 49,1%.
+Тир C, 49-е место из 134 героев и 10-е среди убийц. По взвешенной статистике турниров Лесли берут или банят в 8,4% игр; в Мифической славе за 7 дней герой попадает в драфт 16,3% матчей (бан 4,0%) и выигрывает 49,1%.
 
 Какая сборка на Лесли лучшая?
 

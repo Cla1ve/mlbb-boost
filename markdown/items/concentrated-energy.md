@@ -1,6 +1,6 @@
 ---
 title: "Концентрированная энергия в MLBB: цена 2020, сборка и эффект"
-description: "Концентрированная энергия (Concentrated Energy) в Mobile Legends: 2 020 золота, +20% гибридный вампиризм, +75 магическая сила, +400 ОЗ. Собирают Алиса, Кимми и Харли."
+description: "Концентрированная энергия (Concentrated Energy) в Mobile Legends: 2 020 золота, +20% гибридный вампиризм, +75 магическая сила, +400 ОЗ. Собирают Алиса, Харли и Гатоткача."
 canonical: https://boostmlbb.ru/items/concentrated-energy.html
 language: ru
 ---
@@ -48,9 +48,9 @@ Concentrated Energy
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/alice.webp)Алиса56,6%](https://boostmlbb.ru/heroes/alice.html#build)
--   [![](/images/heroes/kimmy.webp)Кимми54,8%](https://boostmlbb.ru/heroes/kimmy.html#build)
 -   [![](/images/heroes/harley.webp)Харли43,3%](https://boostmlbb.ru/heroes/harley.html#build)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача53,7%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/kimmy.webp)Кимми54,8%](https://boostmlbb.ru/heroes/kimmy.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра58,1%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/joy.webp)Джой58,1%](https://boostmlbb.ru/heroes/joy.html#build)
 -   [![](/images/heroes/cyclops.webp)Циклоп57,7%](https://boostmlbb.ru/heroes/cyclops.html#build)
@@ -93,4 +93,4 @@ Concentrated Energy
 
 Каким героям собирать предмет «Концентрированная энергия»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Алиса, Кимми, Харли, Гатоткача, Гвиневра и Джой.
+Предмет есть в популярных сборках 11 героев в рейтинге, среди них Алиса, Харли, Гатоткача, Кимми, Гвиневра и Джой.

@@ -53,23 +53,23 @@ Parts cost 1,600, assembly adds 450 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/freya.webp)Freya58.7%](https://boostmlbb.ru/en/heroes/freya.html#build)
--   [![](/images/heroes/masha.webp)Masha59.6%](https://boostmlbb.ru/en/heroes/masha.html#build)
--   [![](/images/heroes/obsidia.webp)Obsidia56.0%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
 -   [![](/images/heroes/melissa.webp)Melissa63.0%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/claude.webp)Claude54.2%](https://boostmlbb.ru/en/heroes/claude.html#build)
+-   [![](/images/heroes/masha.webp)Masha59.6%](https://boostmlbb.ru/en/heroes/masha.html#build)
 -   [![](/images/heroes/argus.webp)Argus63.4%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/moskov.webp)Moskov56.9%](https://boostmlbb.ru/en/heroes/moskov.html#build)
--   [![](/images/heroes/hanabi.webp)Hanabi58.2%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
 -   [![](/images/heroes/ixia.webp)Ixia53.0%](https://boostmlbb.ru/en/heroes/ixia.html#build)
--   [![](/images/heroes/miya.webp)Miya55.7%](https://boostmlbb.ru/en/heroes/miya.html#build)
+-   [![](/images/heroes/hanabi.webp)Hanabi58.2%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa54.6%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/miya.webp)Miya55.7%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar59.0%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
+-   [![](/images/heroes/obsidia.webp)Obsidia56.0%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
 -   [![](/images/heroes/helcurt.webp)Helcurt53.5%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
 -   [![](/images/heroes/wanwan.webp)Wanwan54.0%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
--   [![](/images/heroes/thamuz.webp)Thamuz55.4%](https://boostmlbb.ru/en/heroes/thamuz.html#build)
--   [![](/images/heroes/hanzo.webp)Hanzo57.3%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 -   [![](/images/heroes/karrie.webp)Karrie55.7%](https://boostmlbb.ru/en/heroes/karrie.html#build)
+-   [![](/images/heroes/thamuz.webp)Thamuz55.4%](https://boostmlbb.ru/en/heroes/thamuz.html#build)
 -   [![](/images/heroes/sun.webp)Sun55.7%](https://boostmlbb.ru/en/heroes/sun.html#build)
+-   [![](/images/heroes/hanzo.webp)Hanzo57.3%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 -   [![](/images/heroes/zilong.webp)Zilong50.4%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Story
@@ -96,4 +96,4 @@ What does Corrosion Scythe give?
 
 Which heroes build Corrosion Scythe?
 
-It is in the popular ranked builds of 19 heroes, among them Freya, Masha, Obsidia, Melissa, Claude and Argus.
+It is in the popular ranked builds of 19 heroes, among them Freya, Melissa, Claude, Masha, Argus and Moskov.

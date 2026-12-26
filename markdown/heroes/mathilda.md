@@ -1,6 +1,6 @@
 ---
 title: "Матильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 48,94% побед, тир C."
+description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 48,94% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Матильда
 
-C
+B
 
 ![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№51**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№9**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№15**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№31**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№7**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№7**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -385,7 +385,7 @@ C
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир C, 51-е место из 134 героев и 9-е среди убийц. В турнирах за последний месяц Матильду берут или банят в 13,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 2,8%) и выигрывает 48,9%.
+Тир B, 31-е место из 134 героев и 7-е среди убийц. По взвешенной статистике турниров Матильду берут или банят в 24,3% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 2,8%) и выигрывает 48,9%.
 
 Какая сборка на Матильду лучшая?
 

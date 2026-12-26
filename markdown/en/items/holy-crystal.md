@@ -47,9 +47,9 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/dori.webp)Dori51.1%](https://boostmlbb.ru/en/heroes/dori.html#build)
 -   [![](/images/heroes/harith.webp)Harith55.7%](https://boostmlbb.ru/en/heroes/harith.html#build)
 -   [![](/images/heroes/novaria.webp)Novaria53.2%](https://boostmlbb.ru/en/heroes/novaria.html#build)
+-   [![](/images/heroes/pharsa.webp)Pharsa51.4%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita57.3%](https://boostmlbb.ru/en/heroes/kadita.html#build)
 -   [![](/images/heroes/odette.webp)Odette54.2%](https://boostmlbb.ru/en/heroes/odette.html#build)
--   [![](/images/heroes/pharsa.webp)Pharsa51.4%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.1%](https://boostmlbb.ru/en/heroes/gusion.html#build)
 -   [![](/images/heroes/joy.webp)Joy58.1%](https://boostmlbb.ru/en/heroes/joy.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon53.5%](https://boostmlbb.ru/en/heroes/aamon.html#build)
@@ -92,4 +92,4 @@ What does Holy Crystal give?
 
 Which heroes build Holy Crystal?
 
-It is in the popular ranked builds of 13 heroes, among them Dori, Harith, Novaria, Kadita, Odette and Pharsa.
+It is in the popular ranked builds of 13 heroes, among them Dori, Harith, Novaria, Pharsa, Kadita and Odette.

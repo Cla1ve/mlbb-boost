@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№20**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№5**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№3**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№13**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№2**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№2**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Сборка на Валира
 
@@ -412,7 +412,7 @@ A
 
 Стоит ли брать Валира в текущей мете?
 
-Тир A, 20-е место из 134 героев и 5-е среди магов. В турнирах за последний месяц Валира берут или банят в 39,5% игр; в Мифической славе за 7 дней герой попадает в драфт 13,5% матчей (бан 4,8%) и выигрывает 49,1%.
+Тир A, 13-е место из 134 героев и 2-е среди магов. По взвешенной статистике турниров Валира берут или банят в 54,3% игр; в Мифической славе за 7 дней герой попадает в драфт 13,5% матчей (бан 4,8%) и выигрывает 49,1%.
 
 Какая сборка на Валира лучшая?
 

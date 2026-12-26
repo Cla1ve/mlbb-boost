@@ -1,6 +1,6 @@
 ---
 title: "Обсидия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 41,47% побед, тир A."
+description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 41,47% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/obsidia.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Обсидия
 
-A
+D
 
 ![](/images/mlbb/filters/marksman.webp)Стрелок![](/images/mlbb/filters/gold.webp)Линия золота
 
@@ -29,8 +29,8 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№22**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№2**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№98**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№17**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -465,7 +465,7 @@ A
 
 Стоит ли брать Обсидию в текущей мете?
 
-Тир A, 22-е место из 134 героев и 2-е среди стрелков. В турнирах за последний месяц Обсидию берут или банят в 31,9% игр; в Мифической славе за 7 дней герой попадает в драфт 25,3% матчей (бан 11,7%) и выигрывает 41,5%.
+Тир D, 98-е место из 134 героев и 17-е среди стрелков. По взвешенной статистике турниров Обсидию берут или банят в 2,5% игр; в Мифической славе за 7 дней герой попадает в драфт 25,3% матчей (бан 11,7%) и выигрывает 41,5%.
 
 Какая сборка на Обсидию лучшая?
 

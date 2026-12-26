@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Freya, Kalea and Aulus lead the fighters right now. Freya wins 57.8% of Mythical Glory games over 7 days and is banned in 55.0% of them. The list has 44 heroes, 8 of them in tier S or A.
+Freya, Kalea and Aulus lead the fighters right now. Freya wins 57.8% of Mythical Glory games over 7 days and is banned in 55.0% of them. The list has 44 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -181,7 +181,7 @@ Vengeance
 
 ## All fighters ranked
 
-Mythical Glory, 7 days. “Pro”: the share of professional games over the last month in which the hero was picked or banned.
+Mythical Glory, 7 days. “Pro”: the weighted share of tournament games in which the hero was picked or banned.
 
 №
 
@@ -209,7 +209,7 @@ S
 
 55.0%
 
-95.2%
+99.5%
 
 2
 
@@ -223,7 +223,7 @@ S
 
 47.0%
 
-84.2%
+100.0%
 
 3
 
@@ -237,51 +237,9 @@ S
 
 4.7%
 
-78.9%
+84.9%
 
 4
-
-[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
-
-A
-
-49.0%
-
-0.5%
-
-11.4%
-
-55.5%
-
-5
-
-[![](/images/heroes/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
-
-A
-
-48.9%
-
-1.3%
-
-2.0%
-
-53.8%
-
-6
-
-[![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
-
-A
-
-48.8%
-
-0.5%
-
-0.5%
-
-39.4%
-
-7
 
 [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
 
@@ -293,9 +251,37 @@ A
 
 24.3%
 
-27.7%
+51.6%
 
-8
+5
+
+[![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+
+A
+
+48.8%
+
+0.5%
+
+0.5%
+
+41.2%
+
+6
+
+[![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+
+A
+
+48.5%
+
+1.3%
+
+1.7%
+
+38.0%
+
+7
 
 [![](/images/heroes/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)
 
@@ -307,37 +293,9 @@ A
 
 3.5%
 
-26.6%
+26.2%
 
-9
-
-[![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
-
-B
-
-48.5%
-
-1.3%
-
-1.7%
-
-26.4%
-
-10
-
-[![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
-
-B
-
-45.8%
-
-0.3%
-
-0.1%
-
-26.9%
-
-11
+8
 
 [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
@@ -349,41 +307,41 @@ B
 
 1.2%
 
-19.0%
+32.5%
 
-12
+9
 
-[![](/images/heroes/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
 
 B
 
-48.8%
+48.9%
 
-1.0%
+1.3%
 
-1.0%
+2.0%
 
-15.7%
+24.9%
 
-13
+10
 
-[![](/images/heroes/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
+[![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
 
-C
+B
 
-46.6%
+49.0%
 
-0.7%
+0.5%
 
-0.4%
+11.4%
 
-14.3%
+16.3%
 
-14
+11
 
 [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
-C
+B
 
 49.6%
 
@@ -391,21 +349,63 @@ C
 
 0.1%
 
-20.5%
+16.1%
 
-15
+12
 
-[![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
+[![](/images/heroes/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 C
 
-50.4%
+45.7%
 
-2.1%
+1.0%
 
-8.4%
+5.3%
 
-2.3%
+11.3%
+
+13
+
+[![](/images/heroes/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+
+C
+
+48.8%
+
+1.0%
+
+1.0%
+
+9.8%
+
+14
+
+[![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+
+C
+
+53.2%
+
+1.3%
+
+4.3%
+
+7.0%
+
+15
+
+[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+
+C
+
+52.5%
+
+1.0%
+
+1.5%
+
+9.8%
 
 16
 
@@ -419,79 +419,51 @@ C
 
 13.6%
 
-0.3%
+—
 
 17
 
-[![](/images/heroes/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+[![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 C
 
-45.7%
+50.4%
 
-1.0%
+2.1%
 
-5.3%
-
-5.8%
-
-18
-
-[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
-
-C
-
-52.5%
-
-1.0%
-
-1.5%
-
-7.2%
-
-19
-
-[![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
-
-C
-
-53.2%
-
-1.3%
-
-4.3%
+8.4%
 
 1.1%
 
-20
+18
 
-[![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
+[![](/images/heroes/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)
 
 C
 
-46.9%
+46.6%
 
-0.3%
+0.7%
+
+0.4%
+
+8.0%
+
+19
+
+[![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
+
+C
+
+49.4%
+
+0.6%
 
 0.2%
 
-5.9%
+5.6%
 
-21
-
-[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
-
-C
-
-46.2%
-
-0.3%
-
-0.1%
-
-3.2%
-
-22
+20
 
 [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
@@ -503,9 +475,23 @@ D
 
 0.8%
 
-1.9%
+3.6%
 
-23
+21
+
+[![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+
+D
+
+45.8%
+
+0.3%
+
+0.1%
+
+4.3%
+
+22
 
 [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
@@ -519,21 +505,63 @@ D
 
 2.2%
 
-24
+23
 
-[![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
+[![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 D
 
-49.4%
+46.9%
 
-0.6%
+0.3%
 
 0.2%
 
-1.1%
+1.2%
+
+24
+
+[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+
+D
+
+45.4%
+
+0.2%
+
+0.2%
+
+1.5%
 
 25
+
+[![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+
+D
+
+41.4%
+
+0.1%
+
+0.1%
+
+2.1%
+
+26
+
+[![](/images/heroes/leomord.webp)Leomord](https://boostmlbb.ru/en/heroes/leomord.html)
+
+D
+
+46.2%
+
+0.3%
+
+0.1%
+
+1.2%
+
+27
 
 [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 
@@ -547,63 +575,7 @@ D
 
 —
 
-26
-
-[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
-
-D
-
-45.4%
-
-0.2%
-
-0.2%
-
-1.1%
-
-27
-
-[![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
-
-D
-
-41.4%
-
-0.1%
-
-0.1%
-
-1.6%
-
 28
-
-[![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
-
-D
-
-37.0%
-
-0.1%
-
-0.0%
-
-1.3%
-
-29
-
-[![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
-
-D
-
-44.0%
-
-0.1%
-
-0.0%
-
-1.2%
-
-30
 
 [![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 
@@ -615,9 +587,9 @@ D
 
 0.2%
 
-0.5%
+0.7%
 
-31
+29
 
 [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 
@@ -631,7 +603,7 @@ D
 
 —
 
-32
+30
 
 [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
@@ -645,7 +617,7 @@ D
 
 —
 
-33
+31
 
 [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
 
@@ -659,7 +631,7 @@ D
 
 —
 
-34
+32
 
 [![](/images/heroes/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)
 
@@ -671,23 +643,23 @@ D
 
 0.0%
 
-0.4%
+0.0%
 
-35
+33
 
-[![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
+[![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 D
 
-45.0%
+44.0%
 
-0.3%
+0.1%
 
-0.3%
+0.0%
 
-0.9%
+0.2%
 
-36
+34
 
 [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
@@ -701,7 +673,7 @@ D
 
 —
 
-37
+35
 
 [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
 
@@ -715,21 +687,7 @@ D
 
 —
 
-38
-
-[![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
-
-D
-
-43.9%
-
-0.2%
-
-0.1%
-
-0.9%
-
-39
+36
 
 [![](/images/heroes/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
 
@@ -743,21 +701,35 @@ D
 
 —
 
-40
+37
 
-[![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
+[![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 D
 
-30.4%
-
-0.1%
-
-0.1%
+43.9%
 
 0.2%
 
-41
+0.1%
+
+0.1%
+
+38
+
+[![](/images/heroes/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)
+
+D
+
+45.0%
+
+0.3%
+
+0.3%
+
+0.1%
+
+39
 
 [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
@@ -769,9 +741,9 @@ D
 
 14.9%
 
-0.1%
+—
 
-42
+40
 
 [![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
 
@@ -783,9 +755,23 @@ D
 
 0.1%
 
+—
+
+41
+
+[![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+
+D
+
+37.0%
+
+0.1%
+
 0.0%
 
-43
+—
+
+42
 
 [![](/images/heroes/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
 
@@ -799,7 +785,7 @@ D
 
 —
 
-44
+43
 
 [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 
@@ -810,6 +796,20 @@ D
 0.2%
 
 0.3%
+
+—
+
+44
+
+[![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
+
+D
+
+30.4%
+
+0.1%
+
+0.1%
 
 —
 
