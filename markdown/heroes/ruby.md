@@ -1,6 +1,6 @@
 ---
 title: "Руби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 49,50% побед, тир D."
+description: "Руби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Руби. Боец, 49,41% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ruby.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,5%
+49,4%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№81**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№23**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№84**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№24**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,19 +59,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Руби[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
--   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -313,7 +313,7 @@ D
 
 ### Кто контрит Руби
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### Кого контрит Руби
 
@@ -360,7 +360,7 @@ D
 
 Кто контрит Руби в MLBB?
 
-За последние 30 дней Руби чаще всего обыгрывают Сан, Глу, Карина, Аргус и Люнокс.
+За последние 30 дней Руби чаще всего обыгрывают Глу, Сан, Карина, Аргус и Джой.
 
 Как играть за Руби?
 
@@ -368,7 +368,7 @@ D
 
 Какой процент побед у Руби сейчас?
 
-49,50% в Мифической славе за последние 7 дней и 49,96% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+49,41% в Мифической славе за последние 7 дней и 50,01% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Руби?
 
@@ -376,7 +376,7 @@ D
 
 Стоит ли брать Руби в текущей мете?
 
-Тир D, 81-е место из 134 героев и 23-е среди бойцов. В турнирах за последний месяц Руби берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 6,6% матчей (бан 0,2%) и выигрывает 49,5%.
+Тир D, 84-е место из 134 героев и 24-е среди бойцов. В турнирах за последний месяц Руби берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 6,6% матчей (бан 0,2%) и выигрывает 49,4%.
 
 Какая сборка на Руби лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Harith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harith in Mobile Legends: ranked build, skill combos, how to play and who counters Harith. Mage, 51.13% win rate, tier C."
+description: "Harith in Mobile Legends: ranked build, skill combos, how to play and who counters Harith. Mage, 52.19% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/harith.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.1%
+52.2%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-0.2%
+0.1%
 
 Mythical Glory, 7 days
 
--   [**#56**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#17**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.8%**![](/images/ranks/Epic.webp)Epic
-2.  **49.7%**![](/images/ranks/Legend.webp)Legend
-3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **49.6%**![](/images/ranks/Legend.webp)Legend
+3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **47.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Harith[All counters](https://boostmlbb.ru/#draft)
@@ -325,7 +325,7 @@ Harith has been crowding out other Marksmen in the Gold Lane. To address this, h
 
 ### Who Harith counters
 
-[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
 ### Best teammates for Harith
 
@@ -368,7 +368,7 @@ Level "Synchro Fission" first and take the ultimate whenever it is available. St
 
 What is Harith’s win rate right now?
 
-51.13% at Mythical Glory over the last 7 days and 48.50% across all ranks over 30 days, as of 24 December 2026.
+52.19% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Harith play?
 
@@ -376,7 +376,7 @@ Mage, played in the Gold Lane.
 
 Is Harith strong in the current meta?
 
-Tier C, #56 of 134 heroes and #17 among mages. In professional games over the last month Harith is picked or banned in 9.5% of them; at Mythical Glory over 7 days the hero is in the draft of 5.1% of matches (banned in 0.2%) and wins 51.1%.
+Tier C, #57 of 134 heroes and #16 among mages. In professional games over the last month Harith is picked or banned in 9.5% of them; at Mythical Glory over 7 days the hero is in the draft of 4.8% of matches (banned in 0.1%) and wins 52.2%.
 
 What is the best build for Harith?
 

@@ -1,6 +1,6 @@
 ---
 title: "Вэйл MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 45,35% побед, тир D."
+description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 46,06% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/vale.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,4%
+46,1%
 
 Выбор
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Вэйла
 
@@ -303,7 +303,7 @@ D
 
 ### Кого контрит Вэйл
 
-[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### С кем Вэйл выигрывает чаще
 
@@ -348,7 +348,7 @@ D
 
 Какой процент побед у Вэйла сейчас?
 
-45,35% в Мифической славе за последние 7 дней и 50,03% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+46,06% в Мифической славе за последние 7 дней и 50,01% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Вэйла?
 
@@ -356,7 +356,7 @@ D
 
 Стоит ли брать Вэйла в текущей мете?
 
-Тир D, 116-е место из 134 героев и 29-е среди магов. В турнирах за последний месяц Вэйла берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,9% матчей (бан 0,0%) и выигрывает 45,4%.
+Тир D, 116-е место из 134 героев и 29-е среди магов. В турнирах за последний месяц Вэйла берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,0% матчей (бан 0,0%) и выигрывает 46,1%.
 
 Какая сборка на Вэйла лучшая?
 

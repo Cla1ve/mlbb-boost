@@ -1,6 +1,6 @@
 ---
 title: "Кусака MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 45,21% побед, тир D."
+description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 45,72% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/jawhead.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,2%
+45,7%
 
 Выбор
 
@@ -30,8 +30,8 @@ D
 Мифическая слава, 7 дней
 
 -   [**№112**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№35**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№33**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№32**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,8 +70,8 @@ D
 
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
--   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -295,7 +295,7 @@ D
 
 ### Кто контрит Кусаку
 
-[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Кого контрит Кусака
 
@@ -336,7 +336,7 @@ D
 
 Кто контрит Кусаку в MLBB?
 
-За последние 30 дней Кусаку чаще всего обыгрывают Зилонг, Нолан, Арлотт, Сабер и Хелкарт.
+За последние 30 дней Кусаку чаще всего обыгрывают Зилонг, Нолан, Сабер, Арлотт и Хелкарт.
 
 Как играть за Кусаку?
 
@@ -344,7 +344,7 @@ D
 
 Какой процент побед у Кусаки сейчас?
 
-45,21% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+45,72% в Мифической славе за последние 7 дней и 48,61% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Кусаки?
 
@@ -352,7 +352,7 @@ D
 
 Стоит ли брать Кусаку в текущей мете?
 
-Тир D, 112-е место из 134 героев и 35-е среди бойцов. В турнирах за последний месяц Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 45,2%.
+Тир D, 112-е место из 134 героев и 37-е среди бойцов. В турнирах за последний месяц Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,1%) и выигрывает 45,7%.
 
 Какая сборка на Кусаку лучшая?
 

@@ -52,8 +52,8 @@ Parts cost 1,650, assembly adds 600 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/hirara.webp)Hirara54.1%](https://boostmlbb.ru/en/heroes/hirara.html#build)
--   [![](/images/heroes/lukas.webp)Lukas55.3%](https://boostmlbb.ru/en/heroes/lukas.html#build)
 -   [![](/images/heroes/barats.webp)Barats58.1%](https://boostmlbb.ru/en/heroes/barats.html#build)
+-   [![](/images/heroes/lukas.webp)Lukas55.3%](https://boostmlbb.ru/en/heroes/lukas.html#build)
 -   [![](/images/heroes/suyou.webp)Suyou54.2%](https://boostmlbb.ru/en/heroes/suyou.html#build)
 -   [![](/images/heroes/sora.webp)Sora54.2%](https://boostmlbb.ru/en/heroes/sora.html#build)
 -   [![](/images/heroes/rafaela.webp)Rafaela60.7%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
@@ -62,13 +62,13 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca56.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/guinevere.webp)Guinevere58.1%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn61.0%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
--   [![](/images/heroes/ruby.webp)Ruby54.2%](https://boostmlbb.ru/en/heroes/ruby.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu55.8%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
+-   [![](/images/heroes/ruby.webp)Ruby54.2%](https://boostmlbb.ru/en/heroes/ruby.html#build)
 -   [![](/images/heroes/alpha.webp)Alpha53.1%](https://boostmlbb.ru/en/heroes/alpha.html#build)
 -   [![](/images/heroes/bane.webp)Bane58.0%](https://boostmlbb.ru/en/heroes/bane.html#build)
 -   [![](/images/heroes/terizla.webp)Terizla58.4%](https://boostmlbb.ru/en/heroes/terizla.html#build)
--   [![](/images/heroes/balmond.webp)Balmond52.1%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 -   [![](/images/heroes/karina.webp)Karina62.6%](https://boostmlbb.ru/en/heroes/karina.html#build)
+-   [![](/images/heroes/balmond.webp)Balmond52.1%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 -   [![](/images/heroes/martis.webp)Martis56.0%](https://boostmlbb.ru/en/heroes/martis.html#build)
 
 ## Patch changes
@@ -101,4 +101,4 @@ What does Queen's Wings give?
 
 Which heroes build Queen's Wings?
 
-It is in the popular ranked builds of 19 heroes, among them Hirara, Lukas, Barats, Suyou, Sora and Rafaela.
+It is in the popular ranked builds of 19 heroes, among them Hirara, Barats, Lukas, Suyou, Sora and Rafaela.

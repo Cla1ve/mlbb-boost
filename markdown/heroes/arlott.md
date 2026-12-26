@@ -1,6 +1,6 @@
 ---
 title: "Арлотт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 53,12% побед, тир C."
+description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 52,49% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/arlott.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-53,1%
+52,5%
 
 Выбор
 
@@ -25,13 +25,13 @@ C
 
 Баны
 
-1,7%
+1,5%
 
 Мифическая слава, 7 дней
 
--   [**№57**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№16**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№10**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№61**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№18**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,15 +62,15 @@ C
 
 1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **47,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **47,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Арлотта[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 -   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+-   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 -   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
@@ -302,7 +302,7 @@ C
 
 ### Кто контрит Арлотта
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
 ### Кого контрит Арлотт
 
@@ -407,7 +407,7 @@ C
 
 Кто контрит Арлотта в MLBB?
 
-За последние 30 дней Арлотта чаще всего обыгрывают Икс.Борг, Чичи, Натан, Чжусинь и Хуфра.
+За последние 30 дней Арлотта чаще всего обыгрывают Икс.Борг, Натан, Чичи, Чжусинь и Хуфра.
 
 Как играть за Арлотта?
 
@@ -415,7 +415,7 @@ C
 
 Какой процент побед у Арлотта сейчас?
 
-53,12% в Мифической славе за последние 7 дней и 47,96% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+52,49% в Мифической славе за последние 7 дней и 48,00% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 
@@ -423,7 +423,7 @@ C
 
 Стоит ли брать Арлотта в текущей мете?
 
-Тир C, 57-е место из 134 героев и 16-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,7% игр; в Мифической славе за 7 дней герой попадает в драфт 12,1% матчей (бан 1,7%) и выигрывает 53,1%.
+Тир C, 61-е место из 134 героев и 18-е среди бойцов. В турнирах за последний месяц Арлотта берут или банят в 7,2% игр; в Мифической славе за 7 дней герой попадает в драфт 11,4% матчей (бан 1,5%) и выигрывает 52,5%.
 
 Какая сборка на Арлотта лучшая?
 

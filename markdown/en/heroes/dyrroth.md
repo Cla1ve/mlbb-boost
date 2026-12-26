@@ -1,6 +1,6 @@
 ---
 title: "Dyrroth MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 47.06% win rate, tier C."
+description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 46.91% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/dyrroth.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-47.1%
+46.9%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **46.9%**![](/images/ranks/Epic.webp)Epic
-2.  **47.3%**![](/images/ranks/Legend.webp)Legend
+2.  **47.2%**![](/images/ranks/Legend.webp)Legend
 3.  **48.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -445,7 +445,7 @@ Level "Burst Strike" first and take the ultimate whenever it is available. Stron
 
 What is Dyrroth’s win rate right now?
 
-47.06% at Mythical Glory over the last 7 days and 48.66% across all ranks over 30 days, as of 24 December 2026.
+46.91% at Mythical Glory over the last 7 days and 48.56% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Dyrroth play?
 
@@ -453,7 +453,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Dyrroth strong in the current meta?
 
-Tier C, #67 of 134 heroes and #20 among fighters. In professional games over the last month Dyrroth is picked or banned in 6.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.2%) and wins 47.1%.
+Tier C, #67 of 134 heroes and #20 among fighters. In professional games over the last month Dyrroth is picked or banned in 5.9% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.2%) and wins 46.9%.
 
 What is the best build for Dyrroth?
 

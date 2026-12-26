@@ -1,6 +1,6 @@
 ---
 title: "Franco MLBB guide: build, combos and counters | MLBB Boost"
-description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 42.30% win rate, tier D."
+description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 39.75% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/franco.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-42.3%
+39.8%
 
 Pick rate
 
-0.2%
+0.3%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#119**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#122**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#34**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -62,15 +62,15 @@ Mythical Glory, 7 days
 
 1.  **43.8%**![](/images/ranks/Epic.webp)Epic
 2.  **43.3%**![](/images/ranks/Legend.webp)Legend
-3.  **43.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **42.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **43.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **43.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Franco[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 
@@ -304,7 +304,7 @@ Franco suppresses the target enemy hero for 1.8s and strikes them 6 times over t
 
 ### Who counters Franco
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 
 ### Who Franco counters
 
@@ -365,7 +365,7 @@ The battle between them is only just beginning.
 
 Who counters Franco in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Angela, Fanny, Floryn and Estes.
+Over the last 30 days the toughest opponents are Diggie, Fanny, Angela, Floryn and Estes.
 
 How do you play Franco?
 
@@ -373,7 +373,7 @@ Level "Iron Hook" first and take the ultimate whenever it is available. Stronger
 
 What is Franco’s win rate right now?
 
-42.30% at Mythical Glory over the last 7 days and 43.01% across all ranks over 30 days, as of 24 December 2026.
+39.75% at Mythical Glory over the last 7 days and 43.07% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Franco play?
 
@@ -381,7 +381,7 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier D, #119 of 134 heroes and #24 among tanks. In professional games over the last month Franco is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.6%) and wins 42.3%.
+Tier D, #122 of 134 heroes and #24 among tanks. In professional games over the last month Franco is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.6%) and wins 39.8%.
 
 What is the best build for Franco?
 

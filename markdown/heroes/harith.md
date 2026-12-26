@@ -1,6 +1,6 @@
 ---
 title: "Харит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 51,13% побед, тир C."
+description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 52,19% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/harith.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,1%
+52,2%
 
 Выбор
 
@@ -25,12 +25,12 @@ C
 
 Баны
 
-0,2%
+0,1%
 
 Мифическая слава, 7 дней
 
--   [**№56**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№17**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№57**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **47,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Харита[Все контрпики](https://boostmlbb.ru/#draft)
@@ -325,7 +325,7 @@ C
 
 ### Кого контрит Харит
 
-[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ### С кем Харит выигрывает чаще
 
@@ -368,7 +368,7 @@ C
 
 Какой процент побед у Харита сейчас?
 
-51,13% в Мифической славе за последние 7 дней и 48,50% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+52,19% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Харита?
 
@@ -376,7 +376,7 @@ C
 
 Стоит ли брать Харита в текущей мете?
 
-Тир C, 56-е место из 134 героев и 17-е среди магов. В турнирах за последний месяц Харита берут или банят в 9,5% игр; в Мифической славе за 7 дней герой попадает в драфт 5,1% матчей (бан 0,2%) и выигрывает 51,1%.
+Тир C, 57-е место из 134 героев и 16-е среди магов. В турнирах за последний месяц Харита берут или банят в 9,5% игр; в Мифической славе за 7 дней герой попадает в драфт 4,8% матчей (бан 0,1%) и выигрывает 52,2%.
 
 Какая сборка на Харита лучшая?
 

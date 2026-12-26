@@ -1,6 +1,6 @@
 ---
 title: "Сесилион MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 47,42% побед, тир C."
+description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 47,81% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/cecilion.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-47,4%
+47,8%
 
 Выбор
 
@@ -62,7 +62,7 @@ C
 
 1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,7 +72,7 @@ C
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 -   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Сесилиона
 
@@ -324,7 +324,7 @@ C
 
 ### Кто контрит Сесилиона
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### С кем Сесилион выигрывает чаще
 
@@ -379,7 +379,7 @@ C
 
 Кто контрит Сесилиона в MLBB?
 
-За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Заск, Фовиус и Баксий.
+За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Заск, Фовиус и Циклоп.
 
 Как играть за Сесилиона?
 
@@ -387,7 +387,7 @@ C
 
 Какой процент побед у Сесилиона сейчас?
 
-47,42% в Мифической славе за последние 7 дней и 50,33% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+47,81% в Мифической славе за последние 7 дней и 50,32% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Сесилиона?
 
@@ -395,7 +395,7 @@ C
 
 Стоит ли брать Сесилиона в текущей мете?
 
-Тир C, 68-е место из 134 героев и 19-е среди магов. В турнирах за последний месяц Сесилиона берут или банят в 4,7% игр; в Мифической славе за 7 дней герой попадает в драфт 6,3% матчей (бан 0,1%) и выигрывает 47,4%.
+Тир C, 68-е место из 134 героев и 19-е среди магов. В турнирах за последний месяц Сесилиона берут или банят в 4,5% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,1%) и выигрывает 47,8%.
 
 Какая сборка на Сесилиона лучшая?
 

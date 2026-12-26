@@ -1,6 +1,6 @@
 ---
 title: "Natan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 44.78% win rate, tier D."
+description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 45.43% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natan.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-44.8%
+45.4%
 
 Pick rate
 
-0.7%
+0.8%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#124**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#125**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#21**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.8%**![](/images/ranks/Epic.webp)Epic
-2.  **53.1%**![](/images/ranks/Legend.webp)Legend
-3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+1.  **54.7%**![](/images/ranks/Epic.webp)Epic
+2.  **53.2%**![](/images/ranks/Legend.webp)Legend
+3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Natan[All counters](https://boostmlbb.ru/#draft)
 
@@ -425,7 +425,7 @@ Level "Superposition" first and take the ultimate whenever it is available. Stro
 
 What is Natan’s win rate right now?
 
-44.78% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 24 December 2026.
+45.43% at Mythical Glory over the last 7 days and 52.65% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Natan play?
 
@@ -433,7 +433,7 @@ Marksman, played in the Gold Lane.
 
 Is Natan strong in the current meta?
 
-Tier D, #124 of 134 heroes and #21 among marksmen. In professional games over the last month Natan is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 0.3%) and wins 44.8%.
+Tier D, #125 of 134 heroes and #21 among marksmen. In professional games over the last month Natan is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 0.3%) and wins 45.4%.
 
 What is the best build for Natan?
 

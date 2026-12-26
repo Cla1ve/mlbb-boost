@@ -1,6 +1,6 @@
 ---
 title: "Ванван MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 43,83% побед, тир D."
+description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 43,92% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/wanwan.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-43,8%
+43,9%
 
 Выбор
 
-0,1%
+0,2%
 
 Баны
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№104**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№17**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№108**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№18**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
+2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,8 +70,8 @@ D
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -301,7 +301,7 @@ D
 
 ### Кто контрит Ванван
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 ### Кого контрит Ванван
 
@@ -342,7 +342,7 @@ D
 
 Кто контрит Ванван в MLBB?
 
-За последние 30 дней Ванван чаще всего обыгрывают Инь, Иксия, Атлас, Ханаби и Альфа.
+За последние 30 дней Ванван чаще всего обыгрывают Инь, Иксия, Атлас, Альфа и Ханаби.
 
 Как играть за Ванван?
 
@@ -350,7 +350,7 @@ D
 
 Какой процент побед у Ванван сейчас?
 
-43,83% в Мифической славе за последние 7 дней и 48,84% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+43,92% в Мифической славе за последние 7 дней и 48,95% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Ванван?
 
@@ -358,7 +358,7 @@ D
 
 Стоит ли брать Ванван в текущей мете?
 
-Тир D, 104-е место из 134 героев и 17-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 1,6% матчей (бан 0,1%) и выигрывает 43,8%.
+Тир D, 108-е место из 134 героев и 18-е среди стрелков. В турнирах за последний месяц Ванван берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,1%) и выигрывает 43,9%.
 
 Какая сборка на Ванван лучшая?
 

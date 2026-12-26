@@ -1,6 +1,6 @@
 ---
 title: "Hanabi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 47.38% win rate, tier C."
+description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 46.55% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/hanabi.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-47.4%
+46.5%
 
 Pick rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.8%**![](/images/ranks/Epic.webp)Epic
-2.  **52.3%**![](/images/ranks/Legend.webp)Legend
+2.  **52.1%**![](/images/ranks/Legend.webp)Legend
 3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -400,7 +400,7 @@ Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is availab
 
 What is Hanabi’s win rate right now?
 
-47.38% at Mythical Glory over the last 7 days and 52.53% across all ranks over 30 days, as of 24 December 2026.
+46.55% at Mythical Glory over the last 7 days and 52.48% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -408,7 +408,7 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier C, #71 of 134 heroes and #13 among marksmen. In professional games over the last month Hanabi is picked or banned in 4.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 47.4%.
+Tier C, #71 of 134 heroes and #13 among marksmen. In professional games over the last month Hanabi is picked or banned in 4.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.1%) and wins 46.5%.
 
 What is the best build for Hanabi?
 

@@ -1,6 +1,6 @@
 ---
 title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 54.08% win rate, tier S."
+description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 53.79% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
 ---
@@ -17,15 +17,15 @@ S
 
 Win rate
 
-54.1%
+53.8%
 
 Pick rate
 
-1.0%
+0.9%
 
 Ban rate
 
-8.3%
+7.4%
 
 Mythical Glory, 7 days
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.1%**![](/images/ranks/Epic.webp)Epic
+1.  **53.2%**![](/images/ranks/Epic.webp)Epic
 2.  **50.7%**![](/images/ranks/Legend.webp)Legend
-3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## Atlas build
 
@@ -408,7 +408,7 @@ Level "Annihilate" first and take the ultimate whenever it is available. Stronge
 
 What is Atlas’s win rate right now?
 
-54.08% at Mythical Glory over the last 7 days and 50.53% across all ranks over 30 days, as of 24 December 2026.
+53.79% at Mythical Glory over the last 7 days and 50.56% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Atlas play?
 
@@ -416,7 +416,7 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #6 of 134 heroes and #2 among tanks. In professional games over the last month Atlas is picked or banned in 81.2% of them; at Mythical Glory over 7 days the hero is in the draft of 17.9% of matches (banned in 8.3%) and wins 54.1%.
+Tier S, #6 of 134 heroes and #2 among tanks. In professional games over the last month Atlas is picked or banned in 79.5% of them; at Mythical Glory over 7 days the hero is in the draft of 16.3% of matches (banned in 7.4%) and wins 53.8%.
 
 What is the best build for Atlas?
 

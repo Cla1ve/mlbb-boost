@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 41.80% win rate, tier C."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 42.71% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-41.8%
+42.7%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-18.4%
+19.1%
 
 Mythical Glory, 7 days
 
--   [**#52**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#16**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#53**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.4%**![](/images/ranks/Epic.webp)Epic
-2.  **50.1%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Angela build
 
@@ -370,7 +370,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-41.80% at Mythical Glory over the last 7 days and 49.97% across all ranks over 30 days, as of 24 December 2026.
+42.71% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Angela play?
 
@@ -378,7 +378,7 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier C, #52 of 134 heroes and #10 among supports. In professional games over the last month Angela is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 38.3% of matches (banned in 18.4%) and wins 41.8%.
+Tier C, #53 of 134 heroes and #10 among supports. In professional games over the last month Angela is picked or banned in 1.9% of them; at Mythical Glory over 7 days the hero is in the draft of 39.6% of matches (banned in 19.1%) and wins 42.7%.
 
 What is the best build for Angela?
 

@@ -116,7 +116,7 @@ Party
 
 215 ₽
 
-395 ₽
+385 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
@@ -126,27 +126,27 @@ Party
 
 155 ₽
 
-280 ₽
+275 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
 135 ₽
 
-150 ₽
+145 ₽
 
 165 ₽
 
-305 ₽
+300 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
 155 ₽
 
-170 ₽
+165 ₽
 
 205 ₽
 
-355 ₽
+350 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Immortal
 
@@ -195,11 +195,11 @@ A hero leaderboard place for a server or country is not guaranteed: hero rating 
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-A
+M
 
 Booster
 
-AiMinG
+Mitsu
 
 Verified booster
 
@@ -209,27 +209,27 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Mythic.webp)Мифик, 10⭐
+Start![](/images/ranks/Epic.webp)Эпик I, 1⭐
 
-Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 90⭐
 
-все хорошо! Бустер вежливый,сделали все быстро 🙏
+Хороший буст
 
-Heroселена
+HeroЛюнокс
 
-Time2ч 18м после оплаты
+Time9д 10ч 23м после оплаты
 
-[Calculate · Selena](https://boostmlbb.ru/en/order.html?type=hero&hero=selena&hn=Selena)
+[Calculate · Lunox](https://boostmlbb.ru/en/order.html?type=hero&hero=lunox&hn=Lunox)
 
-24 December 2026
+26 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2485)
+[Open review](https://t.me/Cla1ve_boost/2502)
 
-Т
+R
 
 Booster
 
-Терпение
+Repulsive
 
 Verified booster
 
@@ -239,27 +239,27 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Legend.webp)Легенда II, 4⭐
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 76⭐
 
-Target![](/images/ranks/Legend.webp)Легенда I, 5⭐
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 81⭐
 
-👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻
+Как всегда доволен
 
-Heroфанни
+HeroХарли
 
-Time2ч 47м после оплаты
+Time2ч 19м после оплаты
 
-[Calculate · Fanny](https://boostmlbb.ru/en/order.html?type=hero&hero=fanny&hn=Fanny)
+[Calculate · Harley](https://boostmlbb.ru/en/order.html?type=hero&hero=harley&hn=Harley)
 
-23 December 2026
+25 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2470)
+[Open review](https://t.me/Cla1ve_boost/2499)
 
-B
+V
 
 Booster
 
-boonis
+VenomSkie.
 
 Verified booster
 
@@ -269,21 +269,21 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 36⭐
 
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 58⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 46⭐
 
-Все как всегда, отлично
+Лучая бутер машина❤️
 
-HeroСан
+HeroКадита
 
-Time7ч 59м после оплаты
+Time4ч 18м после оплаты
 
-[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
+[Calculate · Kadita](https://boostmlbb.ru/en/order.html?type=hero&hero=kadita&hn=Kadita)
 
-23 December 2026
+25 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2469)
+[Open review](https://t.me/Cla1ve_boost/2490)
 
 ## What your hero costs
 

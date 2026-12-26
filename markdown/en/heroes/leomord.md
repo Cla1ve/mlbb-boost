@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 45.47% win rate, tier C."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 46.19% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-45.5%
+46.2%
 
 Pick rate
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **50.8%**![](/images/ranks/Epic.webp)Epic
 2.  **50.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+-   [![](/images/heroes/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -325,7 +325,7 @@ To balance this, we've removed the shield granted in skill 1.
 
 ### Who counters Leomord
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
 
 ### Who Leomord counters
 
@@ -430,7 +430,7 @@ From that day a hundred years ago, his life no longer belonged to himself, but t
 
 Who counters Leomord in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Saber, Belerick, Roger and Eudora.
+Over the last 30 days the toughest opponents are Lolita, Saber, Belerick, Eudora and Roger.
 
 How do you play Leomord?
 
@@ -438,7 +438,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Stronger 
 
 What is Leomord’s win rate right now?
 
-45.47% at Mythical Glory over the last 7 days and 50.23% across all ranks over 30 days, as of 24 December 2026.
+46.19% at Mythical Glory over the last 7 days and 50.25% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Leomord play?
 
@@ -446,7 +446,7 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier C, #69 of 134 heroes and #21 among fighters. In professional games over the last month Leomord is picked or banned in 2.8% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 45.5%.
+Tier C, #69 of 134 heroes and #21 among fighters. In professional games over the last month Leomord is picked or banned in 3.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.1%) and wins 46.2%.
 
 What is the best build for Leomord?
 

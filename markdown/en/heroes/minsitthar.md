@@ -1,6 +1,6 @@
 ---
 title: "Minsitthar MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 44.61% win rate, tier D."
+description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 46.24% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/minsitthar.html
 language: en
 ---
@@ -17,20 +17,20 @@ D
 
 Win rate
 
-44.6%
+46.2%
 
 Pick rate
 
-0.4%
+0.5%
 
 Ban rate
 
-1.1%
+1.3%
 
 Mythical Glory, 7 days
 
--   [**#130**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#42**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#100**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#32**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,7 +59,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.2%**![](/images/ranks/Epic.webp)Epic
+1.  **54.3%**![](/images/ranks/Epic.webp)Epic
 2.  **53.3%**![](/images/ranks/Legend.webp)Legend
 3.  **53.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.8%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -403,7 +403,7 @@ Level "Shield Assault" first and take the ultimate whenever it is available. Str
 
 What is Minsitthar’s win rate right now?
 
-44.61% at Mythical Glory over the last 7 days and 52.98% across all ranks over 30 days, as of 24 December 2026.
+46.24% at Mythical Glory over the last 7 days and 53.02% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Minsitthar play?
 
@@ -411,7 +411,7 @@ Fighter, played in the EXP Lane.
 
 Is Minsitthar strong in the current meta?
 
-Tier D, #130 of 134 heroes and #42 among fighters. In professional games over the last month Minsitthar is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.2% of matches (banned in 1.1%) and wins 44.6%.
+Tier D, #100 of 134 heroes and #32 among fighters. In professional games over the last month Minsitthar is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.8% of matches (banned in 1.3%) and wins 46.2%.
 
 What is the best build for Minsitthar?
 

@@ -1,6 +1,6 @@
 ---
 title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 49.38% win rate, tier A."
+description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 49.15% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.4%
+49.1%
 
 Pick rate
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -305,7 +305,7 @@ New: Damage Dealt -6%
 
 ### Who counters Alice
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 
 ### Who Alice counters
 
@@ -378,7 +378,7 @@ Love and hatred are long dead; only power and desire can forge eternity.
 
 Who counters Alice in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Tigreal, Phoveus, Chip and Barats.
+Over the last 30 days the toughest opponents are Gloo, Tigreal, Chip, Phoveus and Barats.
 
 How do you play Alice?
 
@@ -386,7 +386,7 @@ Level "Doom Waltz" first and take the ultimate whenever it is available. Stronge
 
 What is Alice’s win rate right now?
 
-49.38% at Mythical Glory over the last 7 days and 50.29% across all ranks over 30 days, as of 24 December 2026.
+49.15% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Alice play?
 
@@ -394,7 +394,7 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #16 of 134 heroes and #7 among tanks. In professional games over the last month Alice is picked or banned in 50.0% of them; at Mythical Glory over 7 days the hero is in the draft of 14.3% of matches (banned in 3.2%) and wins 49.4%.
+Tier A, #16 of 134 heroes and #7 among tanks. In professional games over the last month Alice is picked or banned in 50.4% of them; at Mythical Glory over 7 days the hero is in the draft of 14.1% of matches (banned in 3.2%) and wins 49.1%.
 
 What is the best build for Alice?
 

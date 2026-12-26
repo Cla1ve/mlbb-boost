@@ -1,6 +1,6 @@
 ---
 title: "Ксавьер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ксавьер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ксавьера. Маг, 52,44% побед, тир A."
+description: "Ксавьер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ксавьера. Маг, 51,91% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/xavier.html
 language: ru
 ---
@@ -17,15 +17,15 @@ A
 
 Победы
 
-52,4%
+51,9%
 
 Выбор
 
-4,0%
+3,9%
 
 Баны
 
-10,8%
+10,7%
 
 Мифическая слава, 7 дней
 
@@ -60,19 +60,19 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
+3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,8%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ксавьера[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Ксавьера
 
@@ -344,7 +344,7 @@ A
 
 ### Кто контрит Ксавьера
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Кого контрит Ксавьер
 
@@ -423,7 +423,7 @@ A
 
 Кто контрит Ксавьера в MLBB?
 
-За последние 30 дней Ксавьера чаще всего обыгрывают Белерик, Уранус, Атлас, Фовиус и Бартс.
+За последние 30 дней Ксавьера чаще всего обыгрывают Белерик, Уранус, Атлас, Бартс и Фовиус.
 
 Как играть за Ксавьера?
 
@@ -431,7 +431,7 @@ A
 
 Какой процент побед у Ксавьера сейчас?
 
-52,44% в Мифической славе за последние 7 дней и 52,63% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+51,91% в Мифической славе за последние 7 дней и 52,62% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Ксавьера?
 
@@ -439,7 +439,7 @@ A
 
 Стоит ли брать Ксавьера в текущей мете?
 
-Тир A, 18-е место из 134 героев и 4-е среди магов. В турнирах за последний месяц Ксавьера берут или банят в 30,2% игр; в Мифической славе за 7 дней герой попадает в драфт 50,3% матчей (бан 10,8%) и выигрывает 52,4%.
+Тир A, 18-е место из 134 героев и 4-е среди магов. В турнирах за последний месяц Ксавьера берут или банят в 31,3% игр; в Мифической славе за 7 дней герой попадает в драфт 49,5% матчей (бан 10,7%) и выигрывает 51,9%.
 
 Какая сборка на Ксавьера лучшая?
 

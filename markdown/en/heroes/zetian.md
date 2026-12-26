@@ -1,6 +1,6 @@
 ---
 title: "Zetian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 41.41% win rate, tier B."
+description: "Zetian in Mobile Legends: ranked build, skill combos, how to play and who counters Zetian. Mage, 42.53% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/zetian.html
 language: en
 ---
@@ -17,15 +17,15 @@ B
 
 Win rate
 
-41.4%
+42.5%
 
 Pick rate
 
-0.8%
+0.9%
 
 Ban rate
 
-0.2%
+0.3%
 
 Mythical Glory, 7 days
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **52.6%**![](/images/ranks/Epic.webp)Epic
 2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **51.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zetian[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Zetian build
 
@@ -413,7 +413,7 @@ Level "Phoenix Strike" first and take the ultimate whenever it is available. Eve
 
 What is Zetian’s win rate right now?
 
-41.41% at Mythical Glory over the last 7 days and 50.92% across all ranks over 30 days, as of 24 December 2026.
+42.53% at Mythical Glory over the last 7 days and 50.92% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Zetian play?
 
@@ -421,7 +421,7 @@ Mage, played in the Mid Lane.
 
 Is Zetian strong in the current meta?
 
-Tier B, #36 of 134 heroes and #12 among mages. In professional games over the last month Zetian is picked or banned in 22.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 0.2%) and wins 41.4%.
+Tier B, #36 of 134 heroes and #12 among mages. In professional games over the last month Zetian is picked or banned in 21.9% of them; at Mythical Glory over 7 days the hero is in the draft of 9.1% of matches (banned in 0.3%) and wins 42.5%.
 
 What is the best build for Zetian?
 

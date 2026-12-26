@@ -1,6 +1,6 @@
 ---
 title: "Gord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 49.63% win rate, tier D."
+description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 49.48% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gord.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.6%
+49.5%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#97**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#99**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#22**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 ## Gord build
 
@@ -316,7 +316,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who Gord counters
 
-[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Best teammates for Gord
 
@@ -359,7 +359,7 @@ Level "Mystic Injunction" first and take the ultimate whenever it is available. 
 
 What is Gord’s win rate right now?
 
-49.63% at Mythical Glory over the last 7 days and 52.06% across all ranks over 30 days, as of 24 December 2026.
+49.48% at Mythical Glory over the last 7 days and 52.06% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Gord play?
 
@@ -367,7 +367,7 @@ Mage, played in the Mid Lane.
 
 Is Gord strong in the current meta?
 
-Tier D, #97 of 134 heroes and #24 among mages. In professional games over the last month Gord is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.5% of matches (banned in 0.0%) and wins 49.6%.
+Tier D, #99 of 134 heroes and #24 among mages. In professional games over the last month Gord is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.0%) and wins 49.5%.
 
 What is the best build for Gord?
 

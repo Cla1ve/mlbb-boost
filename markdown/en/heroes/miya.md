@@ -1,6 +1,6 @@
 ---
 title: "Miya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 46.44% win rate, tier C."
+description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 46.63% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/miya.html
 language: en
 ---
@@ -17,11 +17,11 @@ C
 
 Win rate
 
-46.4%
+46.6%
 
 Pick rate
 
-0.4%
+0.5%
 
 Ban rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **48.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -434,7 +434,7 @@ Level "Moon Arrow" first and take the ultimate whenever it is available. Stronge
 
 What is Miya’s win rate right now?
 
-46.44% at Mythical Glory over the last 7 days and 49.12% across all ranks over 30 days, as of 24 December 2026.
+46.63% at Mythical Glory over the last 7 days and 49.09% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Miya play?
 
@@ -442,7 +442,7 @@ Marksman, played in the Gold Lane.
 
 Is Miya strong in the current meta?
 
-Tier C, #79 of 134 heroes and #15 among marksmen. In professional games over the last month Miya is picked or banned in 2.8% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 0.2%) and wins 46.4%.
+Tier C, #79 of 134 heroes and #15 among marksmen. In professional games over the last month Miya is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.8% of matches (banned in 0.2%) and wins 46.6%.
 
 What is the best build for Miya?
 

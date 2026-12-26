@@ -1,6 +1,6 @@
 ---
 title: "Kimmy MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 48.63% win rate, tier A."
+description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 48.23% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/kimmy.html
 language: en
 ---
@@ -17,11 +17,11 @@ A
 
 Win rate
 
-48.6%
+48.2%
 
 Pick rate
 
-0.7%
+0.6%
 
 Ban rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#25**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#26**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#7**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#5**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#8**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#6**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **48.1%**![](/images/ranks/Epic.webp)Epic
 2.  **47.8%**![](/images/ranks/Legend.webp)Legend
-3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -367,7 +367,7 @@ Level "Starlium Beam" first and take the ultimate whenever it is available. Stro
 
 What is Kimmy’s win rate right now?
 
-48.63% at Mythical Glory over the last 7 days and 47.85% across all ranks over 30 days, as of 24 December 2026.
+48.23% at Mythical Glory over the last 7 days and 47.84% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Kimmy play?
 
@@ -375,7 +375,7 @@ Mage and marksman, played in the Gold Lane or in the Mid Lane.
 
 Is Kimmy strong in the current meta?
 
-Tier A, #25 of 134 heroes and #7 among mages. In professional games over the last month Kimmy is picked or banned in 38.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.1% of matches (banned in 0.3%) and wins 48.6%.
+Tier A, #26 of 134 heroes and #8 among mages. In professional games over the last month Kimmy is picked or banned in 38.1% of them; at Mythical Glory over 7 days the hero is in the draft of 6.7% of matches (banned in 0.3%) and wins 48.2%.
 
 What is the best build for Kimmy?
 

@@ -1,6 +1,6 @@
 ---
 title: "Кираса грубой силы в MLBB: цена 2070, сборка и эффект | MLBB Boost"
-description: "Кираса грубой силы (Brute Force Breastplate) в Mobile Legends: 2 070 золота, +800 ОЗ, +20 физическая защита, +10% сокращение перезарядки. Собирают Аулус, Алиса и Бартс."
+description: "Кираса грубой силы (Brute Force Breastplate) в Mobile Legends: 2 070 золота, +800 ОЗ, +20 физическая защита, +10% сокращение перезарядки. Собирают Аулус, Алиса и Валир."
 canonical: https://boostmlbb.ru/items/brute-force-breastplate.html
 language: ru
 ---
@@ -48,8 +48,8 @@ Brute Force Breastplate
 
 -   [![](/images/heroes/aulus.webp)Аулус51,9%](https://boostmlbb.ru/heroes/aulus.html#build)
 -   [![](/images/heroes/alice.webp)Алиса53,7%](https://boostmlbb.ru/heroes/alice.html#build)
--   [![](/images/heroes/barats.webp)Бартс58,1%](https://boostmlbb.ru/heroes/barats.html#build)
 -   [![](/images/heroes/valir.webp)Валир61,0%](https://boostmlbb.ru/heroes/valir.html#build)
+-   [![](/images/heroes/barats.webp)Бартс58,1%](https://boostmlbb.ru/heroes/barats.html#build)
 -   [![](/images/heroes/sora.webp)Сора52,8%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/cici.webp)Чичи56,8%](https://boostmlbb.ru/heroes/cici.html#build)
 -   [![](/images/heroes/harley.webp)Харли43,3%](https://boostmlbb.ru/heroes/harley.html#build)
@@ -57,10 +57,10 @@ Brute Force Breastplate
 -   [![](/images/heroes/saber.webp)Сабер55,8%](https://boostmlbb.ru/heroes/saber.html#build)
 -   [![](/images/heroes/fredrinn.webp)Фредрин61,0%](https://boostmlbb.ru/heroes/fredrinn.html#build)
 -   [![](/images/heroes/leomord.webp)Леоморд56,0%](https://boostmlbb.ru/heroes/leomord.html#build)
--   [![](/images/heroes/lancelot.webp)Ланселот52,6%](https://boostmlbb.ru/heroes/lancelot.html#build)
--   [![](/images/heroes/hanzo.webp)Ханзо50,7%](https://boostmlbb.ru/heroes/hanzo.html#build)
 -   [![](/images/heroes/kaja.webp)Кайя54,0%](https://boostmlbb.ru/heroes/kaja.html#build)
+-   [![](/images/heroes/lancelot.webp)Ланселот52,6%](https://boostmlbb.ru/heroes/lancelot.html#build)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг54,6%](https://boostmlbb.ru/heroes/x-borg.html#build)
+-   [![](/images/heroes/hanzo.webp)Ханзо50,7%](https://boostmlbb.ru/heroes/hanzo.html#build)
 
 ## История
 
@@ -86,4 +86,4 @@ Brute Force Breastplate
 
 Каким героям собирать предмет «Кираса грубой силы»?
 
-Предмет есть в популярных сборках 15 героев в рейтинге, среди них Аулус, Алиса, Бартс, Валир, Сора и Чичи.
+Предмет есть в популярных сборках 15 героев в рейтинге, среди них Аулус, Алиса, Валир, Бартс, Сора и Чичи.

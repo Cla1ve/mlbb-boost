@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 53.12% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 52.49% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-53.1%
+52.5%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-1.7%
+1.5%
 
 Mythical Glory, 7 days
 
--   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#16**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#10**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#61**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,15 +62,15 @@ Mythical Glory, 7 days
 
 1.  **48.6%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
-3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **47.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Arlott[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
+-   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 
@@ -302,7 +302,7 @@ Arlott's damage was too high with the defense build, so we've slightly reduced h
 
 ### Who counters Arlott
 
-[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
+[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 
 ### Who Arlott counters
 
@@ -407,7 +407,7 @@ The starlight reflected off of his pikes. He stroked the necklace that she had g
 
 Who counters Arlott in MLBB?
 
-Over the last 30 days the toughest opponents are X.Borg, Cici, Natan, Zhuxin and Khufra.
+Over the last 30 days the toughest opponents are X.Borg, Natan, Cici, Zhuxin and Khufra.
 
 How do you play Arlott?
 
@@ -415,7 +415,7 @@ Level "Vengeance" first and take the ultimate whenever it is available. Stronger
 
 What is Arlott’s win rate right now?
 
-53.12% at Mythical Glory over the last 7 days and 47.96% across all ranks over 30 days, as of 24 December 2026.
+52.49% at Mythical Glory over the last 7 days and 48.00% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Arlott play?
 
@@ -423,7 +423,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Arlott strong in the current meta?
 
-Tier C, #57 of 134 heroes and #16 among fighters. In professional games over the last month Arlott is picked or banned in 7.7% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 1.7%) and wins 53.1%.
+Tier C, #61 of 134 heroes and #18 among fighters. In professional games over the last month Arlott is picked or banned in 7.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.4% of matches (banned in 1.5%) and wins 52.5%.
 
 What is the best build for Arlott?
 

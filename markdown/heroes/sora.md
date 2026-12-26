@@ -1,6 +1,6 @@
 ---
 title: "Сора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 48,32% побед, тир B."
+description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 48,53% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/sora.html
 language: ru
 ---
@@ -17,19 +17,19 @@ B
 
 Победы
 
-48,3%
+48,5%
 
 Выбор
 
-1,4%
+1,3%
 
 Баны
 
-1,6%
+1,7%
 
 Мифическая слава, 7 дней
 
--   [**№33**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№32**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№9**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№7**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -60,9 +60,9 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -355,6 +355,10 @@ B
 
 [![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
+### Кого контрит Сора
+
+[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+
 ### С кем Сора выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
@@ -444,7 +448,7 @@ B
 
 Какой процент побед у Соры сейчас?
 
-48,32% в Мифической славе за последние 7 дней и 49,70% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+48,53% в Мифической славе за последние 7 дней и 49,71% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Соры?
 
@@ -452,7 +456,7 @@ B
 
 Стоит ли брать Сору в текущей мете?
 
-Тир B, 33-е место из 134 героев и 9-е среди бойцов. В турнирах за последний месяц Сору берут или банят в 25,3% игр; в Мифической славе за 7 дней герой попадает в драфт 15,2% матчей (бан 1,6%) и выигрывает 48,3%.
+Тир B, 32-е место из 134 героев и 9-е среди бойцов. В турнирах за последний месяц Сору берут или банят в 26,4% игр; в Мифической славе за 7 дней герой попадает в драфт 15,0% матчей (бан 1,7%) и выигрывает 48,5%.
 
 Какая сборка на Сору лучшая?
 

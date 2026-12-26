@@ -1,6 +1,6 @@
 ---
 title: "Ангела MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 41,80% побед, тир C."
+description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 42,71% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/angela.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-41,8%
+42,7%
 
 Выбор
 
@@ -25,12 +25,12 @@ C
 
 Баны
 
-18,4%
+19,1%
 
 Мифическая слава, 7 дней
 
--   [**№52**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№16**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№53**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№17**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ C
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Сборка на Ангелу
 
@@ -370,7 +370,7 @@ C
 
 Какой процент побед у Ангелы сейчас?
 
-41,80% в Мифической славе за последние 7 дней и 49,97% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+42,71% в Мифической славе за последние 7 дней и 49,98% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Ангелы?
 
@@ -378,7 +378,7 @@ C
 
 Стоит ли брать Ангелу в текущей мете?
 
-Тир C, 52-е место из 134 героев и 10-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 2,1% игр; в Мифической славе за 7 дней герой попадает в драфт 38,3% матчей (бан 18,4%) и выигрывает 41,8%.
+Тир C, 53-е место из 134 героев и 10-е среди героев поддержки. В турнирах за последний месяц Ангелу берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 39,6% матчей (бан 19,1%) и выигрывает 42,7%.
 
 Какая сборка на Ангелу лучшая?
 

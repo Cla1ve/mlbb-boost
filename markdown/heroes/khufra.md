@@ -1,6 +1,6 @@
 ---
 title: "Хуфра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 53,65% побед, тир C."
+description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 53,86% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/khufra.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-53,6%
+53,9%
 
 Выбор
 
@@ -25,13 +25,13 @@ C
 
 Баны
 
-17,6%
+17,9%
 
 Мифическая слава, 7 дней
 
--   [**№53**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№52**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№12**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№17**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№16**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,15 +62,15 @@ C
 
 1.  **56,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **55,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **55,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **55,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **55,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **55,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хуфру[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
+-   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ## Сборка на Хуфру
 
@@ -297,7 +297,7 @@ C
 
 ### Кто контрит Хуфру
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
 ### Кого контрит Хуфра
 
@@ -342,7 +342,7 @@ C
 
 Кто контрит Хуфру в MLBB?
 
-За последние 30 дней Хуфру чаще всего обыгрывают Сильвана, Алукард, Ванван, Пакито и Гвиневра.
+За последние 30 дней Хуфру чаще всего обыгрывают Сильвана, Ванван, Алукард, Пакито и Гвиневра.
 
 Как играть за Хуфру?
 
@@ -350,7 +350,7 @@ C
 
 Какой процент побед у Хуфры сейчас?
 
-53,65% в Мифической славе за последние 7 дней и 55,79% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+53,86% в Мифической славе за последние 7 дней и 55,85% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Хуфры?
 
@@ -358,7 +358,7 @@ C
 
 Стоит ли брать Хуфру в текущей мете?
 
-Тир C, 53-е место из 134 героев и 12-е среди танков. В турнирах за последний месяц Хуфру берут или банят в 2,3% игр; в Мифической славе за 7 дней герой попадает в драфт 31,9% матчей (бан 17,6%) и выигрывает 53,6%.
+Тир C, 52-е место из 134 героев и 12-е среди танков. В турнирах за последний месяц Хуфру берут или банят в 2,1% игр; в Мифической славе за 7 дней герой попадает в драфт 32,0% матчей (бан 17,9%) и выигрывает 53,9%.
 
 Какая сборка на Хуфру лучшая?
 

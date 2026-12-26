@@ -1,6 +1,6 @@
 ---
 title: "Bane MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 46.75% win rate, tier D."
+description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 48.10% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/bane.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.8%
+48.1%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#96**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#97**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#26**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#23**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#30**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **52.7%**![](/images/ranks/Epic.webp)Epic
 2.  **52.8%**![](/images/ranks/Legend.webp)Legend
-3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **52.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -301,7 +301,7 @@ We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in 
 
 ### Who counters Bane
 
-[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### Who Bane counters
 
@@ -362,7 +362,7 @@ The game was only just beginning.
 
 Who counters Bane in MLBB?
 
-Over the last 30 days the toughest opponents are Phoveus, Khufra, Baxia, Odette and Belerick.
+Over the last 30 days the toughest opponents are Phoveus, Khufra, Odette, Baxia and Belerick.
 
 How do you play Bane?
 
@@ -370,7 +370,7 @@ Level "Crab Claw Cannon" first and take the ultimate whenever it is available. E
 
 What is Bane’s win rate right now?
 
-46.75% at Mythical Glory over the last 7 days and 52.11% across all ranks over 30 days, as of 24 December 2026.
+48.10% at Mythical Glory over the last 7 days and 52.15% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Bane play?
 
@@ -378,7 +378,7 @@ Fighter and mage, played in the EXP Lane or in the jungle.
 
 Is Bane strong in the current meta?
 
-Tier D, #96 of 134 heroes and #30 among fighters. In professional games over the last month Bane is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.2%) and wins 46.8%.
+Tier D, #97 of 134 heroes and #30 among fighters. In professional games over the last month Bane is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.2%) and wins 48.1%.
 
 What is the best build for Bane?
 

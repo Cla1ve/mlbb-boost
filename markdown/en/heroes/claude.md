@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 46.52% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 46.19% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-46.5%
+46.2%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.7%**![](/images/ranks/Epic.webp)Epic
-2.  **48.9%**![](/images/ranks/Legend.webp)Legend
-3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
+2.  **49.0%**![](/images/ranks/Legend.webp)Legend
+3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -394,7 +394,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-46.52% at Mythical Glory over the last 7 days and 48.56% across all ranks over 30 days, as of 24 December 2026.
+46.19% at Mythical Glory over the last 7 days and 48.57% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Claude play?
 
@@ -402,7 +402,7 @@ Marksman, played in the Gold Lane.
 
 Is Claude strong in the current meta?
 
-Tier B, #37 of 134 heroes and #6 among marksmen. In professional games over the last month Claude is picked or banned in 23.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.0%) and wins 46.5%.
+Tier B, #37 of 134 heroes and #6 among marksmen. In professional games over the last month Claude is picked or banned in 23.6% of them; at Mythical Glory over 7 days the hero is in the draft of 6.4% of matches (banned in 0.0%) and wins 46.2%.
 
 What is the best build for Claude?
 

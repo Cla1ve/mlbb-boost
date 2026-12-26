@@ -1,6 +1,6 @@
 ---
 title: "Irithel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 43.20% win rate, tier D."
+description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 44.38% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/irithel.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-43.2%
+44.4%
 
 Pick rate
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.3%**![](/images/ranks/Epic.webp)Epic
-2.  **52.8%**![](/images/ranks/Legend.webp)Legend
+2.  **52.9%**![](/images/ranks/Legend.webp)Legend
 3.  **53.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -402,7 +402,7 @@ Level "Strafe" first and take the ultimate whenever it is available. Stronger ea
 
 What is Irithel’s win rate right now?
 
-43.20% at Mythical Glory over the last 7 days and 53.07% across all ranks over 30 days, as of 24 December 2026.
+44.38% at Mythical Glory over the last 7 days and 53.05% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Irithel play?
 
@@ -410,7 +410,7 @@ Marksman, played in the Gold Lane.
 
 Is Irithel strong in the current meta?
 
-Tier D, #129 of 134 heroes and #22 among marksmen. In professional games over the last month Irithel is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.0%) and wins 43.2%.
+Tier D, #129 of 134 heroes and #22 among marksmen. In professional games over the last month Irithel is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.0%) and wins 44.4%.
 
 What is the best build for Irithel?
 

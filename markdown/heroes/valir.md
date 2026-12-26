@@ -1,6 +1,6 @@
 ---
 title: "Валир MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 48,81% побед, тир A."
+description: "Валир, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Валира. Маг, 49,09% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/valir.html
 language: ru
 ---
@@ -17,19 +17,19 @@ A
 
 Победы
 
-48,8%
+49,1%
 
 Выбор
 
-0,8%
+0,9%
 
 Баны
 
-5,0%
+4,8%
 
 Мифическая слава, 7 дней
 
--   [**№23**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№5**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№3**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -64,7 +64,7 @@ A
 2.  **53,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **53,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Валира[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Валира
 
@@ -404,7 +404,7 @@ A
 
 Какой процент побед у Валира сейчас?
 
-48,81% в Мифической славе за последние 7 дней и 53,55% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+49,09% в Мифической славе за последние 7 дней и 53,55% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Валира?
 
@@ -412,7 +412,7 @@ A
 
 Стоит ли брать Валира в текущей мете?
 
-Тир A, 23-е место из 134 героев и 5-е среди магов. В турнирах за последний месяц Валира берут или банят в 37,6% игр; в Мифической славе за 7 дней герой попадает в драфт 13,6% матчей (бан 5,0%) и выигрывает 48,8%.
+Тир A, 20-е место из 134 героев и 5-е среди магов. В турнирах за последний месяц Валира берут или банят в 39,5% игр; в Мифической славе за 7 дней герой попадает в драфт 13,5% матчей (бан 4,8%) и выигрывает 49,1%.
 
 Какая сборка на Валира лучшая?
 

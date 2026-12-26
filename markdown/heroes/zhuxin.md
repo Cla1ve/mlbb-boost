@@ -1,6 +1,6 @@
 ---
 title: "Чжусинь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 53,47% побед, тир A."
+description: "Чжусинь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чжусинь. Маг, 53,65% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/zhuxin.html
 language: ru
 ---
@@ -17,19 +17,19 @@ A
 
 Победы
 
-53,5%
+53,6%
 
 Выбор
 
-1,0%
+0,9%
 
 Баны
 
-2,4%
+1,9%
 
 Мифическая слава, 7 дней
 
--   [**№13**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№15**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№2**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№1**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -60,10 +60,10 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чжусинь[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Чжусинь
 
@@ -436,7 +436,7 @@ A
 
 Какой процент побед у Чжусинь сейчас?
 
-53,47% в Мифической славе за последние 7 дней и 49,94% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+53,65% в Мифической славе за последние 7 дней и 49,96% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Чжусинь?
 
@@ -444,7 +444,7 @@ A
 
 Стоит ли брать Чжусинь в текущей мете?
 
-Тир A, 13-е место из 134 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 58,1% игр; в Мифической славе за 7 дней герой попадает в драфт 12,4% матчей (бан 2,4%) и выигрывает 53,5%.
+Тир A, 15-е место из 134 героев и 2-е среди магов. В турнирах за последний месяц Чжусинь берут или банят в 56,5% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 1,9%) и выигрывает 53,6%.
 
 Какая сборка на Чжусинь лучшая?
 

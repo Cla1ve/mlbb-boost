@@ -1,6 +1,6 @@
 ---
 title: "Jawhead MLBB guide: build, combos and counters | MLBB Boost"
-description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 45.21% win rate, tier D."
+description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 45.72% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/jawhead.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.2%
+45.7%
 
 Pick rate
 
@@ -30,8 +30,8 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#112**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#35**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#33**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#37**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#32**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.3%**![](/images/ranks/Epic.webp)Epic
-2.  **48.9%**![](/images/ranks/Legend.webp)Legend
+2.  **49.0%**![](/images/ranks/Legend.webp)Legend
 3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
--   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -295,7 +295,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Who counters Jawhead
 
-[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Who Jawhead counters
 
@@ -336,7 +336,7 @@ After ordering their Prototype One to destroy all of the experiment's data, the 
 
 Who counters Jawhead in MLBB?
 
-Over the last 30 days the toughest opponents are Zilong, Nolan, Arlott, Saber and Helcurt.
+Over the last 30 days the toughest opponents are Zilong, Nolan, Saber, Arlott and Helcurt.
 
 How do you play Jawhead?
 
@@ -344,7 +344,7 @@ Level "Smart Missiles" first and take the ultimate whenever it is available. Eve
 
 What is Jawhead’s win rate right now?
 
-45.21% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 24 December 2026.
+45.72% at Mythical Glory over the last 7 days and 48.61% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Jawhead play?
 
@@ -352,7 +352,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Jawhead strong in the current meta?
 
-Tier D, #112 of 134 heroes and #35 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.1%) and wins 45.2%.
+Tier D, #112 of 134 heroes and #37 among fighters. In professional games over the last month Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.1%) and wins 45.7%.
 
 What is the best build for Jawhead?
 

@@ -1,6 +1,6 @@
 ---
 title: "Леоморд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 45,47% побед, тир C."
+description: "Леоморд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Леоморда. Боец, 46,19% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/leomord.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-45,5%
+46,2%
 
 Выбор
 
@@ -62,7 +62,7 @@ C
 
 1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
 -   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+-   [![](/images/heroes/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -325,7 +325,7 @@ C
 
 ### Кто контрит Леоморда
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
 
 ### Кого контрит Леоморд
 
@@ -430,7 +430,7 @@ C
 
 Кто контрит Леоморда в MLBB?
 
-За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Роджер и Эйдора.
+За последние 30 дней Леоморда чаще всего обыгрывают Лолита, Сабер, Белерик, Эйдора и Роджер.
 
 Как играть за Леоморда?
 
@@ -438,7 +438,7 @@ C
 
 Какой процент побед у Леоморда сейчас?
 
-45,47% в Мифической славе за последние 7 дней и 50,23% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+46,19% в Мифической славе за последние 7 дней и 50,25% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Леоморда?
 
@@ -446,7 +446,7 @@ C
 
 Стоит ли брать Леоморда в текущей мете?
 
-Тир C, 69-е место из 134 героев и 21-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 2,8% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,1%) и выигрывает 45,5%.
+Тир C, 69-е место из 134 героев и 21-е среди бойцов. В турнирах за последний месяц Леоморда берут или банят в 3,2% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,1%) и выигрывает 46,2%.
 
 Какая сборка на Леоморда лучшая?
 

@@ -116,7 +116,7 @@ language: ru
 
 215 ₽
 
-395 ₽
+385 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
@@ -126,27 +126,27 @@ language: ru
 
 155 ₽
 
-280 ₽
+275 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
 135 ₽
 
-150 ₽
+145 ₽
 
 165 ₽
 
-305 ₽
+300 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 
 155 ₽
 
-170 ₽
+165 ₽
 
 205 ₽
 
-355 ₽
+350 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Бессмертный
 
@@ -195,11 +195,11 @@ language: ru
 
 Последние отзывы из Telegram-канала, без правок.
 
-A
+M
 
 Бустер
 
-AiMinG
+Mitsu
 
 Проверенный бустер
 
@@ -209,27 +209,27 @@ AiMinG
 
 На герое
 
-Старт![](/images/ranks/Mythic.webp)Мифик, 10⭐
+Старт![](/images/ranks/Epic.webp)Эпик I, 1⭐
 
-Цель![](/images/ranks/Mythic.webp)Мифик, 15⭐
+Цель![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 90⭐
 
-все хорошо! Бустер вежливый,сделали все быстро 🙏
+Хороший буст
 
-Геройселена
+ГеройЛюнокс
 
-Срок2ч 18м после оплаты
+Срок9д 10ч 23м после оплаты
 
-[Рассчитать · Селена](https://boostmlbb.ru/order.html?type=hero&hero=selena&hn=Селена)
+[Рассчитать · Люнокс](https://boostmlbb.ru/order.html?type=hero&hero=lunox&hn=Люнокс)
 
-24 декабря 2026
+26 декабря 2026
 
-[Открыть отзыв](https://t.me/Cla1ve_boost/2485)
+[Открыть отзыв](https://t.me/Cla1ve_boost/2502)
 
-Т
+R
 
 Бустер
 
-Терпение
+Repulsive
 
 Проверенный бустер
 
@@ -239,27 +239,27 @@ AiMinG
 
 На герое
 
-Старт![](/images/ranks/Legend.webp)Легенда II, 4⭐
+Старт![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 76⭐
 
-Цель![](/images/ranks/Legend.webp)Легенда I, 5⭐
+Цель![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 81⭐
 
-👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻👍🏻
+Как всегда доволен
 
-Геройфанни
+ГеройХарли
 
-Срок2ч 47м после оплаты
+Срок2ч 19м после оплаты
 
-[Рассчитать · Фанни](https://boostmlbb.ru/order.html?type=hero&hero=fanny&hn=Фанни)
+[Рассчитать · Харли](https://boostmlbb.ru/order.html?type=hero&hero=harley&hn=Харли)
 
-23 декабря 2026
+25 декабря 2026
 
-[Открыть отзыв](https://t.me/Cla1ve_boost/2470)
+[Открыть отзыв](https://t.me/Cla1ve_boost/2499)
 
-B
+V
 
 Бустер
 
-boonis
+VenomSkie.
 
 Проверенный бустер
 
@@ -269,21 +269,21 @@ boonis
 
 На герое
 
-Старт![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
+Старт![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 36⭐
 
-Цель![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 58⭐
+Цель![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 46⭐
 
-Все как всегда, отлично
+Лучая бутер машина❤️
 
-ГеройСан
+ГеройКадита
 
-Срок7ч 59м после оплаты
+Срок4ч 18м после оплаты
 
-[Рассчитать · Сан](https://boostmlbb.ru/order.html?type=hero&hero=sun&hn=Сан)
+[Рассчитать · Кадита](https://boostmlbb.ru/order.html?type=hero&hero=kadita&hn=Кадита)
 
-23 декабря 2026
+25 декабря 2026
 
-[Открыть отзыв](https://t.me/Cla1ve_boost/2469)
+[Открыть отзыв](https://t.me/Cla1ve_boost/2490)
 
 ## Сколько стоит ваш герой
 

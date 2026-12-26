@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 55.27% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 55.68% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -17,20 +17,20 @@ C
 
 Win rate
 
-55.3%
+55.7%
 
 Pick rate
 
-1.0%
+1.1%
 
 Ban rate
 
-12.9%
+13.6%
 
 Mythical Glory, 7 days
 
--   [**#58**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#17**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **56.7%**![](/images/ranks/Epic.webp)Epic
-2.  **57.3%**![](/images/ranks/Legend.webp)Legend
+2.  **57.4%**![](/images/ranks/Legend.webp)Legend
 3.  **57.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **57.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **57.4%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -473,7 +473,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-55.27% at Mythical Glory over the last 7 days and 57.22% across all ranks over 30 days, as of 24 December 2026.
+55.68% at Mythical Glory over the last 7 days and 57.25% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Argus play?
 
@@ -481,7 +481,7 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #58 of 134 heroes and #17 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 23.2% of matches (banned in 12.9%) and wins 55.3%.
+Tier C, #55 of 134 heroes and #16 among fighters. In professional games over the last month Argus is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 24.3% of matches (banned in 13.6%) and wins 55.7%.
 
 What is the best build for Argus?
 

@@ -55,13 +55,13 @@ Thunder Belt
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача56,8%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/khufra.webp)Хуфра61,4%](https://boostmlbb.ru/heroes/khufra.html#build)
 -   [![](/images/heroes/badang.webp)Баданг55,7%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/kaja.webp)Кайя54,0%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/hylos.webp)Хилос54,5%](https://boostmlbb.ru/heroes/hylos.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос57,5%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/hilda.webp)Хильда57,3%](https://boostmlbb.ru/heroes/hilda.html#build)
 -   [![](/images/heroes/grock.webp)Грок50,7%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/hilda.webp)Хильда57,3%](https://boostmlbb.ru/heroes/hilda.html#build)
 -   [![](/images/heroes/khaleed.webp)Халид55,5%](https://boostmlbb.ru/heroes/khaleed.html#build)
 -   [![](/images/heroes/hanzo.webp)Ханзо50,7%](https://boostmlbb.ru/heroes/hanzo.html#build)
--   [![](/images/heroes/kaja.webp)Кайя54,0%](https://boostmlbb.ru/heroes/kaja.html#build)
 
 ## История
 

@@ -52,8 +52,8 @@ War Axe
 -   [![](/images/heroes/hirara.webp)Хирара58,7%](https://boostmlbb.ru/heroes/hirara.html#build)
 -   [![](/images/heroes/aulus.webp)Аулус51,9%](https://boostmlbb.ru/heroes/aulus.html#build)
 -   [![](/images/heroes/fanny.webp)Фанни45,9%](https://boostmlbb.ru/heroes/fanny.html#build)
--   [![](/images/heroes/lukas.webp)Лукас55,3%](https://boostmlbb.ru/heroes/lukas.html#build)
 -   [![](/images/heroes/barats.webp)Бартс58,1%](https://boostmlbb.ru/heroes/barats.html#build)
+-   [![](/images/heroes/lukas.webp)Лукас55,3%](https://boostmlbb.ru/heroes/lukas.html#build)
 -   [![](/images/heroes/suyou.webp)Су Ё54,2%](https://boostmlbb.ru/heroes/suyou.html#build)
 -   [![](/images/heroes/sora.webp)Сора52,8%](https://boostmlbb.ru/heroes/sora.html#build)
 -   [![](/images/heroes/cici.webp)Чичи56,8%](https://boostmlbb.ru/heroes/cici.html#build)
@@ -64,8 +64,8 @@ War Axe
 -   [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син54,4%](https://boostmlbb.ru/heroes/yi-sun-shin.html#build)
 -   [![](/images/heroes/lancelot.webp)Ланселот50,5%](https://boostmlbb.ru/heroes/lancelot.html#build)
 -   [![](/images/heroes/hayabusa.webp)Хаябуса51,6%](https://boostmlbb.ru/heroes/hayabusa.html#build)
--   [![](/images/heroes/ruby.webp)Руби54,2%](https://boostmlbb.ru/heroes/ruby.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу55,8%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
+-   [![](/images/heroes/ruby.webp)Руби54,2%](https://boostmlbb.ru/heroes/ruby.html#build)
 -   [![](/images/heroes/alpha.webp)Альфа53,1%](https://boostmlbb.ru/heroes/alpha.html#build)
 -   [![](/images/heroes/bane.webp)Бэйн54,7%](https://boostmlbb.ru/heroes/bane.html#build)
 -   [![](/images/heroes/yin.webp)Инь51,9%](https://boostmlbb.ru/heroes/yin.html#build)
@@ -106,4 +106,4 @@ War Axe
 
 Каким героям собирать предмет «Топор войны»?
 
-Предмет есть в популярных сборках 27 героев в рейтинге, среди них Фрейя, Хирара, Аулус, Фанни, Лукас и Бартс.
+Предмет есть в популярных сборках 27 героев в рейтинге, среди них Фрейя, Хирара, Аулус, Фанни, Бартс и Лукас.

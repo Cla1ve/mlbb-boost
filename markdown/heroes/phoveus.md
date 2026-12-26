@@ -1,6 +1,6 @@
 ---
 title: "Фовиус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 48,56% побед, тир B."
+description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 49,66% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/phoveus.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,6%
+49,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-1,4%
+1,2%
 
 Мифическая слава, 7 дней
 
@@ -61,7 +61,7 @@ B
 
 1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,8 +70,8 @@ B
 -   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
--   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -319,7 +319,7 @@ B
 
 ### Кто контрит Фовиуса
 
-[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### Кого контрит Фовиус
 
@@ -406,7 +406,7 @@ B
 
 Кто контрит Фовиуса в MLBB?
 
-За последние 30 дней Фовиуса чаще всего обыгрывают Ванван, Харит, Фрейя, Валентина и Бенедетта.
+За последние 30 дней Фовиуса чаще всего обыгрывают Ванван, Харит, Фрейя, Бенедетта и Валентина.
 
 Как играть за Фовиуса?
 
@@ -414,7 +414,7 @@ B
 
 Какой процент побед у Фовиуса сейчас?
 
-48,56% в Мифической славе за последние 7 дней и 49,39% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+49,66% в Мифической славе за последние 7 дней и 49,46% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Фовиуса?
 
@@ -422,7 +422,7 @@ B
 
 Стоит ли брать Фовиуса в текущей мете?
 
-Тир B, 42-е место из 134 героев и 11-е среди бойцов. В турнирах за последний месяц Фовиуса берут или банят в 19,9% игр; в Мифической славе за 7 дней герой попадает в драфт 6,1% матчей (бан 1,4%) и выигрывает 48,6%.
+Тир B, 42-е место из 134 героев и 11-е среди бойцов. В турнирах за последний месяц Фовиуса берут или банят в 19,0% игр; в Мифической славе за 7 дней герой попадает в драфт 5,7% матчей (бан 1,2%) и выигрывает 49,7%.
 
 Какая сборка на Фовиуса лучшая?
 

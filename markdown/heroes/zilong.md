@@ -1,6 +1,6 @@
 ---
 title: "Зилонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 37,96% побед, тир D."
+description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 38,41% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/zilong.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-38,0%
+38,4%
 
 Выбор
 
-0,1%
+0,2%
 
 Баны
 
@@ -60,9 +60,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,9%**![](/images/ranks/Mythic.webp)Мифик
+1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **46,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -341,7 +341,7 @@ D
 
 ### Кого контрит Зилонг
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
+[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### С кем Зилонг выигрывает чаще
 
@@ -400,7 +400,7 @@ D
 
 Какой процент побед у Зилонга сейчас?
 
-37,96% в Мифической славе за последние 7 дней и 46,30% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+38,41% в Мифической славе за последние 7 дней и 46,38% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Зилонга?
 
@@ -408,7 +408,7 @@ D
 
 Стоит ли брать Зилонга в текущей мете?
 
-Тир D, 134-е место из 134 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,6% матчей (бан 0,3%) и выигрывает 38,0%.
+Тир D, 134-е место из 134 героев и 44-е среди бойцов. В турнирах за последний месяц Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,3%) и выигрывает 38,4%.
 
 Какая сборка на Зилонга лучшая?
 

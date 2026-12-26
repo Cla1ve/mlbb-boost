@@ -1,6 +1,6 @@
 ---
 title: "Кагура MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 52,83% побед, тир C."
+description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 53,05% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/kagura.html
 language: ru
 ---
@@ -17,15 +17,15 @@ C
 
 Победы
 
-52,8%
+53,0%
 
 Выбор
 
-1,8%
+1,6%
 
 Баны
 
-2,6%
+2,2%
 
 Мифическая слава, 7 дней
 
@@ -61,8 +61,8 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,7 +72,7 @@ C
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
--   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Кагуру
 
@@ -319,7 +319,7 @@ C
 
 ### Кто контрит Кагуру
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Кагура
 
@@ -390,7 +390,7 @@ C
 
 Кто контрит Кагуру в MLBB?
 
-За последние 30 дней Кагуру чаще всего обыгрывают Лолита, Сильвана, Ханаби, Валир и Ханзо.
+За последние 30 дней Кагуру чаще всего обыгрывают Лолита, Сильвана, Ханаби, Валир и Икс.Борг.
 
 Как играть за Кагуру?
 
@@ -398,7 +398,7 @@ C
 
 Какой процент побед у Кагуры сейчас?
 
-52,83% в Мифической славе за последние 7 дней и 51,16% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+53,05% в Мифической славе за последние 7 дней и 51,20% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Кагуры?
 
@@ -406,7 +406,7 @@ C
 
 Стоит ли брать Кагуру в текущей мете?
 
-Тир C, 66-е место из 134 героев и 18-е среди магов. В турнирах за последний месяц Кагуру берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 20,2% матчей (бан 2,6%) и выигрывает 52,8%.
+Тир C, 66-е место из 134 героев и 18-е среди магов. В турнирах за последний месяц Кагуру берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 18,7% матчей (бан 2,2%) и выигрывает 53,0%.
 
 Какая сборка на Кагуру лучшая?
 

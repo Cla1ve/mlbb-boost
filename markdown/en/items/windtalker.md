@@ -49,11 +49,11 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/miya.webp)Miya56.0%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa56.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
 -   [![](/images/heroes/wanwan.webp)Wanwan54.0%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
--   [![](/images/heroes/julian.webp)Julian51.2%](https://boostmlbb.ru/en/heroes/julian.html#build)
 -   [![](/images/heroes/roger.webp)Roger55.5%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/natan.webp)Natan55.8%](https://boostmlbb.ru/en/heroes/natan.html#build)
 -   [![](/images/heroes/sun.webp)Sun55.7%](https://boostmlbb.ru/en/heroes/sun.html#build)
 -   [![](/images/heroes/irithel.webp)Irithel58.5%](https://boostmlbb.ru/en/heroes/irithel.html#build)
+-   [![](/images/heroes/julian.webp)Julian51.2%](https://boostmlbb.ru/en/heroes/julian.html#build)
 -   [![](/images/heroes/layla.webp)Layla53.9%](https://boostmlbb.ru/en/heroes/layla.html#build)
 -   [![](/images/heroes/zilong.webp)Zilong52.4%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
@@ -81,4 +81,4 @@ What does Windtalker give?
 
 Which heroes build Windtalker?
 
-It is in the popular ranked builds of 12 heroes, among them Melissa, Argus, Miya, Popol and Kupa, Wanwan and Julian.
+It is in the popular ranked builds of 12 heroes, among them Melissa, Argus, Miya, Popol and Kupa, Wanwan and Roger.

@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 48.10% win rate, tier C."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 46.63% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -17,21 +17,21 @@ C
 
 Win rate
 
-48.1%
+46.6%
 
 Pick rate
 
-0.6%
+0.7%
 
 Ban rate
 
-0.3%
+0.4%
 
 Mythical Glory, 7 days
 
--   [**#50**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#14**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#48**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#13**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.1%**![](/images/ranks/Epic.webp)Epic
+1.  **45.2%**![](/images/ranks/Epic.webp)Epic
 2.  **45.1%**![](/images/ranks/Legend.webp)Legend
 3.  **44.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.9%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -357,15 +357,15 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-48.10% at Mythical Glory over the last 7 days and 44.86% across all ranks over 30 days, as of 24 December 2026.
+46.63% at Mythical Glory over the last 7 days and 44.87% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Chou play?
 
-Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (67%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (65%) of the hero's picks over 60 days.
 
 Is Chou strong in the current meta?
 
-Tier C, #50 of 134 heroes and #14 among fighters. In professional games over the last month Chou is picked or banned in 14.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.7% of matches (banned in 0.3%) and wins 48.1%.
+Tier C, #48 of 134 heroes and #13 among fighters. In professional games over the last month Chou is picked or banned in 14.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.4%) and wins 46.6%.
 
 What is the best build for Chou?
 

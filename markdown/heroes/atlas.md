@@ -1,6 +1,6 @@
 ---
 title: "Атлас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 54,08% побед, тир S."
+description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 53,79% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/atlas.html
 language: ru
 ---
@@ -17,15 +17,15 @@ S
 
 Победы
 
-54,1%
+53,8%
 
 Выбор
 
-1,0%
+0,9%
 
 Баны
 
-8,3%
+7,4%
 
 Мифическая слава, 7 дней
 
@@ -60,9 +60,9 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **53,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **53,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,9%**![](/images/ranks/Mythic.webp)Мифик
+3.  **51,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ## Сборка на Атласа
 
@@ -408,7 +408,7 @@ S
 
 Какой процент побед у Атласа сейчас?
 
-54,08% в Мифической славе за последние 7 дней и 50,53% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+53,79% в Мифической славе за последние 7 дней и 50,56% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Атласа?
 
@@ -416,7 +416,7 @@ S
 
 Стоит ли брать Атласа в текущей мете?
 
-Тир S, 6-е место из 134 героев и 2-е среди танков. В турнирах за последний месяц Атласа берут или банят в 81,2% игр; в Мифической славе за 7 дней герой попадает в драфт 17,9% матчей (бан 8,3%) и выигрывает 54,1%.
+Тир S, 6-е место из 134 героев и 2-е среди танков. В турнирах за последний месяц Атласа берут или банят в 79,5% игр; в Мифической славе за 7 дней герой попадает в драфт 16,3% матчей (бан 7,4%) и выигрывает 53,8%.
 
 Какая сборка на Атласа лучшая?
 

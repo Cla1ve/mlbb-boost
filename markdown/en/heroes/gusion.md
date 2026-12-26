@@ -1,6 +1,6 @@
 ---
 title: "Gusion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 49.92% win rate, tier D."
+description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 50.20% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gusion.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-49.9%
+50.2%
 
 Pick rate
 
-0.8%
+0.9%
 
 Ban rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#85**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#20**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#20**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#20**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#86**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#19**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#19**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#21**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -382,7 +382,7 @@ Level "Shadowblade Slaughter" first and take the ultimate whenever it is availab
 
 What is Gusion’s win rate right now?
 
-49.92% at Mythical Glory over the last 7 days and 48.62% across all ranks over 30 days, as of 24 December 2026.
+50.20% at Mythical Glory over the last 7 days and 48.61% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Gusion play?
 
@@ -390,7 +390,7 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier D, #85 of 134 heroes and #20 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.0% of matches (banned in 0.7%) and wins 49.9%.
+Tier D, #86 of 134 heroes and #19 among assassins. In professional games over the last month Gusion is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 0.7%) and wins 50.2%.
 
 What is the best build for Gusion?
 

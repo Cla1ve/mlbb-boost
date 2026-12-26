@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 48.85% win rate, tier S."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 48.46% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-48.9%
+48.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.4%
+2.2%
 
 Mythical Glory, 7 days
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.3%**![](/images/ranks/Epic.webp)Epic
-2.  **48.0%**![](/images/ranks/Legend.webp)Legend
-3.  **48.0%**![](/images/ranks/Mythic.webp)Mythic
+2.  **48.1%**![](/images/ranks/Legend.webp)Legend
+3.  **47.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -359,7 +359,7 @@ Level "Stardust Dance" first and take the ultimate whenever it is available. Str
 
 What is Esmeralda’s win rate right now?
 
-48.85% at Mythical Glory over the last 7 days and 47.67% across all ranks over 30 days, as of 24 December 2026.
+48.46% at Mythical Glory over the last 7 days and 47.72% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Esmeralda play?
 
@@ -367,7 +367,7 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier S, #10 of 134 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 68.7% of them; at Mythical Glory over 7 days the hero is in the draft of 12.5% of matches (banned in 2.4%) and wins 48.9%.
+Tier S, #10 of 134 heroes and #4 among tanks. In professional games over the last month Esmeralda is picked or banned in 68.7% of them; at Mythical Glory over 7 days the hero is in the draft of 12.0% of matches (banned in 2.2%) and wins 48.5%.
 
 What is the best build for Esmeralda?
 

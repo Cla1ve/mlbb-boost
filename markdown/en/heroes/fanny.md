@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 57.20% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 55.80% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -17,15 +17,15 @@ A
 
 Win rate
 
-57.2%
+55.8%
 
 Pick rate
 
-1.2%
+1.1%
 
 Ban rate
 
-11.2%
+9.4%
 
 Mythical Glory, 7 days
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **43.7%**![](/images/ranks/Epic.webp)Epic
-2.  **44.3%**![](/images/ranks/Legend.webp)Legend
-3.  **42.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **42.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **44.2%**![](/images/ranks/Legend.webp)Legend
+3.  **42.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **42.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
@@ -83,7 +83,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 
 ## Fanny build
 
@@ -341,7 +341,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-57.20% at Mythical Glory over the last 7 days and 43.18% across all ranks over 30 days, as of 24 December 2026.
+55.80% at Mythical Glory over the last 7 days and 43.21% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Fanny play?
 
@@ -349,7 +349,7 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier A, #17 of 134 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 51.0% of them; at Mythical Glory over 7 days the hero is in the draft of 22.9% of matches (banned in 11.2%) and wins 57.2%.
+Tier A, #17 of 134 heroes and #4 among assassins. In professional games over the last month Fanny is picked or banned in 52.0% of them; at Mythical Glory over 7 days the hero is in the draft of 20.4% of matches (banned in 9.4%) and wins 55.8%.
 
 What is the best build for Fanny?
 

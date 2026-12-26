@@ -1,6 +1,6 @@
 ---
 title: "Moskov MLBB guide: build, combos and counters | MLBB Boost"
-description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 47.98% win rate, tier C."
+description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 48.22% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/moskov.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.0%
+48.2%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-0.2%
+0.1%
 
 Mythical Glory, 7 days
 
--   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#63**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#11**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.9%**![](/images/ranks/Epic.webp)Epic
-2.  **50.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.7%**![](/images/ranks/Legend.webp)Legend
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -392,7 +392,7 @@ Level "Abyss Walker" first and take the ultimate whenever it is available. Stron
 
 What is Moskov’s win rate right now?
 
-47.98% at Mythical Glory over the last 7 days and 50.30% across all ranks over 30 days, as of 24 December 2026.
+48.22% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Moskov play?
 
@@ -400,7 +400,7 @@ Marksman, played in the Gold Lane.
 
 Is Moskov strong in the current meta?
 
-Tier C, #64 of 134 heroes and #11 among marksmen. In professional games over the last month Moskov is picked or banned in 8.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.9% of matches (banned in 0.2%) and wins 48.0%.
+Tier C, #63 of 134 heroes and #11 among marksmen. In professional games over the last month Moskov is picked or banned in 8.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.4% of matches (banned in 0.1%) and wins 48.2%.
 
 What is the best build for Moskov?
 

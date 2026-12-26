@@ -43,9 +43,9 @@ Divine Glaive
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
+-   [![](/images/heroes/lunox.webp)Люнокс56,0%](https://boostmlbb.ru/heroes/lunox.html#build)
 -   [![](/images/heroes/selena.webp)Селена57,1%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/kimmy.webp)Кимми48,7%](https://boostmlbb.ru/heroes/kimmy.html#build)
--   [![](/images/heroes/lunox.webp)Люнокс56,0%](https://boostmlbb.ru/heroes/lunox.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина50,5%](https://boostmlbb.ru/heroes/valentina.html#build)
 -   [![](/images/heroes/zetian.webp)Цзэтянь57,6%](https://boostmlbb.ru/heroes/zetian.html#build)
 -   [![](/images/heroes/dori.webp)Дори50,6%](https://boostmlbb.ru/heroes/dori.html#build)
@@ -57,8 +57,8 @@ Divine Glaive
 -   [![](/images/heroes/pharsa.webp)Фаша51,6%](https://boostmlbb.ru/heroes/pharsa.html#build)
 -   [![](/images/heroes/aamon.webp)Эймон53,5%](https://boostmlbb.ru/heroes/aamon.html#build)
 -   [![](/images/heroes/zhask.webp)Заск57,4%](https://boostmlbb.ru/heroes/zhask.html#build)
--   [![](/images/heroes/change.webp)Чан'Э52,1%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/vale.webp)Вэйл55,1%](https://boostmlbb.ru/heroes/vale.html#build)
+-   [![](/images/heroes/change.webp)Чан'Э52,1%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/vexana.webp)Вексана54,2%](https://boostmlbb.ru/heroes/vexana.html#build)
 -   [![](/images/heroes/aurora.webp)Аврора54,4%](https://boostmlbb.ru/heroes/aurora.html#build)
 -   [![](/images/heroes/nana.webp)Нана50,5%](https://boostmlbb.ru/heroes/nana.html#build)
@@ -87,4 +87,4 @@ Divine Glaive
 
 Каким героям собирать предмет «Божественный меч»?
 
-Предмет есть в популярных сборках 19 героев в рейтинге, среди них Селена, Кимми, Люнокс, Валентина, Цзэтянь и Дори.
+Предмет есть в популярных сборках 19 героев в рейтинге, среди них Люнокс, Селена, Кимми, Валентина, Цзэтянь и Дори.

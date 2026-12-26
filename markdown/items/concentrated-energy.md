@@ -53,11 +53,11 @@ Concentrated Energy
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача53,7%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/guinevere.webp)Гвиневра58,1%](https://boostmlbb.ru/heroes/guinevere.html#build)
 -   [![](/images/heroes/joy.webp)Джой58,1%](https://boostmlbb.ru/heroes/joy.html#build)
--   [![](/images/heroes/silvanna.webp)Сильвана56,7%](https://boostmlbb.ru/heroes/silvanna.html#build)
--   [![](/images/heroes/julian.webp)Джулиан51,2%](https://boostmlbb.ru/heroes/julian.html#build)
 -   [![](/images/heroes/cyclops.webp)Циклоп57,7%](https://boostmlbb.ru/heroes/cyclops.html#build)
--   [![](/images/heroes/natan.webp)Натан55,8%](https://boostmlbb.ru/heroes/natan.html#build)
+-   [![](/images/heroes/silvanna.webp)Сильвана56,7%](https://boostmlbb.ru/heroes/silvanna.html#build)
 -   [![](/images/heroes/karina.webp)Карина62,6%](https://boostmlbb.ru/heroes/karina.html#build)
+-   [![](/images/heroes/natan.webp)Натан55,8%](https://boostmlbb.ru/heroes/natan.html#build)
+-   [![](/images/heroes/julian.webp)Джулиан51,2%](https://boostmlbb.ru/heroes/julian.html#build)
 
 ## Изменения в патчах
 

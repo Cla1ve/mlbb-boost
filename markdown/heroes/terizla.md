@@ -1,6 +1,6 @@
 ---
 title: "Тэризла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 44,27% побед, тир D."
+description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 44,80% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/terizla.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,3%
+44,8%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№102**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№34**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№20**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **51,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+-   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -299,7 +299,7 @@ D
 
 ### Кто контрит Тэризлу
 
-[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### Кого контрит Тэризла
 
@@ -382,7 +382,7 @@ D
 
 Кто контрит Тэризлу в MLBB?
 
-За последние 30 дней Тэризлу чаще всего обыгрывают Аргус, Фовиус, Тигрил, Лолита и Руби.
+За последние 30 дней Тэризлу чаще всего обыгрывают Аргус, Фовиус, Тигрил, Руби и Лолита.
 
 Как играть за Тэризлу?
 
@@ -390,7 +390,7 @@ D
 
 Какой процент побед у Тэризлы сейчас?
 
-44,27% в Мифической славе за последние 7 дней и 50,90% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+44,80% в Мифической славе за последние 7 дней и 50,90% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Тэризлы?
 
@@ -398,7 +398,7 @@ D
 
 Стоит ли брать Тэризлу в текущей мете?
 
-Тир D, 102-е место из 134 героев и 20-е среди танков. В турнирах за последний месяц Тэризлу берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 1,6% матчей (бан 0,0%) и выигрывает 44,3%.
+Тир D, 102-е место из 134 героев и 20-е среди танков. В турнирах за последний месяц Тэризлу берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,0%) и выигрывает 44,8%.
 
 Какая сборка на Тэризлу лучшая?
 

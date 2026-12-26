@@ -46,8 +46,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/aulus.webp)Aulus51.9%](https://boostmlbb.ru/en/heroes/aulus.html#build)
 -   [![](/images/heroes/alice.webp)Alice53.7%](https://boostmlbb.ru/en/heroes/alice.html#build)
--   [![](/images/heroes/barats.webp)Barats58.1%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/valir.webp)Valir61.0%](https://boostmlbb.ru/en/heroes/valir.html#build)
+-   [![](/images/heroes/barats.webp)Barats58.1%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/sora.webp)Sora52.8%](https://boostmlbb.ru/en/heroes/sora.html#build)
 -   [![](/images/heroes/cici.webp)Cici56.8%](https://boostmlbb.ru/en/heroes/cici.html#build)
 -   [![](/images/heroes/harley.webp)Harley43.3%](https://boostmlbb.ru/en/heroes/harley.html#build)
@@ -55,10 +55,10 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/saber.webp)Saber55.8%](https://boostmlbb.ru/en/heroes/saber.html#build)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn61.0%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
 -   [![](/images/heroes/leomord.webp)Leomord56.0%](https://boostmlbb.ru/en/heroes/leomord.html#build)
--   [![](/images/heroes/lancelot.webp)Lancelot52.6%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
--   [![](/images/heroes/hanzo.webp)Hanzo50.7%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 -   [![](/images/heroes/kaja.webp)Kaja54.0%](https://boostmlbb.ru/en/heroes/kaja.html#build)
+-   [![](/images/heroes/lancelot.webp)Lancelot52.6%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 -   [![](/images/heroes/x-borg.webp)X.Borg54.6%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
+-   [![](/images/heroes/hanzo.webp)Hanzo50.7%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 
 ## Story
 
@@ -84,4 +84,4 @@ What does Brute Force Breastplate give?
 
 Which heroes build Brute Force Breastplate?
 
-It is in the popular ranked builds of 15 heroes, among them Aulus, Alice, Barats, Valir, Sora and Cici.
+It is in the popular ranked builds of 15 heroes, among them Aulus, Alice, Valir, Barats, Sora and Cici.

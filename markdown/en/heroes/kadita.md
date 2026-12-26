@@ -1,6 +1,6 @@
 ---
 title: "Kadita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 52.19% win rate, tier D."
+description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 51.94% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kadita.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-52.2%
+51.9%
 
 Pick rate
 
-1.2%
+1.3%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#73**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#72**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#14**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#18**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.9%**![](/images/ranks/Epic.webp)Epic
-2.  **51.1%**![](/images/ranks/Legend.webp)Legend
-3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
+2.  **51.2%**![](/images/ranks/Legend.webp)Legend
+3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -310,6 +310,10 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 [![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
+### Who Kadita counters
+
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+
 ### Best teammates for Kadita
 
 Win rate gain with this hero on the team, 30 days.
@@ -415,7 +419,7 @@ Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger
 
 What is Kadita’s win rate right now?
 
-52.19% at Mythical Glory over the last 7 days and 50.94% across all ranks over 30 days, as of 24 December 2026.
+51.94% at Mythical Glory over the last 7 days and 50.97% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Kadita play?
 
@@ -423,7 +427,7 @@ Assassin and mage, played in the Mid Lane.
 
 Is Kadita strong in the current meta?
 
-Tier D, #73 of 134 heroes and #14 among assassins. In professional games over the last month Kadita is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 13.6% of matches (banned in 1.8%) and wins 52.2%.
+Tier D, #72 of 134 heroes and #14 among assassins. In professional games over the last month Kadita is picked or banned in 0.5% of them; at Mythical Glory over 7 days the hero is in the draft of 14.9% of matches (banned in 1.8%) and wins 51.9%.
 
 What is the best build for Kadita?
 

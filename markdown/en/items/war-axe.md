@@ -50,8 +50,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/hirara.webp)Hirara58.7%](https://boostmlbb.ru/en/heroes/hirara.html#build)
 -   [![](/images/heroes/aulus.webp)Aulus51.9%](https://boostmlbb.ru/en/heroes/aulus.html#build)
 -   [![](/images/heroes/fanny.webp)Fanny45.9%](https://boostmlbb.ru/en/heroes/fanny.html#build)
--   [![](/images/heroes/lukas.webp)Lukas55.3%](https://boostmlbb.ru/en/heroes/lukas.html#build)
 -   [![](/images/heroes/barats.webp)Barats58.1%](https://boostmlbb.ru/en/heroes/barats.html#build)
+-   [![](/images/heroes/lukas.webp)Lukas55.3%](https://boostmlbb.ru/en/heroes/lukas.html#build)
 -   [![](/images/heroes/suyou.webp)Suyou54.2%](https://boostmlbb.ru/en/heroes/suyou.html#build)
 -   [![](/images/heroes/sora.webp)Sora52.8%](https://boostmlbb.ru/en/heroes/sora.html#build)
 -   [![](/images/heroes/cici.webp)Cici56.8%](https://boostmlbb.ru/en/heroes/cici.html#build)
@@ -62,8 +62,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin54.4%](https://boostmlbb.ru/en/heroes/yi-sun-shin.html#build)
 -   [![](/images/heroes/lancelot.webp)Lancelot50.5%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 -   [![](/images/heroes/hayabusa.webp)Hayabusa51.6%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
--   [![](/images/heroes/ruby.webp)Ruby54.2%](https://boostmlbb.ru/en/heroes/ruby.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu55.8%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
+-   [![](/images/heroes/ruby.webp)Ruby54.2%](https://boostmlbb.ru/en/heroes/ruby.html#build)
 -   [![](/images/heroes/alpha.webp)Alpha53.1%](https://boostmlbb.ru/en/heroes/alpha.html#build)
 -   [![](/images/heroes/bane.webp)Bane54.7%](https://boostmlbb.ru/en/heroes/bane.html#build)
 -   [![](/images/heroes/yin.webp)Yin51.9%](https://boostmlbb.ru/en/heroes/yin.html#build)
@@ -104,4 +104,4 @@ What does War Axe give?
 
 Which heroes build War Axe?
 
-It is in the popular ranked builds of 27 heroes, among them Freya, Hirara, Aulus, Fanny, Lukas and Barats.
+It is in the popular ranked builds of 27 heroes, among them Freya, Hirara, Aulus, Fanny, Barats and Lukas.

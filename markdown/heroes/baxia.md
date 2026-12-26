@@ -1,6 +1,6 @@
 ---
 title: "Баксий MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 48,70% побед, тир D."
+description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 49,12% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/baxia.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-48,7%
+49,1%
 
 Выбор
 
-0,1%
+0,2%
 
 Баны
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№87**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№21**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№89**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№22**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№17**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№23**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,10 +61,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **45,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **46,2%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **46,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **46,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Баксия[Все контрпики](https://boostmlbb.ru/#draft)
@@ -296,7 +296,7 @@ D
 
 ### Кого контрит Баксий
 
-[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Баксий выигрывает чаще
 
@@ -341,7 +341,7 @@ D
 
 Какой процент побед у Баксия сейчас?
 
-48,70% в Мифической славе за последние 7 дней и 45,99% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+49,12% в Мифической славе за последние 7 дней и 46,06% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Баксия?
 
@@ -349,7 +349,7 @@ D
 
 Стоит ли брать Баксия в текущей мете?
 
-Тир D, 87-е место из 134 героев и 17-е среди танков. В турнирах за последний месяц Баксия берут или банят в 1,8% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,1%) и выигрывает 48,7%.
+Тир D, 89-е место из 134 героев и 17-е среди танков. В турнирах за последний месяц Баксия берут или банят в 2,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,1%) и выигрывает 49,1%.
 
 Какая сборка на Баксия лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Хильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 42,87% побед, тир D."
+description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 41,39% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hilda.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-42,9%
+41,4%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№92**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№93**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№27**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№19**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№26**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,10 +62,10 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,2%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хильду[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -429,7 +429,7 @@ D
 
 Какой процент побед у Хильды сейчас?
 
-42,87% в Мифической славе за последние 7 дней и 50,63% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+41,39% в Мифической славе за последние 7 дней и 50,58% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Хильды?
 
@@ -437,7 +437,7 @@ D
 
 Стоит ли брать Хильду в текущей мете?
 
-Тир D, 92-е место из 134 героев и 18-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,7% игр; в Мифической славе за 7 дней герой попадает в драфт 0,6% матчей (бан 0,1%) и выигрывает 42,9%.
+Тир D, 93-е место из 134 героев и 19-е среди танков. В турнирах за последний месяц Хильду берут или банят в 1,6% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,1%) и выигрывает 41,4%.
 
 Какая сборка на Хильду лучшая?
 

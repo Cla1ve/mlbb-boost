@@ -1,6 +1,6 @@
 ---
 title: "Floryn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 50.81% win rate, tier B."
+description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 52.36% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/floryn.html
 language: en
 ---
@@ -17,19 +17,19 @@ B
 
 Win rate
 
-50.8%
+52.4%
 
 Pick rate
 
-1.6%
+1.7%
 
 Ban rate
 
-53.0%
+53.7%
 
 Mythical Glory, 7 days
 
--   [**#39**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#38**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **56.5%**![](/images/ranks/Epic.webp)Epic
-2.  **56.3%**![](/images/ranks/Legend.webp)Legend
-3.  **54.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **54.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **56.4%**![](/images/ranks/Legend.webp)Legend
+3.  **54.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **54.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **54.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Floryn[All counters](https://boostmlbb.ru/#draft)
@@ -385,7 +385,7 @@ Level "Sow" first and take the ultimate whenever it is available. Stronger early
 
 What is Floryn’s win rate right now?
 
-50.81% at Mythical Glory over the last 7 days and 54.98% across all ranks over 30 days, as of 24 December 2026.
+52.36% at Mythical Glory over the last 7 days and 55.06% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Floryn play?
 
@@ -393,7 +393,7 @@ Support, played on roam.
 
 Is Floryn strong in the current meta?
 
-Tier B, #39 of 134 heroes and #7 among supports. In professional games over the last month Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 69.4% of matches (banned in 53.0%) and wins 50.8%.
+Tier B, #38 of 134 heroes and #6 among supports. In professional games over the last month Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 70.8% of matches (banned in 53.7%) and wins 52.4%.
 
 What is the best build for Floryn?
 

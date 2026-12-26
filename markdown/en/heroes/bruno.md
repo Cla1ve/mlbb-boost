@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 55.73% win rate, tier S."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 56.05% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -17,19 +17,19 @@ S
 
 Win rate
 
-55.7%
+56.0%
 
 Pick rate
 
-3.2%
+3.1%
 
 Ban rate
 
-19.5%
+20.2%
 
 Mythical Glory, 7 days
 
--   [**#8**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#1**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 1.  **54.4%**![](/images/ranks/Epic.webp)Epic
 2.  **56.5%**![](/images/ranks/Legend.webp)Legend
-3.  **54.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **55.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **54.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **54.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **55.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Bruno[All counters](https://boostmlbb.ru/#draft)
 
@@ -407,7 +407,7 @@ Level "Volley Shot" first and take the ultimate whenever it is available. Strong
 
 What is Bruno’s win rate right now?
 
-55.73% at Mythical Glory over the last 7 days and 55.16% across all ranks over 30 days, as of 24 December 2026.
+56.05% at Mythical Glory over the last 7 days and 55.23% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Bruno play?
 
@@ -415,7 +415,7 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier S, #8 of 134 heroes and #1 among marksmen. In professional games over the last month Bruno is picked or banned in 53.8% of them; at Mythical Glory over 7 days the hero is in the draft of 51.4% of matches (banned in 19.5%) and wins 55.7%.
+Tier S, #9 of 134 heroes and #1 among marksmen. In professional games over the last month Bruno is picked or banned in 54.9% of them; at Mythical Glory over 7 days the hero is in the draft of 51.0% of matches (banned in 20.2%) and wins 56.0%.
 
 What is the best build for Bruno?
 

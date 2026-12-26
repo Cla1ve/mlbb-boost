@@ -1,6 +1,6 @@
 ---
 title: "Дигги MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 54,76% побед, тир B."
+description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 56,22% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/diggie.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-54,8%
+56,2%
 
 Выбор
 
@@ -25,12 +25,12 @@ B
 
 Баны
 
-56,8%
+57,7%
 
 Мифическая слава, 7 дней
 
--   [**№41**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№40**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **53,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **54,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **54,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **54,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **56,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дигги[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Сборка на Дигги
 
@@ -341,7 +341,7 @@ B
 
 Какой процент побед у Дигги сейчас?
 
-54,76% в Мифической славе за последние 7 дней и 55,45% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+56,22% в Мифической славе за последние 7 дней и 55,49% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Дигги?
 
@@ -349,7 +349,7 @@ B
 
 Стоит ли брать Дигги в текущей мете?
 
-Тир B, 41-е место из 134 героев и 8-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 60,9% матчей (бан 56,8%) и выигрывает 54,8%.
+Тир B, 40-е место из 134 героев и 8-е среди героев поддержки. В турнирах за последний месяц Дигги берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 62,0% матчей (бан 57,7%) и выигрывает 56,2%.
 
 Какая сборка на Дигги лучшая?
 

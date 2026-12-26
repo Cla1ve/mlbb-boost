@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.64% win rate, tier A."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.81% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -17,15 +17,15 @@ A
 
 Win rate
 
-49.6%
+49.8%
 
 Pick rate
 
-2.4%
+2.3%
 
 Ban rate
 
-3.4%
+3.5%
 
 Mythical Glory, 7 days
 
@@ -381,7 +381,7 @@ Level "Soul Sever" first and take the ultimate whenever it is available. Stronge
 
 What is Suyou’s win rate right now?
 
-49.64% at Mythical Glory over the last 7 days and 49.97% across all ranks over 30 days, as of 24 December 2026.
+49.81% at Mythical Glory over the last 7 days and 50.02% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Suyou play?
 
@@ -389,7 +389,7 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier A, #29 of 134 heroes and #8 among fighters. In professional games over the last month Suyou is picked or banned in 25.9% of them; at Mythical Glory over 7 days the hero is in the draft of 26.9% of matches (banned in 3.4%) and wins 49.6%.
+Tier A, #29 of 134 heroes and #8 among fighters. In professional games over the last month Suyou is picked or banned in 26.6% of them; at Mythical Glory over 7 days the hero is in the draft of 26.4% of matches (banned in 3.5%) and wins 49.8%.
 
 What is the best build for Suyou?
 

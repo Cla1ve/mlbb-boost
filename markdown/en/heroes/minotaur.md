@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 52.67% win rate, tier A."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.43% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -17,15 +17,15 @@ A
 
 Win rate
 
-52.7%
+53.4%
 
 Pick rate
 
-1.8%
+1.7%
 
 Ban rate
 
-27.0%
+26.5%
 
 Mythical Glory, 7 days
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **55.7%**![](/images/ranks/Epic.webp)Epic
-2.  **55.1%**![](/images/ranks/Legend.webp)Legend
+2.  **55.2%**![](/images/ranks/Legend.webp)Legend
 3.  **54.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## Minotaur build
 
@@ -391,7 +391,7 @@ Level "Despair Stomp" first and take the ultimate whenever it is available. Stro
 
 What is Minotaur’s win rate right now?
 
-52.67% at Mythical Glory over the last 7 days and 54.55% across all ranks over 30 days, as of 24 December 2026.
+53.43% at Mythical Glory over the last 7 days and 54.59% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Minotaur play?
 
@@ -399,7 +399,7 @@ Tank and support, played on roam.
 
 Is Minotaur strong in the current meta?
 
-Tier A, #19 of 134 heroes and #8 among tanks. In professional games over the last month Minotaur is picked or banned in 28.4% of them; at Mythical Glory over 7 days the hero is in the draft of 44.6% of matches (banned in 27.0%) and wins 52.7%.
+Tier A, #19 of 134 heroes and #8 among tanks. In professional games over the last month Minotaur is picked or banned in 27.9% of them; at Mythical Glory over 7 days the hero is in the draft of 43.6% of matches (banned in 26.5%) and wins 53.4%.
 
 What is the best build for Minotaur?
 

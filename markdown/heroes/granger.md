@@ -1,6 +1,6 @@
 ---
 title: "Грейнджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 51,42% побед, тир C."
+description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 51,67% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/granger.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,4%
+51,7%
 
 Выбор
 
@@ -25,11 +25,11 @@ C
 
 Баны
 
-17,9%
+16,5%
 
 Мифическая слава, 7 дней
 
--   [**№49**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№50**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№8**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,10 +59,10 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **42,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **44,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **42,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **42,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **43,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **42,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **42,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Грейнджера[Все контрпики](https://boostmlbb.ru/#draft)
@@ -299,7 +299,7 @@ C
 
 ### Кого контрит Грейнджер
 
-[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### С кем Грейнджер выигрывает чаще
 
@@ -388,7 +388,7 @@ C
 
 Какой процент побед у Грейнджера сейчас?
 
-51,42% в Мифической славе за последние 7 дней и 43,38% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+51,67% в Мифической славе за последние 7 дней и 43,38% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 
@@ -396,7 +396,7 @@ C
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир C, 49-е место из 134 героев и 8-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 44,3% матчей (бан 17,9%) и выигрывает 51,4%.
+Тир C, 50-е место из 134 героев и 8-е среди стрелков. В турнирах за последний месяц Грейнджера берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 42,4% матчей (бан 16,5%) и выигрывает 51,7%.
 
 Какая сборка на Грейнджера лучшая?
 

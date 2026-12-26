@@ -55,9 +55,9 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/masha.webp)Masha60.3%](https://boostmlbb.ru/en/heroes/masha.html#build)
 -   [![](/images/heroes/paquito.webp)Paquito53.8%](https://boostmlbb.ru/en/heroes/paquito.html#build)
 -   [![](/images/heroes/granger.webp)Granger41.1%](https://boostmlbb.ru/en/heroes/granger.html#build)
--   [![](/images/heroes/arlott.webp)Arlott53.4%](https://boostmlbb.ru/en/heroes/arlott.html#build)
 -   [![](/images/heroes/argus.webp)Argus63.4%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/lesley.webp)Lesley52.6%](https://boostmlbb.ru/en/heroes/lesley.html#build)
+-   [![](/images/heroes/arlott.webp)Arlott53.4%](https://boostmlbb.ru/en/heroes/arlott.html#build)
 -   [![](/images/heroes/beatrix.webp)Beatrix51.7%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth57.4%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta52.2%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
@@ -91,4 +91,4 @@ What does Sea Halberd give?
 
 Which heroes build Sea Halberd?
 
-It is in the popular ranked builds of 15 heroes, among them Freya, Masha, Paquito, Granger, Arlott and Argus.
+It is in the popular ranked builds of 15 heroes, among them Freya, Masha, Paquito, Granger, Argus and Lesley.

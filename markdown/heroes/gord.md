@@ -1,6 +1,6 @@
 ---
 title: "Горд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 49,63% побед, тир D."
+description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 49,48% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gord.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,6%
+49,5%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№97**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№99**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№24**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№22**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 
 ## Сборка на Горда
 
@@ -316,7 +316,7 @@ D
 
 ### Кого контрит Горд
 
-[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### С кем Горд выигрывает чаще
 
@@ -359,7 +359,7 @@ D
 
 Какой процент побед у Горда сейчас?
 
-49,63% в Мифической славе за последние 7 дней и 52,06% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+49,48% в Мифической славе за последние 7 дней и 52,06% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Горда?
 
@@ -367,7 +367,7 @@ D
 
 Стоит ли брать Горда в текущей мете?
 
-Тир D, 97-е место из 134 героев и 24-е среди магов. В турнирах за последний месяц Горда берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,0%) и выигрывает 49,6%.
+Тир D, 99-е место из 134 героев и 24-е среди магов. В турнирах за последний месяц Горда берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,0%) и выигрывает 49,5%.
 
 Какая сборка на Горда лучшая?
 

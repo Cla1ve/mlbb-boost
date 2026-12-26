@@ -1,6 +1,6 @@
 ---
 title: "Клинт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 49,41% побед, тир B."
+description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 49,22% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/clint.html
 language: ru
 ---
@@ -17,11 +17,11 @@ B
 
 Победы
 
-49,4%
+49,2%
 
 Выбор
 
-1,4%
+1,3%
 
 Баны
 
@@ -29,7 +29,7 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№32**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№33**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№5**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,9 +59,9 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
+1.  **49,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -69,9 +69,9 @@ B
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+-   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -301,7 +301,7 @@ B
 
 ### Кто контрит Клинта
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ### Кого контрит Клинт
 
@@ -366,7 +366,7 @@ B
 
 Кто контрит Клинта в MLBB?
 
-За последние 30 дней Клинта чаще всего обыгрывают Лолита, Карина, Баксий, Белерик и Люнокс.
+За последние 30 дней Клинта чаще всего обыгрывают Лолита, Карина, Белерик, Люнокс и Баксий.
 
 Как играть за Клинта?
 
@@ -374,7 +374,7 @@ B
 
 Какой процент побед у Клинта сейчас?
 
-49,41% в Мифической славе за последние 7 дней и 50,07% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+49,22% в Мифической славе за последние 7 дней и 50,09% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Клинта?
 
@@ -382,7 +382,7 @@ B
 
 Стоит ли брать Клинта в текущей мете?
 
-Тир B, 32-е место из 134 героев и 5-е среди стрелков. В турнирах за последний месяц Клинта берут или банят в 25,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,0% матчей (бан 0,4%) и выигрывает 49,4%.
+Тир B, 33-е место из 134 героев и 5-е среди стрелков. В турнирах за последний месяц Клинта берут или банят в 25,6% игр; в Мифической славе за 7 дней герой попадает в драфт 13,3% матчей (бан 0,4%) и выигрывает 49,2%.
 
 Какая сборка на Клинта лучшая?
 

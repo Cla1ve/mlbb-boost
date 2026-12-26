@@ -1,6 +1,6 @@
 ---
 title: "Aulus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.57% win rate, tier S."
+description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.55% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/aulus.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-53.6%
+53.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-4.9%
+4.7%
 
 Mythical Glory, 7 days
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.4%**![](/images/ranks/Epic.webp)Epic
-2.  **53.1%**![](/images/ranks/Legend.webp)Legend
-3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **53.2%**![](/images/ranks/Legend.webp)Legend
+3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aulus[All counters](https://boostmlbb.ru/#draft)
@@ -472,7 +472,7 @@ Level "The Power of Axe" first and take the ultimate whenever it is available. S
 
 What is Aulus’s win rate right now?
 
-53.57% at Mythical Glory over the last 7 days and 53.22% across all ranks over 30 days, as of 24 December 2026.
+53.55% at Mythical Glory over the last 7 days and 53.23% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Aulus play?
 
@@ -480,7 +480,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Aulus strong in the current meta?
 
-Tier S, #7 of 134 heroes and #3 among fighters. In professional games over the last month Aulus is picked or banned in 80.0% of them; at Mythical Glory over 7 days the hero is in the draft of 15.1% of matches (banned in 4.9%) and wins 53.6%.
+Tier S, #7 of 134 heroes and #3 among fighters. In professional games over the last month Aulus is picked or banned in 78.9% of them; at Mythical Glory over 7 days the hero is in the draft of 14.3% of matches (banned in 4.7%) and wins 53.5%.
 
 What is the best build for Aulus?
 

@@ -51,11 +51,11 @@ Windtalker
 -   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа56,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван54,0%](https://boostmlbb.ru/heroes/wanwan.html#build)
--   [![](/images/heroes/julian.webp)Джулиан51,2%](https://boostmlbb.ru/heroes/julian.html#build)
 -   [![](/images/heroes/roger.webp)Роджер55,5%](https://boostmlbb.ru/heroes/roger.html#build)
 -   [![](/images/heroes/natan.webp)Натан55,8%](https://boostmlbb.ru/heroes/natan.html#build)
 -   [![](/images/heroes/sun.webp)Сан55,7%](https://boostmlbb.ru/heroes/sun.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,5%](https://boostmlbb.ru/heroes/irithel.html#build)
+-   [![](/images/heroes/julian.webp)Джулиан51,2%](https://boostmlbb.ru/heroes/julian.html#build)
 -   [![](/images/heroes/layla.webp)Лейла53,9%](https://boostmlbb.ru/heroes/layla.html#build)
 -   [![](/images/heroes/zilong.webp)Зилонг52,4%](https://boostmlbb.ru/heroes/zilong.html#build)
 
@@ -83,4 +83,4 @@ Windtalker
 
 Каким героям собирать предмет «Говорящий с ветром»?
 
-Предмет есть в популярных сборках 12 героев в рейтинге, среди них Мелисса, Аргус, Мия, Пополь и Купа, Ванван и Джулиан.
+Предмет есть в популярных сборках 12 героев в рейтинге, среди них Мелисса, Аргус, Мия, Пополь и Купа, Ванван и Роджер.

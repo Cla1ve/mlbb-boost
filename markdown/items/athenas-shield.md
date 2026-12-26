@@ -49,8 +49,8 @@ Athena's Shield
 -   [![](/images/heroes/carmilla.webp)Кармилла58,4%](https://boostmlbb.ru/heroes/carmilla.html#build)
 -   [![](/images/heroes/minotaur.webp)Минотавр60,1%](https://boostmlbb.ru/heroes/minotaur.html#build)
 -   [![](/images/heroes/khufra.webp)Хуфра59,1%](https://boostmlbb.ru/heroes/khufra.html#build)
--   [![](/images/heroes/johnson.webp)Джонсон51,0%](https://boostmlbb.ru/heroes/johnson.html#build)
 -   [![](/images/heroes/hylos.webp)Хилос54,9%](https://boostmlbb.ru/heroes/hylos.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон51,0%](https://boostmlbb.ru/heroes/johnson.html#build)
 -   [![](/images/heroes/franco.webp)Франко46,0%](https://boostmlbb.ru/heroes/franco.html#build)
 -   [![](/images/heroes/tigreal.webp)Тигрил47,5%](https://boostmlbb.ru/heroes/tigreal.html#build)
 
@@ -78,4 +78,4 @@ Athena's Shield
 
 Каким героям собирать предмет «Щит валькирии»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Кармилла, Минотавр, Хуфра, Джонсон, Хилос и Франко.
+Предмет есть в популярных сборках 7 героев в рейтинге, среди них Кармилла, Минотавр, Хуфра, Хилос, Джонсон и Франко.

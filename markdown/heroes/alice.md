@@ -1,6 +1,6 @@
 ---
 title: "Алиса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алиса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алису. Танк и маг, 49,38% побед, тир A."
+description: "Алиса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алису. Танк и маг, 49,15% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/alice.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-49,4%
+49,1%
 
 Выбор
 
@@ -71,8 +71,8 @@ A
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -305,7 +305,7 @@ A
 
 ### Кто контрит Алису
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 
 ### Кого контрит Алиса
 
@@ -378,7 +378,7 @@ A
 
 Кто контрит Алису в MLBB?
 
-За последние 30 дней Алису чаще всего обыгрывают Глу, Тигрил, Фовиус, Чип и Бартс.
+За последние 30 дней Алису чаще всего обыгрывают Глу, Тигрил, Чип, Фовиус и Бартс.
 
 Как играть за Алису?
 
@@ -386,7 +386,7 @@ A
 
 Какой процент побед у Алисы сейчас?
 
-49,38% в Мифической славе за последние 7 дней и 50,29% на всех рангах за 30 дней, данные на 24 декабря 2026 года.
+49,15% в Мифической славе за последние 7 дней и 50,31% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
 
 Какая роль и линия у Алисы?
 
@@ -394,7 +394,7 @@ A
 
 Стоит ли брать Алису в текущей мете?
 
-Тир A, 16-е место из 134 героев и 7-е среди танков. В турнирах за последний месяц Алису берут или банят в 50,0% игр; в Мифической славе за 7 дней герой попадает в драфт 14,3% матчей (бан 3,2%) и выигрывает 49,4%.
+Тир A, 16-е место из 134 героев и 7-е среди танков. В турнирах за последний месяц Алису берут или банят в 50,4% игр; в Мифической славе за 7 дней герой попадает в драфт 14,1% матчей (бан 3,2%) и выигрывает 49,1%.
 
 Какая сборка на Алису лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 49.78% win rate, tier C."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 48.94% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-49.8%
+48.9%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.3%
+2.8%
 
 Mythical Glory, 7 days
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.9%**![](/images/ranks/Epic.webp)Epic
-2.  **47.4%**![](/images/ranks/Legend.webp)Legend
-3.  **46.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **47.5%**![](/images/ranks/Legend.webp)Legend
+3.  **46.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+-   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -302,7 +302,7 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 ### Who counters Mathilda
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ### Who Mathilda counters
 
@@ -369,7 +369,7 @@ For Mathilda, a great adventure had only just begun. In the setting sun, she bid
 
 Who counters Mathilda in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Benedetta and Yin.
+Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Benedetta and Alpha.
 
 How do you play Mathilda?
 
@@ -377,7 +377,7 @@ Level "Soul Bloom" first and take the ultimate whenever it is available. Stronge
 
 What is Mathilda’s win rate right now?
 
-49.78% at Mythical Glory over the last 7 days and 46.01% across all ranks over 30 days, as of 24 December 2026.
+48.94% at Mythical Glory over the last 7 days and 46.10% across all ranks over 30 days, as of 26 December 2026.
 
 What role and lane does Mathilda play?
 
@@ -385,7 +385,7 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier C, #51 of 134 heroes and #9 among assassins. In professional games over the last month Mathilda is picked or banned in 13.1% of them; at Mythical Glory over 7 days the hero is in the draft of 9.7% of matches (banned in 3.3%) and wins 49.8%.
+Tier C, #51 of 134 heroes and #9 among assassins. In professional games over the last month Mathilda is picked or banned in 13.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 2.8%) and wins 48.9%.
 
 What is the best build for Mathilda?
 

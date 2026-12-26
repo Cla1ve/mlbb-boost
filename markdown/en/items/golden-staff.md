@@ -59,10 +59,10 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/hanabi.webp)Hanabi58.2%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
 -   [![](/images/heroes/miya.webp)Miya55.7%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa54.6%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/minsitthar.webp)Minsitthar59.0%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo57.3%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 -   [![](/images/heroes/karrie.webp)Karrie55.7%](https://boostmlbb.ru/en/heroes/karrie.html#build)
 -   [![](/images/heroes/sun.webp)Sun55.9%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/minsitthar.webp)Minsitthar59.0%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
 
 ## Story
 
