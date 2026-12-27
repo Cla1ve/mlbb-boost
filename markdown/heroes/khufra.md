@@ -1,6 +1,6 @@
 ---
 title: "Хуфра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 53,86% побед, тир C."
+description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 54,21% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/khufra.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-53,9%
+54,2%
 
 Выбор
 
@@ -25,13 +25,13 @@ C
 
 Баны
 
-17,9%
+18,1%
 
 Мифическая слава, 7 дней
 
--   [**№43**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№11**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№14**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№42**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№13**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,17 +60,17 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **56,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **55,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **55,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **55,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **56,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **55,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **55,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хуфру[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
--   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+-   [![](/images/heroes/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)
 -   [![](/images/heroes/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
@@ -80,15 +80,15 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ## Сборка на Хуфру
 
-Сборка 1МаскировкаСборка 2Поощрение, живучестьСборка 3против физического урона
+Сборка 1МаскировкаСборка 2Поощрение, живучестьСборка 3против физического уронаСборка 4стандарт
 
 ### Роум · Маскировка
 
-10 680 золота · патч 2.2.38
+10 680 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -124,7 +124,7 @@ C
 
 ### Роум · Поощрение, живучесть
 
-11 060 золота · патч 2.2.38
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -160,7 +160,7 @@ C
 
 ### Роум · против физического урона
 
-10 730 золота · патч 2.2.38
+10 730 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -194,6 +194,42 @@ C
 
 Месть
 
+### Золото · стандарт
+
+12 110 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Проворность
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
 ## Как играть за Хуфру
 
 ### Комбо Хуфры
@@ -216,14 +252,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 14–16 минутах выигрывает 56,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 57,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **56,2**10–12 мин
-2.  **56,2**12–14 мин
-3.  **56,4**14–16 мин
-4.  **56,0**16–18 мин
-5.  **55,4**18–20 мин
-6.  **54,2**20+ мин
+1.  **57,4**10–12 мин
+2.  **57,0**12–14 мин
+3.  **56,9**14–16 мин
+4.  **56,3**16–18 мин
+5.  **55,6**18–20 мин
+6.  **54,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -297,7 +333,7 @@ C
 
 ### Кто контрит Хуфру
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
 ### Кого контрит Хуфра
 
@@ -342,15 +378,15 @@ C
 
 Кто контрит Хуфру в MLBB?
 
-За последние 30 дней Хуфру чаще всего обыгрывают Сильвана, Ванван, Алукард, Пакито и Гвиневра.
+За последние 30 дней Хуфру чаще всего обыгрывают Сильвана, Алукард, Ванван, Пакито и Гвиневра.
 
 Как играть за Хуфру?
 
-В первую очередь качайте «Прыгающий шар», ульт берите, как только доступен. Сильнее в начале: на 14–16 минутах выигрывает 56,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните с первого навыка, затем ультом возьмите зону под контроль, а вторым навыком не дайте врагу уйти рывком или прыжком.
+В первую очередь качайте «Прыгающий шар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните с первого навыка, затем ультом возьмите зону под контроль, а вторым навыком не дайте врагу уйти рывком или прыжком.
 
 Какой процент побед у Хуфры сейчас?
 
-53,86% в Мифической славе за последние 7 дней и 55,85% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+54,21% в Мифической славе за последние 7 дней и 55,90% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Хуфры?
 
@@ -358,7 +394,7 @@ C
 
 Стоит ли брать Хуфру в текущей мете?
 
-Тир C, 43-е место из 134 героев и 11-е среди танков. По взвешенной статистике турниров Хуфру берут или банят в 5,0% игр; в Мифической славе за 7 дней герой попадает в драфт 32,0% матчей (бан 17,9%) и выигрывает 53,9%.
+Тир C, 42-е место из 134 героев и 10-е среди танков. По взвешенной статистике турниров Хуфру берут или банят в 4,7% игр; в Мифической славе за 7 дней герой попадает в драфт 31,9% матчей (бан 18,1%) и выигрывает 54,2%.
 
 Какая сборка на Хуфру лучшая?
 

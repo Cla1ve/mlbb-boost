@@ -1,6 +1,6 @@
 ---
 title: "Kagura MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 53.05% win rate, tier C."
+description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 52.92% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kagura.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-53.0%
+52.9%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.2%
+2.0%
 
 Mythical Glory, 7 days
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **51.8%**![](/images/ranks/Legend.webp)Legend
 3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kagura[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Kagura build
 
-Build 1burstBuild 2anti healing, sustainBuild 3anti burst
+Build 1burstBuild 2anti healing, sustainBuild 3anti burstBuild 4cooldown
 
 ### Mid · burst
 
-12,190 gold · patch 2.2.38
+12,190 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -124,7 +124,7 @@ Flameshot
 
 ### Mid · anti healing, sustain
 
-11,990 gold · patch 2.2.38
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -160,7 +160,7 @@ Flameshot
 
 ### Mid · anti burst
 
-10,980 gold · patch 2.2.38
+10,980 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -182,6 +182,42 @@ Assassin
 -   ![](/images/mlbb/talents/621.webp)
 
     Bargain Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20140.webp)
+
+Flameshot
+
+### Mid · cooldown
+
+11,310 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -219,14 +255,14 @@ Kagura can use her 1st Skill to poke the enemy with her Umbrella, then her 2nd S
 
 ### When strongest
 
-Stronger early: 53.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.5**10–12 min
-2.  **51.6**12–14 min
-3.  **50.3**14–16 min
-4.  **50.0**16–18 min
-5.  **50.1**18–20 min
-6.  **50.3**20+ min
+1.  **54.1**10–12 min
+2.  **52.2**12–14 min
+3.  **50.7**14–16 min
+4.  **50.4**16–18 min
+5.  **50.4**18–20 min
+6.  **50.6**20+ min
 
 ### Level-up priority
 
@@ -394,11 +430,11 @@ Over the last 30 days the toughest opponents are Lolita, Silvanna, Hanabi, Valir
 
 How do you play Kagura?
 
-Level "Seimei Umbrella Open " first and take the ultimate whenever it is available. Stronger early: 53.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Kagura should place her Umbrella between the enemies with her 1st Skill, then use her Ultimate to reset the cooldown for her 1st Skill to be able to adjust the Umbrella location before teleporting to the Umbrella location to stun nearby enemies. She should then use her Ultimate + 2nd Skill combo to escape from the fighting zone.
+Level "Seimei Umbrella Open " first and take the ultimate whenever it is available. Stronger early: 54.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Kagura should place her Umbrella between the enemies with her 1st Skill, then use her Ultimate to reset the cooldown for her 1st Skill to be able to adjust the Umbrella location before teleporting to the Umbrella location to stun nearby enemies. She should then use her Ultimate + 2nd Skill combo to escape from the fighting zone.
 
 What is Kagura’s win rate right now?
 
-53.05% at Mythical Glory over the last 7 days and 51.20% across all ranks over 30 days, as of 26 December 2026.
+52.92% at Mythical Glory over the last 7 days and 51.24% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Kagura play?
 
@@ -406,7 +442,7 @@ Mage, played in the Mid Lane.
 
 Is Kagura strong in the current meta?
 
-Tier C, #66 of 134 heroes and #19 among mages. In weighted tournament drafts Kagura is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 18.7% of matches (banned in 2.2%) and wins 53.0%.
+Tier C, #66 of 134 heroes and #19 among mages. In weighted tournament drafts Kagura is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 17.8% of matches (banned in 2.0%) and wins 52.9%.
 
 What is the best build for Kagura?
 

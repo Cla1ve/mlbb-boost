@@ -1,6 +1,6 @@
 ---
 title: "Чан'Э MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 43,76% побед, тир D."
+description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 42,99% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/change.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-43,8%
+43,0%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№112**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№30**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№28**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№130**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№32**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№30**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **47,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чан'Э[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,15 +80,15 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Чан'Э
 
-Сборка 1взрывной урон, урон издалекаСборка 2скорость атаки, пушСборка 3против взрывного урона, контроль
+Сборка 1взрывной урон, урон издалекаСборка 2скорость атаки, пушСборка 3против взрывного урона, контрольСборка 4стандарт
 
 ### Мид · взрывной урон, урон издалека
 
-11 490 золота · патч 2.2.38
+11 490 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · скорость атаки, пуш
 
-11 820 золота · патч 2.2.38
+11 820 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона, контроль
 
-11 740 золота · патч 2.2.38
+11 740 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
@@ -178,6 +178,42 @@ D
 -   ![](/images/mlbb/talents/111.webp)
 
     Трепет
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20080.webp)
+
+Очищение
+
+### Мид · стандарт
+
+12 060 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
 
 -   ![](/images/mlbb/talents/621.webp)
 
@@ -217,14 +253,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 51,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 51,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **45,2**10–12 мин
-2.  **46,2**12–14 мин
-3.  **47,0**14–16 мин
+1.  **44,6**10–12 мин
+2.  **46,0**12–14 мин
+3.  **46,9**14–16 мин
 4.  **50,0**16–18 мин
-5.  **51,3**18–20 мин
-6.  **51,5**20+ мин
+5.  **51,2**18–20 мин
+6.  **51,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -367,11 +403,11 @@ D
 
 Как играть за Чан'Э?
 
-В первую очередь качайте «Лунная ударная волна», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 51,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке получите щит вторым, тревожьте первым и ультуйте, если он попал. Во время ульта двигайтесь, чтобы выжить и не потерять цель.
+В первую очередь качайте «Лунная ударная волна», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 51,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке получите щит вторым, тревожьте первым и ультуйте, если он попал. Во время ульта двигайтесь, чтобы выжить и не потерять цель.
 
 Какой процент побед у Чан'Э сейчас?
 
-43,76% в Мифической славе за последние 7 дней и 47,91% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+42,99% в Мифической славе за последние 7 дней и 47,89% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Чан'Э?
 
@@ -379,7 +415,7 @@ D
 
 Стоит ли брать Чан'Э в текущей мете?
 
-Тир D, 112-е место из 134 героев и 30-е среди магов. По взвешенной статистике турниров Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,0%) и выигрывает 43,8%.
+Тир D, 130-е место из 134 героев и 32-е среди магов. По взвешенной статистике турниров Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,4% матчей (бан 0,0%) и выигрывает 43,0%.
 
 Какая сборка на Чан'Э лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Layla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 42.33% win rate, tier D."
+description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 42.24% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/layla.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-42.3%
+42.2%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#128**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#127**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#23**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.0%**![](/images/ranks/Epic.webp)Epic
-2.  **48.7%**![](/images/ranks/Legend.webp)Legend
+2.  **48.6%**![](/images/ranks/Legend.webp)Legend
 3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Layla[All counters](https://boostmlbb.ru/#draft)
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Layla build
 
-Build 1crit, pokeBuild 2durabilityBuild 3anti burst
+Build 1crit, pokeBuild 2durabilityBuild 3anti burstBuild 4standard
 
 ### Gold · crit, poke
 
-11,180 gold · patch 2.2.38
+11,180 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · durability
 
-11,120 gold · patch 2.2.38
+11,120 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -159,7 +159,7 @@ Inspire
 
 ### Gold · anti burst
 
-11,040 gold · patch 2.2.38
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -193,6 +193,42 @@ Assassin
 
 Purify
 
+### Gold · standard
+
+11,460 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/1007.webp)Swift Crossbow](https://boostmlbb.ru/en/items/swift-crossbow.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Layla
 
 ### Layla combos
@@ -216,14 +252,14 @@ In the laning phase, first use Layla's 2nd Skill to apply Magic Mark on the enem
 
 ### When strongest
 
-Stronger late: 51.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.2% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **43.3**10–12 min
-2.  **48.8**12–14 min
-3.  **51.2**14–16 min
-4.  **51.5**16–18 min
-5.  **51.6**18–20 min
-6.  **50.2**20+ min
+1.  **42.7**10–12 min
+2.  **48.2**12–14 min
+3.  **50.9**14–16 min
+4.  **51.2**16–18 min
+5.  **51.2**18–20 min
+6.  **49.8**20+ min
 
 ### Level-up priority
 
@@ -382,11 +418,11 @@ Over the last 30 days the toughest opponents are Diggie, Bruno, Rafaela, Faramis
 
 How do you play Layla?
 
-Level "Malefic Bomb" first and take the ultimate whenever it is available. Stronger late: 51.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first use Layla's 1st Skill to increase the range of her 2nd Skill. With the extra range, she can easily apply marks to enemies. Use her Ultimate to detonate them all for a hefty bit of damage, and finish off with Basic Attacks.
+Level "Malefic Bomb" first and take the ultimate whenever it is available. Stronger late: 51.2% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first use Layla's 1st Skill to increase the range of her 2nd Skill. With the extra range, she can easily apply marks to enemies. Use her Ultimate to detonate them all for a hefty bit of damage, and finish off with Basic Attacks.
 
 What is Layla’s win rate right now?
 
-42.33% at Mythical Glory over the last 7 days and 48.90% across all ranks over 30 days, as of 26 December 2026.
+42.24% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Layla play?
 
@@ -394,7 +430,7 @@ Marksman, played in the Gold Lane.
 
 Is Layla strong in the current meta?
 
-Tier D, #128 of 134 heroes and #23 among marksmen. In weighted tournament drafts Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.9% of matches (banned in 0.3%) and wins 42.3%.
+Tier D, #127 of 134 heroes and #23 among marksmen. In weighted tournament drafts Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.1% of matches (banned in 0.3%) and wins 42.2%.
 
 What is the best build for Layla?
 

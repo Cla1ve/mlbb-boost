@@ -1,6 +1,6 @@
 ---
 title: "Balmond MLBB guide: build, combos and counters | MLBB Boost"
-description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 30.41% win rate, tier D."
+description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 32.43% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/balmond.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-30.4%
+32.4%
 
 Pick rate
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.1%**![](/images/ranks/Epic.webp)Epic
-2.  **45.3%**![](/images/ranks/Legend.webp)Legend
-3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
+1.  **45.0%**![](/images/ranks/Epic.webp)Epic
+2.  **45.0%**![](/images/ranks/Legend.webp)Legend
+3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 -   [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
+-   [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
--   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Balmond build
 
-Build 1sustainBuild 2durabilityBuild 3anti healing, durability
+Build 1sustainBuild 2durabilityBuild 3anti healing, durabilityBuild 4standard
 
 ### EXP · sustain
 
-11,060 gold · patch 2.2.38
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Vengeance
 
 ### Jungle · durability
 
-11,580 gold · patch 2.2.38
+11,580 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### EXP · anti healing, durability
 
-11,440 gold · patch 2.2.38
+11,440 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -194,6 +194,42 @@ Tank
 
 Vengeance
 
+### Jungle · standard
+
+11,440 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Balmond
 
 ### Balmond combos
@@ -217,14 +253,14 @@ Balmond can close in on the enemy with Soul Lock, follow up with Cyclone Sweep f
 
 ### When strongest
 
-Stronger late: 48.1% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 47.8% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **42.2**10–12 min
-2.  **44.2**12–14 min
-3.  **45.9**14–16 min
-4.  **46.3**16–18 min
-5.  **47.1**18–20 min
-6.  **48.1**20+ min
+1.  **40.5**10–12 min
+2.  **42.8**12–14 min
+3.  **44.9**14–16 min
+4.  **45.5**16–18 min
+5.  **46.6**18–20 min
+6.  **47.8**20+ min
 
 ### Level-up priority
 
@@ -309,11 +345,11 @@ We aim to slightly raise Balmond's control ceiling in high-level matches.
 
 ### Who counters Balmond
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Who Balmond counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Best teammates for Balmond
 
@@ -388,15 +424,15 @@ Only beasts can see through the masks people don, and crush their conspirators t
 
 Who counters Balmond in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Barats, Lukas, Fredrinn and Granger.
+Over the last 30 days the toughest opponents are Saber, Barats, Lukas, Kalea and Fredrinn.
 
 How do you play Balmond?
 
-Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stronger late: 48.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Balmond can close in on the enemy with Soul Lock, follow up with Cyclone Sweep for continuous damage, then cast his Ultimate to finish off low HP enemies.
+Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stronger late: 47.8% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Balmond can close in on the enemy with Soul Lock, follow up with Cyclone Sweep for continuous damage, then cast his Ultimate to finish off low HP enemies.
 
 What is Balmond’s win rate right now?
 
-30.41% at Mythical Glory over the last 7 days and 45.55% across all ranks over 30 days, as of 26 December 2026.
+32.43% at Mythical Glory over the last 7 days and 45.46% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Balmond play?
 
@@ -404,7 +440,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Balmond strong in the current meta?
 
-Tier D, #134 of 134 heroes and #44 among fighters. In weighted tournament drafts Balmond is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.1%) and wins 30.4%.
+Tier D, #134 of 134 heroes and #44 among fighters. In weighted tournament drafts Balmond is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.1%) and wins 32.4%.
 
 What is the best build for Balmond?
 

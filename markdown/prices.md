@@ -65,11 +65,11 @@ language: ru
 
 Стандарт 95 ₽/⭐
 
-На роли 105 ₽/⭐
+На роли 100 ₽/⭐
 
 На герое 120 ₽/⭐
 
-В пати 190 ₽/⭐
+В пати 185 ₽/⭐
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=legend-5&fs=1)
 
@@ -77,13 +77,13 @@ language: ru
 
 ### Мифическая калибровка
 
-Стандарт170 ₽/победа
+Стандарт165 ₽/победа
 
 На роли195 ₽/победа
 
 На герое215 ₽/победа
 
-В пати385 ₽/победа
+В пати375 ₽/победа
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html)
 
@@ -97,7 +97,7 @@ language: ru
 
 На герое 155 ₽/⭐
 
-В пати 275 ₽/⭐
+В пати 265 ₽/⭐
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=mythic&fs=0)
 
@@ -109,9 +109,9 @@ language: ru
 
 На роли 145 ₽/⭐
 
-На герое 165 ₽/⭐
+На герое 160 ₽/⭐
 
-В пати 300 ₽/⭐
+В пати 295 ₽/⭐
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=honor&fs=25)
 
@@ -123,9 +123,9 @@ language: ru
 
 На роли 165 ₽/⭐
 
-На герое 205 ₽/⭐
+На герое 200 ₽/⭐
 
-В пати 350 ₽/⭐
+В пати 345 ₽/⭐
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=glory&fs=50)
 

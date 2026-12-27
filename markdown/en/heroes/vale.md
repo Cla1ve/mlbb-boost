@@ -1,6 +1,6 @@
 ---
 title: "Vale MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 46.06% win rate, tier D."
+description: "Vale in Mobile Legends: ranked build, skill combos, how to play and who counters Vale. Mage, 45.82% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vale.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.1%
+45.8%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#111**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#113**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#29**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#27**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.3%**![](/images/ranks/Epic.webp)Epic
-2.  **49.9%**![](/images/ranks/Legend.webp)Legend
-3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
+2.  **49.8%**![](/images/ranks/Legend.webp)Legend
+3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Vale build
 
@@ -88,7 +88,7 @@ Build 1burst, pick-offBuild 2control, cooldownBuild 3anti burst
 
 ### Mid · burst, pick-off
 
-11,990 gold · patch 2.2.38
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · control, cooldown
 
-11,990 gold · patch 2.2.38
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst
 
-11,720 gold · patch 2.2.38
+11,720 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -215,14 +215,14 @@ In the laning phase, use Vale's 2nd Skill to knock the opponent airborne, then f
 
 ### When strongest
 
-Stronger late: 52.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 52.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **46.0**10–12 min
-2.  **49.2**12–14 min
-3.  **50.8**14–16 min
-4.  **51.8**16–18 min
-5.  **52.2**18–20 min
-6.  **52.1**20+ min
+1.  **45.6**10–12 min
+2.  **48.9**12–14 min
+3.  **50.6**14–16 min
+4.  **51.7**16–18 min
+5.  **52.0**18–20 min
+6.  **51.9**20+ min
 
 ### Level-up priority
 
@@ -344,11 +344,11 @@ Over the last 30 days the toughest opponents are Odette, Estes, Rafaela, Melissa
 
 How do you play Vale?
 
-Level "Wind Blade" first and take the ultimate whenever it is available. Stronger late: 52.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Vale's 2nd Skill to knock a line of enemies airborne, then follow up with his Ultimate and 1st Skill for a devastating combo.
+Level "Wind Blade" first and take the ultimate whenever it is available. Stronger late: 52.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Vale's 2nd Skill to knock a line of enemies airborne, then follow up with his Ultimate and 1st Skill for a devastating combo.
 
 What is Vale’s win rate right now?
 
-46.06% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 26 December 2026.
+45.82% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Vale play?
 
@@ -356,7 +356,7 @@ Mage, played in the Mid Lane.
 
 Is Vale strong in the current meta?
 
-Tier D, #111 of 134 heroes and #29 among mages. In weighted tournament drafts Vale is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.0% of matches (banned in 0.0%) and wins 46.1%.
+Tier D, #113 of 134 heroes and #29 among mages. In weighted tournament drafts Vale is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.0%) and wins 45.8%.
 
 What is the best build for Vale?
 

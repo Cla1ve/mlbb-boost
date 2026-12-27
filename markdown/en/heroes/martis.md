@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 42.99% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 42.96% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -88,7 +88,7 @@ Build 1standardBuild 2durabilityBuild 3early gameBuild 4sustain
 
 ### Jungle · standard
 
-10,740 gold · patch 2.2.38
+10,740 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### EXP · durability
 
-10,650 gold · patch 2.2.38
+10,650 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### EXP · early game
 
-11,500 gold · patch 2.2.38
+11,500 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -190,7 +190,7 @@ Fighter
 
 ### EXP · sustain
 
-11,120 gold · patch 2.2.38
+11,120 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
@@ -251,14 +251,14 @@ In the laning phase, initiate with Martis' 1st Skill to gather enemies and slow 
 
 ### When strongest
 
-Even through the game, from 47.5% to 48.5%. Pick fights by your items rather than the clock.
+Even through the game, from 47.0% to 47.5%. Pick fights by your items rather than the clock.
 
-1.  **48.5**10–12 min
-2.  **48.0**12–14 min
-3.  **48.2**14–16 min
-4.  **47.6**16–18 min
-5.  **47.5**18–20 min
-6.  **47.7**20+ min
+1.  **47.5**10–12 min
+2.  **47.0**12–14 min
+3.  **47.4**14–16 min
+4.  **47.3**16–18 min
+5.  **47.2**18–20 min
+6.  **47.5**20+ min
 
 ### Level-up priority
 
@@ -327,7 +327,7 @@ Increased Martis's damage in the mid-to-late game.
 
 ### Who counters Martis
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Who Martis counters
 
@@ -364,15 +364,15 @@ No one knows how many years passed before Martis reached the final secret world,
 
 Who counters Martis in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Chip, Moskov, Khufra and Sora.
+Over the last 30 days the toughest opponents are Saber, Chip, Moskov, Khufra and Harith.
 
 How do you play Martis?
 
-Level "Asura Aura" first and take the ultimate whenever it is available. Even through the game, from 47.5% to 48.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, engage using Martis' 1st Skill to gather enemies and slow them, then use his 2nd Skill to deal damage and knock them airborne, and continue with Basic Attacks. Finish enemies at low HP with his Ultimate, then chain more kills with the Ultimate.
+Level "Asura Aura" first and take the ultimate whenever it is available. Even through the game, from 47.0% to 47.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, engage using Martis' 1st Skill to gather enemies and slow them, then use his 2nd Skill to deal damage and knock them airborne, and continue with Basic Attacks. Finish enemies at low HP with his Ultimate, then chain more kills with the Ultimate.
 
 What is Martis’s win rate right now?
 
-42.99% at Mythical Glory over the last 7 days and 47.01% across all ranks over 30 days, as of 26 December 2026.
+42.96% at Mythical Glory over the last 7 days and 47.01% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Martis play?
 
@@ -380,7 +380,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #131 of 134 heroes and #42 among fighters. In weighted tournament drafts Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 43.0%.
+Tier D, #131 of 134 heroes and #42 among fighters. In weighted tournament drafts Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.5% of matches (banned in 0.1%) and wins 43.0%.
 
 What is the best build for Martis?
 

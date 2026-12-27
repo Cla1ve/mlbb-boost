@@ -1,6 +1,6 @@
 ---
 title: "X.Borg MLBB guide: build, combos and counters | MLBB Boost"
-description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 43.87% win rate, tier D."
+description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 44.04% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/x-borg.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-43.9%
+44.0%
 
 Pick rate
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.3%**![](/images/ranks/Epic.webp)Epic
-2.  **50.3%**![](/images/ranks/Legend.webp)Legend
-3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **50.2%**![](/images/ranks/Legend.webp)Legend
+3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters X.Borg[All counters](https://boostmlbb.ru/#draft)
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## X.Borg build
 
-Build 1controlBuild 2durabilityBuild 3standard
+Build 1controlBuild 2durabilityBuild 3standardBuild 4sustain, damage
 
 ### EXP · control
 
-10,800 gold · patch 2.2.38
+10,800 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### EXP · durability
 
-11,220 gold · patch 2.2.38
+11,220 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Jungle · standard
 
-10,550 gold · patch 2.2.38
+10,550 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -167,6 +167,42 @@ Flicker
 4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
 5.  [_5_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### EXP · sustain, damage
+
+10,560 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
 
 #### Emblem and talents
 
@@ -214,14 +250,14 @@ In the laning phase, cast X.Borg's 1st Skill then use his 2nd Skill to pull enem
 
 ### When strongest
 
-Stronger early: 52.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **52.6**10–12 min
-2.  **50.7**12–14 min
-3.  **49.7**14–16 min
-4.  **48.7**16–18 min
-5.  **48.6**18–20 min
-6.  **48.6**20+ min
+1.  **53.3**10–12 min
+2.  **51.3**12–14 min
+3.  **50.0**14–16 min
+4.  **48.9**16–18 min
+5.  **48.9**18–20 min
+6.  **48.7**20+ min
 
 ### Level-up priority
 
@@ -305,7 +341,7 @@ New: Damage Dealt +4%
 
 ### Who X.Borg counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ### Best teammates for X.Borg
 
@@ -384,11 +420,11 @@ Over the last 30 days the toughest opponents are Baxia, Barats, Terizla, Phoveus
 
 How do you play X.Borg?
 
-Level "Fire Missiles" first and take the ultimate whenever it is available. Stronger early: 52.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, cast X.Borg's 1st Skill, then activate his Ultimate when enemies are clustered, and uses his 2nd Skill to pull them back to him.
+Level "Fire Missiles" first and take the ultimate whenever it is available. Stronger early: 53.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, cast X.Borg's 1st Skill, then activate his Ultimate when enemies are clustered, and uses his 2nd Skill to pull them back to him.
 
 What is X.Borg’s win rate right now?
 
-43.87% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 26 December 2026.
+44.04% at Mythical Glory over the last 7 days and 50.02% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does X.Borg play?
 
@@ -396,7 +432,7 @@ Fighter, played in the EXP Lane.
 
 Is X.Borg strong in the current meta?
 
-Tier D, #120 of 134 heroes and #37 among fighters. In weighted tournament drafts X.Borg is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.1% of matches (banned in 0.1%) and wins 43.9%.
+Tier D, #120 of 134 heroes and #37 among fighters. In weighted tournament drafts X.Borg is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 44.0%.
 
 What is the best build for X.Borg?
 

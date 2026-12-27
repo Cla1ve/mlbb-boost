@@ -1,6 +1,6 @@
 ---
 title: "Hanzo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 44.79% win rate, tier D."
+description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 44.11% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hanzo.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.8%
+44.1%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-0.3%
+0.4%
 
 Mythical Glory, 7 days
 
--   [**#125**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#124**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#33**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#27**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.0%**![](/images/ranks/Epic.webp)Epic
+1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **49.8%**![](/images/ranks/Legend.webp)Legend
 3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Hanzo build
 
-Build 1standardBuild 2burst, pick-offBuild 3early game
+Build 1standardBuild 2burst, pick-offBuild 3early gameBuild 4durability
 
 ### Jungle · standard
 
-11,060 gold · patch 2.2.38
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · burst, pick-off
 
-12,250 gold · patch 2.2.38
+12,250 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Jungle · early game
 
-10,510 gold · patch 2.2.38
+10,510 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -194,6 +194,42 @@ Support
 
 Retribution
 
+### Jungle · durability
+
+10,930 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Hanzo
 
 ### Hanzo combos
@@ -217,13 +253,13 @@ When ganking, Hanzo can use his 2nd Skill to close the distance, then stack his 
 
 ### When strongest
 
-Even through the game, from 47.1% to 51.5%. Pick fights by your items rather than the clock.
+Even through the game, from 47.4% to 51.3%. Pick fights by your items rather than the clock.
 
-1.  **47.1**10–12 min
-2.  **51.1**12–14 min
-3.  **51.3**14–16 min
-4.  **51.5**16–18 min
-5.  **50.6**18–20 min
+1.  **47.4**10–12 min
+2.  **51.0**12–14 min
+3.  **51.2**14–16 min
+4.  **51.3**16–18 min
+5.  **50.5**18–20 min
 6.  **49.3**20+ min
 
 ### Level-up priority
@@ -345,11 +381,11 @@ To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved 
 
 ### Who counters Hanzo
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
 
 ### Who Hanzo counters
 
-[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Best teammates for Hanzo
 
@@ -420,15 +456,15 @@ After devouring Kurēn, Hanzo left the forbidden grounds. He knew his path as a 
 
 Who counters Hanzo in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Ixia, Franco, Balmond and Atlas.
+Over the last 30 days the toughest opponents are Diggie, Ixia, Franco, Balmond and Bane.
 
 How do you play Hanzo?
 
-Level "Ninjutsu: Demon Feast" first and take the ultimate whenever it is available. Even through the game, from 47.1% to 51.5%. Pick fights by your items rather than the clock. Teamfight combo: Hanzo should activate his Ultimate from a safe position and engage as Hanekage. Use his 2nd Skill to dash in and knock enemies Airborne, then use his Black Mist and Basic Attacks to quickly stack his Passive and use his 1st Skill for maximum damage.
+Level "Ninjutsu: Demon Feast" first and take the ultimate whenever it is available. Even through the game, from 47.4% to 51.3%. Pick fights by your items rather than the clock. Teamfight combo: Hanzo should activate his Ultimate from a safe position and engage as Hanekage. Use his 2nd Skill to dash in and knock enemies Airborne, then use his Black Mist and Basic Attacks to quickly stack his Passive and use his 1st Skill for maximum damage.
 
 What is Hanzo’s win rate right now?
 
-44.79% at Mythical Glory over the last 7 days and 49.71% across all ranks over 30 days, as of 26 December 2026.
+44.11% at Mythical Glory over the last 7 days and 49.71% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Hanzo play?
 
@@ -436,7 +472,7 @@ Assassin, played in the jungle.
 
 Is Hanzo strong in the current meta?
 
-Tier D, #125 of 134 heroes and #27 among assassins. In weighted tournament drafts Hanzo is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.3%) and wins 44.8%.
+Tier D, #124 of 134 heroes and #27 among assassins. In weighted tournament drafts Hanzo is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.4%) and wins 44.1%.
 
 What is the best build for Hanzo?
 

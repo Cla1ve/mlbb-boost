@@ -1,6 +1,6 @@
 ---
 title: "Матильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 48,94% побед, тир B."
+description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 48,51% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,9%
+48,5%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-2,8%
+2,6%
 
 Мифическая слава, 7 дней
 
@@ -62,8 +62,8 @@ B
 
 1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **46,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **46,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Матильду[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ B
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ B
 
 ## Сборка на Матильду
 
-Сборка 1БлагосклонностьСборка 2против лечения, живучестьСборка 3Острый удар, взрывной урон
+Сборка 1БлагосклонностьСборка 2против лечения, живучестьСборка 3Острый удар, взрывной уронСборка 4стандарт
 
 ### Роум · Благосклонность
 
-11 860 золота · патч 2.2.38
+11 860 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -124,7 +124,7 @@ B
 
 ### Роум · против лечения, живучесть
 
-10 610 золота · патч 2.2.38
+10 610 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -160,7 +160,7 @@ B
 
 ### Роум · Острый удар, взрывной урон
 
-11 710 золота · патч 2.2.38
+11 710 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -188,6 +188,42 @@ B
     Нечестивая ярость
 
 
+### Роум · стандарт
+
+11 350 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Исцеление
+
 ## Как играть за Матильду
 
 ### Комбо Матильды
@@ -211,14 +247,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 50,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 50,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **42,0**10–12 мин
-2.  **44,2**12–14 мин
-3.  **45,8**14–16 мин
-4.  **47,7**16–18 мин
-5.  **48,6**18–20 мин
-6.  **50,1**20+ мин
+1.  **44,1**10–12 мин
+2.  **45,7**12–14 мин
+3.  **46,8**14–16 мин
+4.  **48,5**16–18 мин
+5.  **49,2**18–20 мин
+6.  **50,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -302,7 +338,7 @@ B
 
 ### Кто контрит Матильду
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 
 ### Кого контрит Матильда
 
@@ -369,15 +405,15 @@ B
 
 Кто контрит Матильду в MLBB?
 
-За последние 30 дней Матильду чаще всего обыгрывают Наталья, Икс.Борг, Валир, Бенедетта и Альфа.
+За последние 30 дней Матильду чаще всего обыгрывают Наталья, Икс.Борг, Валир, Альфа и Бенедетта.
 
 Как играть за Матильду?
 
-В первую очередь качайте «Цветение души», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите первый, вторым перелетите в удобную точку и ультуйте по главной цели. Союзник может прицепиться к вам по ветру второго навыка.
+В первую очередь качайте «Цветение души», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите первый, вторым перелетите в удобную точку и ультуйте по главной цели. Союзник может прицепиться к вам по ветру второго навыка.
 
 Какой процент побед у Матильды сейчас?
 
-48,94% в Мифической славе за последние 7 дней и 46,10% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+48,51% в Мифической славе за последние 7 дней и 46,18% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Матильды?
 
@@ -385,7 +421,7 @@ B
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир B, 31-е место из 134 героев и 7-е среди убийц. По взвешенной статистике турниров Матильду берут или банят в 24,3% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 2,8%) и выигрывает 48,9%.
+Тир B, 31-е место из 134 героев и 7-е среди убийц. По взвешенной статистике турниров Матильду берут или банят в 25,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,4% матчей (бан 2,6%) и выигрывает 48,5%.
 
 Какая сборка на Матильду лучшая?
 

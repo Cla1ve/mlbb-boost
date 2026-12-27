@@ -1,6 +1,6 @@
 ---
 title: "Minsitthar MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 46.24% win rate, tier D."
+description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 47.54% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/minsitthar.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.2%
+47.5%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-1.3%
+1.5%
 
 Mythical Glory, 7 days
 
--   [**#96**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#30**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#91**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.3%**![](/images/ranks/Epic.webp)Epic
-2.  **53.3%**![](/images/ranks/Legend.webp)Legend
+2.  **53.4%**![](/images/ranks/Legend.webp)Legend
 3.  **53.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Minsitthar build
 
-Build 1damageBuild 2durabilityBuild 3Conceal
+Build 1damageBuild 2durabilityBuild 3ConcealBuild 4crit, damage
 
 ### EXP · damage
 
-11,030 gold · patch 2.2.38
+11,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### EXP · durability
 
-10,750 gold · patch 2.2.38
+10,750 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · Conceal
 
-10,600 gold · patch 2.2.38
+10,600 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -193,6 +193,42 @@ Tank
 
 Flicker
 
+### EXP · crit, damage
+
+10,880 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+6.  [_6_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Minsitthar
 
 ### Minsitthar combos
@@ -216,12 +252,12 @@ In the laning phase, Minsitthar should use his 1st Skill to pull the enemy to hi
 
 ### When strongest
 
-Stronger early: 55.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.2**10–12 min
-2.  **54.6**12–14 min
-3.  **54.0**14–16 min
-4.  **53.5**16–18 min
+1.  **56.6**10–12 min
+2.  **55.4**12–14 min
+3.  **54.4**14–16 min
+4.  **53.6**16–18 min
 5.  **52.9**18–20 min
 6.  **51.1**20+ min
 
@@ -399,11 +435,11 @@ Over the last 30 days the toughest opponents are Phoveus, Freya, Martis, Harith 
 
 How do you play Minsitthar?
 
-Level "Shield Assault" first and take the ultimate whenever it is available. Stronger early: 55.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Minsitthar should use his 1st Skill to pull in multiple enemies before using his Ultimate to restrict their movement, and then use his 2nd Skill's enhanced Basic Attacks to deal AOE damage.
+Level "Shield Assault" first and take the ultimate whenever it is available. Stronger early: 56.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Minsitthar should use his 1st Skill to pull in multiple enemies before using his Ultimate to restrict their movement, and then use his 2nd Skill's enhanced Basic Attacks to deal AOE damage.
 
 What is Minsitthar’s win rate right now?
 
-46.24% at Mythical Glory over the last 7 days and 53.02% across all ranks over 30 days, as of 26 December 2026.
+47.54% at Mythical Glory over the last 7 days and 53.06% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Minsitthar play?
 
@@ -411,7 +447,7 @@ Fighter, played in the EXP Lane.
 
 Is Minsitthar strong in the current meta?
 
-Tier D, #96 of 134 heroes and #30 among fighters. In weighted tournament drafts Minsitthar is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.8% of matches (banned in 1.3%) and wins 46.2%.
+Tier D, #91 of 134 heroes and #28 among fighters. In weighted tournament drafts Minsitthar is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.4% of matches (banned in 1.5%) and wins 47.5%.
 
 What is the best build for Minsitthar?
 

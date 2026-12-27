@@ -1,6 +1,6 @@
 ---
 title: "Ixia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 51.60% win rate, tier D."
+description: "Ixia in Mobile Legends: ranked build, skill combos, how to play and who counters Ixia. Marksman, 52.39% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ixia.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-51.6%
+52.4%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#77**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#75**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#13**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.9%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+2.  **49.4%**![](/images/ranks/Legend.webp)Legend
 3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Ixia build
 
-Build 1standardBuild 2late gameBuild 3durability
+Build 1standardBuild 2late gameBuild 3durabilityBuild 4standard
 
 ### Gold · standard
 
-10,620 gold · patch 2.2.38
+10,620 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · late game
 
-11,100 gold · patch 2.2.38
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ Purify
 
 ### Gold · durability
 
-11,030 gold · patch 2.2.38
+11,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -177,6 +177,42 @@ Marksman
 -   ![](/images/mlbb/talents/111.webp)
 
     Thrill
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Gold · standard
+
+11,160 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+4.  [_4_![](/images/mlbb/items/2011.webp)Wind of Nature](https://boostmlbb.ru/en/items/wind-of-nature.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
 
 -   ![](/images/mlbb/talents/1221.webp)
 
@@ -216,14 +252,14 @@ Ixia can pull enemies to the center line with her 2nd Skill and follow up with h
 
 ### When strongest
 
-Stronger early: 56.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **56.7**10–12 min
-2.  **51.6**12–14 min
-3.  **49.3**14–16 min
-4.  **47.5**16–18 min
-5.  **47.0**18–20 min
-6.  **46.8**20+ min
+1.  **55.9**10–12 min
+2.  **51.1**12–14 min
+3.  **48.9**14–16 min
+4.  **47.3**16–18 min
+5.  **46.7**18–20 min
+6.  **46.5**20+ min
 
 ### Level-up priority
 
@@ -416,11 +452,11 @@ Over the last 30 days the toughest opponents are Estes, Lolita, Floryn, Cyclops 
 
 How do you play Ixia?
 
-Level "Dual Beam" first and take the ultimate whenever it is available. Stronger early: 56.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Choose the perfect location that can secure herself and cast the Ultimate to rain down her attacks on as many enemies as possible. Keep tapping Basic Attack while using her 2nd Skill and 1st Skill to control enemies and deal extra damage.
+Level "Dual Beam" first and take the ultimate whenever it is available. Stronger early: 55.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Choose the perfect location that can secure herself and cast the Ultimate to rain down her attacks on as many enemies as possible. Keep tapping Basic Attack while using her 2nd Skill and 1st Skill to control enemies and deal extra damage.
 
 What is Ixia’s win rate right now?
 
-51.60% at Mythical Glory over the last 7 days and 49.79% across all ranks over 30 days, as of 26 December 2026.
+52.39% at Mythical Glory over the last 7 days and 49.75% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Ixia play?
 
@@ -428,7 +464,7 @@ Marksman, played in the Gold Lane.
 
 Is Ixia strong in the current meta?
 
-Tier D, #77 of 134 heroes and #13 among marksmen. In weighted tournament drafts Ixia is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.9%) and wins 51.6%.
+Tier D, #75 of 134 heroes and #13 among marksmen. In weighted tournament drafts Ixia is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.9%) and wins 52.4%.
 
 What is the best build for Ixia?
 

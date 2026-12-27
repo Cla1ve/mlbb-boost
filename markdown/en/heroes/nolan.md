@@ -1,6 +1,6 @@
 ---
 title: "Nolan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 47.37% win rate, tier B."
+description: "Nolan in Mobile Legends: ranked build, skill combos, how to play and who counters Nolan. Assassin, 47.20% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/nolan.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-47.4%
+47.2%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-12.0%
+12.2%
 
 Mythical Glory, 7 days
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **47.5%**![](/images/ranks/Epic.webp)Epic
 2.  **47.4%**![](/images/ranks/Legend.webp)Legend
-3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **48.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Nolan[All counters](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Nolan build
 
-Build 1burstBuild 2early gameBuild 3anti healing, durability
+Build 1burstBuild 2early gameBuild 3anti healing, durabilityBuild 4standard
 
 ### Jungle · burst
 
-12,080 gold · patch 2.2.38
+12,080 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · early game
 
-11,630 gold · patch 2.2.38
+11,630 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Jungle · anti healing, durability
 
-11,200 gold · patch 2.2.38
+11,200 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -186,6 +186,42 @@ Assassin
 -   ![](/images/mlbb/talents/131.webp)
 
     Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+11,890 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Temporal Reign
 
 
 #### Battle spell
@@ -220,14 +256,14 @@ In the laning phase, use Nolan's 2nd Skill and enhanced Basic Attack to catch th
 
 ### When strongest
 
-Stronger early: 53.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 50.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.6**10–12 min
-2.  **50.3**12–14 min
-3.  **48.4**14–16 min
-4.  **47.8**16–18 min
-5.  **47.4**18–20 min
-6.  **48.8**20+ min
+1.  **50.4**10–12 min
+2.  **48.1**12–14 min
+3.  **46.9**14–16 min
+4.  **46.8**16–18 min
+5.  **46.8**18–20 min
+6.  **48.5**20+ min
 
 ### Level-up priority
 
@@ -299,7 +335,7 @@ Slightly increased Nolan's sustainability.
 
 ### Who counters Nolan
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)
 
 ### Who Nolan counters
 
@@ -416,15 +452,15 @@ Standing before the nameless grave, he reached out to the dawn and embraced it.
 
 Who counters Nolan in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, X.Borg, Floryn, Bane and Yve.
+Over the last 30 days the toughest opponents are Estes, X.Borg, Floryn, Bane and Zhuxin.
 
 How do you play Nolan?
 
-Level "Expansion" first and take the ultimate whenever it is available. Stronger early: 53.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, approach the enemy using Nolan's 2nd Skill and enhanced Basic Attack, then activate the rift with his 1st Skill. Use Nolan's 2nd Skill to dash through the enemy, and unleash his Ultimate to activate all the rifts while dashing back to safety.
+Level "Expansion" first and take the ultimate whenever it is available. Stronger early: 50.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, approach the enemy using Nolan's 2nd Skill and enhanced Basic Attack, then activate the rift with his 1st Skill. Use Nolan's 2nd Skill to dash through the enemy, and unleash his Ultimate to activate all the rifts while dashing back to safety.
 
 What is Nolan’s win rate right now?
 
-47.37% at Mythical Glory over the last 7 days and 49.14% across all ranks over 30 days, as of 26 December 2026.
+47.20% at Mythical Glory over the last 7 days and 49.04% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Nolan play?
 
@@ -432,7 +468,7 @@ Assassin, played in the jungle.
 
 Is Nolan strong in the current meta?
 
-Tier B, #41 of 134 heroes and #9 among assassins. In weighted tournament drafts Nolan is picked or banned in 10.4% of them; at Mythical Glory over 7 days the hero is in the draft of 24.4% of matches (banned in 12.0%) and wins 47.4%.
+Tier B, #41 of 134 heroes and #9 among assassins. In weighted tournament drafts Nolan is picked or banned in 10.4% of them; at Mythical Glory over 7 days the hero is in the draft of 24.6% of matches (banned in 12.2%) and wins 47.2%.
 
 What is the best build for Nolan?
 

@@ -1,6 +1,6 @@
 ---
 title: "Natalia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natalia in Mobile Legends: ranked build, skill combos, how to play and who counters Natalia. Assassin, 55.02% win rate, tier D."
+description: "Natalia in Mobile Legends: ranked build, skill combos, how to play and who counters Natalia. Assassin, 54.43% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natalia.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-55.0%
+54.4%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#93**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#24**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#21**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#26**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#98**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#25**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#22**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#28**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.4%**![](/images/ranks/Epic.webp)Epic
+1.  **50.5%**![](/images/ranks/Epic.webp)Epic
 2.  **51.0%**![](/images/ranks/Legend.webp)Legend
 3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Natalia build
 
-Build 1pick-offBuild 2Dire HitBuild 3anti healing, sustain
+Build 1pick-offBuild 2Dire HitBuild 3anti healing, sustainBuild 4sustain
 
 ### Jungle · pick-off
 
-12,270 gold · patch 2.2.38
+12,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### Roam · Dire Hit
 
-11,250 gold · patch 2.2.38
+11,250 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -155,13 +155,49 @@ Assassin
 
 ### Jungle · anti healing, sustain
 
-12,180 gold · patch 2.2.38
+12,180 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
 3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
 4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 5.  [_5_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · sustain
+
+12,150 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
@@ -218,12 +254,12 @@ When ganking, hide in a bush to activate Natalia's Passive, then approach the en
 
 Stronger late: 56.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **47.6**10–12 min
-2.  **51.9**12–14 min
-3.  **54.5**14–16 min
-4.  **55.9**16–18 min
+1.  **48.7**10–12 min
+2.  **52.6**12–14 min
+3.  **54.8**14–16 min
+4.  **56.1**16–18 min
 5.  **56.6**18–20 min
-6.  **56.2**20+ min
+6.  **56.0**20+ min
 
 ### Level-up priority
 
@@ -348,7 +384,7 @@ Level "Claw Dash" first and take the ultimate whenever it is available. Stronger
 
 What is Natalia’s win rate right now?
 
-55.02% at Mythical Glory over the last 7 days and 50.82% across all ranks over 30 days, as of 26 December 2026.
+54.43% at Mythical Glory over the last 7 days and 50.82% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Natalia play?
 
@@ -356,7 +392,7 @@ Assassin, played in the jungle or on roam.
 
 Is Natalia strong in the current meta?
 
-Tier D, #93 of 134 heroes and #21 among assassins. In weighted tournament drafts Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 1.1%) and wins 55.0%.
+Tier D, #98 of 134 heroes and #22 among assassins. In weighted tournament drafts Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 1.1%) and wins 54.4%.
 
 What is the best build for Natalia?
 

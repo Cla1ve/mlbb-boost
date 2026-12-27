@@ -1,6 +1,6 @@
 ---
 title: "Ling MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 49.34% win rate, tier D."
+description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 49.56% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ling.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.3%
+49.6%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.6%
+0.7%
 
 Mythical Glory, 7 days
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **54.6%**![](/images/ranks/Epic.webp)Epic
 2.  **53.9%**![](/images/ranks/Legend.webp)Legend
 3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **52.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Ling[All counters](https://boostmlbb.ru/#draft)
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Ling build
 
-Build 1critBuild 2early gameBuild 3durability
+Build 1critBuild 2early gameBuild 3durabilityBuild 4crit
 
 ### Jungle · crit
 
-12,530 gold · patch 2.2.38
+12,530 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · early game
 
-11,970 gold · patch 2.2.38
+11,970 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Jungle · durability
 
-11,570 gold · patch 2.2.38
+11,570 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
@@ -194,6 +194,42 @@ Assassin
 
 Retribution
 
+### Jungle · crit
+
+11,550 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/1231.webp)
+
+    Weakness Finder
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Ling
 
 ### Ling combos
@@ -219,14 +255,14 @@ In the laning phase, Ling should use his 1st Skill to leap onto the wall, and st
 
 ### When strongest
 
-Stronger late: 56.4% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 56.6% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **45.2**10–12 min
-2.  **50.9**12–14 min
-3.  **53.2**14–16 min
-4.  **55.3**16–18 min
-5.  **56.2**18–20 min
-6.  **56.4**20+ min
+1.  **47.1**10–12 min
+2.  **52.3**12–14 min
+3.  **54.2**14–16 min
+4.  **55.9**16–18 min
+5.  **56.5**18–20 min
+6.  **56.6**20+ min
 
 ### Level-up priority
 
@@ -353,11 +389,11 @@ Over the last 30 days the toughest opponents are Gloo, X.Borg, Atlas, Hanzo and 
 
 How do you play Ling?
 
-Level "Defiant Sword" first and take the ultimate whenever it is available. Stronger late: 56.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Ling should move onto the wall with his 1st Skill, then use his 2nd Skill to land on enemy back-row heroes. Once landed, Ling should attack the target heroes with his Basic Attacks, and then cast his Ultimate to avoid incoming damage. He should then follow his targets when in the air to deal damage and knock them airborne. He can then dash with his 2nd Skill between the Tempest Blades to reset its cooldown and restore Lightness Points.
+Level "Defiant Sword" first and take the ultimate whenever it is available. Stronger late: 56.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Ling should move onto the wall with his 1st Skill, then use his 2nd Skill to land on enemy back-row heroes. Once landed, Ling should attack the target heroes with his Basic Attacks, and then cast his Ultimate to avoid incoming damage. He should then follow his targets when in the air to deal damage and knock them airborne. He can then dash with his 2nd Skill between the Tempest Blades to reset its cooldown and restore Lightness Points.
 
 What is Ling’s win rate right now?
 
-49.34% at Mythical Glory over the last 7 days and 52.72% across all ranks over 30 days, as of 26 December 2026.
+49.56% at Mythical Glory over the last 7 days and 52.77% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Ling play?
 
@@ -365,7 +401,7 @@ Assassin, played in the jungle.
 
 Is Ling strong in the current meta?
 
-Tier D, #72 of 134 heroes and #16 among assassins. In weighted tournament drafts Ling is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 9.2% of matches (banned in 0.6%) and wins 49.3%.
+Tier D, #72 of 134 heroes and #16 among assassins. In weighted tournament drafts Ling is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 9.9% of matches (banned in 0.7%) and wins 49.6%.
 
 What is the best build for Ling?
 

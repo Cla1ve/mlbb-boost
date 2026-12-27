@@ -1,6 +1,6 @@
 ---
 title: "Фарамис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 45,75% побед, тир D."
+description: "Фарамис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фарамиса. Маг и поддержка, 45,92% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/faramis.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,8%
+45,9%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№108**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№110**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№27**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№32**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 -   [**№25**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
@@ -62,9 +62,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фарамиса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -81,15 +81,15 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Фарамиса
 
-Сборка 1живучестьСборка 2взрывной уронСборка 3Поощрение, взрывной урон
+Сборка 1живучестьСборка 2взрывной уронСборка 3Поощрение, взрывной уронСборка 4взрывной урон, урон
 
 ### Мид · живучесть
 
-11 990 золота · патч 2.2.38
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
@@ -125,7 +125,7 @@ D
 
 ### Мид · взрывной урон
 
-12 090 золота · патч 2.2.38
+12 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -161,7 +161,7 @@ D
 
 ### Роум · Поощрение, взрывной урон
 
-12 010 золота · патч 2.2.38
+12 010 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -175,6 +175,42 @@ D
 ![](/images/mlbb/emblems/20005.webp)
 
 Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
+### Мид · взрывной урон, урон
+
+11 440 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
 
 -   ![](/images/mlbb/talents/511.webp)
 
@@ -218,14 +254,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 51,2% до 52,6%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 51,3% до 52,5%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **51,2**10–12 мин
+1.  **51,3**10–12 мин
 2.  **51,8**12–14 мин
-3.  **51,5**14–16 мин
-4.  **51,5**16–18 мин
-5.  **51,9**18–20 мин
-6.  **52,6**20+ мин
+3.  **51,7**14–16 мин
+4.  **51,6**16–18 мин
+5.  **52,0**18–20 мин
+6.  **52,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -322,7 +358,7 @@ D
 
 ### Кого контрит Фарамис
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ### С кем Фарамис выигрывает чаще
 
@@ -397,11 +433,11 @@ D
 
 Как играть за Фарамиса?
 
-В первую очередь качайте «Призрачный детонатор», ульт берите, как только доступен. Сила ровная всю игру, от 51,2% до 52,6%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом защитите союзников, подойдите и первым навыком наложите метки. Нажмите его ещё раз, чтобы стянуть, и добавьте второй.
+В первую очередь качайте «Призрачный детонатор», ульт берите, как только доступен. Сила ровная всю игру, от 51,3% до 52,5%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом защитите союзников, подойдите и первым навыком наложите метки. Нажмите его ещё раз, чтобы стянуть, и добавьте второй.
 
 Какой процент побед у Фарамиса сейчас?
 
-45,75% в Мифической славе за последние 7 дней и 50,15% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+45,92% в Мифической славе за последние 7 дней и 50,15% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Фарамиса?
 
@@ -409,7 +445,7 @@ D
 
 Стоит ли брать Фарамиса в текущей мете?
 
-Тир D, 108-е место из 134 героев и 27-е среди магов. По взвешенной статистике турниров Фарамиса берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 1,0% матчей (бан 0,1%) и выигрывает 45,8%.
+Тир D, 110-е место из 134 героев и 27-е среди магов. По взвешенной статистике турниров Фарамиса берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 1,1% матчей (бан 0,1%) и выигрывает 45,9%.
 
 Какая сборка на Фарамиса лучшая?
 

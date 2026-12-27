@@ -1,6 +1,6 @@
 ---
 title: "Yve MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 53.38% win rate, tier C."
+description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 52.42% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/yve.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-53.4%
+52.4%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#47**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#50**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#15**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#13**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.4%**![](/images/ranks/Epic.webp)Epic
+1.  **51.3%**![](/images/ranks/Epic.webp)Epic
 2.  **52.6%**![](/images/ranks/Legend.webp)Legend
-3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **51.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yve[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Yve build
 
@@ -88,7 +88,7 @@ Build 1controlBuild 2durabilityBuild 3anti burst, control
 
 ### Mid · control
 
-12,090 gold · patch 2.2.38
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · durability
 
-11,990 gold · patch 2.2.38
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst, control
 
-10,810 gold · patch 2.2.38
+10,810 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -215,14 +215,14 @@ In the laning phase, use Yve's 2nd Skill to first slow the enemy from afar, then
 
 ### When strongest
 
-Stronger early: 56.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **56.1**10–12 min
-2.  **52.1**12–14 min
-3.  **50.0**14–16 min
-4.  **49.2**16–18 min
-5.  **49.0**18–20 min
-6.  **48.9**20+ min
+1.  **56.8**10–12 min
+2.  **52.8**12–14 min
+3.  **50.8**14–16 min
+4.  **49.9**16–18 min
+5.  **49.3**18–20 min
+6.  **49.2**20+ min
 
 ### Level-up priority
 
@@ -313,7 +313,7 @@ To align with the adjustments to Mage attributes, we have reduced the Slow Effec
 
 ### Who Yve counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
+[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ### Best teammates for Yve
 
@@ -378,11 +378,11 @@ Over the last 30 days the toughest opponents are Lolita, Alice, X.Borg, Barats a
 
 How do you play Yve?
 
-Level "Void Blast" first and take the ultimate whenever it is available. Stronger early: 56.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Yve's Ultimate to cover as many enemies as possible and unleash multiple attacks on them. When the enemies run out of Yve's Ultimate, cancel it and use her 2nd Skill to slow them, then finish them off with her 1st Skill.
+Level "Void Blast" first and take the ultimate whenever it is available. Stronger early: 56.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Yve's Ultimate to cover as many enemies as possible and unleash multiple attacks on them. When the enemies run out of Yve's Ultimate, cancel it and use her 2nd Skill to slow them, then finish them off with her 1st Skill.
 
 What is Yve’s win rate right now?
 
-53.38% at Mythical Glory over the last 7 days and 51.46% across all ranks over 30 days, as of 26 December 2026.
+52.42% at Mythical Glory over the last 7 days and 51.48% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Yve play?
 
@@ -390,7 +390,7 @@ Mage, played in the Mid Lane.
 
 Is Yve strong in the current meta?
 
-Tier C, #47 of 134 heroes and #15 among mages. In weighted tournament drafts Yve is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 1.9% of matches (banned in 0.0%) and wins 53.4%.
+Tier C, #50 of 134 heroes and #15 among mages. In weighted tournament drafts Yve is picked or banned in 13.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.9% of matches (banned in 0.0%) and wins 52.4%.
 
 What is the best build for Yve?
 

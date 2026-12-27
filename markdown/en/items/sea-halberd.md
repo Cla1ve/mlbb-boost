@@ -62,8 +62,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/benedetta.webp)Benedetta52.2%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
 -   [![](/images/heroes/ixia.webp)Ixia53.0%](https://boostmlbb.ru/en/heroes/ixia.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth57.4%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
--   [![](/images/heroes/natalia.webp)Natalia56.3%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Yin51.9%](https://boostmlbb.ru/en/heroes/yin.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia56.3%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/jawhead.webp)Jawhead51.3%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
 -   [![](/images/heroes/martis.webp)Martis50.0%](https://boostmlbb.ru/en/heroes/martis.html#build)
 

@@ -1,6 +1,6 @@
 ---
 title: "Fredrinn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 53.23% win rate, tier C."
+description: "Fredrinn in Mobile Legends: ranked build, skill combos, how to play and who counters Fredrinn. Tank and fighter, 53.76% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/fredrinn.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-53.2%
+53.8%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-4.3%
+4.1%
 
 Mythical Glory, 7 days
 
--   [**#51**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#48**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#11**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#12**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
@@ -62,18 +62,18 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.9%**![](/images/ranks/Epic.webp)Epic
-2.  **52.0%**![](/images/ranks/Legend.webp)Legend
-3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **51.9%**![](/images/ranks/Legend.webp)Legend
+3.  **51.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Fredrinn[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Fredrinn build
 
-Build 1durabilityBuild 2durability, sustainBuild 3durability
+Build 1durabilityBuild 2durability, sustainBuild 3durabilityBuild 4standard
 
 ### Jungle · durability
 
-11,500 gold · patch 2.2.38
+11,500 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### Jungle · durability, sustain
 
-11,100 gold · patch 2.2.38
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -161,7 +161,7 @@ Retribution
 
 ### EXP · durability
 
-10,630 gold · patch 2.2.38
+10,630 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -195,6 +195,42 @@ Fighter
 
 Vengeance
 
+### Jungle · standard
+
+11,100 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Fredrinn
 
 ### Fredrinn combos
@@ -222,14 +258,14 @@ In the laning phase, Fredrinn can dash to the enemy hero with his 2nd Skill, and
 
 ### When strongest
 
-Stronger late: 52.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Even through the game, from 49.2% to 54.5%. Pick fights by your items rather than the clock.
 
-1.  **48.6**10–12 min
-2.  **52.6**12–14 min
-3.  **54.8**14–16 min
-4.  **52.8**16–18 min
-5.  **52.9**18–20 min
-6.  **51.6**20+ min
+1.  **49.2**10–12 min
+2.  **52.7**12–14 min
+3.  **54.5**14–16 min
+4.  **52.5**16–18 min
+5.  **52.5**18–20 min
+6.  **51.3**20+ min
 
 ### Level-up priority
 
@@ -315,7 +351,7 @@ Slightly reduced Fredrinn's jungle clear speed and early-game durability.
 
 ### Who counters Fredrinn
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ### Who Fredrinn counters
 
@@ -442,15 +478,15 @@ Standing in front of a wall of clues, Fredrinn stared at the magic compass in hi
 
 Who counters Fredrinn in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Esmeralda, Alucard, Joy and Lunox.
+Over the last 30 days the toughest opponents are Gloo, Alucard, Esmeralda, Joy and Khaleed.
 
 How do you play Fredrinn?
 
-Level "Piercing Strike" first and take the ultimate whenever it is available. Stronger late: 52.9% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Fredrinn should use his 2nd Skill to close in on the enemy hero and knock them airborne, then use his 1st Skill and 1st Ultimate for CC and cooldown reset. Use his enhanced Basic Attacks, 1st and 2nd skills sequentially to deal heavy damage, and finish with his 2nd Ultimate after knocking the enemy airborne for the kill.
+Level "Piercing Strike" first and take the ultimate whenever it is available. Even through the game, from 49.2% to 54.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Fredrinn should use his 2nd Skill to close in on the enemy hero and knock them airborne, then use his 1st Skill and 1st Ultimate for CC and cooldown reset. Use his enhanced Basic Attacks, 1st and 2nd skills sequentially to deal heavy damage, and finish with his 2nd Ultimate after knocking the enemy airborne for the kill.
 
 What is Fredrinn’s win rate right now?
 
-53.23% at Mythical Glory over the last 7 days and 51.81% across all ranks over 30 days, as of 26 December 2026.
+53.76% at Mythical Glory over the last 7 days and 51.80% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Fredrinn play?
 
@@ -458,7 +494,7 @@ Tank and fighter, played in the jungle.
 
 Is Fredrinn strong in the current meta?
 
-Tier C, #51 of 134 heroes and #12 among tanks. In weighted tournament drafts Fredrinn is picked or banned in 7.0% of them; at Mythical Glory over 7 days the hero is in the draft of 17.0% of matches (banned in 4.3%) and wins 53.2%.
+Tier C, #48 of 134 heroes and #12 among tanks. In weighted tournament drafts Fredrinn is picked or banned in 7.3% of them; at Mythical Glory over 7 days the hero is in the draft of 16.6% of matches (banned in 4.1%) and wins 53.8%.
 
 What is the best build for Fredrinn?
 

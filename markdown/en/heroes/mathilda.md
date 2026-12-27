@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 48.94% win rate, tier B."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 48.51% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.9%
+48.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.8%
+2.6%
 
 Mythical Glory, 7 days
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **47.9%**![](/images/ranks/Epic.webp)Epic
 2.  **47.5%**![](/images/ranks/Legend.webp)Legend
-3.  **46.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **46.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
--   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Mathilda build
 
-Build 1FavorBuild 2anti healing, durabilityBuild 3Dire Hit, burst
+Build 1FavorBuild 2anti healing, durabilityBuild 3Dire Hit, burstBuild 4standard
 
 ### Roam · Favor
 
-11,860 gold · patch 2.2.38
+11,860 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -124,7 +124,7 @@ Revitalize
 
 ### Roam · anti healing, durability
 
-10,610 gold · patch 2.2.38
+10,610 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -160,7 +160,7 @@ Purify
 
 ### Roam · Dire Hit, burst
 
-11,710 gold · patch 2.2.38
+11,710 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -188,6 +188,42 @@ Support
     Impure Rage
 
 
+### Roam · standard
+
+11,350 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
+
 ## How to play Mathilda
 
 ### Mathilda combos
@@ -211,14 +247,14 @@ In the laning phase, use Mathilda's 1st Skill in advance and keep moving to gath
 
 ### When strongest
 
-Stronger late: 50.1% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.4% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **42.0**10–12 min
-2.  **44.2**12–14 min
-3.  **45.8**14–16 min
-4.  **47.7**16–18 min
-5.  **48.6**18–20 min
-6.  **50.1**20+ min
+1.  **44.1**10–12 min
+2.  **45.7**12–14 min
+3.  **46.8**14–16 min
+4.  **48.5**16–18 min
+5.  **49.2**18–20 min
+6.  **50.4**20+ min
 
 ### Level-up priority
 
@@ -302,7 +338,7 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 ### Who counters Mathilda
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ### Who Mathilda counters
 
@@ -369,15 +405,15 @@ For Mathilda, a great adventure had only just begun. In the setting sun, she bid
 
 Who counters Mathilda in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Benedetta and Alpha.
+Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Alpha and Benedetta.
 
 How do you play Mathilda?
 
-Level "Soul Bloom" first and take the ultimate whenever it is available. Stronger late: 50.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first activate Mathilda's 1st skill, then immediately use her 2nd Skill to get to a good position to initiate from and unleash her Ultimate on the primary target. This combo allows Mathilda to quickly CC a key enemy hero, and lets an ally follow up by using Guiding Wind from her 2nd Skill.
+Level "Soul Bloom" first and take the ultimate whenever it is available. Stronger late: 50.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, first activate Mathilda's 1st skill, then immediately use her 2nd Skill to get to a good position to initiate from and unleash her Ultimate on the primary target. This combo allows Mathilda to quickly CC a key enemy hero, and lets an ally follow up by using Guiding Wind from her 2nd Skill.
 
 What is Mathilda’s win rate right now?
 
-48.94% at Mythical Glory over the last 7 days and 46.10% across all ranks over 30 days, as of 26 December 2026.
+48.51% at Mythical Glory over the last 7 days and 46.18% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Mathilda play?
 
@@ -385,7 +421,7 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier B, #31 of 134 heroes and #7 among assassins. In weighted tournament drafts Mathilda is picked or banned in 24.3% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 2.8%) and wins 48.9%.
+Tier B, #31 of 134 heroes and #7 among assassins. In weighted tournament drafts Mathilda is picked or banned in 25.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 2.6%) and wins 48.5%.
 
 What is the best build for Mathilda?
 

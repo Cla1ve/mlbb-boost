@@ -1,6 +1,6 @@
 ---
 title: "Заск MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Заск, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Заска. Маг, 48,79% побед, тир D."
+description: "Заск, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Заска. Маг, 48,65% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/zhask.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,8%
+48,6%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№110**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№112**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№28**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№26**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,5%**![](/images/ranks/Mythic.webp)Мифик
+2.  **52,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Заска
 
@@ -88,7 +88,7 @@ D
 
 ### Мид · стандарт
 
-11 990 золота · патч 2.2.38
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · стандарт
 
-12 040 золота · патч 2.2.38
+12 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона, поздняя игра
 
-10 980 золота · патч 2.2.38
+10 980 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -219,14 +219,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 54,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сила ровная всю игру, от 51,6% до 54,0%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **54,4**10–12 мин
-2.  **52,6**12–14 мин
-3.  **52,5**14–16 мин
-4.  **52,3**16–18 мин
-5.  **52,6**18–20 мин
-6.  **51,7**20+ мин
+1.  **54,0**10–12 мин
+2.  **52,3**12–14 мин
+3.  **52,2**14–16 мин
+4.  **52,0**16–18 мин
+5.  **52,3**18–20 мин
+6.  **51,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -392,11 +392,11 @@ D
 
 Как играть за Заска?
 
-В первую очередь качайте «Кошмарное порождение», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке поставьте порождение в удобном месте и ультом слейтесь с ним. Усиленными вторым и третьим навыками оглушайте и бейте, добавляя обычные атаки. Если враг убегает, догоните усиленным первым.
+В первую очередь качайте «Кошмарное порождение», ульт берите, как только доступен. Сила ровная всю игру, от 51,6% до 54,0%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке поставьте порождение в удобном месте и ультом слейтесь с ним. Усиленными вторым и третьим навыками оглушайте и бейте, добавляя обычные атаки. Если враг убегает, догоните усиленным первым.
 
 Какой процент побед у Заска сейчас?
 
-48,79% в Мифической славе за последние 7 дней и 52,36% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+48,65% в Мифической славе за последние 7 дней и 52,34% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Заска?
 
@@ -404,7 +404,7 @@ D
 
 Стоит ли брать Заска в текущей мете?
 
-Тир D, 110-е место из 134 героев и 28-е среди магов. По взвешенной статистике турниров Заска берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,1% матчей (бан 0,0%) и выигрывает 48,8%.
+Тир D, 112-е место из 134 героев и 28-е среди магов. По взвешенной статистике турниров Заска берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,2% матчей (бан 0,0%) и выигрывает 48,6%.
 
 Какая сборка на Заска лучшая?
 

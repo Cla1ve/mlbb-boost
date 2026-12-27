@@ -1,6 +1,6 @@
 ---
 title: "Thamuz MLBB guide: build, combos and counters | MLBB Boost"
-description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 45.00% win rate, tier D."
+description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 45.29% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/thamuz.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.0%
+45.3%
 
 Pick rate
 
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
--   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Thamuz build
 
-Build 1durabilityBuild 2standardBuild 3standard
+Build 1durabilityBuild 2standardBuild 3standardBuild 4burst, penetration
 
 ### Jungle · durability
 
-11,480 gold · patch 2.2.38
+11,480 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### EXP · standard
 
-11,480 gold · patch 2.2.38
+11,480 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -160,7 +160,7 @@ Vengeance
 
 ### EXP · standard
 
-11,050 gold · patch 2.2.38
+11,050 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -194,6 +194,42 @@ Fighter
 
 Flicker
 
+### EXP · burst, penetration
+
+12,730 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
 ## How to play Thamuz
 
 ### Thamuz combos
@@ -221,14 +257,14 @@ In the laning phase, use Thamuz's 1st Skill, then leap to enemy using his 2nd Sk
 
 ### When strongest
 
-Stronger late: 50.0% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **47.4**10–12 min
-2.  **48.2**12–14 min
-3.  **49.0**14–16 min
+1.  **46.9**10–12 min
+2.  **48.0**12–14 min
+3.  **48.8**14–16 min
 4.  **49.4**16–18 min
-5.  **49.9**18–20 min
-6.  **50.0**20+ min
+5.  **49.8**18–20 min
+6.  **49.9**20+ min
 
 ### Level-up priority
 
@@ -313,7 +349,7 @@ Thamuz currently takes too long to scale, making him unable to fulfill the Fight
 
 ### Who counters Thamuz
 
-[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
+[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Who Thamuz counters
 
@@ -374,15 +410,15 @@ I will become the new sun of the Abyss, and my blood will ensure that the lava b
 
 Who counters Thamuz in MLBB?
 
-Over the last 30 days the toughest opponents are Alucard, Alice, Saber, Odette and Faramis.
+Over the last 30 days the toughest opponents are Alucard, Alice, Saber, Odette and Diggie.
 
 How do you play Thamuz?
 
-Level "Molten Scythes" first and take the ultimate whenever it is available. Stronger late: 50.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Thamuz's 1st Skill to speed up and adjust positioning, then jump into the crowd using his 2nd Skill. Activate his Ultimate followed by a Basic Attack and his 1st Skill, and retrieve the Scythes before continuing with Basic Attacks.
+Level "Molten Scythes" first and take the ultimate whenever it is available. Stronger late: 49.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Thamuz's 1st Skill to speed up and adjust positioning, then jump into the crowd using his 2nd Skill. Activate his Ultimate followed by a Basic Attack and his 1st Skill, and retrieve the Scythes before continuing with Basic Attacks.
 
 What is Thamuz’s win rate right now?
 
-45.00% at Mythical Glory over the last 7 days and 48.49% across all ranks over 30 days, as of 26 December 2026.
+45.29% at Mythical Glory over the last 7 days and 48.46% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Thamuz play?
 
@@ -390,7 +426,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Thamuz strong in the current meta?
 
-Tier D, #121 of 134 heroes and #38 among fighters. In weighted tournament drafts Thamuz is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.3%) and wins 45.0%.
+Tier D, #121 of 134 heroes and #38 among fighters. In weighted tournament drafts Thamuz is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.3%) and wins 45.3%.
 
 What is the best build for Thamuz?
 

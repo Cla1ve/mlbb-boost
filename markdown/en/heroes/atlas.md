@@ -1,6 +1,6 @@
 ---
 title: "Atlas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 53.79% win rate, tier S."
+description: "Atlas in Mobile Legends: ranked build, skill combos, how to play and who counters Atlas. Tank, 52.85% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/atlas.html
 language: en
 ---
@@ -17,15 +17,15 @@ S
 
 Win rate
 
-53.8%
+52.9%
 
 Pick rate
 
-0.9%
+0.8%
 
 Ban rate
 
-7.4%
+6.6%
 
 Mythical Glory, 7 days
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **53.2%**![](/images/ranks/Epic.webp)Epic
 2.  **50.7%**![](/images/ranks/Legend.webp)Legend
-3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **51.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Atlas[All counters](https://boostmlbb.ru/#draft)
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Atlas build
 
-Build 1Encourage, durabilityBuild 2Conceal, pick-offBuild 3anti physical
+Build 1Encourage, durabilityBuild 2Conceal, pick-offBuild 3anti physicalBuild 4standard
 
 ### Roam · Encourage, durability
 
-11,650 gold · patch 2.2.38
+11,650 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · Conceal, pick-off
 
-11,220 gold · patch 2.2.38
+11,220 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Roam · anti physical
 
-11,460 gold · patch 2.2.38
+11,460 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -194,6 +194,42 @@ Tank
 
 Vengeance
 
+### Roam · standard
+
+10,950 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Pull Yourself Together
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Atlas
 
 ### Atlas combos
@@ -215,14 +251,14 @@ In the laning phase, use Atlas's 2nd Skill to eject and then get close to the en
 
 ### When strongest
 
-Stronger early: 51.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **51.4**10–12 min
-2.  **50.9**12–14 min
-3.  **50.7**14–16 min
-4.  **49.8**16–18 min
-5.  **49.4**18–20 min
-6.  **49.6**20+ min
+1.  **52.1**10–12 min
+2.  **51.5**12–14 min
+3.  **51.1**14–16 min
+4.  **50.1**16–18 min
+5.  **49.6**18–20 min
+6.  **49.8**20+ min
 
 ### Level-up priority
 
@@ -353,7 +389,7 @@ Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to det
 
 ### Who Atlas counters
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Best teammates for Atlas
 
@@ -404,11 +440,11 @@ Over the last 30 days the toughest opponents are Layla, Eudora, Estes, Popol and
 
 How do you play Atlas?
 
-Level "Annihilate" first and take the ultimate whenever it is available. Stronger early: 51.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Atlas's 2nd Skill to approach the enemy and unleash his Ultimate when multiple enemies are in range. Aim while channeling and release to slam them down near your team, then continue to deal damage with his 1st Skill.
+Level "Annihilate" first and take the ultimate whenever it is available. Stronger early: 52.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Atlas's 2nd Skill to approach the enemy and unleash his Ultimate when multiple enemies are in range. Aim while channeling and release to slam them down near your team, then continue to deal damage with his 1st Skill.
 
 What is Atlas’s win rate right now?
 
-53.79% at Mythical Glory over the last 7 days and 50.56% across all ranks over 30 days, as of 26 December 2026.
+52.85% at Mythical Glory over the last 7 days and 50.59% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Atlas play?
 
@@ -416,7 +452,7 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #11 of 134 heroes and #4 among tanks. In weighted tournament drafts Atlas is picked or banned in 70.4% of them; at Mythical Glory over 7 days the hero is in the draft of 16.3% of matches (banned in 7.4%) and wins 53.8%.
+Tier S, #11 of 134 heroes and #4 among tanks. In weighted tournament drafts Atlas is picked or banned in 71.4% of them; at Mythical Glory over 7 days the hero is in the draft of 14.9% of matches (banned in 6.6%) and wins 52.9%.
 
 What is the best build for Atlas?
 

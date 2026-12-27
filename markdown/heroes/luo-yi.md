@@ -1,6 +1,6 @@
 ---
 title: "Ло Йи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ло Йи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ло Йи. Маг, 46,64% побед, тир D."
+description: "Ло Йи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ло Йи. Маг, 46,92% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/luo-yi.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,6%
+46,9%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№99**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№101**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№24**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№22**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Ло Йи
 
@@ -88,7 +88,7 @@ D
 
 ### Мид · взрывной урон, проникновение
 
-11 260 золота · патч 2.2.38
+11 260 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · контроль, перезарядка
 
-12 060 золота · патч 2.2.38
+12 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона
 
-10 840 золота · патч 2.2.38
+10 840 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -215,14 +215,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 46,5% до 47,9%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 46,8% до 48,0%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **46,7**10–12 мин
-2.  **46,5**12–14 мин
-3.  **46,7**14–16 мин
-4.  **46,8**16–18 мин
-5.  **47,4**18–20 мин
-6.  **47,9**20+ мин
+1.  **47,3**10–12 мин
+2.  **46,8**12–14 мин
+3.  **47,0**14–16 мин
+4.  **46,9**16–18 мин
+5.  **47,6**18–20 мин
+6.  **48,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -382,11 +382,11 @@ D
 
 Как играть за Ло Йи?
 
-В первую очередь качайте «Дисперсия», ульт берите, как только доступен. Сила ровная всю игру, от 46,5% до 47,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке первым наложите метку инь или ян и вторым применением на соседа наложите противоположную: сработает реакция. Если враг один, вызывайте реакции вторым.
+В первую очередь качайте «Дисперсия», ульт берите, как только доступен. Сила ровная всю игру, от 46,8% до 48,0%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке первым наложите метку инь или ян и вторым применением на соседа наложите противоположную: сработает реакция. Если враг один, вызывайте реакции вторым.
 
 Какой процент побед у Ло Йи сейчас?
 
-46,64% в Мифической славе за последние 7 дней и 46,86% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+46,92% в Мифической славе за последние 7 дней и 46,89% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Ло Йи?
 
@@ -394,7 +394,7 @@ D
 
 Стоит ли брать Ло Йи в текущей мете?
 
-Тир D, 99-е место из 134 героев и 24-е среди магов. По взвешенной статистике турниров Ло Йи берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,0%) и выигрывает 46,6%.
+Тир D, 101-е место из 134 героев и 24-е среди магов. По взвешенной статистике турниров Ло Йи берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,0%) и выигрывает 46,9%.
 
 Какая сборка на Ло Йи лучшая?
 

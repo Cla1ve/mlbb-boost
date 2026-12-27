@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.81% win rate, tier A."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.97% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.8%
+50.0%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-3.5%
+3.7%
 
 Mythical Glory, 7 days
 
--   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#6**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#26**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#7**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#7**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#5**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **52.0%**![](/images/ranks/Epic.webp)Epic
 2.  **51.2%**![](/images/ranks/Legend.webp)Legend
-3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Suyou build
 
-Build 1durability, sustainBuild 2durabilityBuild 3early game
+Build 1durability, sustainBuild 2durabilityBuild 3early gameBuild 4standard
 
 ### EXP · durability, sustain
 
-11,270 gold · patch 2.2.38
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -125,7 +125,7 @@ Vengeance
 
 ### Jungle · durability
 
-12,150 gold · patch 2.2.38
+12,150 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -161,7 +161,7 @@ Retribution
 
 ### Jungle · early game
 
-11,170 gold · patch 2.2.38
+11,170 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -187,6 +187,42 @@ Assassin
 -   ![](/images/mlbb/talents/531.webp)
 
     Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+12,120 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
 
 
 #### Battle spell
@@ -221,14 +257,14 @@ Hold-casting Skill 1 in the Bush allows Suyou to attack unexpectedly and control
 
 ### When strongest
 
-Stronger early: 53.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.4**10–12 min
-2.  **50.8**12–14 min
-3.  **49.5**14–16 min
-4.  **48.8**16–18 min
-5.  **48.6**18–20 min
-6.  **49.1**20+ min
+1.  **55.0**10–12 min
+2.  **51.8**12–14 min
+3.  **50.2**14–16 min
+4.  **49.4**16–18 min
+5.  **49.1**18–20 min
+6.  **49.3**20+ min
 
 ### Level-up priority
 
@@ -377,11 +413,11 @@ Over the last 30 days the toughest opponents are Sun, Natalia, Yin, Lapu-Lapu an
 
 How do you play Suyou?
 
-Level "Soul Sever" first and take the ultimate whenever it is available. Stronger early: 53.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Hold-cast Skill 3 to poke before the team fight, then hold-cast Skill 1 to engage and control the enemy at their back, then hold-cast Skill 2 to deal massive damage. Then tap-cast Skill 3 to keep your distance from the enemy, and when the skill cooldown is up, tap-cast Skill 1 and Skill 2 to quickly kill the target.
+Level "Soul Sever" first and take the ultimate whenever it is available. Stronger early: 55.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Hold-cast Skill 3 to poke before the team fight, then hold-cast Skill 1 to engage and control the enemy at their back, then hold-cast Skill 2 to deal massive damage. Then tap-cast Skill 3 to keep your distance from the enemy, and when the skill cooldown is up, tap-cast Skill 1 and Skill 2 to quickly kill the target.
 
 What is Suyou’s win rate right now?
 
-49.81% at Mythical Glory over the last 7 days and 50.02% across all ranks over 30 days, as of 26 December 2026.
+49.97% at Mythical Glory over the last 7 days and 50.08% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Suyou play?
 
@@ -389,7 +425,7 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier A, #27 of 134 heroes and #7 among fighters. In weighted tournament drafts Suyou is picked or banned in 26.2% of them; at Mythical Glory over 7 days the hero is in the draft of 26.4% of matches (banned in 3.5%) and wins 49.8%.
+Tier A, #26 of 134 heroes and #7 among fighters. In weighted tournament drafts Suyou is picked or banned in 26.8% of them; at Mythical Glory over 7 days the hero is in the draft of 26.2% of matches (banned in 3.7%) and wins 50.0%.
 
 What is the best build for Suyou?
 

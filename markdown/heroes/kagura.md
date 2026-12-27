@@ -1,6 +1,6 @@
 ---
 title: "Кагура MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 53,05% побед, тир C."
+description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 52,92% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/kagura.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-53,0%
+52,9%
 
 Выбор
 
@@ -25,7 +25,7 @@ C
 
 Баны
 
-2,2%
+2,0%
 
 Мифическая слава, 7 дней
 
@@ -64,7 +64,7 @@ C
 2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **50,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кагуру[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,15 +80,15 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Кагуру
 
-Сборка 1взрывной уронСборка 2против лечения, вампиризмСборка 3против взрывного урона
+Сборка 1взрывной уронСборка 2против лечения, вампиризмСборка 3против взрывного уронаСборка 4перезарядка
 
 ### Мид · взрывной урон
 
-12 190 золота · патч 2.2.38
+12 190 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -124,7 +124,7 @@ C
 
 ### Мид · против лечения, вампиризм
 
-11 990 золота · патч 2.2.38
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -160,7 +160,7 @@ C
 
 ### Мид · против взрывного урона
 
-10 980 золота · патч 2.2.38
+10 980 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -182,6 +182,42 @@ C
 -   ![](/images/mlbb/talents/621.webp)
 
     Охотник за скидками
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20140.webp)
+
+Огненный выстрел
+
+### Мид · перезарядка
+
+11 310 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -219,14 +255,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 53,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 54,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,5**10–12 мин
-2.  **51,6**12–14 мин
-3.  **50,3**14–16 мин
-4.  **50,0**16–18 мин
-5.  **50,1**18–20 мин
-6.  **50,3**20+ мин
+1.  **54,1**10–12 мин
+2.  **52,2**12–14 мин
+3.  **50,7**14–16 мин
+4.  **50,4**16–18 мин
+5.  **50,4**18–20 мин
+6.  **50,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -394,11 +430,11 @@ C
 
 Как играть за Кагуру?
 
-В первую очередь качайте «Раскрытие Зонта Сэймэй», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Первым навыком поставьте зонт между врагами, ультом обновите первый навык и переставьте зонт, затем телепортируйтесь к нему и оглушите всех рядом. Уходите связкой ульт + второй навык.
+В первую очередь качайте «Раскрытие Зонта Сэймэй», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Первым навыком поставьте зонт между врагами, ультом обновите первый навык и переставьте зонт, затем телепортируйтесь к нему и оглушите всех рядом. Уходите связкой ульт + второй навык.
 
 Какой процент побед у Кагуры сейчас?
 
-53,05% в Мифической славе за последние 7 дней и 51,20% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+52,92% в Мифической славе за последние 7 дней и 51,24% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Кагуры?
 
@@ -406,7 +442,7 @@ C
 
 Стоит ли брать Кагуру в текущей мете?
 
-Тир C, 66-е место из 134 героев и 19-е среди магов. По взвешенной статистике турниров Кагуру берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 18,7% матчей (бан 2,2%) и выигрывает 53,0%.
+Тир C, 66-е место из 134 героев и 19-е среди магов. По взвешенной статистике турниров Кагуру берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 17,8% матчей (бан 2,0%) и выигрывает 52,9%.
 
 Какая сборка на Кагуру лучшая?
 

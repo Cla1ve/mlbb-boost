@@ -1,6 +1,6 @@
 ---
 title: "Phoveus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 49.66% win rate, tier B."
+description: "Phoveus in Mobile Legends: ranked build, skill combos, how to play and who counters Phoveus. Fighter, 49.53% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/phoveus.html
 language: en
 ---
@@ -17,15 +17,15 @@ B
 
 Win rate
 
-49.7%
+49.5%
 
 Pick rate
 
-0.5%
+0.4%
 
 Ban rate
 
-1.2%
+1.0%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **51.0%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
-3.  **48.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Phoveus build
 
-Build 1sustainBuild 2anti healing, durabilityBuild 3pick-off, utility
+Build 1sustainBuild 2anti healing, durabilityBuild 3pick-off, utilityBuild 4Standard
 
 ### EXP · sustain
 
-11,250 gold · patch 2.2.38
+11,250 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -123,7 +123,7 @@ Vengeance
 
 ### EXP · anti healing, durability
 
-10,850 gold · patch 2.2.38
+10,850 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### EXP · pick-off, utility
 
-10,850 gold · patch 2.2.38
+10,850 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -193,6 +193,42 @@ Fighter
 
 Flicker
 
+### Standard
+
+10,690 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+5.  [_5_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Phoveus
 
 ### Phoveus combos
@@ -217,14 +253,14 @@ In the laning phase, Phoveus should first use his enhanced Basic Attack to hit t
 
 ### When strongest
 
-Even through the game, from 47.5% to 51.7%. Pick fights by your items rather than the clock.
+Even through the game, from 48.7% to 52.6%. Pick fights by your items rather than the clock.
 
-1.  **47.5**10–12 min
-2.  **50.7**12–14 min
-3.  **51.7**14–16 min
-4.  **50.4**16–18 min
-5.  **49.4**18–20 min
-6.  **48.4**20+ min
+1.  **48.7**10–12 min
+2.  **51.8**12–14 min
+3.  **52.6**14–16 min
+4.  **51.1**16–18 min
+5.  **50.2**18–20 min
+6.  **48.9**20+ min
 
 ### Level-up priority
 
@@ -410,11 +446,11 @@ Over the last 30 days the toughest opponents are Wanwan, Harith, Freya, Benedett
 
 How do you play Phoveus?
 
-Level "Demonic Impact" first and take the ultimate whenever it is available. Even through the game, from 47.5% to 51.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Phoveus should use his enhanced Basic Attack to charge at the enemy while knocking them back and marking them. Then immediately follow up with his Ultimate. Next, hit the target with his 1st Skill, then use his 2nd skill and his Ultimate again. Finally, use the enhanced 1st Skill to mark the enemy once more, and use his Ultimate.
+Level "Demonic Impact" first and take the ultimate whenever it is available. Even through the game, from 48.7% to 52.6%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Phoveus should use his enhanced Basic Attack to charge at the enemy while knocking them back and marking them. Then immediately follow up with his Ultimate. Next, hit the target with his 1st Skill, then use his 2nd skill and his Ultimate again. Finally, use the enhanced 1st Skill to mark the enemy once more, and use his Ultimate.
 
 What is Phoveus’s win rate right now?
 
-49.66% at Mythical Glory over the last 7 days and 49.46% across all ranks over 30 days, as of 26 December 2026.
+49.53% at Mythical Glory over the last 7 days and 49.51% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Phoveus play?
 
@@ -422,7 +458,7 @@ Fighter, played in the EXP Lane.
 
 Is Phoveus strong in the current meta?
 
-Tier B, #28 of 134 heroes and #8 among fighters. In weighted tournament drafts Phoveus is picked or banned in 32.5% of them; at Mythical Glory over 7 days the hero is in the draft of 5.7% of matches (banned in 1.2%) and wins 49.7%.
+Tier B, #28 of 134 heroes and #8 among fighters. In weighted tournament drafts Phoveus is picked or banned in 30.5% of them; at Mythical Glory over 7 days the hero is in the draft of 5.4% of matches (banned in 1.0%) and wins 49.5%.
 
 What is the best build for Phoveus?
 

@@ -1,6 +1,6 @@
 ---
 title: "Наталья MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 55,02% побед, тир D."
+description: "Наталья, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Наталью. Убийца, 54,43% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natalia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-55,0%
+54,4%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№93**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№24**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№21**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№26**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№98**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№25**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№22**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№28**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -85,11 +85,11 @@ D
 
 ## Сборка на Наталью
 
-Сборка 1ловляСборка 2Острый ударСборка 3против лечения, вампиризм
+Сборка 1ловляСборка 2Острый ударСборка 3против лечения, вампиризмСборка 4вампиризм
 
 ### Лес · ловля
 
-12 270 золота · патч 2.2.38
+12 270 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -125,7 +125,7 @@ D
 
 ### Роум · Острый удар
 
-11 250 золота · патч 2.2.38
+11 250 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -155,13 +155,49 @@ D
 
 ### Лес · против лечения, вампиризм
 
-12 180 золота · патч 2.2.38
+12 180 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
 3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
 4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Фатальность
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · вампиризм
+
+12 150 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
 #### Эмблема и таланты
@@ -218,12 +254,12 @@ D
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 56,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,6**10–12 мин
-2.  **51,9**12–14 мин
-3.  **54,5**14–16 мин
-4.  **55,9**16–18 мин
+1.  **48,7**10–12 мин
+2.  **52,6**12–14 мин
+3.  **54,8**14–16 мин
+4.  **56,1**16–18 мин
 5.  **56,6**18–20 мин
-6.  **56,2**20+ мин
+6.  **56,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -348,7 +384,7 @@ D
 
 Какой процент побед у Натальи сейчас?
 
-55,02% в Мифической славе за последние 7 дней и 50,82% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+54,43% в Мифической славе за последние 7 дней и 50,82% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Натальи?
 
@@ -356,7 +392,7 @@ D
 
 Стоит ли брать Наталью в текущей мете?
 
-Тир D, 93-е место из 134 героев и 21-е среди убийц. По взвешенной статистике турниров Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 1,1%) и выигрывает 55,0%.
+Тир D, 98-е место из 134 героев и 22-е среди убийц. По взвешенной статистике турниров Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 1,1%) и выигрывает 54,4%.
 
 Какая сборка на Наталью лучшая?
 

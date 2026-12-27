@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 48.53% win rate, tier A."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 48.70% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-48.5%
+48.7%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.7%
+1.8%
 
 Mythical Glory, 7 days
 
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 ### Who counters Sora[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Sora build
 
-Build 1standardBuild 2durabilityBuild 3durability
+Build 1standardBuild 2durabilityBuild 3durabilityBuild 4standard
 
 ### EXP · standard
 
-10,940 gold · patch 2.2.38
+10,940 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### EXP · durability
 
-11,810 gold · patch 2.2.38
+11,810 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Jungle · durability
 
-11,170 gold · patch 2.2.38
+11,170 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -194,6 +194,42 @@ Fighter
 
 Retribution
 
+### Roam · standard
+
+10,860 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
 ## How to play Sora
 
 ### Sora combos
@@ -224,14 +260,14 @@ When the opponent is focused on clearing Minions, poke them with Sora's 1st Skil
 
 ### When strongest
 
-Stronger early: 54.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.9**10–12 min
-2.  **51.9**12–14 min
-3.  **50.0**14–16 min
-4.  **47.6**16–18 min
-5.  **46.7**18–20 min
-6.  **46.6**20+ min
+1.  **55.0**10–12 min
+2.  **52.0**12–14 min
+3.  **50.2**14–16 min
+4.  **47.9**16–18 min
+5.  **47.1**18–20 min
+6.  **47.0**20+ min
 
 ### Level-up priority
 
@@ -353,11 +389,7 @@ Hero Feature: Adaptable cloud warrior with multiple combat styles.
 
 ### Who counters Sora
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
-
-### Who Sora counters
-
-[![](/images/heroes/art/martis.webp)Martis](https://boostmlbb.ru/en/heroes/martis.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 ### Best teammates for Sora
 
@@ -440,15 +472,15 @@ Now Sora carries clouds that will never fade in his palms, as eternal as the det
 
 Who counters Sora in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Popol and Kupa, Rafaela, Karina and Guinevere.
+Over the last 30 days the toughest opponents are Estes, Rafaela, Popol and Kupa, Karina and Guinevere.
 
 How do you play Sora?
 
-Level "Sundering Strike" first and take the ultimate whenever it is available. Stronger early: 54.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In mid-to-late game teamfights, Sora is able to adapt to different situations. He can ascend to Thunder form to dive the enemy backline, or Torrent form to become a CC machine and take control of the battlefield.
+Level "Sundering Strike" first and take the ultimate whenever it is available. Stronger early: 55.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In mid-to-late game teamfights, Sora is able to adapt to different situations. He can ascend to Thunder form to dive the enemy backline, or Torrent form to become a CC machine and take control of the battlefield.
 
 What is Sora’s win rate right now?
 
-48.53% at Mythical Glory over the last 7 days and 49.71% across all ranks over 30 days, as of 26 December 2026.
+48.70% at Mythical Glory over the last 7 days and 49.72% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Sora play?
 
@@ -456,7 +488,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Sora strong in the current meta?
 
-Tier A, #21 of 134 heroes and #6 among fighters. In weighted tournament drafts Sora is picked or banned in 38.0% of them; at Mythical Glory over 7 days the hero is in the draft of 15.0% of matches (banned in 1.7%) and wins 48.5%.
+Tier A, #21 of 134 heroes and #6 among fighters. In weighted tournament drafts Sora is picked or banned in 39.5% of them; at Mythical Glory over 7 days the hero is in the draft of 15.0% of matches (banned in 1.8%) and wins 48.7%.
 
 What is the best build for Sora?
 

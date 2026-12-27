@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 56.22% win rate, tier B."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 57.78% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -17,19 +17,19 @@ B
 
 Win rate
 
-56.2%
+57.8%
 
 Pick rate
 
-0.4%
+0.5%
 
 Ban rate
 
-57.7%
+57.8%
 
 Mythical Glory, 7 days
 
--   [**#35**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#34**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.4%**![](/images/ranks/Epic.webp)Epic
-2.  **56.6%**![](/images/ranks/Legend.webp)Legend
-3.  **54.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **54.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **56.5%**![](/images/ranks/Legend.webp)Legend
+3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **55.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Diggie[All counters](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Diggie build
 
@@ -87,7 +87,7 @@ Build 1sustainBuild 2standardBuild 3anti burst
 
 ### Roam · sustain
 
-11,390 gold · patch 2.2.38
+11,390 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Demon Boots](https://boostmlbb.ru/en/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -123,7 +123,7 @@ Revitalize
 
 ### Roam · standard
 
-11,040 gold · patch 2.2.38
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -159,7 +159,7 @@ Revitalize
 
 ### Roam · anti burst
 
-11,250 gold · patch 2.2.38
+11,250 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -214,12 +214,12 @@ In the laning phase, use Diggie's 2nd Skill to confine the enemy to their locati
 
 ### When strongest
 
-Stronger early: 60.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 61.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **60.8**10–12 min
-2.  **57.1**12–14 min
-3.  **54.7**14–16 min
-4.  **52.6**16–18 min
+1.  **61.6**10–12 min
+2.  **57.9**12–14 min
+3.  **55.4**14–16 min
+4.  **52.9**16–18 min
 5.  **52.3**18–20 min
 6.  **50.3**20+ min
 
@@ -300,7 +300,7 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 ### Who Diggie counters
 
-[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Best teammates for Diggie
 
@@ -337,11 +337,11 @@ Over the last 30 days the toughest opponents are Alice, Guinevere, Zhuxin, Obsid
 
 How do you play Diggie?
 
-Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. Stronger early: 60.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Diggie's 1st Skill to poke the enemy. If an enemy tries to initiate, pull them back with his 2nd Skill. If a teammate gets CC'd or takes too much damage, use Diggie's Ultimate to save them.
+Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. Stronger early: 61.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Diggie's 1st Skill to poke the enemy. If an enemy tries to initiate, pull them back with his 2nd Skill. If a teammate gets CC'd or takes too much damage, use Diggie's Ultimate to save them.
 
 What is Diggie’s win rate right now?
 
-56.22% at Mythical Glory over the last 7 days and 55.49% across all ranks over 30 days, as of 26 December 2026.
+57.78% at Mythical Glory over the last 7 days and 55.53% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Diggie play?
 
@@ -349,7 +349,7 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier B, #35 of 134 heroes and #8 among supports. In weighted tournament drafts Diggie is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 62.0% of matches (banned in 57.7%) and wins 56.2%.
+Tier B, #34 of 134 heroes and #8 among supports. In weighted tournament drafts Diggie is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 62.3% of matches (banned in 57.8%) and wins 57.8%.
 
 What is the best build for Diggie?
 

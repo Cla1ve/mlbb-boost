@@ -1,6 +1,6 @@
 ---
 title: "Alucard MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 47.65% win rate, tier D."
+description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 48.27% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alucard.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.6%
+48.3%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.2%
+0.1%
 
 Mythical Glory, 7 days
 
--   [**#97**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#99**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#26**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#31**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#32**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#23**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -64,14 +64,14 @@ Mythical Glory, 7 days
 1.  **49.6%**![](/images/ranks/Epic.webp)Epic
 2.  **49.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alucard[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
--   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Alucard build
 
-Build 1burstBuild 2sustainBuild 3durability
+Build 1burstBuild 2sustainBuild 3durabilityBuild 4standard
 
 ### Jungle · burst
 
-12,230 gold · patch 2.2.38
+12,230 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### Jungle · sustain
 
-12,470 gold · patch 2.2.38
+12,470 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -161,7 +161,7 @@ Retribution
 
 ### EXP · durability
 
-11,590 gold · patch 2.2.38
+11,590 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -195,6 +195,42 @@ Fighter
 
 Vengeance
 
+### Jungle · standard
+
+11,830 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Temporal Reign
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Alucard
 
 ### Alucard combos
@@ -222,14 +258,14 @@ In the laning phase, Alucard can use his 1st Skill to deal damage and slow enemi
 
 ### When strongest
 
-Stronger late: 51.6% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.7% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **46.8**10–12 min
-2.  **49.6**12–14 min
+1.  **47.2**10–12 min
+2.  **49.8**12–14 min
 3.  **50.5**14–16 min
-4.  **51.1**16–18 min
+4.  **50.9**16–18 min
 5.  **51.5**18–20 min
-6.  **51.6**20+ min
+6.  **51.7**20+ min
 
 ### Level-up priority
 
@@ -297,7 +333,7 @@ Alucard's scaling ability is too strong in the current patch, so we've reduced h
 
 ### Who counters Alucard
 
-[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Who Alucard counters
 
@@ -352,15 +388,15 @@ After a string of epic battles, Alucard became known as one of the most legendar
 
 Who counters Alucard in MLBB?
 
-Over the last 30 days the toughest opponents are Mathilda, Natalia, Sun, Saber and Harith.
+Over the last 30 days the toughest opponents are Mathilda, Sun, Natalia, Saber and Harith.
 
 How do you play Alucard?
 
-Level "Whirling Smash" first and take the ultimate whenever it is available. Stronger late: 51.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Alucard can cast his ULTIMATE to increase Lifesteal and mark enemies and then switch between 1st Skill and 2nd Skill to follow Basic Attacks. Finally, use his ULTIMATE again for reaping kills.
+Level "Whirling Smash" first and take the ultimate whenever it is available. Stronger late: 51.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Alucard can cast his ULTIMATE to increase Lifesteal and mark enemies and then switch between 1st Skill and 2nd Skill to follow Basic Attacks. Finally, use his ULTIMATE again for reaping kills.
 
 What is Alucard’s win rate right now?
 
-47.65% at Mythical Glory over the last 7 days and 49.46% across all ranks over 30 days, as of 26 December 2026.
+48.27% at Mythical Glory over the last 7 days and 49.47% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Alucard play?
 
@@ -368,7 +404,7 @@ Fighter and assassin, played in the jungle.
 
 Is Alucard strong in the current meta?
 
-Tier D, #97 of 134 heroes and #31 among fighters. In weighted tournament drafts Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.2%) and wins 47.6%.
+Tier D, #99 of 134 heroes and #32 among fighters. In weighted tournament drafts Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.1%) and wins 48.3%.
 
 What is the best build for Alucard?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ксавьер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ксавьер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ксавьера. Маг, 51,91% побед, тир S."
+description: "Ксавьер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ксавьера. Маг, 51,65% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/xavier.html
 language: ru
 ---
@@ -17,15 +17,15 @@ S
 
 Победы
 
-51,9%
+51,6%
 
 Выбор
 
-3,9%
+3,8%
 
 Баны
 
-10,7%
+10,4%
 
 Мифическая слава, 7 дней
 
@@ -60,10 +60,10 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **52,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ксавьера[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ S
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Сборка на Ксавьера
 
@@ -88,7 +88,7 @@ S
 
 ### Мид · урон издалека, перезарядка
 
-12 060 золота · патч 2.2.38
+12 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ S
 
 ### Мид · взрывной урон
 
-12 060 золота · патч 2.2.38
+12 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ S
 
 ### Мид · против взрывного урона
 
-10 820 золота · патч 2.2.38
+10 820 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -218,14 +218,14 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 57,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 58,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,5**10–12 мин
-2.  **53,4**12–14 мин
-3.  **51,4**14–16 мин
-4.  **50,7**16–18 мин
-5.  **51,3**18–20 мин
-6.  **50,5**20+ мин
+1.  **58,2**10–12 мин
+2.  **54,1**12–14 мин
+3.  **52,0**14–16 мин
+4.  **51,0**16–18 мин
+5.  **51,5**18–20 мин
+6.  **50,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -427,11 +427,11 @@ S
 
 Как играть за Ксавьера?
 
-В первую очередь качайте «Бесконечное расширение», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Ультом войдите в Трансценденцию или продлите её, попадайте вторым навыком по как можно большему числу врагов и первым создавайте запретную зону с обездвиживанием. Продолжайте бить первым, чтобы продлить состояние, и добивайте.
+В первую очередь качайте «Бесконечное расширение», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Ультом войдите в Трансценденцию или продлите её, попадайте вторым навыком по как можно большему числу врагов и первым создавайте запретную зону с обездвиживанием. Продолжайте бить первым, чтобы продлить состояние, и добивайте.
 
 Какой процент побед у Ксавьера сейчас?
 
-51,91% в Мифической славе за последние 7 дней и 52,62% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+51,65% в Мифической славе за последние 7 дней и 52,61% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Ксавьера?
 
@@ -439,7 +439,7 @@ S
 
 Стоит ли брать Ксавьера в текущей мете?
 
-Тир S, 10-е место из 134 героев и 1-е среди магов. По взвешенной статистике турниров Ксавьера берут или банят в 60,5% игр; в Мифической славе за 7 дней герой попадает в драфт 49,5% матчей (бан 10,7%) и выигрывает 51,9%.
+Тир S, 10-е место из 134 героев и 1-е среди магов. По взвешенной статистике турниров Ксавьера берут или банят в 61,4% игр; в Мифической славе за 7 дней герой попадает в драфт 48,4% матчей (бан 10,4%) и выигрывает 51,6%.
 
 Какая сборка на Ксавьера лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ив MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 53,38% побед, тир C."
+description: "Ив, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ив. Маг, 52,42% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/yve.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-53,4%
+52,4%
 
 Выбор
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№47**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№50**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№15**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№13**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -60,10 +60,10 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **51,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ив[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Ив
 
@@ -88,7 +88,7 @@ C
 
 ### Мид · контроль
 
-12 090 золота · патч 2.2.38
+12 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -124,7 +124,7 @@ C
 
 ### Мид · живучесть
 
-11 990 золота · патч 2.2.38
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -160,7 +160,7 @@ C
 
 ### Мид · против взрывного урона, контроль
 
-10 810 золота · патч 2.2.38
+10 810 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -215,14 +215,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 56,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 56,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **56,1**10–12 мин
-2.  **52,1**12–14 мин
-3.  **50,0**14–16 мин
-4.  **49,2**16–18 мин
-5.  **49,0**18–20 мин
-6.  **48,9**20+ мин
+1.  **56,8**10–12 мин
+2.  **52,8**12–14 мин
+3.  **50,8**14–16 мин
+4.  **49,9**16–18 мин
+5.  **49,3**18–20 мин
+6.  **49,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -313,7 +313,7 @@ C
 
 ### Кого контрит Ив
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
 ### С кем Ив выигрывает чаще
 
@@ -378,11 +378,11 @@ C
 
 Как играть за Ив?
 
-В первую очередь качайте «Пустотный взрыв», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке накройте ультом как можно больше врагов и бейте по ним. Когда они вышли из зоны, отмените ульт, замедлите вторым и добейте первым.
+В первую очередь качайте «Пустотный взрыв», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке накройте ультом как можно больше врагов и бейте по ним. Когда они вышли из зоны, отмените ульт, замедлите вторым и добейте первым.
 
 Какой процент побед у Ив сейчас?
 
-53,38% в Мифической славе за последние 7 дней и 51,46% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+52,42% в Мифической славе за последние 7 дней и 51,48% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Ив?
 
@@ -390,7 +390,7 @@ C
 
 Стоит ли брать Ив в текущей мете?
 
-Тир C, 47-е место из 134 героев и 15-е среди магов. По взвешенной статистике турниров Ив берут или банят в 13,8% игр; в Мифической славе за 7 дней герой попадает в драфт 1,9% матчей (бан 0,0%) и выигрывает 53,4%.
+Тир C, 50-е место из 134 героев и 15-е среди магов. По взвешенной статистике турниров Ив берут или банят в 13,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,9% матчей (бан 0,0%) и выигрывает 52,4%.
 
 Какая сборка на Ив лучшая?
 

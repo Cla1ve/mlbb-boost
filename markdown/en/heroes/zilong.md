@@ -1,6 +1,6 @@
 ---
 title: "Zilong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 38.41% win rate, tier D."
+description: "Zilong in Mobile Legends: ranked build, skill combos, how to play and who counters Zilong. Fighter and assassin, 39.15% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/zilong.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-38.4%
+39.1%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.3%
+0.2%
 
 Mythical Glory, 7 days
 
@@ -39,14 +39,14 @@ Mythical Glory, 7 days
 
 ### Zilong build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+1.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
 2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-4.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+4.  [![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
 5.  [![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
-6.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+6.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
-![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20030.webp)Inspire
+![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20070.webp)Petrify
 
 ### Attributes
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.9%**![](/images/ranks/Epic.webp)Epic
-2.  **46.2%**![](/images/ranks/Legend.webp)Legend
+1.  **47.0%**![](/images/ranks/Epic.webp)Epic
+2.  **46.3%**![](/images/ranks/Legend.webp)Legend
 3.  **46.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.0%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -84,24 +84,22 @@ Mythical Glory, 7 days
 
 ## Zilong build
 
-Build 1pick-offBuild 2crit, pushBuild 3durability
+### EXP · crit, damage
 
-### EXP · pick-off
+13,050 gold · patch 2.2.38a
 
-10,680 gold · patch 2.2.38
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+1.  [_1_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
 5.  [_5_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
-6.  [_6_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20012.webp)
 
-Assassin
+Marksman
 
 -   ![](/images/mlbb/talents/112.webp)
 
@@ -111,88 +109,16 @@ Assassin
 
     Master Assassin
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/1231.webp)
 
-    War Cry
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20030.webp)
-
-Inspire
-
-### EXP · crit, push
-
-11,210 gold · patch 2.2.38
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
-5.  [_5_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Fatal
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
-
--   ![](/images/mlbb/talents/133.webp)
-
-    War Cry
+    Weakness Finder
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20030.webp)
+![](/images/mlbb/spells/20070.webp)
 
-Inspire
-
-### EXP · durability
-
-11,150 gold · patch 2.2.38
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Swift
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
-
--   ![](/images/mlbb/talents/133.webp)
-
-    War Cry
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20030.webp)
-
-Inspire
+Petrify
 
 ## How to play Zilong
 
@@ -217,14 +143,14 @@ In the laning phase, Zilong should use his 2nd Skill to close in on the target e
 
 ### When strongest
 
-Stronger late: 50.2% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.3% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **44.2**10–12 min
-2.  **45.5**12–14 min
-3.  **46.2**14–16 min
-4.  **47.9**16–18 min
-5.  **48.7**18–20 min
-6.  **50.2**20+ min
+1.  **45.2**10–12 min
+2.  **46.1**12–14 min
+3.  **46.5**14–16 min
+4.  **48.2**16–18 min
+5.  **49.0**18–20 min
+6.  **50.3**20+ min
 
 ### Level-up priority
 
@@ -396,11 +322,11 @@ Over the last 30 days the toughest opponents are X.Borg, Cici, Diggie, Fanny and
 
 How do you play Zilong?
 
-Level "Spear Strike" first and take the ultimate whenever it is available. Stronger late: 50.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, activate Zilong's Ultimate to gain Movement and Attack Speed bonus before charging at the target enemy with his 2nd Skill. Cast his 1st Skill after closing in on the enemy and follow up with Basic Attacks to trigger the Passive effects.
+Level "Spear Strike" first and take the ultimate whenever it is available. Stronger late: 50.3% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, activate Zilong's Ultimate to gain Movement and Attack Speed bonus before charging at the target enemy with his 2nd Skill. Cast his 1st Skill after closing in on the enemy and follow up with Basic Attacks to trigger the Passive effects.
 
 What is Zilong’s win rate right now?
 
-38.41% at Mythical Glory over the last 7 days and 46.38% across all ranks over 30 days, as of 26 December 2026.
+39.15% at Mythical Glory over the last 7 days and 46.44% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Zilong play?
 
@@ -408,11 +334,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Zilong strong in the current meta?
 
-Tier D, #133 of 134 heroes and #43 among fighters. In weighted tournament drafts Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.3%) and wins 38.4%.
+Tier D, #133 of 134 heroes and #43 among fighters. In weighted tournament drafts Zilong is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.2%) and wins 39.1%.
 
 What is the best build for Zilong?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Berserker's Fury, Great Dragon Spear and Sky Piercer, the Assassin emblem with Swift, Master Assassin and War Cry and Inspire. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.41% of matches.
+A full build: Windtalker, Corrosion Scythe, Blade of the Heptaseas, Haas's Claws, Great Dragon Spear and Blade of Despair, the Marksman emblem with Swift, Master Assassin and Weakness Finder and Petrify. Ranked players who build Windtalker, Haas's Claws and Berserker's Fury first win 52.41% of matches.
 
 When was Zilong last changed?
 

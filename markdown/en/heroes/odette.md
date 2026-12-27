@@ -1,6 +1,6 @@
 ---
 title: "Odette MLBB guide: build, combos and counters | MLBB Boost"
-description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 55.53% win rate, tier D."
+description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 55.19% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/odette.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-55.5%
+55.2%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.4%
+0.3%
 
 Mythical Glory, 7 days
 
@@ -62,17 +62,17 @@ Mythical Glory, 7 days
 
 1.  **48.3%**![](/images/ranks/Epic.webp)Epic
 2.  **49.0%**![](/images/ranks/Legend.webp)Legend
-3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Odette[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Odette build
 
@@ -88,7 +88,7 @@ Build 1sustain, damageBuild 2durabilityBuild 3control
 
 ### Mid · sustain, damage
 
-11,850 gold · patch 2.2.38
+11,850 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · durability
 
-11,990 gold · patch 2.2.38
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · control
 
-10,980 gold · patch 2.2.38
+10,980 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -217,14 +217,14 @@ In the laning phase, use Odette's 1st Skill to harass the opponent, and immobili
 
 ### When strongest
 
-Even through the game, from 49.0% to 50.8%. Pick fights by your items rather than the clock.
+Even through the game, from 48.0% to 50.2%. Pick fights by your items rather than the clock.
 
-1.  **49.0**10–12 min
-2.  **49.9**12–14 min
-3.  **50.8**14–16 min
-4.  **50.1**16–18 min
-5.  **50.0**18–20 min
-6.  **49.7**20+ min
+1.  **48.0**10–12 min
+2.  **49.1**12–14 min
+3.  **50.2**14–16 min
+4.  **49.7**16–18 min
+5.  **49.8**18–20 min
+6.  **49.6**20+ min
 
 ### Level-up priority
 
@@ -315,7 +315,7 @@ As a Mage with short range and no mobility skill, we have increased her HP and M
 
 ### Who counters Odette
 
-[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Who Odette counters
 
@@ -384,15 +384,15 @@ She would follow the traces Lancelot left behind and search for the love of her 
 
 Who counters Odette in MLBB?
 
-Over the last 30 days the toughest opponents are Kaja, Mathilda, Faramis, Harith and Chip.
+Over the last 30 days the toughest opponents are Kaja, Mathilda, Chip, Faramis and Harith.
 
 How do you play Odette?
 
-Level "Avian Authority" first and take the ultimate whenever it is available. Even through the game, from 49.0% to 50.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Odette's 2nd Skill to immobilize the enemy and activate her Ultimate to continuously damage the controlled targets. Activate the dash from her Ultimate to reposition when enemies are about to escape, and finish them off with her 1st Skill after her Ultimate ends.
+Level "Avian Authority" first and take the ultimate whenever it is available. Even through the game, from 48.0% to 50.2%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, initiate with Odette's 2nd Skill to immobilize the enemy and activate her Ultimate to continuously damage the controlled targets. Activate the dash from her Ultimate to reposition when enemies are about to escape, and finish them off with her 1st Skill after her Ultimate ends.
 
 What is Odette’s win rate right now?
 
-55.53% at Mythical Glory over the last 7 days and 49.55% across all ranks over 30 days, as of 26 December 2026.
+55.19% at Mythical Glory over the last 7 days and 49.52% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Odette play?
 
@@ -400,7 +400,7 @@ Mage, played in the Mid Lane.
 
 Is Odette strong in the current meta?
 
-Tier D, #76 of 134 heroes and #21 among mages. In weighted tournament drafts Odette is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.7% of matches (banned in 0.4%) and wins 55.5%.
+Tier D, #76 of 134 heroes and #21 among mages. In weighted tournament drafts Odette is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 0.3%) and wins 55.2%.
 
 What is the best build for Odette?
 

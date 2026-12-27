@@ -1,6 +1,6 @@
 ---
 title: "Hilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 41.39% win rate, tier D."
+description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 39.62% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-41.4%
+39.6%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#87**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#88**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#19**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#25**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#18**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#24**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.4%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
-3.  **53.1%**![](/images/ranks/Mythic.webp)Mythic
+1.  **51.5%**![](/images/ranks/Epic.webp)Epic
+2.  **49.8%**![](/images/ranks/Legend.webp)Legend
+3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## Hilda build
 
@@ -89,7 +89,7 @@ Build 1standardBuild 2Conceal, pick-offBuild 3durabilityBuild 4sustain, damage
 
 ### Roam · standard
 
-11,010 gold · patch 2.2.38
+11,010 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -125,7 +125,7 @@ Revitalize
 
 ### Roam · Conceal, pick-off
 
-10,460 gold · patch 2.2.38
+10,460 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -161,7 +161,7 @@ Flicker
 
 ### EXP · durability
 
-10,870 gold · patch 2.2.38
+10,870 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -191,7 +191,7 @@ Fighter
 
 ### Roam · sustain, damage
 
-10,950 gold · patch 2.2.38
+10,950 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -249,14 +249,14 @@ In the laning phase, Hilda can use her 1st Skill to close in on a target enemy, 
 
 ### When strongest
 
-Stronger late: 51.5% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.9**10–12 min
-2.  **49.0**12–14 min
-3.  **51.6**14–16 min
-4.  **51.5**16–18 min
-5.  **51.3**18–20 min
-6.  **51.1**20+ min
+1.  **44.4**10–12 min
+2.  **48.4**12–14 min
+3.  **51.0**14–16 min
+4.  **51.0**16–18 min
+5.  **50.8**18–20 min
+6.  **50.9**20+ min
 
 ### Level-up priority
 
@@ -356,7 +356,7 @@ Hilda's late-game minion clearing efficiency and durability are low, and she rel
 
 ### Who counters Hilda
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Who Hilda counters
 
@@ -421,15 +421,15 @@ One day, however, she would.
 
 Who counters Hilda in MLBB?
 
-Over the last 30 days the toughest opponents are Granger, Helcurt, Yin, Harley and Saber.
+Over the last 30 days the toughest opponents are Granger, Helcurt, Harley, Yin and Saber.
 
 How do you play Hilda?
 
-Level "Art of Hunting" first and take the ultimate whenever it is available. Stronger late: 51.5% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Hilda should use her Ultimate to dive the back-row heroes, then use her 2nd Skill to deal damage and chase the enemy down with her 1st Skill.
+Level "Art of Hunting" first and take the ultimate whenever it is available. Stronger late: 51.0% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Hilda should use her Ultimate to dive the back-row heroes, then use her 2nd Skill to deal damage and chase the enemy down with her 1st Skill.
 
 What is Hilda’s win rate right now?
 
-41.39% at Mythical Glory over the last 7 days and 50.58% across all ranks over 30 days, as of 26 December 2026.
+39.62% at Mythical Glory over the last 7 days and 50.53% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Hilda play?
 
@@ -437,7 +437,7 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Hilda strong in the current meta?
 
-Tier D, #87 of 134 heroes and #19 among tanks. In weighted tournament drafts Hilda is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.1%) and wins 41.4%.
+Tier D, #88 of 134 heroes and #18 among tanks. In weighted tournament drafts Hilda is picked or banned in 2.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.1%) and wins 39.6%.
 
 What is the best build for Hilda?
 

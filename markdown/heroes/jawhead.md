@@ -1,6 +1,6 @@
 ---
 title: "Кусака MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 45,72% побед, тир D."
+description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,18% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/jawhead.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-45,7%
+47,2%
 
 Выбор
 
-0,1%
+0,2%
 
 Баны
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№107**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№109**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№35**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№31**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,9 +70,9 @@ D
 
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
--   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -88,7 +88,7 @@ D
 
 ### Роум · Поощрение, ловля
 
-11 270 золота · патч 2.2.38
+11 270 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -124,7 +124,7 @@ D
 
 ### Опыт · взрывной урон, живучесть
 
-11 780 золота · патч 2.2.38
+11 780 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · ловля
 
-11 870 золота · патч 2.2.38
+11 870 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -218,14 +218,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 48,9% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам.
+Сильнее в начале: на 10–12 минутах выигрывает 51,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **49,6**10–12 мин
-2.  **50,0**12–14 мин
-3.  **50,7**14–16 мин
-4.  **50,0**16–18 мин
-5.  **49,1**18–20 мин
-6.  **48,9**20+ мин
+1.  **51,5**10–12 мин
+2.  **51,2**12–14 мин
+3.  **51,5**14–16 мин
+4.  **50,6**16–18 мин
+5.  **49,8**18–20 мин
+6.  **49,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -295,7 +295,7 @@ D
 
 ### Кто контрит Кусаку
 
-[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 ### Кого контрит Кусака
 
@@ -336,15 +336,15 @@ D
 
 Кто контрит Кусаку в MLBB?
 
-За последние 30 дней Кусаку чаще всего обыгрывают Зилонг, Нолан, Сабер, Арлотт и Хелкарт.
+За последние 30 дней Кусаку чаще всего обыгрывают Зилонг, Нолан, Хелкарт, Арлотт и Сабер.
 
 Как играть за Кусаку?
 
-В первую очередь качайте «Умные ракеты», ульт берите, как только доступен. Сила ровная всю игру, от 48,9% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке вторым наберите скорость, включите первый и сразу ультом летите в цель. Вторым швырните врага к своим.
+В первую очередь качайте «Умные ракеты», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 51,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке вторым наберите скорость, включите первый и сразу ультом летите в цель. Вторым швырните врага к своим.
 
 Какой процент побед у Кусаки сейчас?
 
-45,72% в Мифической славе за последние 7 дней и 48,61% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+47,18% в Мифической славе за последние 7 дней и 48,69% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Кусаки?
 
@@ -352,7 +352,7 @@ D
 
 Стоит ли брать Кусаку в текущей мете?
 
-Тир D, 107-е место из 134 героев и 35-е среди бойцов. По взвешенной статистике турниров Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,1%) и выигрывает 45,7%.
+Тир D, 109-е место из 134 героев и 35-е среди бойцов. По взвешенной статистике турниров Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,1%) и выигрывает 47,2%.
 
 Какая сборка на Кусаку лучшая?
 

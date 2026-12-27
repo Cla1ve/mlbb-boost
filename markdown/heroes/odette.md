@@ -1,6 +1,6 @@
 ---
 title: "Одетта MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 55,53% побед, тир D."
+description: "Одетта, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Одетту. Маг, 55,19% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/odette.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-55,5%
+55,2%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-0,4%
+0,3%
 
 Мифическая слава, 7 дней
 
@@ -62,17 +62,17 @@ D
 
 1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Одетту[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Одетту
 
@@ -88,7 +88,7 @@ D
 
 ### Мид · вампиризм, урон
 
-11 850 золота · патч 2.2.38
+11 850 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · живучесть
 
-11 990 золота · патч 2.2.38
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · контроль
 
-10 980 золота · патч 2.2.38
+10 980 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -217,14 +217,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 49,0% до 50,8%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 48,0% до 50,2%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,0**10–12 мин
-2.  **49,9**12–14 мин
-3.  **50,8**14–16 мин
-4.  **50,1**16–18 мин
-5.  **50,0**18–20 мин
-6.  **49,7**20+ мин
+1.  **48,0**10–12 мин
+2.  **49,1**12–14 мин
+3.  **50,2**14–16 мин
+4.  **49,7**16–18 мин
+5.  **49,8**18–20 мин
+6.  **49,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -315,7 +315,7 @@ D
 
 ### Кто контрит Одетту
 
-[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Кого контрит Одетта
 
@@ -384,15 +384,15 @@ D
 
 Кто контрит Одетту в MLBB?
 
-За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Фарамис, Харит и Чип.
+За последние 30 дней Одетту чаще всего обыгрывают Кайя, Матильда, Чип, Фарамис и Харит.
 
 Как играть за Одетту?
 
-В первую очередь качайте «Лебединое крыло», ульт берите, как только доступен. Сила ровная всю игру, от 49,0% до 50,8%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке обездвижьте вторым навыком и ультом бейте удерживаемые цели. Когда враги убегают, рывком из ульта смените позицию, после него добейте первым.
+В первую очередь качайте «Лебединое крыло», ульт берите, как только доступен. Сила ровная всю игру, от 48,0% до 50,2%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке обездвижьте вторым навыком и ультом бейте удерживаемые цели. Когда враги убегают, рывком из ульта смените позицию, после него добейте первым.
 
 Какой процент побед у Одетты сейчас?
 
-55,53% в Мифической славе за последние 7 дней и 49,55% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+55,19% в Мифической славе за последние 7 дней и 49,52% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Одетты?
 
@@ -400,7 +400,7 @@ D
 
 Стоит ли брать Одетту в текущей мете?
 
-Тир D, 76-е место из 134 героев и 21-е среди магов. По взвешенной статистике турниров Одетту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,7% матчей (бан 0,4%) и выигрывает 55,5%.
+Тир D, 76-е место из 134 героев и 21-е среди магов. По взвешенной статистике турниров Одетту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,3% матчей (бан 0,3%) и выигрывает 55,2%.
 
 Какая сборка на Одетту лучшая?
 

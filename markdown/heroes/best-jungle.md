@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие лесники MLBB
 
-37 героев · Обновлено 26 декабря
+37 героев · Обновлено 27 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди лесников сейчас лидируют Хирара, Аулус и Фанни. Хирара: 46,7% побед и бан в 66,0% матчей Мифической славы за 7 дней. В списке 37 героев, из них 6 в тире S или A.
+Среди лесников сейчас лидируют Хирара, Аулус и Фанни. Хирара: 46,6% побед и бан в 68,3% матчей Мифической славы за 7 дней. В списке 37 героев, из них 7 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,15 +27,15 @@ S
 
 Победы
 
-46,7%
+46,6%
 
 Выбор
 
-1,6%
+1,5%
 
 Баны
 
-66,0%
+68,3%
 
 [
 
@@ -81,15 +81,15 @@ S
 
 Победы
 
-53,5%
+53,9%
 
 Выбор
 
-1,0%
+0,9%
 
 Баны
 
-4,7%
+4,5%
 
 [
 
@@ -135,15 +135,15 @@ A
 
 Победы
 
-55,8%
+54,2%
 
 Выбор
 
-1,1%
+1,0%
 
 Баны
 
-9,4%
+8,0%
 
 [
 
@@ -203,13 +203,13 @@ A
 
 S
 
-46,7%
+46,6%
 
-1,6%
+1,5%
 
-66,0%
+68,3%
 
-82,4%
+83,4%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 S
 
-53,5%
+53,9%
 
-1,0%
+0,9%
 
-4,7%
+4,5%
 
-84,9%
+84,4%
 
 3
 
@@ -231,13 +231,13 @@ S
 
 A
 
-55,8%
+54,2%
 
-1,1%
+1,0%
 
-9,4%
+8,0%
 
-48,9%
+50,4%
 
 4
 
@@ -247,11 +247,11 @@ A
 
 52,3%
 
-1,8%
+1,7%
 
-3,7%
+3,5%
 
-30,0%
+30,5%
 
 5
 
@@ -259,41 +259,41 @@ A
 
 A
 
-49,1%
+48,7%
 
 1,1%
 
-3,2%
+3,3%
 
-34,5%
+35,5%
 
 6
+
+[![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+
+A
+
+51,1%
+
+1,5%
+
+24,6%
+
+51,5%
+
+7
 
 [![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
 
 A
 
-49,8%
+50,0%
 
 2,3%
 
-3,5%
+3,7%
 
-26,2%
-
-7
-
-[![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
-
-B
-
-50,8%
-
-1,5%
-
-24,3%
-
-51,6%
+26,8%
 
 8
 
@@ -301,13 +301,13 @@ B
 
 B
 
-48,9%
+49,1%
 
 1,3%
 
 2,0%
 
-24,9%
+24,1%
 
 9
 
@@ -315,13 +315,13 @@ B
 
 B
 
-48,6%
+48,7%
 
 0,3%
 
 0,1%
 
-24,3%
+23,7%
 
 10
 
@@ -329,11 +329,11 @@ B
 
 B
 
-47,4%
+47,2%
 
 1,2%
 
-12,0%
+12,2%
 
 10,4%
 
@@ -343,13 +343,13 @@ B
 
 C
 
-53,2%
+53,8%
 
 1,3%
 
-4,3%
+4,1%
 
-7,0%
+7,3%
 
 12
 
@@ -357,11 +357,11 @@ C
 
 C
 
-55,6%
+56,5%
 
 1,0%
 
-15,2%
+16,3%
 
 0,4%
 
@@ -371,13 +371,13 @@ C
 
 C
 
-45,6%
+45,3%
 
 0,7%
 
-1,7%
+1,5%
 
-10,5%
+10,6%
 
 14
 
@@ -385,13 +385,13 @@ C
 
 C
 
-51,7%
+51,3%
 
-1,8%
+1,7%
 
-2,5%
+2,4%
 
-2,8%
+2,6%
 
 15
 
@@ -399,13 +399,13 @@ C
 
 D
 
-49,1%
+49,9%
 
 0,2%
 
 0,1%
 
-5,9%
+5,6%
 
 16
 
@@ -413,13 +413,13 @@ D
 
 D
 
-49,3%
+49,6%
 
 0,9%
 
-0,6%
+0,7%
 
-2,6%
+2,5%
 
 17
 
@@ -427,11 +427,11 @@ D
 
 D
 
-50,2%
+49,8%
 
 0,9%
 
-0,7%
+0,8%
 
 —
 
@@ -441,7 +441,7 @@ D
 
 D
 
-49,3%
+49,9%
 
 0,7%
 
@@ -451,11 +451,39 @@ D
 
 19
 
+[![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
+
+D
+
+47,2%
+
+0,4%
+
+0,2%
+
+1,1%
+
+20
+
+[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+
+D
+
+54,8%
+
+0,4%
+
+0,2%
+
+—
+
+21
+
 [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 
 D
 
-53,8%
+53,4%
 
 0,6%
 
@@ -463,47 +491,19 @@ D
 
 —
 
-20
-
-[![](/images/heroes/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)
-
-D
-
-46,9%
-
-0,3%
-
-0,2%
-
-1,2%
-
-21
+22
 
 [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 D
 
-46,2%
+47,5%
 
 0,3%
 
 0,1%
 
-1,2%
-
-22
-
-[![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
-
-D
-
-55,0%
-
-0,3%
-
-0,2%
-
-—
+1,1%
 
 23
 
@@ -511,39 +511,39 @@ D
 
 D
 
-48,1%
+48,2%
 
-0,2%
+0,3%
 
-0,2%
+0,1%
 
-0,7%
+0,6%
 
 24
-
-[![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
-
-D
-
-55,0%
-
-0,2%
-
-1,1%
-
-—
-
-25
 
 [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 D
 
-48,6%
+48,4%
 
 0,4%
 
 0,3%
+
+—
+
+25
+
+[![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+
+D
+
+54,4%
+
+0,2%
+
+1,1%
 
 —
 
@@ -553,11 +553,11 @@ D
 
 D
 
-47,6%
+48,3%
 
 0,3%
 
-0,2%
+0,1%
 
 —
 
@@ -567,9 +567,9 @@ D
 
 D
 
-51,1%
+49,8%
 
-0,2%
+0,3%
 
 0,5%
 
@@ -581,11 +581,11 @@ D
 
 D
 
-45,0%
+45,3%
 
 0,5%
 
-4,6%
+4,9%
 
 —
 
@@ -595,7 +595,7 @@ D
 
 D
 
-40,6%
+40,9%
 
 0,1%
 
@@ -609,13 +609,13 @@ D
 
 D
 
-43,5%
+43,8%
 
 0,3%
 
 0,1%
 
-1,6%
+1,5%
 
 31
 
@@ -623,7 +623,7 @@ D
 
 D
 
-45,0%
+45,3%
 
 0,3%
 
@@ -637,11 +637,11 @@ D
 
 D
 
-40,3%
+41,2%
 
 0,6%
 
-14,9%
+16,9%
 
 —
 
@@ -651,11 +651,11 @@ D
 
 D
 
-44,8%
+44,1%
 
 0,2%
 
-0,3%
+0,4%
 
 —
 
@@ -665,7 +665,7 @@ D
 
 D
 
-44,7%
+44,3%
 
 0,3%
 
@@ -679,7 +679,7 @@ D
 
 D
 
-37,0%
+37,5%
 
 0,1%
 
@@ -707,7 +707,7 @@ D
 
 D
 
-30,4%
+32,4%
 
 0,1%
 
@@ -730,10 +730,10 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/sun.webp)Сан53,4%](https://boostmlbb.ru/heroes/sun.html)
-2.  [![](/images/heroes/ling.webp)Линг53,3%](https://boostmlbb.ru/heroes/ling.html)
-3.  [![](/images/heroes/aulus.webp)Аулус53,0%](https://boostmlbb.ru/heroes/aulus.html)
-4.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа52,9%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+1.  [![](/images/heroes/ling.webp)Линг53,3%](https://boostmlbb.ru/heroes/ling.html)
+2.  [![](/images/heroes/sun.webp)Сан53,2%](https://boostmlbb.ru/heroes/sun.html)
+3.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа53,1%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+4.  [![](/images/heroes/aulus.webp)Аулус53,1%](https://boostmlbb.ru/heroes/aulus.html)
 5.  [![](/images/heroes/bane.webp)Бэйн52,4%](https://boostmlbb.ru/heroes/bane.html)
 6.  [![](/images/heroes/lunox.webp)Люнокс52,0%](https://boostmlbb.ru/heroes/lunox.html)
 
@@ -741,18 +741,18 @@ D
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/saber.webp)Сабер9 из 37](https://boostmlbb.ru/heroes/saber.html)
+1.  [![](/images/heroes/saber.webp)Сабер10 из 37](https://boostmlbb.ru/heroes/saber.html)
 2.  [![](/images/heroes/natalia.webp)Наталья8 из 37](https://boostmlbb.ru/heroes/natalia.html)
 3.  [![](/images/heroes/x-borg.webp)Икс.Борг8 из 37](https://boostmlbb.ru/heroes/x-borg.html)
 4.  [![](/images/heroes/gloo.webp)Глу6 из 37](https://boostmlbb.ru/heroes/gloo.html)
-5.  [![](/images/heroes/yve.webp)Ив6 из 37](https://boostmlbb.ru/heroes/yve.html)
-6.  [![](/images/heroes/alice.webp)Алиса5 из 37](https://boostmlbb.ru/heroes/alice.html)
+5.  [![](/images/heroes/alice.webp)Алиса5 из 37](https://boostmlbb.ru/heroes/alice.html)
+6.  [![](/images/heroes/sun.webp)Сан5 из 37](https://boostmlbb.ru/heroes/sun.html)
 
 ## Частые вопросы
 
 Кто лучший лесник в MLBB сейчас?
 
-Хирара: тир S, 46,7% побед, бан в 66,0% матчей Мифической славы за 7 дней. Следом идут Аулус и Фанни. Данные на 26 декабря 2026 года.
+Хирара: тир S, 46,6% побед, бан в 68,3% матчей Мифической славы за 7 дней. Следом идут Аулус и Фанни. Данные на 27 декабря 2026 года.
 
 Что выбрать новичку среди лесников?
 
@@ -760,11 +760,11 @@ D
 
 Каких лесников чаще всего банят?
 
-Хирара (66,0%), Лукас (24,3%) и Сабер (15,2%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Хирара (68,3%), Лукас (24,6%) и Сан (16,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько лесников в Mobile Legends?
 
-37 из 134 героев на 26 декабря 2026 года. В списке все, кто играет в лесу по данным игры.
+37 из 134 героев на 27 декабря 2026 года. В списке все, кто играет в лесу по данным игры.
 
 Какие предметы чаще всего собирают на лесниках?
 

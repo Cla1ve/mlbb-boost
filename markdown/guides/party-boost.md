@@ -93,21 +93,21 @@ language: ru
 
 95 ₽
 
-105 ₽
+100 ₽
 
 120 ₽
 
-190 ₽
+185 ₽
 
 ![](/images/ranks/Mythic.webp)Мифическая калибровка
 
-170 ₽
+165 ₽
 
 195 ₽
 
 215 ₽
 
-385 ₽
+375 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
@@ -117,7 +117,7 @@ language: ru
 
 155 ₽
 
-275 ₽
+265 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
@@ -125,9 +125,9 @@ language: ru
 
 145 ₽
 
-165 ₽
+160 ₽
 
-300 ₽
+295 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -135,9 +135,9 @@ language: ru
 
 165 ₽
 
-205 ₽
+200 ₽
 
-350 ₽
+345 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Бессмертный
 

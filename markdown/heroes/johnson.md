@@ -1,6 +1,6 @@
 ---
 title: "Джонсон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 55,35% побед, тир C."
+description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 53,88% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/johnson.html
 language: ru
 ---
@@ -11,13 +11,13 @@ language: ru
 
 # Джонсон
 
-C
+D
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
 
 Победы
 
-55,4%
+53,9%
 
 Выбор
 
@@ -25,13 +25,13 @@ C
 
 Баны
 
-4,7%
+3,8%
 
 Мифическая слава, 7 дней
 
--   [**№68**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№15**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№20**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№82**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№17**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№23**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,15 +80,15 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Сборка на Джонсона
 
-Сборка 1стандартСборка 2Острый удар, ловляСборка 3стандарт
+Сборка 1стандартСборка 2Острый удар, ловляСборка 3стандартСборка 4стандарт
 
 ### Роум · стандарт
 
-10 960 золота · патч 2.2.38
+10 960 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
@@ -124,7 +124,7 @@ C
 
 ### Роум · Острый удар, ловля
 
-11 030 золота · патч 2.2.38
+11 030 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -160,7 +160,7 @@ C
 
 ### Опыт · стандарт
 
-10 440 золота · патч 2.2.38
+10 440 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -194,6 +194,42 @@ C
 
 Вспышка
 
+### Роум · стандарт
+
+10 200 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20040.webp)
+
+Спринт
+
 ## Как играть за Джонсона
 
 ### Комбо Джонсона
@@ -216,14 +252,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 51,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 51,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **45,0**10–12 мин
-2.  **48,4**12–14 мин
-3.  **51,0**14–16 мин
-4.  **51,5**16–18 мин
-5.  **51,2**18–20 мин
-6.  **50,4**20+ мин
+1.  **44,2**10–12 мин
+2.  **47,8**12–14 мин
+3.  **50,4**14–16 мин
+4.  **51,1**16–18 мин
+5.  **50,8**18–20 мин
+6.  **50,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -390,11 +426,11 @@ C
 
 Как играть за Джонсона?
 
-В первую очередь качайте «Электромагнитные волны», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 51,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите ульт, подберите союзника и врывайтесь, затем вторым и первым дайте ещё контроль.
+В первую очередь качайте «Электромагнитные волны», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 51,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке включите ульт, подберите союзника и врывайтесь, затем вторым и первым дайте ещё контроль.
 
 Какой процент побед у Джонсона сейчас?
 
-55,35% в Мифической славе за последние 7 дней и 49,43% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+53,88% в Мифической славе за последние 7 дней и 49,39% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Джонсона?
 
@@ -402,7 +438,7 @@ C
 
 Стоит ли брать Джонсона в текущей мете?
 
-Тир C, 68-е место из 134 героев и 15-е среди танков. По взвешенной статистике турниров Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,7% матчей (бан 4,7%) и выигрывает 55,4%.
+Тир D, 82-е место из 134 героев и 17-е среди танков. По взвешенной статистике турниров Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,7% матчей (бан 3,8%) и выигрывает 53,9%.
 
 Какая сборка на Джонсона лучшая?
 

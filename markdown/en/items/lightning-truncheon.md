@@ -57,9 +57,9 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/kadita.webp)Kadita57.3%](https://boostmlbb.ru/en/heroes/kadita.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.3%](https://boostmlbb.ru/en/heroes/gusion.html#build)
 -   [![](/images/heroes/faramis.webp)Faramis58.1%](https://boostmlbb.ru/en/heroes/faramis.html#build)
--   [![](/images/heroes/change.webp)Chang'e55.8%](https://boostmlbb.ru/en/heroes/change.html#build)
 -   [![](/images/heroes/vexana.webp)Vexana54.2%](https://boostmlbb.ru/en/heroes/vexana.html#build)
 -   [![](/images/heroes/aurora.webp)Aurora53.4%](https://boostmlbb.ru/en/heroes/aurora.html#build)
+-   [![](/images/heroes/change.webp)Chang'e55.8%](https://boostmlbb.ru/en/heroes/change.html#build)
 -   [![](/images/heroes/nana.webp)Nana51.3%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
 ## Story

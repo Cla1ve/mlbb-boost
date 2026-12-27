@@ -1,6 +1,6 @@
 ---
 title: "Hayabusa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 43.52% win rate, tier D."
+description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 43.84% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hayabusa.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-43.5%
+43.8%
 
 Pick rate
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.2%**![](/images/ranks/Epic.webp)Epic
-2.  **48.2%**![](/images/ranks/Legend.webp)Legend
+2.  **48.3%**![](/images/ranks/Legend.webp)Legend
 3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hayabusa[All counters](https://boostmlbb.ru/#draft)
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Hayabusa build
 
-Build 1pick-offBuild 2early gameBuild 3standard
+Build 1pick-offBuild 2early gameBuild 3standardBuild 4Standard
 
 ### Jungle · pick-off
 
-11,950 gold · patch 2.2.38
+11,950 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · early game
 
-11,400 gold · patch 2.2.38
+11,400 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Jungle · standard
 
-11,270 gold · patch 2.2.38
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -186,6 +186,42 @@ Assassin
 -   ![](/images/mlbb/talents/133.webp)
 
     War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Standard
+
+11,330 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Temporal Reign
 
 
 #### Battle spell
@@ -222,14 +258,14 @@ In the laning phase, use Hayabusa's 2nd Skill to hit the enemy with a phantom, t
 
 ### When strongest
 
-Even through the game, from 47.4% to 49.0%. Pick fights by your items rather than the clock.
+Even through the game, from 47.7% to 48.9%. Pick fights by your items rather than the clock.
 
-1.  **48.3**10–12 min
-2.  **48.0**12–14 min
-3.  **47.4**14–16 min
-4.  **47.7**16–18 min
+1.  **48.9**10–12 min
+2.  **48.4**12–14 min
+3.  **47.7**14–16 min
+4.  **47.8**16–18 min
 5.  **48.3**18–20 min
-6.  **49.0**20+ min
+6.  **48.9**20+ min
 
 ### Level-up priority
 
@@ -415,11 +451,11 @@ Over the last 30 days the toughest opponents are Aamon, Yve, Zhuxin, Granger and
 
 How do you play Hayabusa?
 
-Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is available. Even through the game, from 47.4% to 49.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Hayabusa should use his 2nd Skill to hit an enemy with his phantom, then use his 1st and 2nd Skill on the target to apply Shadow Mark before unleashing his Ultimate. Afterwards, use his 1st Skill to finish off the enemy and escape with his 2nd Skill.
+Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is available. Even through the game, from 47.7% to 48.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Hayabusa should use his 2nd Skill to hit an enemy with his phantom, then use his 1st and 2nd Skill on the target to apply Shadow Mark before unleashing his Ultimate. Afterwards, use his 1st Skill to finish off the enemy and escape with his 2nd Skill.
 
 What is Hayabusa’s win rate right now?
 
-43.52% at Mythical Glory over the last 7 days and 48.11% across all ranks over 30 days, as of 26 December 2026.
+43.84% at Mythical Glory over the last 7 days and 48.12% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -427,7 +463,7 @@ Assassin, played in the jungle.
 
 Is Hayabusa strong in the current meta?
 
-Tier D, #117 of 134 heroes and #26 among assassins. In weighted tournament drafts Hayabusa is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.1%) and wins 43.5%.
+Tier D, #117 of 134 heroes and #26 among assassins. In weighted tournament drafts Hayabusa is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.1%) and wins 43.8%.
 
 What is the best build for Hayabusa?
 

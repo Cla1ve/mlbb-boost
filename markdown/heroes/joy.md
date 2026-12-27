@@ -1,6 +1,6 @@
 ---
 title: "Джой MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джой, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джой. Убийца, 49,27% побед, тир D."
+description: "Джой, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джой. Убийца, 49,89% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/joy.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,3%
+49,9%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№82**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№83**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№18**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -60,19 +60,19 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джой[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+-   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Джой
 
-Сборка 1ловляСборка 2против лечения, вампиризмСборка 3вампиризм
+Сборка 1ловляСборка 2против лечения, вампиризмСборка 3вампиризмСборка 4стандарт
 
 ### Лес · ловля
 
-11 960 золота · патч 2.2.38
+11 960 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -124,7 +124,7 @@ D
 
 ### Лес · против лечения, вампиризм
 
-11 670 золота · патч 2.2.38
+11 670 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
@@ -160,7 +160,7 @@ D
 
 ### Опыт · вампиризм
 
-11 650 золота · патч 2.2.38
+11 650 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -194,6 +194,42 @@ D
 
 Месть
 
+### Лес · стандарт
+
+12 010 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Проворность
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Временное правление
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
 ## Как играть за Джой
 
 ### Комбо Джой
@@ -215,14 +251,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 49,4% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 50,2% до 50,9%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,4**10–12 мин
-2.  **50,0**12–14 мин
-3.  **50,4**14–16 мин
-4.  **49,9**16–18 мин
-5.  **50,1**18–20 мин
-6.  **50,7**20+ мин
+1.  **50,4**10–12 мин
+2.  **50,8**12–14 мин
+3.  **50,8**14–16 мин
+4.  **50,2**16–18 мин
+5.  **50,2**18–20 мин
+6.  **50,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -284,11 +320,11 @@ D
 
 ### Кто контрит Джой
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
 ### Кого контрит Джой
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
 
 ### С кем Джой выигрывает чаще
 
@@ -389,15 +425,15 @@ D
 
 Кто контрит Джой в MLBB?
 
-За последние 30 дней Джой чаще всего обыгрывают Сан, Ханаби, Икс.Борг, Халид и Лолита.
+За последние 30 дней Джой чаще всего обыгрывают Сан, Икс.Борг, Ханаби, Халид и Карина.
 
 Как играть за Джой?
 
-В первую очередь качайте «Мяу, ритм Джой!», ульт берите, как только доступен. Сила ровная всю игру, от 49,4% до 50,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке первым оставьте кристалл льва и вторым оттолкнитесь от него в бой. Жмите второй в ритм, чтобы открыть ульт, и добейте им.
+В первую очередь качайте «Мяу, ритм Джой!», ульт берите, как только доступен. Сила ровная всю игру, от 50,2% до 50,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке первым оставьте кристалл льва и вторым оттолкнитесь от него в бой. Жмите второй в ритм, чтобы открыть ульт, и добейте им.
 
 Какой процент побед у Джой сейчас?
 
-49,27% в Мифической славе за последние 7 дней и 50,43% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+49,89% в Мифической славе за последние 7 дней и 50,48% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Джой?
 
@@ -405,7 +441,7 @@ D
 
 Стоит ли брать Джой в текущей мете?
 
-Тир D, 82-е место из 134 героев и 19-е среди убийц. По взвешенной статистике турниров Джой берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,1%) и выигрывает 49,3%.
+Тир D, 83-е место из 134 героев и 19-е среди убийц. По взвешенной статистике турниров Джой берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 1,1%) и выигрывает 49,9%.
 
 Какая сборка на Джой лучшая?
 

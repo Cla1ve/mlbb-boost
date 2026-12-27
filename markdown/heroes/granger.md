@@ -1,6 +1,6 @@
 ---
 title: "Грейнджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 51,67% побед, тир C."
+description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 51,39% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/granger.html
 language: ru
 ---
@@ -17,19 +17,19 @@ C
 
 Победы
 
-51,7%
+51,4%
 
 Выбор
 
-2,6%
+2,5%
 
 Баны
 
-16,5%
+15,2%
 
 Мифическая слава, 7 дней
 
--   [**№46**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№49**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№7**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **42,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **43,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **42,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **43,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **42,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **42,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Грейнджера[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -83,11 +83,11 @@ C
 
 ## Сборка на Грейнджера
 
-Сборка 1взрывной уронСборка 2живучестьСборка 3стандарт
+Сборка 1взрывной уронСборка 2живучестьСборка 3стандартСборка 4урон
 
 ### Золото · взрывной урон
 
-11 250 золота · патч 2.2.38
+11 250 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -123,7 +123,7 @@ C
 
 ### Золото · живучесть
 
-11 350 золота · патч 2.2.38
+11 350 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -159,7 +159,7 @@ C
 
 ### Лес · стандарт
 
-12 200 золота · патч 2.2.38
+12 200 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -193,6 +193,42 @@ C
 
 Возмездие
 
+### Золото · урон
+
+11 250 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    Боевой клич
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Грейнджера
 
 ### Комбо Грейнджера
@@ -217,14 +253,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 48,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 48,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **48,9**10–12 мин
-2.  **44,4**12–14 мин
+1.  **48,7**10–12 мин
+2.  **44,5**12–14 мин
 3.  **41,5**14–16 мин
-4.  **41,0**16–18 мин
-5.  **41,1**18–20 мин
-6.  **43,9**20+ мин
+4.  **41,1**16–18 мин
+5.  **41,4**18–20 мин
+6.  **44,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -299,7 +335,7 @@ C
 
 ### Кого контрит Грейнджер
 
-[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### С кем Грейнджер выигрывает чаще
 
@@ -384,11 +420,11 @@ C
 
 Как играть за Грейнджера?
 
-В первую очередь качайте «Рапсодия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 48,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке бейте ультом издалека, добавляйте первый и снова ультом меняйте позицию. Если враг близко, отскакивайте вторым и стреляйте первым.
+В первую очередь качайте «Рапсодия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 48,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке бейте ультом издалека, добавляйте первый и снова ультом меняйте позицию. Если враг близко, отскакивайте вторым и стреляйте первым.
 
 Какой процент побед у Грейнджера сейчас?
 
-51,67% в Мифической славе за последние 7 дней и 43,38% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+51,39% в Мифической славе за последние 7 дней и 43,39% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 
@@ -396,7 +432,7 @@ C
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир C, 46-е место из 134 героев и 7-е среди стрелков. По взвешенной статистике турниров Грейнджера берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 42,4% матчей (бан 16,5%) и выигрывает 51,7%.
+Тир C, 49-е место из 134 героев и 7-е среди стрелков. По взвешенной статистике турниров Грейнджера берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 40,3% матчей (бан 15,2%) и выигрывает 51,4%.
 
 Какая сборка на Грейнджера лучшая?
 

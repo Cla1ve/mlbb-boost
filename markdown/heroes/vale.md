@@ -1,6 +1,6 @@
 ---
 title: "Вэйл MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 46,06% побед, тир D."
+description: "Вэйл, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вэйла. Маг, 45,82% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/vale.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,1%
+45,8%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№111**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№113**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№29**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№27**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
+2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Вэйла
 
@@ -88,7 +88,7 @@ D
 
 ### Мид · взрывной урон, ловля
 
-11 990 золота · патч 2.2.38
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · контроль, перезарядка
 
-11 990 золота · патч 2.2.38
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона
 
-11 720 золота · патч 2.2.38
+11 720 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -215,14 +215,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 52,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 52,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,0**10–12 мин
-2.  **49,2**12–14 мин
-3.  **50,8**14–16 мин
-4.  **51,8**16–18 мин
-5.  **52,2**18–20 мин
-6.  **52,1**20+ мин
+1.  **45,6**10–12 мин
+2.  **48,9**12–14 мин
+3.  **50,6**14–16 мин
+4.  **51,7**16–18 мин
+5.  **52,0**18–20 мин
+6.  **51,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -344,11 +344,11 @@ D
 
 Как играть за Вэйла?
 
-В первую очередь качайте «Лезвие ветра», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 52,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке подбросьте линию врагов вторым навыком и добавьте ульт и первый.
+В первую очередь качайте «Лезвие ветра», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 52,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке подбросьте линию врагов вторым навыком и добавьте ульт и первый.
 
 Какой процент побед у Вэйла сейчас?
 
-46,06% в Мифической славе за последние 7 дней и 50,01% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+45,82% в Мифической славе за последние 7 дней и 50,00% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Вэйла?
 
@@ -356,7 +356,7 @@ D
 
 Стоит ли брать Вэйла в текущей мете?
 
-Тир D, 111-е место из 134 героев и 29-е среди магов. По взвешенной статистике турниров Вэйла берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,0% матчей (бан 0,0%) и выигрывает 46,1%.
+Тир D, 113-е место из 134 героев и 29-е среди магов. По взвешенной статистике турниров Вэйла берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,1% матчей (бан 0,0%) и выигрывает 45,8%.
 
 Какая сборка на Вэйла лучшая?
 

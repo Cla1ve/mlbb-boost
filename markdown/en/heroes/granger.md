@@ -1,6 +1,6 @@
 ---
 title: "Granger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 51.67% win rate, tier C."
+description: "Granger in Mobile Legends: ranked build, skill combos, how to play and who counters Granger. Marksman, 51.39% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/granger.html
 language: en
 ---
@@ -17,19 +17,19 @@ C
 
 Win rate
 
-51.7%
+51.4%
 
 Pick rate
 
-2.6%
+2.5%
 
 Ban rate
 
-16.5%
+15.2%
 
 Mythical Glory, 7 days
 
--   [**#46**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#49**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **42.6%**![](/images/ranks/Epic.webp)Epic
-2.  **43.9%**![](/images/ranks/Legend.webp)Legend
-3.  **42.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **42.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **43.7%**![](/images/ranks/Legend.webp)Legend
+3.  **42.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **42.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Granger[All counters](https://boostmlbb.ru/#draft)
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Granger build
 
-Build 1burstBuild 2durabilityBuild 3standard
+Build 1burstBuild 2durabilityBuild 3standardBuild 4damage
 
 ### Gold · burst
 
-11,250 gold · patch 2.2.38
+11,250 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · durability
 
-11,350 gold · patch 2.2.38
+11,350 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Jungle · standard
 
-12,200 gold · patch 2.2.38
+12,200 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -193,6 +193,42 @@ Assassin
 
 Retribution
 
+### Gold · damage
+
+11,250 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Granger
 
 ### Granger combos
@@ -217,14 +253,14 @@ In teamfights, use Granger's Ultimate to poke from a safe distance and continue 
 
 ### When strongest
 
-Stronger early: 48.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 48.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **48.9**10–12 min
-2.  **44.4**12–14 min
+1.  **48.7**10–12 min
+2.  **44.5**12–14 min
 3.  **41.5**14–16 min
-4.  **41.0**16–18 min
-5.  **41.1**18–20 min
-6.  **43.9**20+ min
+4.  **41.1**16–18 min
+5.  **41.4**18–20 min
+6.  **44.3**20+ min
 
 ### Level-up priority
 
@@ -299,7 +335,7 @@ Granger has been crowding out other Marksmen in the Gold Lane. To address this, 
 
 ### Who Granger counters
 
-[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
+[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 ### Best teammates for Granger
 
@@ -384,11 +420,11 @@ Over the last 30 days the toughest opponents are Karina, Beatrix, Diggie, Natan 
 
 How do you play Granger?
 
-Level "Rhapsody" first and take the ultimate whenever it is available. Stronger early: 48.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Granger's Ultimate to poke from a safe distance and continue the attack with his 1st Skill. When the 1st Skill ends, use his Ultimate again for more damage and to reposition. If enemies get close, use his 2nd Skill to create distance and continue dealing damage with his 1st Skill.
+Level "Rhapsody" first and take the ultimate whenever it is available. Stronger early: 48.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Granger's Ultimate to poke from a safe distance and continue the attack with his 1st Skill. When the 1st Skill ends, use his Ultimate again for more damage and to reposition. If enemies get close, use his 2nd Skill to create distance and continue dealing damage with his 1st Skill.
 
 What is Granger’s win rate right now?
 
-51.67% at Mythical Glory over the last 7 days and 43.38% across all ranks over 30 days, as of 26 December 2026.
+51.39% at Mythical Glory over the last 7 days and 43.39% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Granger play?
 
@@ -396,7 +432,7 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier C, #46 of 134 heroes and #7 among marksmen. In weighted tournament drafts Granger is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 42.4% of matches (banned in 16.5%) and wins 51.7%.
+Tier C, #49 of 134 heroes and #7 among marksmen. In weighted tournament drafts Granger is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 40.3% of matches (banned in 15.2%) and wins 51.4%.
 
 What is the best build for Granger?
 

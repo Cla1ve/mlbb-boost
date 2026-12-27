@@ -1,6 +1,6 @@
 ---
 title: "Valentina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 49.98% win rate, tier A."
+description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 49.35% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/valentina.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-50.0%
+49.4%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.3%
+0.2%
 
 Mythical Glory, 7 days
 
--   [**#24**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#8**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#6**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#25**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#7**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **44.7%**![](/images/ranks/Epic.webp)Epic
 2.  **44.4%**![](/images/ranks/Legend.webp)Legend
-3.  **43.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **43.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **43.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **43.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Valentina[All counters](https://boostmlbb.ru/#draft)
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Valentina build
 
-Build 1standardBuild 2standardBuild 3control, late game
+Build 1standardBuild 2standardBuild 3control, late gameBuild 4standard
 
 ### Mid · standard
 
-12,090 gold · patch 2.2.38
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · standard
 
-12,040 gold · patch 2.2.38
+12,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · control, late game
 
-12,070 gold · patch 2.2.38
+12,070 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -194,6 +194,42 @@ Mage
 
 Purify
 
+### EXP · standard
+
+10,980 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Valentina
 
 ### Valentina combos
@@ -220,14 +256,14 @@ Use 1st Skill to poke, then 2nd Skill to refresh its CD, and 1st Skill on the sa
 
 ### When strongest
 
-Stronger late: 45.5% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 46.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **42.5**10–12 min
-2.  **43.7**12–14 min
-3.  **44.4**14–16 min
-4.  **44.5**16–18 min
-5.  **44.1**18–20 min
-6.  **45.5**20+ min
+1.  **42.9**10–12 min
+2.  **43.9**12–14 min
+3.  **44.7**14–16 min
+4.  **44.8**16–18 min
+5.  **44.5**18–20 min
+6.  **46.1**20+ min
 
 ### Level-up priority
 
@@ -392,11 +428,11 @@ Over the last 30 days the toughest opponents are Carmilla, Atlas, Lukas, X.Borg 
 
 How do you play Valentina?
 
-Level "Shadow Strike" first and take the ultimate whenever it is available. Stronger late: 45.5% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Copy an Ultimate or use 2nd Skill for better positioning. Use 1st Skill and reset its cooldown with 2nd Skill, then Terrify the target and use her copied Ultimate to secure the kill.
+Level "Shadow Strike" first and take the ultimate whenever it is available. Stronger late: 46.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Copy an Ultimate or use 2nd Skill for better positioning. Use 1st Skill and reset its cooldown with 2nd Skill, then Terrify the target and use her copied Ultimate to secure the kill.
 
 What is Valentina’s win rate right now?
 
-49.98% at Mythical Glory over the last 7 days and 44.28% across all ranks over 30 days, as of 26 December 2026.
+49.35% at Mythical Glory over the last 7 days and 44.29% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Valentina play?
 
@@ -404,7 +440,7 @@ Mage, played in the Mid Lane.
 
 Is Valentina strong in the current meta?
 
-Tier A, #24 of 134 heroes and #8 among mages. In weighted tournament drafts Valentina is picked or banned in 34.9% of them; at Mythical Glory over 7 days the hero is in the draft of 4.9% of matches (banned in 0.3%) and wins 50.0%.
+Tier A, #25 of 134 heroes and #9 among mages. In weighted tournament drafts Valentina is picked or banned in 35.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.8% of matches (banned in 0.2%) and wins 49.4%.
 
 What is the best build for Valentina?
 

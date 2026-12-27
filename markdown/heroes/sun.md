@@ -1,6 +1,6 @@
 ---
 title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 40,28% побед, тир D."
+description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 41,16% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-40,3%
+41,2%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-14,9%
+16,9%
 
 Мифическая слава, 7 дней
 
@@ -61,16 +61,16 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **53,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **54,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сана[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
--   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Сана
 
-Сборка 1стандартСборка 2стандартСборка 3живучесть
+Сборка 1стандартСборка 2стандартСборка 3живучестьСборка 4стандарт
 
 ### Опыт · стандарт
 
-10 880 золота · патч 2.2.38
+10 880 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -124,7 +124,7 @@ D
 
 ### Лес · стандарт
 
-11 030 золота · патч 2.2.38
+11 030 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -160,7 +160,7 @@ D
 
 ### Опыт · живучесть
 
-11 130 золота · патч 2.2.38
+11 130 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -194,6 +194,42 @@ D
 
 Месть
 
+### Роум · стандарт
+
+11 170 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Временное правление
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20040.webp)
+
+Спринт
+
 ## Как играть за Сана
 
 ### Комбо Сана
@@ -218,14 +254,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 56,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 55,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,1**10–12 мин
-2.  **49,9**12–14 мин
-3.  **51,4**14–16 мин
-4.  **55,2**16–18 мин
-5.  **56,3**18–20 мин
-6.  **55,5**20+ мин
+1.  **46,1**10–12 мин
+2.  **49,0**12–14 мин
+3.  **50,8**14–16 мин
+4.  **54,5**16–18 мин
+5.  **55,5**18–20 мин
+6.  **54,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -351,11 +387,11 @@ D
 
 ### Кто контрит Сана
 
-[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Кого контрит Сан
 
-[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ### С кем Сан выигрывает чаще
 
@@ -456,15 +492,15 @@ D
 
 Кто контрит Сана в MLBB?
 
-За последние 30 дней Сана чаще всего обыгрывают Кусака, Харли, Лейла, Сабер и Кэрри.
+За последние 30 дней Сана чаще всего обыгрывают Кусака, Лейла, Харли, Сабер и Кэрри.
 
 Как играть за Сана?
 
-В первую очередь качайте «Бесконечное разнообразие», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 56,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке начните с ульта, чтобы призвать двойника, сблизьтесь вторым навыком и наносите урон навыками и обычными атаками.
+В первую очередь качайте «Бесконечное разнообразие», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 55,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке начните с ульта, чтобы призвать двойника, сблизьтесь вторым навыком и наносите урон навыками и обычными атаками.
 
 Какой процент побед у Сана сейчас?
 
-40,28% в Мифической славе за последние 7 дней и 53,09% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+41,16% в Мифической славе за последние 7 дней и 53,01% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Сана?
 
@@ -472,7 +508,7 @@ D
 
 Стоит ли брать Сана в текущей мете?
 
-Тир D, 123-е место из 134 героев и 39-е среди бойцов. По взвешенной статистике турниров Сана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 20,7% матчей (бан 14,9%) и выигрывает 40,3%.
+Тир D, 123-е место из 134 героев и 39-е среди бойцов. По взвешенной статистике турниров Сана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 23,2% матчей (бан 16,9%) и выигрывает 41,2%.
 
 Какая сборка на Сана лучшая?
 

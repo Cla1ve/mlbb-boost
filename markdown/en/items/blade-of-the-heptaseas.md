@@ -52,10 +52,10 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/chou.webp)Chou50.7%](https://boostmlbb.ru/en/heroes/chou.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta52.2%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth57.4%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
--   [![](/images/heroes/grock.webp)Grock46.2%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/aldous.webp)Aldous58.0%](https://boostmlbb.ru/en/heroes/aldous.html#build)
--   [![](/images/heroes/natalia.webp)Natalia56.3%](https://boostmlbb.ru/en/heroes/natalia.html#build)
+-   [![](/images/heroes/grock.webp)Grock46.2%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/yin.webp)Yin52.2%](https://boostmlbb.ru/en/heroes/yin.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia56.3%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/helcurt.webp)Helcurt53.5%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
 -   [![](/images/heroes/jawhead.webp)Jawhead58.0%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
 

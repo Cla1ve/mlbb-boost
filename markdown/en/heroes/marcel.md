@@ -1,6 +1,6 @@
 ---
 title: "Marcel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 49.67% win rate, tier S."
+description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 49.26% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/marcel.html
 language: en
 ---
@@ -17,15 +17,15 @@ S
 
 Win rate
 
-49.7%
+49.3%
 
 Pick rate
 
-0.5%
+0.4%
 
 Ban rate
 
-82.2%
+82.5%
 
 Mythical Glory, 7 days
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **58.7%**![](/images/ranks/Epic.webp)Epic
-2.  **59.2%**![](/images/ranks/Legend.webp)Legend
-3.  **57.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **57.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **58.6%**![](/images/ranks/Epic.webp)Epic
+2.  **59.0%**![](/images/ranks/Legend.webp)Legend
+3.  **57.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **57.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Marcel[All counters](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
+-   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
+[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Marcel build
 
@@ -87,7 +87,7 @@ Build 1EncourageBuild 2Conceal, pick-offBuild 3anti basic attacks, durability
 
 ### Roam · Encourage
 
-10,380 gold · patch 2.2.38
+10,380 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -123,7 +123,7 @@ Revitalize
 
 ### Roam · Conceal, pick-off
 
-10,310 gold · patch 2.2.38
+10,310 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -159,7 +159,7 @@ Petrify
 
 ### Roam · anti basic attacks, durability
 
-10,680 gold · patch 2.2.38
+10,680 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -219,14 +219,14 @@ During the laning phase, use Marcel's 2nd Skill to run up to the enemy and cast 
 
 ### When strongest
 
-Stronger early: 62.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 63.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **62.7**10–12 min
-2.  **59.8**12–14 min
-3.  **57.8**14–16 min
-4.  **55.9**16–18 min
-5.  **54.2**18–20 min
-6.  **52.4**20+ min
+1.  **63.8**10–12 min
+2.  **60.7**12–14 min
+3.  **58.4**14–16 min
+4.  **56.5**16–18 min
+5.  **54.6**18–20 min
+6.  **52.5**20+ min
 
 ### Level-up priority
 
@@ -369,7 +369,7 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 ### Who counters Marcel
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Who Marcel counters
 
@@ -478,15 +478,15 @@ Now, he stands with Clemar, Looking through the view finder, ready to step forwa
 
 Who counters Marcel in MLBB?
 
-Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Belerick and Kadita.
+Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Belerick and Chip.
 
 How do you play Marcel?
 
-Level "Framed Moment" first and take the ultimate whenever it is available. Stronger early: 62.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Marcel should activate his 2nd Skill, followed by his 1st Skill. Run into the enemy's formation, then use the 2nd Skill again to dash away and drop his 1st Skill on top of them. Once the enemies are immobilized, use his Ultimate.
+Level "Framed Moment" first and take the ultimate whenever it is available. Stronger early: 63.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Marcel should activate his 2nd Skill, followed by his 1st Skill. Run into the enemy's formation, then use the 2nd Skill again to dash away and drop his 1st Skill on top of them. Once the enemies are immobilized, use his Ultimate.
 
 What is Marcel’s win rate right now?
 
-49.67% at Mythical Glory over the last 7 days and 57.80% across all ranks over 30 days, as of 26 December 2026.
+49.26% at Mythical Glory over the last 7 days and 57.77% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Marcel play?
 
@@ -494,7 +494,7 @@ Support, played on roam.
 
 Is Marcel strong in the current meta?
 
-Tier S, #2 of 134 heroes and #1 among supports. In weighted tournament drafts Marcel is picked or banned in 94.8% of them; at Mythical Glory over 7 days the hero is in the draft of 86.7% of matches (banned in 82.2%) and wins 49.7%.
+Tier S, #2 of 134 heroes and #1 among supports. In weighted tournament drafts Marcel is picked or banned in 95.1% of them; at Mythical Glory over 7 days the hero is in the draft of 86.8% of matches (banned in 82.5%) and wins 49.3%.
 
 What is the best build for Marcel?
 

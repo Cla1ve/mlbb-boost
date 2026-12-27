@@ -1,6 +1,6 @@
 ---
 title: "Akai MLBB guide: build, combos and counters | MLBB Boost"
-description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 46.78% win rate, tier D."
+description: "Akai in Mobile Legends: ranked build, skill combos, how to play and who counters Akai. Tank, 47.76% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/akai.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.8%
+47.8%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.3%
+0.2%
 
 Mythical Glory, 7 days
 
--   [**#104**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#107**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#29**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#30**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
--   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Akai build
 
-Build 1Conceal, pick-offBuild 2Encourage, durabilityBuild 3durability, control
+Build 1Conceal, pick-offBuild 2Encourage, durabilityBuild 3durability, controlBuild 4standard
 
 ### Roam · Conceal, pick-off
 
-11,310 gold · patch 2.2.38
+11,310 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -124,7 +124,7 @@ Petrify
 
 ### Roam · Encourage, durability
 
-11,600 gold · patch 2.2.38
+11,600 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -160,7 +160,7 @@ Petrify
 
 ### Jungle · durability, control
 
-11,430 gold · patch 2.2.38
+11,430 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -178,6 +178,42 @@ Tank
 -   ![](/images/mlbb/talents/711.webp)
 
     Firmness
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+11,590 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
 
 -   ![](/images/mlbb/talents/122.webp)
 
@@ -216,14 +252,14 @@ In the laning phase, Akai should use his 1st Skill to knock back the enemy, and 
 
 ### When strongest
 
-Even through the game, from 49.5% to 50.8%. Pick fights by your items rather than the clock.
+Stronger late: 51.0% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **49.6**10–12 min
-2.  **49.5**12–14 min
-3.  **50.0**14–16 min
-4.  **50.0**16–18 min
-5.  **50.4**18–20 min
-6.  **50.8**20+ min
+1.  **49.4**10–12 min
+2.  **49.2**12–14 min
+3.  **49.7**14–16 min
+4.  **49.8**16–18 min
+5.  **50.3**18–20 min
+6.  **51.0**20+ min
 
 ### Level-up priority
 
@@ -317,7 +353,7 @@ Slightly increased Akai's early-to-mid game survivability to adapt to the Roamin
 
 ### Who counters Akai
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### Who Akai counters
 
@@ -438,15 +474,15 @@ Once the threat was settled and done, the master and disciple fish together by t
 
 Who counters Akai in MLBB?
 
-Over the last 30 days the toughest opponents are Granger, Harith, Alucard, Silvanna and Beatrix.
+Over the last 30 days the toughest opponents are Granger, Harith, Alucard, Beatrix and Silvanna.
 
 How do you play Akai?
 
-Level "Body Slam" first and take the ultimate whenever it is available. Even through the game, from 49.5% to 50.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Akai should use his 1st Skill to knock back the enemy, and roll into the enemy formation. Then use his Ultimate to disrupt the enemy formation, and continue to deal damage with his 2nd Skill after his Ultimate ends.
+Level "Body Slam" first and take the ultimate whenever it is available. Stronger late: 51.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Akai should use his 1st Skill to knock back the enemy, and roll into the enemy formation. Then use his Ultimate to disrupt the enemy formation, and continue to deal damage with his 2nd Skill after his Ultimate ends.
 
 What is Akai’s win rate right now?
 
-46.78% at Mythical Glory over the last 7 days and 50.25% across all ranks over 30 days, as of 26 December 2026.
+47.76% at Mythical Glory over the last 7 days and 50.25% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Akai play?
 
@@ -454,7 +490,7 @@ Tank, played on roam.
 
 Is Akai strong in the current meta?
 
-Tier D, #104 of 134 heroes and #22 among tanks. In weighted tournament drafts Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.9% of matches (banned in 0.3%) and wins 46.8%.
+Tier D, #107 of 134 heroes and #22 among tanks. In weighted tournament drafts Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.9% of matches (banned in 0.2%) and wins 47.8%.
 
 What is the best build for Akai?
 

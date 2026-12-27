@@ -58,9 +58,9 @@ Divine Glaive
 -   [![](/images/heroes/aamon.webp)Эймон53,5%](https://boostmlbb.ru/heroes/aamon.html#build)
 -   [![](/images/heroes/zhask.webp)Заск57,4%](https://boostmlbb.ru/heroes/zhask.html#build)
 -   [![](/images/heroes/vale.webp)Вэйл55,1%](https://boostmlbb.ru/heroes/vale.html#build)
--   [![](/images/heroes/change.webp)Чан'Э52,1%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/vexana.webp)Вексана54,2%](https://boostmlbb.ru/heroes/vexana.html#build)
 -   [![](/images/heroes/aurora.webp)Аврора54,4%](https://boostmlbb.ru/heroes/aurora.html#build)
+-   [![](/images/heroes/change.webp)Чан'Э52,1%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/nana.webp)Нана50,5%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История

@@ -1,6 +1,6 @@
 ---
 title: "Икс.Борг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 43,87% побед, тир D."
+description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 44,04% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/x-borg.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-43,9%
+44,0%
 
 Выбор
 
@@ -60,9 +60,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Икс.Борга[Все контрпики](https://boostmlbb.ru/#draft)
@@ -83,11 +83,11 @@ D
 
 ## Сборка на Икс.Борга
 
-Сборка 1контрольСборка 2живучестьСборка 3стандарт
+Сборка 1контрольСборка 2живучестьСборка 3стандартСборка 4вампиризм, урон
 
 ### Опыт · контроль
 
-10 800 золота · патч 2.2.38
+10 800 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -123,7 +123,7 @@ D
 
 ### Опыт · живучесть
 
-11 220 золота · патч 2.2.38
+11 220 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -159,7 +159,7 @@ D
 
 ### Лес · стандарт
 
-10 550 золота · патч 2.2.38
+10 550 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -167,6 +167,42 @@ D
 4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
 5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Опыт · вампиризм, урон
+
+10 560 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
 
 #### Эмблема и таланты
 
@@ -214,14 +250,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 52,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 53,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **52,6**10–12 мин
-2.  **50,7**12–14 мин
-3.  **49,7**14–16 мин
-4.  **48,7**16–18 мин
-5.  **48,6**18–20 мин
-6.  **48,6**20+ мин
+1.  **53,3**10–12 мин
+2.  **51,3**12–14 мин
+3.  **50,0**14–16 мин
+4.  **48,9**16–18 мин
+5.  **48,9**18–20 мин
+6.  **48,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -305,7 +341,7 @@ D
 
 ### Кого контрит Икс.Борг
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
 
 ### С кем Икс.Борг выигрывает чаще
 
@@ -384,11 +420,11 @@ D
 
 Как играть за Икс.Борга?
 
-В первую очередь качайте «Огненные ракеты», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 52,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке включите первый навык, ультуйте, когда враги кучно, и вторым притяните их к себе.
+В первую очередь качайте «Огненные ракеты», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке включите первый навык, ультуйте, когда враги кучно, и вторым притяните их к себе.
 
 Какой процент побед у Икс.Борга сейчас?
 
-43,87% в Мифической славе за последние 7 дней и 50,00% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+44,04% в Мифической славе за последние 7 дней и 50,02% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Икс.Борга?
 
@@ -396,7 +432,7 @@ D
 
 Стоит ли брать Икс.Борга в текущей мете?
 
-Тир D, 120-е место из 134 героев и 37-е среди бойцов. По взвешенной статистике турниров Икс.Борга берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,1% матчей (бан 0,1%) и выигрывает 43,9%.
+Тир D, 120-е место из 134 героев и 37-е среди бойцов. По взвешенной статистике турниров Икс.Борга берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,1%) и выигрывает 44,0%.
 
 Какая сборка на Икс.Борга лучшая?
 

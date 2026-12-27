@@ -1,6 +1,6 @@
 ---
 title: "Бальмонд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 30,41% побед, тир D."
+description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 32,43% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/balmond.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-30,4%
+32,4%
 
 Выбор
 
@@ -60,9 +60,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **45,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **45,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,2%**![](/images/ranks/Mythic.webp)Мифик
+1.  **45,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **45,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 -   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
+-   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
--   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Бальмонда
 
-Сборка 1вампиризмСборка 2живучестьСборка 3против лечения, живучесть
+Сборка 1вампиризмСборка 2живучестьСборка 3против лечения, живучестьСборка 4стандарт
 
 ### Опыт · вампиризм
 
-11 060 золота · патч 2.2.38
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -124,7 +124,7 @@ D
 
 ### Лес · живучесть
 
-11 580 золота · патч 2.2.38
+11 580 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -160,7 +160,7 @@ D
 
 ### Опыт · против лечения, живучесть
 
-11 440 золота · патч 2.2.38
+11 440 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -194,6 +194,42 @@ D
 
 Месть
 
+### Лес · стандарт
+
+11 440 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
 ## Как играть за Бальмонда
 
 ### Комбо Бальмонда
@@ -217,14 +253,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 48,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 47,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **42,2**10–12 мин
-2.  **44,2**12–14 мин
-3.  **45,9**14–16 мин
-4.  **46,3**16–18 мин
-5.  **47,1**18–20 мин
-6.  **48,1**20+ мин
+1.  **40,5**10–12 мин
+2.  **42,8**12–14 мин
+3.  **44,9**14–16 мин
+4.  **45,5**16–18 мин
+5.  **46,6**18–20 мин
+6.  **47,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -309,11 +345,11 @@ D
 
 ### Кто контрит Бальмонда
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ### Кого контрит Бальмонд
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### С кем Бальмонд выигрывает чаще
 
@@ -388,15 +424,15 @@ D
 
 Кто контрит Бальмонда в MLBB?
 
-За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Бартс, Лукас, Фредрин и Грейнджер.
+За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Бартс, Лукас, Калеа и Фредрин.
 
 Как играть за Бальмонда?
 
-В первую очередь качайте «Удар торнадо», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 48,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Подойдите ловушкой для души, крутитесь ударом торнадо и добивайте ультом.
+В первую очередь качайте «Удар торнадо», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 47,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Подойдите ловушкой для души, крутитесь ударом торнадо и добивайте ультом.
 
 Какой процент побед у Бальмонда сейчас?
 
-30,41% в Мифической славе за последние 7 дней и 45,55% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+32,43% в Мифической славе за последние 7 дней и 45,46% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Бальмонда?
 
@@ -404,7 +440,7 @@ D
 
 Стоит ли брать Бальмонда в текущей мете?
 
-Тир D, 134-е место из 134 героев и 44-е среди бойцов. По взвешенной статистике турниров Бальмонда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,1%) и выигрывает 30,4%.
+Тир D, 134-е место из 134 героев и 44-е среди бойцов. По взвешенной статистике турниров Бальмонда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,1%) и выигрывает 32,4%.
 
 Какая сборка на Бальмонда лучшая?
 

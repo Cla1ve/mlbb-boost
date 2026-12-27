@@ -1,6 +1,6 @@
 ---
 title: "Beatrix MLBB guide: build, combos and counters | MLBB Boost"
-description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 51.91% win rate, tier C."
+description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 51.71% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/beatrix.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-51.9%
+51.7%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-7.5%
+6.8%
 
 Mythical Glory, 7 days
 
--   [**#59**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#60**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.6%**![](/images/ranks/Epic.webp)Epic
-2.  **50.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **50.5%**![](/images/ranks/Legend.webp)Legend
+3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Beatrix[All counters](https://boostmlbb.ru/#draft)
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Beatrix build
 
-Build 1standardBuild 2damageBuild 3control, late game
+Build 1standardBuild 2damageBuild 3control, late gameBuild 4standard
 
 ### Gold · standard
 
-11,840 gold · patch 2.2.38
+11,840 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · damage
 
-11,990 gold · patch 2.2.38
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Gold · control, late game
 
-12,020 gold · patch 2.2.38
+12,020 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
@@ -193,6 +193,42 @@ Marksman
 
 Purify
 
+### Gold · standard
+
+11,430 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/1231.webp)
+
+    Weakness Finder
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Beatrix
 
 ### Beatrix combos
@@ -220,13 +256,13 @@ In the laning phase, we recommend using Renner as Beatrix's primary weapon and W
 
 ### When strongest
 
-Even through the game, from 49.3% to 52.6%. Pick fights by your items rather than the clock.
+Even through the game, from 49.6% to 52.7%. Pick fights by your items rather than the clock.
 
-1.  **52.6**10–12 min
-2.  **50.1**12–14 min
-3.  **49.3**14–16 min
-4.  **49.6**16–18 min
-5.  **50.1**18–20 min
+1.  **52.7**10–12 min
+2.  **50.3**12–14 min
+3.  **49.6**14–16 min
+4.  **49.8**16–18 min
+5.  **50.3**18–20 min
 6.  **50.5**20+ min
 
 ### Level-up priority
@@ -385,11 +421,11 @@ Over the last 30 days the toughest opponents are Estes, Hanabi, Edith, Belerick 
 
 How do you play Beatrix?
 
-Level "Renner's Apathy" first and take the ultimate whenever it is available. Even through the game, from 49.3% to 52.6%. Pick fights by your items rather than the clock. Teamfight combo: For teamfights, we recommend using Bennett as Beatrix's primary weapon and Nibiru as her secondary weapon. During a teamfight, Beatrix can use Bennett's Ultimate to strike the enemy team. Then she can use her 1st Skill to switch to Nibiru, and cast Nibiru's Ultimate to attack the enemy. She can finish off the enemy heroes with her Basic Attacks and her 2nd Skill.
+Level "Renner's Apathy" first and take the ultimate whenever it is available. Even through the game, from 49.6% to 52.7%. Pick fights by your items rather than the clock. Teamfight combo: For teamfights, we recommend using Bennett as Beatrix's primary weapon and Nibiru as her secondary weapon. During a teamfight, Beatrix can use Bennett's Ultimate to strike the enemy team. Then she can use her 1st Skill to switch to Nibiru, and cast Nibiru's Ultimate to attack the enemy. She can finish off the enemy heroes with her Basic Attacks and her 2nd Skill.
 
 What is Beatrix’s win rate right now?
 
-51.91% at Mythical Glory over the last 7 days and 50.27% across all ranks over 30 days, as of 26 December 2026.
+51.71% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Beatrix play?
 
@@ -397,7 +433,7 @@ Marksman, played in the Gold Lane.
 
 Is Beatrix strong in the current meta?
 
-Tier C, #59 of 134 heroes and #9 among marksmen. In weighted tournament drafts Beatrix is picked or banned in 2.8% of them; at Mythical Glory over 7 days the hero is in the draft of 22.6% of matches (banned in 7.5%) and wins 51.9%.
+Tier C, #60 of 134 heroes and #9 among marksmen. In weighted tournament drafts Beatrix is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 21.5% of matches (banned in 6.8%) and wins 51.7%.
 
 What is the best build for Beatrix?
 

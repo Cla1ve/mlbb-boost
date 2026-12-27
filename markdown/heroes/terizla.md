@@ -1,6 +1,6 @@
 ---
 title: "Тэризла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 44,80% побед, тир D."
+description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 45,09% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/terizla.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,8%
+45,1%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№102**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№32**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№106**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№21**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Тэризлу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
 -   [![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -88,7 +88,7 @@ D
 
 ### Опыт · стандарт
 
-11 440 золота · патч 2.2.38
+11 440 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -124,7 +124,7 @@ D
 
 ### Опыт · живучесть
 
-10 910 золота · патч 2.2.38
+10 910 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -160,7 +160,7 @@ D
 
 ### Опыт · против лечения, вампиризм
 
-11 300 золота · патч 2.2.38
+11 300 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -215,13 +215,13 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 56,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 57,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **56,5**10–12 мин
-2.  **54,0**12–14 мин
+1.  **57,2**10–12 мин
+2.  **54,3**12–14 мин
 3.  **51,9**14–16 мин
-4.  **49,0**16–18 мин
-5.  **47,8**18–20 мин
+4.  **48,8**16–18 мин
+5.  **47,7**18–20 мин
 6.  **47,1**20+ мин
 
 ### Приоритет прокачки
@@ -299,7 +299,7 @@ D
 
 ### Кто контрит Тэризлу
 
-[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 ### Кого контрит Тэризла
 
@@ -382,15 +382,15 @@ D
 
 Кто контрит Тэризлу в MLBB?
 
-За последние 30 дней Тэризлу чаще всего обыгрывают Аргус, Фовиус, Тигрил, Руби и Лолита.
+За последние 30 дней Тэризлу чаще всего обыгрывают Аргус, Фовиус, Тигрил, Руби и Мелисса.
 
 Как играть за Тэризлу?
 
-В первую очередь качайте «Удар казни», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните ультом и первым навыком, чтобы взять команду врага под контроль, и вторым многократно бейте стянутые цели.
+В первую очередь качайте «Удар казни», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните ультом и первым навыком, чтобы взять команду врага под контроль, и вторым многократно бейте стянутые цели.
 
 Какой процент побед у Тэризлы сейчас?
 
-44,80% в Мифической славе за последние 7 дней и 50,90% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+45,09% в Мифической славе за последние 7 дней и 50,91% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Тэризлы?
 
@@ -398,7 +398,7 @@ D
 
 Стоит ли брать Тэризлу в текущей мете?
 
-Тир D, 102-е место из 134 героев и 21-е среди танков. По взвешенной статистике турниров Тэризлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,0%) и выигрывает 44,8%.
+Тир D, 106-е место из 134 героев и 21-е среди танков. По взвешенной статистике турниров Тэризлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,0%) и выигрывает 45,1%.
 
 Какая сборка на Тэризлу лучшая?
 

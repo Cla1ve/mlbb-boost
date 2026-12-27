@@ -1,6 +1,6 @@
 ---
 title: "Alpha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 37.05% win rate, tier D."
+description: "Alpha in Mobile Legends: ranked build, skill combos, how to play and who counters Alpha. Fighter, 37.45% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alpha.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-37.0%
+37.5%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#130**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#129**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#35**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#41**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.1%**![](/images/ranks/Epic.webp)Epic
-2.  **47.4%**![](/images/ranks/Legend.webp)Legend
-3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
+2.  **47.3%**![](/images/ranks/Legend.webp)Legend
+3.  **48.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Alpha build
 
-Build 1durabilityBuild 2sustainBuild 3standard
+Build 1durabilityBuild 2sustainBuild 3standardBuild 4standard
 
 ### Jungle · durability
 
-11,610 gold · patch 2.2.38
+11,610 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### EXP · sustain
 
-11,120 gold · patch 2.2.38
+11,120 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -160,7 +160,7 @@ Vengeance
 
 ### EXP · standard
 
-12,210 gold · patch 2.2.38
+12,210 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -194,6 +194,42 @@ Assassin
 
 Flicker
 
+### Jungle · standard
+
+11,650 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Alpha
 
 ### Alpha combos
@@ -217,14 +253,14 @@ In the laning phase, slow the enemy with Alpha's 1st Skill, then hit them with h
 
 ### When strongest
 
-Stronger late: 49.4% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 49.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **42.4**10–12 min
-2.  **45.4**12–14 min
-3.  **47.5**14–16 min
-4.  **48.2**16–18 min
-5.  **48.8**18–20 min
-6.  **49.4**20+ min
+1.  **41.0**10–12 min
+2.  **44.2**12–14 min
+3.  **46.6**14–16 min
+4.  **47.5**16–18 min
+5.  **48.2**18–20 min
+6.  **49.1**20+ min
 
 ### Level-up priority
 
@@ -392,11 +428,11 @@ Over the last 30 days the toughest opponents are Phoveus, Saber, Fredrinn, Odett
 
 How do you play Alpha?
 
-Level "Force Swing" first and take the ultimate whenever it is available. Stronger late: 49.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Alpha's Ultimate to charge toward enemy's key target, and use his 2nd Skill, follow up with his 1st Skill to slow them and continuously dish out damage to the locked-on targets with Basic Attacks.
+Level "Force Swing" first and take the ultimate whenever it is available. Stronger late: 49.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Alpha's Ultimate to charge toward enemy's key target, and use his 2nd Skill, follow up with his 1st Skill to slow them and continuously dish out damage to the locked-on targets with Basic Attacks.
 
 What is Alpha’s win rate right now?
 
-37.05% at Mythical Glory over the last 7 days and 48.07% across all ranks over 30 days, as of 26 December 2026.
+37.45% at Mythical Glory over the last 7 days and 48.02% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Alpha play?
 
@@ -404,7 +440,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Alpha strong in the current meta?
 
-Tier D, #130 of 134 heroes and #41 among fighters. In weighted tournament drafts Alpha is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.0% of matches (banned in 0.0%) and wins 37.0%.
+Tier D, #129 of 134 heroes and #41 among fighters. In weighted tournament drafts Alpha is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.0%) and wins 37.5%.
 
 What is the best build for Alpha?
 

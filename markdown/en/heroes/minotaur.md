@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.43% win rate, tier A."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.71% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-53.4%
+53.7%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-26.5%
+25.9%
 
 Mythical Glory, 7 days
 
--   [**#26**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#8**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#6**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -79,15 +79,15 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Minotaur build
 
-Build 1Favor, sustainBuild 2Conceal, pick-offBuild 3Encourage, anti physical
+Build 1Favor, sustainBuild 2Conceal, pick-offBuild 3Encourage, anti physicalBuild 4late game, utility
 
 ### Roam · Favor, sustain
 
-10,710 gold · patch 2.2.38
+10,710 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -123,7 +123,7 @@ Revitalize
 
 ### Roam · Conceal, pick-off
 
-11,200 gold · patch 2.2.38
+11,200 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · Encourage, anti physical
 
-10,770 gold · patch 2.2.38
+10,770 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -177,6 +177,42 @@ Tank
 -   ![](/images/mlbb/talents/311.webp)
 
     Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
+
+### Roam · late game, utility
+
+10,490 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
 
 -   ![](/images/mlbb/talents/321.webp)
 
@@ -217,14 +253,14 @@ In the laning phase, use Minotaur's 1st Skill to knock the enemy airborne and re
 
 ### When strongest
 
-Stronger early: 57.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 58.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.0**10–12 min
-2.  **55.3**12–14 min
-3.  **55.1**14–16 min
-4.  **53.7**16–18 min
-5.  **53.0**18–20 min
-6.  **51.0**20+ min
+1.  **58.0**10–12 min
+2.  **56.0**12–14 min
+3.  **55.4**14–16 min
+4.  **53.9**16–18 min
+5.  **53.2**18–20 min
+6.  **51.1**20+ min
 
 ### Level-up priority
 
@@ -387,11 +423,11 @@ Over the last 30 days the toughest opponents are Lolita, Khufra, Silvanna, Cyclo
 
 How do you play Minotaur?
 
-Level "Despair Stomp" first and take the ultimate whenever it is available. Stronger early: 57.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Minotaur's 1st Skill to jump in and knock enemies airborne, then use his Ultimate to keep them CC'd and enter Enraged state. Use his 1st Skill to knock enemies airborne again and continue with Basic Attacks. Use his 2nd Skill when he or his team needs healing.
+Level "Despair Stomp" first and take the ultimate whenever it is available. Stronger early: 58.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Minotaur's 1st Skill to jump in and knock enemies airborne, then use his Ultimate to keep them CC'd and enter Enraged state. Use his 1st Skill to knock enemies airborne again and continue with Basic Attacks. Use his 2nd Skill when he or his team needs healing.
 
 What is Minotaur’s win rate right now?
 
-53.43% at Mythical Glory over the last 7 days and 54.59% across all ranks over 30 days, as of 26 December 2026.
+53.71% at Mythical Glory over the last 7 days and 54.62% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Minotaur play?
 
@@ -399,7 +435,7 @@ Tank and support, played on roam.
 
 Is Minotaur strong in the current meta?
 
-Tier A, #26 of 134 heroes and #8 among tanks. In weighted tournament drafts Minotaur is picked or banned in 23.7% of them; at Mythical Glory over 7 days the hero is in the draft of 43.6% of matches (banned in 26.5%) and wins 53.4%.
+Tier A, #27 of 134 heroes and #8 among tanks. In weighted tournament drafts Minotaur is picked or banned in 22.4% of them; at Mythical Glory over 7 days the hero is in the draft of 42.7% of matches (banned in 25.9%) and wins 53.7%.
 
 What is the best build for Minotaur?
 

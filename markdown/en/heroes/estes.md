@@ -1,6 +1,6 @@
 ---
 title: "Estes MLBB guide: build, combos and counters | MLBB Boost"
-description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 51.21% win rate, tier B."
+description: "Estes in Mobile Legends: ranked build, skill combos, how to play and who counters Estes. Support, 51.87% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/estes.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-51.2%
+51.9%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-43.4%
+43.1%
 
 Mythical Glory, 7 days
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.2%**![](/images/ranks/Epic.webp)Epic
-2.  **51.9%**![](/images/ranks/Legend.webp)Legend
+1.  **52.3%**![](/images/ranks/Epic.webp)Epic
+2.  **51.8%**![](/images/ranks/Legend.webp)Legend
 3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Estes build
 
-Build 1FavorBuild 2anti healing, sustainBuild 3standard
+Build 1FavorBuild 2anti healing, sustainBuild 3standardBuild 4durability, late game
 
 ### Roam · Favor
 
-11,600 gold · patch 2.2.38
+11,600 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -124,7 +124,7 @@ Purify
 
 ### Roam · anti healing, sustain
 
-10,820 gold · patch 2.2.38
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -160,7 +160,7 @@ Purify
 
 ### Roam · standard
 
-11,810 gold · patch 2.2.38
+11,810 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -194,6 +194,42 @@ Support
 
 Revitalize
 
+### Roam · durability, late game
+
+11,010 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/831.webp)
+
+    Focusing Mark
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Estes
 
 ### Estes combos
@@ -215,12 +251,12 @@ Estes can use his 2nd Skill to slow down and poke enemies, and heal allies with 
 
 ### When strongest
 
-Stronger early: 58.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 57.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.0**10–12 min
-2.  **54.0**12–14 min
-3.  **50.9**14–16 min
-4.  **48.5**16–18 min
+1.  **57.2**10–12 min
+2.  **53.5**12–14 min
+3.  **50.7**14–16 min
+4.  **48.4**16–18 min
 5.  **47.8**18–20 min
 6.  **46.2**20+ min
 
@@ -363,11 +399,11 @@ Over the last 30 days the toughest opponents are Faramis, Cyclops, Alice, Cici a
 
 How do you play Estes?
 
-Level "Moonlight Immersion" first and take the ultimate whenever it is available. Stronger early: 58.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Estes should use his 2nd Skill to slow down the enemy team, then heal his teammates with his Ultimate and 1st Skill.
+Level "Moonlight Immersion" first and take the ultimate whenever it is available. Stronger early: 57.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Estes should use his 2nd Skill to slow down the enemy team, then heal his teammates with his Ultimate and 1st Skill.
 
 What is Estes’s win rate right now?
 
-51.21% at Mythical Glory over the last 7 days and 52.35% across all ranks over 30 days, as of 26 December 2026.
+51.87% at Mythical Glory over the last 7 days and 52.32% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Estes play?
 
@@ -375,7 +411,7 @@ Support, played on roam. In professional games the hero also goes in the Mid Lan
 
 Is Estes strong in the current meta?
 
-Tier B, #39 of 134 heroes and #9 among supports. In weighted tournament drafts Estes is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 50.7% of matches (banned in 43.4%) and wins 51.2%.
+Tier B, #39 of 134 heroes and #9 among supports. In weighted tournament drafts Estes is picked or banned in 3.2% of them; at Mythical Glory over 7 days the hero is in the draft of 50.4% of matches (banned in 43.1%) and wins 51.9%.
 
 What is the best build for Estes?
 

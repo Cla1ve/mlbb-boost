@@ -1,6 +1,6 @@
 ---
 title: "Badang MLBB guide: build, combos and counters | MLBB Boost"
-description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 45.72% win rate, tier C."
+description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 46.10% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
 ---
@@ -17,19 +17,19 @@ C
 
 Win rate
 
-45.7%
+46.1%
 
 Pick rate
 
-1.0%
+1.1%
 
 Ban rate
 
-5.3%
+5.7%
 
 Mythical Glory, 7 days
 
--   [**#48**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#46**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#15**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
-2.  **50.2%**![](/images/ranks/Legend.webp)Legend
+2.  **50.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
--   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Badang build
 
-Build 1standardBuild 2anti healing, sustainBuild 3durability, control
+Build 1standardBuild 2anti healing, sustainBuild 3durability, controlBuild 4utility
 
 ### EXP · standard
 
-11,040 gold · patch 2.2.38
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### EXP · anti healing, sustain
 
-11,180 gold · patch 2.2.38
+11,180 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### EXP · durability, control
 
-11,160 gold · patch 2.2.38
+11,160 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -194,6 +194,42 @@ Support
 
 Flicker
 
+### Roam · utility
+
+10,980 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
 ## How to play Badang
 
 ### Badang combos
@@ -218,11 +254,11 @@ In the laning phase, use Badang's 1st Skill to whittle down the enemy's HP. Use 
 
 ### When strongest
 
-Even through the game, from 48.3% to 50.0%. Pick fights by your items rather than the clock.
+Even through the game, from 48.1% to 49.9%. Pick fights by your items rather than the clock.
 
-1.  **48.3**10–12 min
-2.  **49.6**12–14 min
-3.  **50.0**14–16 min
+1.  **48.1**10–12 min
+2.  **49.4**12–14 min
+3.  **49.8**14–16 min
 4.  **49.9**16–18 min
 5.  **49.6**18–20 min
 6.  **49.4**20+ min
@@ -289,7 +325,7 @@ Badang is immune to control effects for the duration.
 
 ### Who counters Badang
 
-[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 ### Best teammates for Badang
 
@@ -354,15 +390,15 @@ Badang clenched his fist. The power had always been there, within his hands—wa
 
 Who counters Badang in MLBB?
 
-Over the last 30 days the toughest opponents are Fanny, Sun, Zilong, Hayabusa and Joy.
+Over the last 30 days the toughest opponents are Fanny, Sun, Zilong, Hayabusa and Popol and Kupa.
 
 How do you play Badang?
 
-Level "Fist Wind" first and take the ultimate whenever it is available. Even through the game, from 48.3% to 50.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Badang's 2nd Skill when the enemy is grouped up to trap multiple targets in the barrier, and unleash his Ultimate to repeatedly knock them into it for massive damage. Then use his 1st Skill and Basic Attacks to continue the onslaught.
+Level "Fist Wind" first and take the ultimate whenever it is available. Even through the game, from 48.1% to 49.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Badang's 2nd Skill when the enemy is grouped up to trap multiple targets in the barrier, and unleash his Ultimate to repeatedly knock them into it for massive damage. Then use his 1st Skill and Basic Attacks to continue the onslaught.
 
 What is Badang’s win rate right now?
 
-45.72% at Mythical Glory over the last 7 days and 50.07% across all ranks over 30 days, as of 26 December 2026.
+46.10% at Mythical Glory over the last 7 days and 50.08% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Badang play?
 
@@ -370,7 +406,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Badang strong in the current meta?
 
-Tier C, #48 of 134 heroes and #12 among fighters. In weighted tournament drafts Badang is picked or banned in 11.3% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 5.3%) and wins 45.7%.
+Tier C, #46 of 134 heroes and #12 among fighters. In weighted tournament drafts Badang is picked or banned in 11.3% of them; at Mythical Glory over 7 days the hero is in the draft of 16.2% of matches (banned in 5.7%) and wins 46.1%.
 
 What is the best build for Badang?
 

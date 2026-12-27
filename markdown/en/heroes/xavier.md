@@ -1,6 +1,6 @@
 ---
 title: "Xavier MLBB guide: build, combos and counters | MLBB Boost"
-description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 51.91% win rate, tier S."
+description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 51.65% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/xavier.html
 language: en
 ---
@@ -17,15 +17,15 @@ S
 
 Win rate
 
-51.9%
+51.6%
 
 Pick rate
 
-3.9%
+3.8%
 
 Ban rate
 
-10.7%
+10.4%
 
 Mythical Glory, 7 days
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.1%**![](/images/ranks/Epic.webp)Epic
-2.  **53.4%**![](/images/ranks/Legend.webp)Legend
-3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **52.0%**![](/images/ranks/Epic.webp)Epic
+2.  **53.3%**![](/images/ranks/Legend.webp)Legend
+3.  **51.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Xavier[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## Xavier build
 
@@ -88,7 +88,7 @@ Build 1poke, cooldownBuild 2burstBuild 3anti burst
 
 ### Mid · poke, cooldown
 
-12,060 gold · patch 2.2.38
+12,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · burst
 
-12,060 gold · patch 2.2.38
+12,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst
 
-10,820 gold · patch 2.2.38
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -218,14 +218,14 @@ In the laning phase, Xavier possesses great poke with his 1st Skill and can util
 
 ### When strongest
 
-Stronger early: 57.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.5**10–12 min
-2.  **53.4**12–14 min
-3.  **51.4**14–16 min
-4.  **50.7**16–18 min
-5.  **51.3**18–20 min
-6.  **50.5**20+ min
+1.  **58.2**10–12 min
+2.  **54.1**12–14 min
+3.  **52.0**14–16 min
+4.  **51.0**16–18 min
+5.  **51.5**18–20 min
+6.  **50.4**20+ min
 
 ### Level-up priority
 
@@ -427,11 +427,11 @@ Over the last 30 days the toughest opponents are Belerick, Uranus, Atlas, Barats
 
 How do you play Xavier?
 
-Level "Infinite Extension" first and take the ultimate whenever it is available. Stronger early: 57.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Cast Xavier's Ultimate to enter or refresh Transcendence, then try to hit as many enemies as possible with his 2nd Skill, and follow up with his 1st Skill to create a forbidden field to immobilize enemies. Continue casting his 1st Skill to extend Transcendence's duration while going for kills.
+Level "Infinite Extension" first and take the ultimate whenever it is available. Stronger early: 58.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Cast Xavier's Ultimate to enter or refresh Transcendence, then try to hit as many enemies as possible with his 2nd Skill, and follow up with his 1st Skill to create a forbidden field to immobilize enemies. Continue casting his 1st Skill to extend Transcendence's duration while going for kills.
 
 What is Xavier’s win rate right now?
 
-51.91% at Mythical Glory over the last 7 days and 52.62% across all ranks over 30 days, as of 26 December 2026.
+51.65% at Mythical Glory over the last 7 days and 52.61% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Xavier play?
 
@@ -439,7 +439,7 @@ Mage, played in the Mid Lane.
 
 Is Xavier strong in the current meta?
 
-Tier S, #10 of 134 heroes and #1 among mages. In weighted tournament drafts Xavier is picked or banned in 60.5% of them; at Mythical Glory over 7 days the hero is in the draft of 49.5% of matches (banned in 10.7%) and wins 51.9%.
+Tier S, #10 of 134 heroes and #1 among mages. In weighted tournament drafts Xavier is picked or banned in 61.4% of them; at Mythical Glory over 7 days the hero is in the draft of 48.4% of matches (banned in 10.4%) and wins 51.6%.
 
 What is the best build for Xavier?
 

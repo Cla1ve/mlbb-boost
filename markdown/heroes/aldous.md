@@ -1,6 +1,6 @@
 ---
 title: "Алдос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 54,05% побед, тир D."
+description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 54,18% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aldous.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-54,0%
+54,2%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№89**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№27**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№85**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№24**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,16 +61,16 @@ D
 
 1.  **53,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,8%**![](/images/ranks/Mythic.webp)Мифик
+3.  **53,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **52,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Алдоса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 -   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -83,11 +83,11 @@ D
 
 ## Сборка на Алдоса
 
-Сборка 1стандартСборка 2взрывной урон, ловляСборка 3стандартСборка 4живучесть
+Сборка 1стандартСборка 2взрывной урон, ловляСборка 3стандартСборка 4взрывной урон, вампиризм
 
 ### Опыт · стандарт
 
-11 270 золота · патч 2.2.38
+11 270 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -123,7 +123,7 @@ D
 
 ### Опыт · взрывной урон, ловля
 
-11 100 золота · патч 2.2.38
+11 100 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -159,7 +159,7 @@ D
 
 ### Лес · стандарт
 
-11 150 золота · патч 2.2.38
+11 150 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -193,30 +193,30 @@ D
 
 Возмездие
 
-### Роум · живучесть
+### Опыт · взрывной урон, вампиризм
 
-10 670 золота · патч 2.2.38
+10 820 золота · из прошлого патча
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20008.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Эмблема поддержки
+Эмблема убийцы
 
 -   ![](/images/mlbb/talents/811.webp)
 
     Ловкость
 
--   ![](/images/mlbb/talents/821.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Второе дыхание
+    Стойкость
 
 -   ![](/images/mlbb/talents/132.webp)
 
@@ -257,12 +257,12 @@ D
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 59,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,1**10–12 мин
-2.  **50,2**12–14 мин
-3.  **53,8**14–16 мин
-4.  **57,8**16–18 мин
+1.  **44,2**10–12 мин
+2.  **50,3**12–14 мин
+3.  **54,1**14–16 мин
+4.  **58,0**16–18 мин
 5.  **59,2**18–20 мин
-6.  **59,1**20+ мин
+6.  **59,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -369,7 +369,7 @@ D
 
 ### Кто контрит Алдоса
 
-[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### Кого контрит Алдос
 
@@ -410,7 +410,7 @@ D
 
 Кто контрит Алдоса в MLBB?
 
-За последние 30 дней Алдоса чаще всего обыгрывают Уранус, Ханзо, Гатоткача, Хелкарт и Сан.
+За последние 30 дней Алдоса чаще всего обыгрывают Уранус, Ханзо, Хелкарт, Гатоткача и Сан.
 
 Как играть за Алдоса?
 
@@ -418,7 +418,7 @@ D
 
 Какой процент побед у Алдоса сейчас?
 
-54,05% в Мифической славе за последние 7 дней и 53,00% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+54,18% в Мифической славе за последние 7 дней и 52,98% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Алдоса?
 
@@ -426,7 +426,7 @@ D
 
 Стоит ли брать Алдоса в текущей мете?
 
-Тир D, 89-е место из 134 героев и 27-е среди бойцов. По взвешенной статистике турниров Алдоса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,7% матчей (бан 0,3%) и выигрывает 54,0%.
+Тир D, 85-е место из 134 героев и 24-е среди бойцов. По взвешенной статистике турниров Алдоса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,7% матчей (бан 0,3%) и выигрывает 54,2%.
 
 Какая сборка на Алдоса лучшая?
 

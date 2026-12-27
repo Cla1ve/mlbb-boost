@@ -1,6 +1,6 @@
 ---
 title: "Popol and Kupa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 54.95% win rate, tier D."
+description: "Popol and Kupa in Mobile Legends: ranked build, skill combos, how to play and who counters Popol and Kupa. Marksman, 54.84% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/popol-and-kupa.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-55.0%
+54.8%
 
 Pick rate
 
-0.3%
+0.4%
 
 Ban rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#90**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#22**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#86**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#20**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#15**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.9%**![](/images/ranks/Epic.webp)Epic
-2.  **53.2%**![](/images/ranks/Legend.webp)Legend
-3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
+1.  **54.0%**![](/images/ranks/Epic.webp)Epic
+2.  **53.5%**![](/images/ranks/Legend.webp)Legend
+3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -88,7 +88,7 @@ Build 1pick-offBuild 2pick-offBuild 3durability
 
 ### Jungle · pick-off
 
-10,940 gold · patch 2.2.38
+10,940 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Gold · pick-off
 
-11,300 gold · patch 2.2.38
+11,300 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Gold · durability
 
-11,900 gold · patch 2.2.38
+11,900 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -219,14 +219,14 @@ When facing an enemy, use Popol's 1st Skill to slow them, then immediately use h
 
 ### When strongest
 
-Stronger early: 54.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.9**10–12 min
-2.  **50.8**12–14 min
-3.  **49.1**14–16 min
-4.  **50.2**16–18 min
-5.  **51.0**18–20 min
-6.  **52.2**20+ min
+1.  **56.4**10–12 min
+2.  **51.9**12–14 min
+3.  **49.8**14–16 min
+4.  **50.8**16–18 min
+5.  **51.3**18–20 min
+6.  **52.3**20+ min
 
 ### Level-up priority
 
@@ -369,7 +369,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who Popol and Kupa counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Popol and Kupa
 
@@ -436,11 +436,11 @@ Over the last 30 days the toughest opponents are Lolita, Jawhead, Lesley, Chang'
 
 How do you play Popol and Kupa?
 
-Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. Stronger early: 54.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, first go into Mounted State with Skill 2, then pop their Ultimate. Knock the enemies airborne with the enhanced Skill 1, and use Skill 3 to immobilize them, then just focus down the prey with Basic Attacks.
+Level "Bite 'em, Kupa!" first and take the ultimate whenever it is available. Stronger early: 56.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, first go into Mounted State with Skill 2, then pop their Ultimate. Knock the enemies airborne with the enhanced Skill 1, and use Skill 3 to immobilize them, then just focus down the prey with Basic Attacks.
 
 What is Popol and Kupa’s win rate right now?
 
-54.95% at Mythical Glory over the last 7 days and 52.45% across all ranks over 30 days, as of 26 December 2026.
+54.84% at Mythical Glory over the last 7 days and 52.66% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Popol and Kupa play?
 
@@ -448,7 +448,7 @@ Marksman, played in the Gold Lane or in the jungle.
 
 Is Popol and Kupa strong in the current meta?
 
-Tier D, #90 of 134 heroes and #15 among marksmen. In weighted tournament drafts Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.2%) and wins 55.0%.
+Tier D, #86 of 134 heroes and #15 among marksmen. In weighted tournament drafts Popol and Kupa is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.2%) and wins 54.8%.
 
 What is the best build for Popol and Kupa?
 

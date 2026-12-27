@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 53.88% win rate, tier S."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 53.04% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -17,15 +17,15 @@ S
 
 Win rate
 
-53.9%
+53.0%
 
 Pick rate
 
-0.7%
+0.6%
 
 Ban rate
 
-0.9%
+0.8%
 
 Mythical Glory, 7 days
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.3%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
-3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
+2.  **51.1%**![](/images/ranks/Legend.webp)Legend
+3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -86,7 +86,7 @@ Build 1standardBuild 2sustainBuild 3anti physical, durability
 
 ### EXP · standard
 
-11,140 gold · patch 2.2.38
+11,140 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -122,7 +122,7 @@ Revitalize
 
 ### EXP · sustain
 
-10,740 gold · patch 2.2.38
+10,740 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -158,7 +158,7 @@ Revitalize
 
 ### EXP · anti physical, durability
 
-10,770 gold · patch 2.2.38
+10,770 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -214,14 +214,14 @@ Uranus can use his 1st Skill to poke the enemy, then use the 2nd Skill - 1st Ski
 
 ### When strongest
 
-Stronger early: 54.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 57.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.9**10–12 min
-2.  **52.9**12–14 min
-3.  **50.9**14–16 min
-4.  **48.8**16–18 min
-5.  **47.6**18–20 min
-6.  **46.8**20+ min
+1.  **57.2**10–12 min
+2.  **53.8**12–14 min
+3.  **51.2**14–16 min
+4.  **48.9**16–18 min
+5.  **47.7**18–20 min
+6.  **46.9**20+ min
 
 ### Level-up priority
 
@@ -300,7 +300,7 @@ Changed Basic Attack's Splash Damage to Magic Damage.
 
 ### Who Uranus counters
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ### Best teammates for Uranus
 
@@ -335,11 +335,11 @@ Over the last 30 days the toughest opponents are Gatotkaca, Yin, Argus, Zhask an
 
 How do you play Uranus?
 
-Level "Ionic Edge" first and take the ultimate whenever it is available. Stronger early: 54.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Uranus should use his 2nd Skill to enter the fight, then his Ultimate to survive under enemy attacks while spamming his 1st Skill for sustained damage.
+Level "Ionic Edge" first and take the ultimate whenever it is available. Stronger early: 57.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Uranus should use his 2nd Skill to enter the fight, then his Ultimate to survive under enemy attacks while spamming his 1st Skill for sustained damage.
 
 What is Uranus’s win rate right now?
 
-53.88% at Mythical Glory over the last 7 days and 50.54% across all ranks over 30 days, as of 26 December 2026.
+53.04% at Mythical Glory over the last 7 days and 50.59% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Uranus play?
 
@@ -347,7 +347,7 @@ Tank, played in the EXP Lane.
 
 Is Uranus strong in the current meta?
 
-Tier S, #9 of 134 heroes and #3 among tanks. In weighted tournament drafts Uranus is picked or banned in 77.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 0.9%) and wins 53.9%.
+Tier S, #9 of 134 heroes and #3 among tanks. In weighted tournament drafts Uranus is picked or banned in 78.8% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 0.8%) and wins 53.0%.
 
 What is the best build for Uranus?
 

@@ -1,6 +1,6 @@
 ---
 title: "Эстес MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эстес, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эстеса. Поддержка, 51,21% побед, тир B."
+description: "Эстес, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эстеса. Поддержка, 51,87% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/estes.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-51,2%
+51,9%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-43,4%
+43,1%
 
 Мифическая слава, 7 дней
 
@@ -60,8 +60,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
+1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,15 +80,15 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 ## Сборка на Эстеса
 
-Сборка 1БлагосклонностьСборка 2против лечения, вампиризмСборка 3стандарт
+Сборка 1БлагосклонностьСборка 2против лечения, вампиризмСборка 3стандартСборка 4живучесть, поздняя игра
 
 ### Роум · Благосклонность
 
-11 600 золота · патч 2.2.38
+11 600 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -124,7 +124,7 @@ B
 
 ### Роум · против лечения, вампиризм
 
-10 820 золота · патч 2.2.38
+10 820 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -160,7 +160,7 @@ B
 
 ### Роум · стандарт
 
-11 810 золота · патч 2.2.38
+11 810 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -194,6 +194,42 @@ B
 
 Исцеление
 
+### Роум · живучесть, поздняя игра
+
+11 010 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/831.webp)
+
+    Фокус-метка
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Эстеса
 
 ### Комбо Эстеса
@@ -215,12 +251,12 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 58,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 57,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,0**10–12 мин
-2.  **54,0**12–14 мин
-3.  **50,9**14–16 мин
-4.  **48,5**16–18 мин
+1.  **57,2**10–12 мин
+2.  **53,5**12–14 мин
+3.  **50,7**14–16 мин
+4.  **48,4**16–18 мин
 5.  **47,8**18–20 мин
 6.  **46,2**20+ мин
 
@@ -363,11 +399,11 @@ B
 
 Как играть за Эстеса?
 
-В первую очередь качайте «Поток лунного света», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Замедлите вражескую команду вторым навыком и лечите своих ультом и первым навыком.
+В первую очередь качайте «Поток лунного света», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Замедлите вражескую команду вторым навыком и лечите своих ультом и первым навыком.
 
 Какой процент побед у Эстеса сейчас?
 
-51,21% в Мифической славе за последние 7 дней и 52,35% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+51,87% в Мифической славе за последние 7 дней и 52,32% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Эстеса?
 
@@ -375,7 +411,7 @@ B
 
 Стоит ли брать Эстеса в текущей мете?
 
-Тир B, 39-е место из 134 героев и 9-е среди героев поддержки. По взвешенной статистике турниров Эстеса берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 50,7% матчей (бан 43,4%) и выигрывает 51,2%.
+Тир B, 39-е место из 134 героев и 9-е среди героев поддержки. По взвешенной статистике турниров Эстеса берут или банят в 3,2% игр; в Мифической славе за 7 дней герой попадает в драфт 50,4% матчей (бан 43,1%) и выигрывает 51,9%.
 
 Какая сборка на Эстеса лучшая?
 

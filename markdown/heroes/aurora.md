@@ -1,6 +1,6 @@
 ---
 title: "Аврора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 43,19% побед, тир D."
+description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 44,03% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aurora.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-43,2%
+44,0%
 
 Выбор
 
-0,2%
+0,3%
 
 Баны
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№129**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№32**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№30**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№128**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№31**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№29**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ D
 
 1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,9 +70,9 @@ D
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,15 +80,15 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Аврору
 
-Сборка 1взрывной уронСборка 2против взрывного уронаСборка 3контроль
+Сборка 1взрывной уронСборка 2против взрывного уронаСборка 3контрольСборка 4стандарт
 
 ### Мид · взрывной урон
 
-12 090 золота · патч 2.2.38
+12 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · против взрывного урона
 
-11 750 золота · патч 2.2.38
+11 750 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · контроль
 
-12 090 золота · патч 2.2.38
+12 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -194,6 +194,42 @@ D
 
 Вспышка
 
+### Мид · стандарт
+
+12 090 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Аврору
 
 ### Комбо Авроры
@@ -215,12 +251,12 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 48,5% до 49,7%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 48,5% до 49,2%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,7**10–12 мин
-2.  **49,2**12–14 мин
-3.  **49,0**14–16 мин
-4.  **48,7**16–18 мин
+1.  **49,2**10–12 мин
+2.  **48,9**12–14 мин
+3.  **48,9**14–16 мин
+4.  **48,6**16–18 мин
 5.  **48,5**18–20 мин
 6.  **48,9**20+ мин
 
@@ -320,7 +356,7 @@ D
 
 ### Кто контрит Аврору
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### С кем Аврора выигрывает чаще
 
@@ -475,15 +511,15 @@ D
 
 Кто контрит Аврору в MLBB?
 
-За последние 30 дней Аврору чаще всего обыгрывают Лолита, Одетта, Чип, Сабер и Фредрин.
+За последние 30 дней Аврору чаще всего обыгрывают Лолита, Одетта, Фредрин, Сабер и Чип.
 
 Как играть за Аврору?
 
-В первую очередь качайте «Смертоносный град», ульт берите, как только доступен. Сила ровная всю игру, от 48,5% до 49,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультуйте по кучке, сразу вторым заморозьте их в зоне ульта и добейте первым.
+В первую очередь качайте «Смертоносный град», ульт берите, как только доступен. Сила ровная всю игру, от 48,5% до 49,2%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультуйте по кучке, сразу вторым заморозьте их в зоне ульта и добейте первым.
 
 Какой процент побед у Авроры сейчас?
 
-43,19% в Мифической славе за последние 7 дней и 48,56% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+44,03% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Авроры?
 
@@ -491,7 +527,7 @@ D
 
 Стоит ли брать Аврору в текущей мете?
 
-Тир D, 129-е место из 134 героев и 32-е среди магов. По взвешенной статистике турниров Аврору берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,4% матчей (бан 0,0%) и выигрывает 43,2%.
+Тир D, 128-е место из 134 героев и 31-е среди магов. По взвешенной статистике турниров Аврору берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,0%) и выигрывает 44,0%.
 
 Какая сборка на Аврору лучшая?
 

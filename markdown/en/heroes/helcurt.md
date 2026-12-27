@@ -1,6 +1,6 @@
 ---
 title: "Helcurt MLBB guide: build, combos and counters | MLBB Boost"
-description: "Helcurt in Mobile Legends: ranked build, skill combos, how to play and who counters Helcurt. Assassin, 51.06% win rate, tier D."
+description: "Helcurt in Mobile Legends: ranked build, skill combos, how to play and who counters Helcurt. Assassin, 49.84% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/helcurt.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-51.1%
+49.8%
 
 Pick rate
 
-0.2%
+0.3%
 
 Ban rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#101**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#100**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#27**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#28**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#29**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.2%**![](/images/ranks/Epic.webp)Epic
-2.  **47.1%**![](/images/ranks/Legend.webp)Legend
-3.  **48.6%**![](/images/ranks/Mythic.webp)Mythic
+2.  **47.0%**![](/images/ranks/Legend.webp)Legend
+3.  **48.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -88,11 +88,11 @@ Mythical Glory, 7 days
 
 ## Helcurt build
 
-Build 1pick-offBuild 2durability, damageBuild 3Dire Hit, burst
+Build 1pick-offBuild 2durability, damageBuild 3Dire Hit, burstBuild 4durability
 
 ### Jungle · pick-off
 
-11,040 gold · patch 2.2.38
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -128,7 +128,7 @@ Retribution
 
 ### Jungle · durability, damage
 
-11,010 gold · patch 2.2.38
+11,010 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
@@ -164,7 +164,7 @@ Retribution
 
 ### Roam · Dire Hit, burst
 
-10,970 gold · patch 2.2.38
+10,970 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -198,6 +198,42 @@ Assassin
 
 Petrify
 
+### Jungle · durability
+
+11,160 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Helcurt
 
 ### Helcurt combos
@@ -221,14 +257,14 @@ In the laning phase, blink to the target using Helcurt's 1st Skill, then stack u
 
 ### When strongest
 
-Stronger late: 50.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.2% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **45.2**10–12 min
-2.  **47.5**12–14 min
-3.  **48.7**14–16 min
-4.  **50.3**16–18 min
-5.  **50.6**18–20 min
-6.  **50.5**20+ min
+1.  **45.0**10–12 min
+2.  **47.4**12–14 min
+3.  **48.5**14–16 min
+4.  **50.2**16–18 min
+5.  **50.1**18–20 min
+6.  **50.1**20+ min
 
 ### Level-up priority
 
@@ -385,11 +421,11 @@ Over the last 30 days the toughest opponents are X.Borg, Valir, Xavier, Gord and
 
 How do you play Helcurt?
 
-Level "Deadly Stinger" first and take the ultimate whenever it is available. Stronger late: 50.6% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Helcurt's Ultimate to obscure the enemies' vision, then blink to their backline with his 1st Skill to hit with his Basic Attacks, and end with his 2nd Skill.
+Level "Deadly Stinger" first and take the ultimate whenever it is available. Stronger late: 50.2% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Helcurt's Ultimate to obscure the enemies' vision, then blink to their backline with his 1st Skill to hit with his Basic Attacks, and end with his 2nd Skill.
 
 What is Helcurt’s win rate right now?
 
-51.06% at Mythical Glory over the last 7 days and 47.29% across all ranks over 30 days, as of 26 December 2026.
+49.84% at Mythical Glory over the last 7 days and 47.25% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Helcurt play?
 
@@ -397,7 +433,7 @@ Assassin, played in the jungle or on roam.
 
 Is Helcurt strong in the current meta?
 
-Tier D, #101 of 134 heroes and #24 among assassins. In weighted tournament drafts Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.5%) and wins 51.1%.
+Tier D, #100 of 134 heroes and #24 among assassins. In weighted tournament drafts Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.5%) and wins 49.8%.
 
 What is the best build for Helcurt?
 

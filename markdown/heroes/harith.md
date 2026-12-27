@@ -1,6 +1,6 @@
 ---
 title: "Харит MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 52,19% побед, тир C."
+description: "Харит, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харита. Маг, 52,58% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/harith.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-52,2%
+52,6%
 
 Выбор
 
@@ -59,10 +59,10 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **48,7%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **47,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Харита[Все контрпики](https://boostmlbb.ru/#draft)
@@ -87,7 +87,7 @@ C
 
 ### Золото · стандарт
 
-11 910 золота · патч 2.2.38
+11 910 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -123,7 +123,7 @@ C
 
 ### Золото · вампиризм, контроль
 
-11 940 золота · патч 2.2.38
+11 940 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -159,7 +159,7 @@ C
 
 ### Лес · стандарт
 
-11 940 золота · патч 2.2.38
+11 940 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -217,14 +217,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 50,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 52,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **50,8**10–12 мин
-2.  **48,8**12–14 мин
-3.  **47,1**14–16 мин
-4.  **46,8**16–18 мин
-5.  **46,9**18–20 мин
-6.  **47,6**20+ мин
+1.  **52,5**10–12 мин
+2.  **49,8**12–14 мин
+3.  **47,8**14–16 мин
+4.  **47,3**16–18 мин
+5.  **47,3**18–20 мин
+6.  **47,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -325,7 +325,7 @@ C
 
 ### Кого контрит Харит
 
-[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
+[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ### С кем Харит выигрывает чаще
 
@@ -364,11 +364,11 @@ C
 
 Как играть за Харита?
 
-В первую очередь качайте «Разделение времени», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 50,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке вторым подойдите, ультуйте и спамьте первый и второй. Рывки через зону ульта сокращают перезарядку и дают несколько усиленных атак.
+В первую очередь качайте «Разделение времени», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 52,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке вторым подойдите, ультуйте и спамьте первый и второй. Рывки через зону ульта сокращают перезарядку и дают несколько усиленных атак.
 
 Какой процент побед у Харита сейчас?
 
-52,19% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+52,58% в Мифической славе за последние 7 дней и 48,58% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Харита?
 
@@ -376,7 +376,7 @@ C
 
 Стоит ли брать Харита в текущей мете?
 
-Тир C, 45-е место из 134 героев и 14-е среди магов. По взвешенной статистике турниров Харита берут или банят в 14,9% игр; в Мифической славе за 7 дней герой попадает в драфт 4,8% матчей (бан 0,1%) и выигрывает 52,2%.
+Тир C, 45-е место из 134 героев и 14-е среди магов. По взвешенной статистике турниров Харита берут или банят в 14,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,6% матчей (бан 0,1%) и выигрывает 52,6%.
 
 Какая сборка на Харита лучшая?
 

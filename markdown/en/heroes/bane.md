@@ -1,6 +1,6 @@
 ---
 title: "Bane MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 48.10% win rate, tier D."
+description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 48.23% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/bane.html
 language: en
 ---
@@ -17,22 +17,22 @@ D
 
 Win rate
 
-48.1%
+48.2%
 
 Pick rate
 
-0.2%
+0.3%
 
 Ban rate
 
-0.2%
+0.1%
 
 Mythical Glory, 7 days
 
--   [**#92**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#93**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#23**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#23**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Bane build
 
-Build 1standardBuild 2standardBuild 3sustain
+Build 1standardBuild 2standardBuild 3sustainBuild 4durability, sustain
 
 ### Jungle · standard
 
-12,270 gold · patch 2.2.38
+12,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### EXP · standard
 
-11,340 gold · patch 2.2.38
+11,340 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -161,7 +161,7 @@ Flicker
 
 ### EXP · sustain
 
-11,720 gold · patch 2.2.38
+11,720 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
@@ -195,6 +195,42 @@ Mage
 
 Flicker
 
+### Jungle · durability, sustain
+
+11,080 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
 ## How to play Bane
 
 ### Bane combos
@@ -224,14 +260,14 @@ In the laning phase, use Bane's 2nd Skill to get close to the enemy and hit them
 
 ### When strongest
 
-Even through the game, from 47.7% to 51.3%. Pick fights by your items rather than the clock.
+Even through the game, from 48.1% to 52.2%. Pick fights by your items rather than the clock.
 
-1.  **51.3**10–12 min
-2.  **49.1**12–14 min
-3.  **47.7**14–16 min
-4.  **48.5**16–18 min
-5.  **49.9**18–20 min
-6.  **49.9**20+ min
+1.  **52.2**10–12 min
+2.  **49.6**12–14 min
+3.  **48.1**14–16 min
+4.  **49.0**16–18 min
+5.  **50.1**18–20 min
+6.  **49.8**20+ min
 
 ### Level-up priority
 
@@ -305,7 +341,7 @@ We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in 
 
 ### Who Bane counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### Best teammates for Bane
 
@@ -366,11 +402,11 @@ Over the last 30 days the toughest opponents are Phoveus, Khufra, Odette, Baxia 
 
 How do you play Bane?
 
-Level "Crab Claw Cannon" first and take the ultimate whenever it is available. Even through the game, from 47.7% to 51.3%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Bane's 2nd Skill to close in and catch multiple enemies with his Ultimate. Use an enhanced Basic Attack when the enemies are knocked airborne, then use his 2nd Skill and another enhanced Basic Attack. Finally, use his 1st Skill and enhanced Basic Attack to chase and finish off the enemy.
+Level "Crab Claw Cannon" first and take the ultimate whenever it is available. Even through the game, from 48.1% to 52.2%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Bane's 2nd Skill to close in and catch multiple enemies with his Ultimate. Use an enhanced Basic Attack when the enemies are knocked airborne, then use his 2nd Skill and another enhanced Basic Attack. Finally, use his 1st Skill and enhanced Basic Attack to chase and finish off the enemy.
 
 What is Bane’s win rate right now?
 
-48.10% at Mythical Glory over the last 7 days and 52.15% across all ranks over 30 days, as of 26 December 2026.
+48.23% at Mythical Glory over the last 7 days and 52.18% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Bane play?
 
@@ -378,7 +414,7 @@ Fighter and mage, played in the EXP Lane or in the jungle.
 
 Is Bane strong in the current meta?
 
-Tier D, #92 of 134 heroes and #28 among fighters. In weighted tournament drafts Bane is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.2%) and wins 48.1%.
+Tier D, #93 of 134 heroes and #29 among fighters. In weighted tournament drafts Bane is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.1%) and wins 48.2%.
 
 What is the best build for Bane?
 

@@ -1,6 +1,6 @@
 ---
 title: "Novaria MLBB guide: build, combos and counters | MLBB Boost"
-description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 47.37% win rate, tier C."
+description: "Novaria in Mobile Legends: ranked build, skill combos, how to play and who counters Novaria. Mage, 47.36% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/novaria.html
 language: en
 ---
@@ -21,15 +21,15 @@ Win rate
 
 Pick rate
 
-0.7%
+0.8%
 
 Ban rate
 
-0.2%
+0.3%
 
 Mythical Glory, 7 days
 
--   [**#53**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#51**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#16**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#14**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Novaria build
 
-Build 1standardBuild 2durability, controlBuild 3standard
+Build 1standardBuild 2durability, controlBuild 3standardBuild 4anti healing, utility
 
 ### Mid · standard
 
-12,240 gold · patch 2.2.38
+12,240 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · durability, control
 
-11,990 gold · patch 2.2.38
+11,990 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -160,7 +160,7 @@ Flameshot
 
 ### Roam · standard
 
-11,440 gold · patch 2.2.38
+11,440 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -182,6 +182,42 @@ Assassin
 -   ![](/images/mlbb/talents/1221.webp)
 
     Weapons Master
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20140.webp)
+
+Flameshot
+
+### Mid · anti healing, utility
+
+12,240 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -217,14 +253,14 @@ In the laning phase, initiate by using Novaria's 2nd Skill to gain extra Movemen
 
 ### When strongest
 
-Stronger late: 51.2% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.4% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **47.0**10–12 min
-2.  **47.8**12–14 min
-3.  **48.1**14–16 min
-4.  **49.4**16–18 min
-5.  **50.6**18–20 min
-6.  **51.2**20+ min
+1.  **47.8**10–12 min
+2.  **48.6**12–14 min
+3.  **48.7**14–16 min
+4.  **49.9**16–18 min
+5.  **50.8**18–20 min
+6.  **51.4**20+ min
 
 ### Level-up priority
 
@@ -399,11 +435,11 @@ Over the last 30 days the toughest opponents are Diggie, Valir, Hanabi, Luo Yi a
 
 How do you play Novaria?
 
-Level "Astral Recall" first and take the ultimate whenever it is available. Stronger late: 51.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Novaria's Ultimate to gain vision of the battlefield, then summon an Astral Sphere with her 2nd Skill. After catching the Astral Sphere, launch it to damage the enemy and use her 1st Skill to thwart enemy heroes that try to get close.
+Level "Astral Recall" first and take the ultimate whenever it is available. Stronger late: 51.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Novaria's Ultimate to gain vision of the battlefield, then summon an Astral Sphere with her 2nd Skill. After catching the Astral Sphere, launch it to damage the enemy and use her 1st Skill to thwart enemy heroes that try to get close.
 
 What is Novaria’s win rate right now?
 
-47.37% at Mythical Glory over the last 7 days and 48.92% across all ranks over 30 days, as of 26 December 2026.
+47.36% at Mythical Glory over the last 7 days and 48.95% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Novaria play?
 
@@ -411,7 +447,7 @@ Mage, played in the Mid Lane.
 
 Is Novaria strong in the current meta?
 
-Tier C, #53 of 134 heroes and #16 among mages. In weighted tournament drafts Novaria is picked or banned in 10.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 0.2%) and wins 47.4%.
+Tier C, #51 of 134 heroes and #16 among mages. In weighted tournament drafts Novaria is picked or banned in 10.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 0.3%) and wins 47.4%.
 
 What is the best build for Novaria?
 

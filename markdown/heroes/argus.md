@@ -25,11 +25,11 @@ C
 
 Баны
 
-13,6%
+14,5%
 
 Мифическая слава, 7 дней
 
--   [**№56**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№55**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№16**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **56,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **57,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **57,7%**![](/images/ranks/Mythic.webp)Мифик
+2.  **57,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **57,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **57,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **57,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -83,11 +83,11 @@ C
 
 ## Сборка на Аргуса
 
-Сборка 1крит, пушСборка 2критСборка 3взрывной урон, контроль
+Сборка 1крит, пушСборка 2критСборка 3взрывной урон, контрольСборка 4Командные бои
 
 ### Опыт · крит, пуш
 
-11 120 золота · патч 2.2.38
+11 120 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ C
 
 ### Опыт · крит
 
-11 270 золота · патч 2.2.38
+11 270 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ C
 
 ### Опыт · взрывной урон, контроль
 
-10 980 золота · патч 2.2.38
+10 980 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -193,6 +193,42 @@ C
 
 Вспышка
 
+### Командные бои
+
+11 170 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20070.webp)
+
+Оцепенение
+
 ## Как играть за Аргуса
 
 ### Комбо Аргуса
@@ -221,12 +257,12 @@ C
 
 Сильнее в долгой игре: на 18–20 минутах выигрывает 61,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **52,3**10–12 мин
-2.  **55,9**12–14 мин
-3.  **57,9**14–16 мин
-4.  **60,4**16–18 мин
+1.  **52,9**10–12 мин
+2.  **56,4**12–14 мин
+3.  **58,3**14–16 мин
+4.  **60,7**16–18 мин
 5.  **61,7**18–20 мин
-6.  **60,2**20+ мин
+6.  **59,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -475,7 +511,7 @@ C
 
 Какой процент побед у Аргуса сейчас?
 
-55,68% в Мифической славе за последние 7 дней и 57,25% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+55,68% в Мифической славе за последние 7 дней и 57,28% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Аргуса?
 
@@ -483,7 +519,7 @@ C
 
 Стоит ли брать Аргуса в текущей мете?
 
-Тир C, 56-е место из 134 героев и 16-е среди бойцов. По взвешенной статистике турниров Аргуса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 24,3% матчей (бан 13,6%) и выигрывает 55,7%.
+Тир C, 55-е место из 134 героев и 16-е среди бойцов. По взвешенной статистике турниров Аргуса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 25,8% матчей (бан 14,5%) и выигрывает 55,7%.
 
 Какая сборка на Аргуса лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Hanabi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 46.55% win rate, tier D."
+description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 45.51% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hanabi.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.5%
+45.5%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#78**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#81**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.8%**![](/images/ranks/Epic.webp)Epic
-2.  **52.1%**![](/images/ranks/Legend.webp)Legend
-3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
+1.  **52.9%**![](/images/ranks/Epic.webp)Epic
+2.  **51.9%**![](/images/ranks/Legend.webp)Legend
+3.  **53.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Hanabi build
 
-Build 1damageBuild 2durabilityBuild 3standard
+Build 1damageBuild 2durabilityBuild 3standardBuild 4standard
 
 ### Gold · damage
 
-11,100 gold · patch 2.2.38
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ Aegis
 
 ### Gold · durability
 
-11,060 gold · patch 2.2.38
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ Aegis
 
 ### Gold · standard
 
-11,100 gold · patch 2.2.38
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -193,6 +193,42 @@ Fighter
 
 Aegis
 
+### Gold · standard
+
+11,460 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20012.webp)
+
+Marksman
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/1231.webp)
+
+    Weakness Finder
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20060.webp)
+
+Aegis
+
 ## How to play Hanabi
 
 ### Hanabi combos
@@ -218,14 +254,14 @@ In the laning phase, use Hanabi's 2nd Skill to poke the enemy and mark them, and
 
 ### When strongest
 
-Stronger early: 56.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **56.8**10–12 min
-2.  **54.6**12–14 min
-3.  **53.9**14–16 min
-4.  **52.4**16–18 min
-5.  **50.8**18–20 min
-6.  **48.2**20+ min
+1.  **55.6**10–12 min
+2.  **53.7**12–14 min
+3.  **53.4**14–16 min
+4.  **52.0**16–18 min
+5.  **50.6**18–20 min
+6.  **48.1**20+ min
 
 ### Level-up priority
 
@@ -309,7 +345,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who Hanabi counters
 
-[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
+[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Khaleed](https://boostmlbb.ru/en/heroes/khaleed.html)
 
 ### Best teammates for Hanabi
 
@@ -396,11 +432,11 @@ Over the last 30 days the toughest opponents are Saber, Kalea, Popol and Kupa, A
 
 How do you play Hanabi?
 
-Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is available. Stronger early: 56.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Hanabi's 2nd Skill to slow the enemies, then follow up with her Ultimate to immobilize them and let loose with Basic Attacks. During this time, use her 1st Skill accordingly for more damage and survivability, and keep up the damage with her bouncing Basic Attacks.
+Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is available. Stronger early: 55.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Hanabi's 2nd Skill to slow the enemies, then follow up with her Ultimate to immobilize them and let loose with Basic Attacks. During this time, use her 1st Skill accordingly for more damage and survivability, and keep up the damage with her bouncing Basic Attacks.
 
 What is Hanabi’s win rate right now?
 
-46.55% at Mythical Glory over the last 7 days and 52.48% across all ranks over 30 days, as of 26 December 2026.
+45.51% at Mythical Glory over the last 7 days and 52.44% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -408,7 +444,7 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier D, #78 of 134 heroes and #14 among marksmen. In weighted tournament drafts Hanabi is picked or banned in 2.9% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.1%) and wins 46.5%.
+Tier D, #81 of 134 heroes and #14 among marksmen. In weighted tournament drafts Hanabi is picked or banned in 2.7% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.1%) and wins 45.5%.
 
 What is the best build for Hanabi?
 

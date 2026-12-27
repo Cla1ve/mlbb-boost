@@ -51,15 +51,15 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/fanny.webp)Fanny52.0%](https://boostmlbb.ru/en/heroes/fanny.html#build)
 -   [![](/images/heroes/paquito.webp)Paquito55.9%](https://boostmlbb.ru/en/heroes/paquito.html#build)
 -   [![](/images/heroes/nolan.webp)Nolan51.2%](https://boostmlbb.ru/en/heroes/nolan.html#build)
--   [![](/images/heroes/granger.webp)Granger47.6%](https://boostmlbb.ru/en/heroes/granger.html#build)
 -   [![](/images/heroes/badang.webp)Badang55.3%](https://boostmlbb.ru/en/heroes/badang.html#build)
+-   [![](/images/heroes/granger.webp)Granger47.6%](https://boostmlbb.ru/en/heroes/granger.html#build)
 -   [![](/images/heroes/arlott.webp)Arlott53.4%](https://boostmlbb.ru/en/heroes/arlott.html#build)
 -   [![](/images/heroes/chou.webp)Chou48.4%](https://boostmlbb.ru/en/heroes/chou.html#build)
 -   [![](/images/heroes/benedetta.webp)Benedetta52.2%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth56.5%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
 -   [![](/images/heroes/aldous.webp)Aldous58.0%](https://boostmlbb.ru/en/heroes/aldous.html#build)
--   [![](/images/heroes/natalia.webp)Natalia59.2%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Yin52.2%](https://boostmlbb.ru/en/heroes/yin.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia59.2%](https://boostmlbb.ru/en/heroes/natalia.html#build)
 -   [![](/images/heroes/jawhead.webp)Jawhead58.0%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
 -   [![](/images/heroes/hayabusa.webp)Hayabusa51.6%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
 
@@ -87,4 +87,4 @@ What does Malefic Roar give?
 
 Which heroes build Malefic Roar?
 
-It is in the popular ranked builds of 15 heroes, among them Aulus, Fanny, Paquito, Nolan, Granger and Badang.
+It is in the popular ranked builds of 15 heroes, among them Aulus, Fanny, Paquito, Nolan, Badang and Granger.

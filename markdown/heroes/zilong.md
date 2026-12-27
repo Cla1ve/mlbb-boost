@@ -1,6 +1,6 @@
 ---
 title: "Зилонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 38,41% побед, тир D."
+description: "Зилонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Зилонга. Боец и убийца, 39,15% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/zilong.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-38,4%
+39,1%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-0,3%
+0,2%
 
 Мифическая слава, 7 дней
 
@@ -39,14 +39,14 @@ D
 
 ### Сборка на Зилонга[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+1.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
 2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-4.  [![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+3.  [![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+4.  [![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
 5.  [![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
-6.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
-![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20030.webp)Вдохновение
+![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20070.webp)Оцепенение
 
 ### Характеристики
 
@@ -60,8 +60,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **47,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **46,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -84,24 +84,22 @@ D
 
 ## Сборка на Зилонга
 
-Сборка 1ловляСборка 2крит, пушСборка 3живучесть
+### Опыт · крит, урон
 
-### Опыт · ловля
+13 050 золота · патч 2.2.38a
 
-10 680 золота · патч 2.2.38
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+1.  [_1_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
 5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
-6.  [_6_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
 #### Эмблема и таланты
 
-![](/images/mlbb/emblems/20005.webp)
+![](/images/mlbb/emblems/20012.webp)
 
-Эмблема убийцы
+Эмблема стрелка
 
 -   ![](/images/mlbb/talents/112.webp)
 
@@ -111,88 +109,16 @@ D
 
     Мастер-убийца
 
--   ![](/images/mlbb/talents/133.webp)
+-   ![](/images/mlbb/talents/1231.webp)
 
-    Боевой клич
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20030.webp)
-
-Вдохновение
-
-### Опыт · крит, пуш
-
-11 210 золота · патч 2.2.38
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
-5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Фатальность
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/133.webp)
-
-    Боевой клич
+    Точно в цель
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20030.webp)
+![](/images/mlbb/spells/20070.webp)
 
-Вдохновение
-
-### Опыт · живучесть
-
-11 150 золота · патч 2.2.38
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
-
--   ![](/images/mlbb/talents/133.webp)
-
-    Боевой клич
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20030.webp)
-
-Вдохновение
+Оцепенение
 
 ## Как играть за Зилонга
 
@@ -217,14 +143,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 50,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 50,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,2**10–12 мин
-2.  **45,5**12–14 мин
-3.  **46,2**14–16 мин
-4.  **47,9**16–18 мин
-5.  **48,7**18–20 мин
-6.  **50,2**20+ мин
+1.  **45,2**10–12 мин
+2.  **46,1**12–14 мин
+3.  **46,5**14–16 мин
+4.  **48,2**16–18 мин
+5.  **49,0**18–20 мин
+6.  **50,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -396,11 +322,11 @@ D
 
 Как играть за Зилонга?
 
-В первую очередь качайте «Удар копья», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом ускорьтесь, вторым налетите на цель, первым перебросьте и атаками включите пассивку.
+В первую очередь качайте «Удар копья», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом ускорьтесь, вторым налетите на цель, первым перебросьте и атаками включите пассивку.
 
 Какой процент побед у Зилонга сейчас?
 
-38,41% в Мифической славе за последние 7 дней и 46,38% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+39,15% в Мифической славе за последние 7 дней и 46,44% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Зилонга?
 
@@ -408,11 +334,11 @@ D
 
 Стоит ли брать Зилонга в текущей мете?
 
-Тир D, 133-е место из 134 героев и 43-е среди бойцов. По взвешенной статистике турниров Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,0% матчей (бан 0,3%) и выигрывает 38,4%.
+Тир D, 133-е место из 134 героев и 43-е среди бойцов. По взвешенной статистике турниров Зилонга берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,2%) и выигрывает 39,1%.
 
 Какая сборка на Зилонга лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Говорящий с ветром», «Ярость берсерка», «Копье Великого дракона» и «Пронзающий небеса»; эмблема убийцы с талантами «Проворность», «Мастер-убийца» и «Боевой клич»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 52,41% матчей.
+Полная сборка: «Говорящий с ветром», «Коса коррозии», «Клинок семи морей», «Когти Хааса», «Копье Великого дракона» и «Клинок отчаяния»; эмблема стрелка с талантами «Проворность», «Мастер-убийца» и «Точно в цель»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 52,41% матчей.
 
 Когда последний раз меняли Зилонга?
 

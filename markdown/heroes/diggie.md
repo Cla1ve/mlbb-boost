@@ -1,6 +1,6 @@
 ---
 title: "Дигги MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 56,22% побед, тир B."
+description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 57,78% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/diggie.html
 language: ru
 ---
@@ -17,19 +17,19 @@ B
 
 Победы
 
-56,2%
+57,8%
 
 Выбор
 
-0,4%
+0,5%
 
 Баны
 
-57,7%
+57,8%
 
 Мифическая слава, 7 дней
 
--   [**№35**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№34**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№10**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **53,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **54,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **56,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **54,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **55,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **56,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дигги[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 ## Сборка на Дигги
 
@@ -87,7 +87,7 @@ B
 
 ### Роум · вампиризм
 
-11 390 золота · патч 2.2.38
+11 390 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -123,7 +123,7 @@ B
 
 ### Роум · стандарт
 
-11 040 золота · патч 2.2.38
+11 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -159,7 +159,7 @@ B
 
 ### Роум · против взрывного урона
 
-11 250 золота · патч 2.2.38
+11 250 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -214,12 +214,12 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 60,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 61,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **60,8**10–12 мин
-2.  **57,1**12–14 мин
-3.  **54,7**14–16 мин
-4.  **52,6**16–18 мин
+1.  **61,6**10–12 мин
+2.  **57,9**12–14 мин
+3.  **55,4**14–16 мин
+4.  **52,9**16–18 мин
 5.  **52,3**18–20 мин
 6.  **50,3**20+ мин
 
@@ -300,7 +300,7 @@ B
 
 ### Кого контрит Дигги
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### С кем Дигги выигрывает чаще
 
@@ -337,11 +337,11 @@ B
 
 Как играть за Дигги?
 
-В первую очередь качайте «Автоматическая бомба», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 60,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке тревожьте врага первым навыком. Если кто-то пытается инициировать, оттащите его вторым. Если союзник попал в контроль или получает много урона, спасайте его ультом.
+В первую очередь качайте «Автоматическая бомба», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 61,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке тревожьте врага первым навыком. Если кто-то пытается инициировать, оттащите его вторым. Если союзник попал в контроль или получает много урона, спасайте его ультом.
 
 Какой процент побед у Дигги сейчас?
 
-56,22% в Мифической славе за последние 7 дней и 55,49% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+57,78% в Мифической славе за последние 7 дней и 55,53% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Дигги?
 
@@ -349,7 +349,7 @@ B
 
 Стоит ли брать Дигги в текущей мете?
 
-Тир B, 35-е место из 134 героев и 8-е среди героев поддержки. По взвешенной статистике турниров Дигги берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 62,0% матчей (бан 57,7%) и выигрывает 56,2%.
+Тир B, 34-е место из 134 героев и 8-е среди героев поддержки. По взвешенной статистике турниров Дигги берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 62,3% матчей (бан 57,8%) и выигрывает 57,8%.
 
 Какая сборка на Дигги лучшая?
 

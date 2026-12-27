@@ -1,6 +1,6 @@
 ---
 title: "Guinevere MLBB guide: build, combos and counters | MLBB Boost"
-description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 50.40% win rate, tier C."
+description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 50.69% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/guinevere.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.4%
+50.7%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-8.4%
+9.4%
 
 Mythical Glory, 7 days
 
--   [**#58**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,17 +61,17 @@ Mythical Glory, 7 days
 
 1.  **53.8%**![](/images/ranks/Epic.webp)Epic
 2.  **53.4%**![](/images/ranks/Legend.webp)Legend
-3.  **51.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Guinevere[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
--   [![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
+-   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 -   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+-   [![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Guinevere build
 
-Build 1burst, durabilityBuild 2pick-offBuild 3durability, pick-off
+Build 1burst, durabilityBuild 2pick-offBuild 3durability, pick-offBuild 4standard
 
 ### EXP · burst, durability
 
-10,940 gold · patch 2.2.38
+10,940 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Jungle · pick-off
 
-10,940 gold · patch 2.2.38
+10,940 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
@@ -159,7 +159,7 @@ Retribution
 
 ### Roam · durability, pick-off
 
-11,240 gold · patch 2.2.38
+11,240 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -193,6 +193,42 @@ Tank
 
 Flicker
 
+### EXP · standard
+
+11,040 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Guinevere
 
 ### Guinevere combos
@@ -216,14 +252,14 @@ In the laning phase, Guinevere should use her 1st Skill and her enhanced Basic A
 
 ### When strongest
 
-Stronger early: 55.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 57.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.6**10–12 min
-2.  **53.4**12–14 min
-3.  **51.7**14–16 min
-4.  **50.7**16–18 min
-5.  **50.1**18–20 min
-6.  **50.1**20+ min
+1.  **57.3**10–12 min
+2.  **54.8**12–14 min
+3.  **52.7**14–16 min
+4.  **51.5**16–18 min
+5.  **50.7**18–20 min
+6.  **50.4**20+ min
 
 ### Level-up priority
 
@@ -295,7 +331,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Who counters Guinevere
 
-[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
 
 ### Who Guinevere counters
 
@@ -336,15 +372,15 @@ Recently, something has been plaguing Guinevere, making her uneasy. It is said t
 
 Who counters Guinevere in MLBB?
 
-Over the last 30 days the toughest opponents are Hilda, Lunox, Esmeralda, Julian and Karrie.
+Over the last 30 days the toughest opponents are Hilda, Esmeralda, Lunox, Karrie and Julian.
 
 How do you play Guinevere?
 
-Level "Energy Wave" first and take the ultimate whenever it is available. Stronger early: 55.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Guinevere can use her 2nd Skill to knock the enemy team airborne and follow with her Ultimate to deal damage while keeping them airborne. She can then use the dash of her 2nd Skill to dodge the incoming damage, or she can choose to use her 1st Skill to deal more damage for a full damage combo.
+Level "Energy Wave" first and take the ultimate whenever it is available. Stronger early: 57.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Guinevere can use her 2nd Skill to knock the enemy team airborne and follow with her Ultimate to deal damage while keeping them airborne. She can then use the dash of her 2nd Skill to dodge the incoming damage, or she can choose to use her 1st Skill to deal more damage for a full damage combo.
 
 What is Guinevere’s win rate right now?
 
-50.40% at Mythical Glory over the last 7 days and 52.30% across all ranks over 30 days, as of 26 December 2026.
+50.69% at Mythical Glory over the last 7 days and 52.37% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Guinevere play?
 
@@ -352,7 +388,7 @@ Fighter, played in the EXP Lane.
 
 Is Guinevere strong in the current meta?
 
-Tier C, #58 of 134 heroes and #17 among fighters. In weighted tournament drafts Guinevere is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 29.4% of matches (banned in 8.4%) and wins 50.4%.
+Tier C, #57 of 134 heroes and #17 among fighters. In weighted tournament drafts Guinevere is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 30.7% of matches (banned in 9.4%) and wins 50.7%.
 
 What is the best build for Guinevere?
 

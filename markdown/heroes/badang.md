@@ -1,6 +1,6 @@
 ---
 title: "Баданг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 45,72% побед, тир C."
+description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 46,10% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/badang.html
 language: ru
 ---
@@ -17,19 +17,19 @@ C
 
 Победы
 
-45,7%
+46,1%
 
 Выбор
 
-1,0%
+1,1%
 
 Баны
 
-5,3%
+5,7%
 
 Мифическая слава, 7 дней
 
--   [**№48**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№46**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№12**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№15**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -61,7 +61,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **50,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ C
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
--   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ C
 
 ## Сборка на Баданга
 
-Сборка 1стандартСборка 2против лечения, вампиризмСборка 3живучесть, контроль
+Сборка 1стандартСборка 2против лечения, вампиризмСборка 3живучесть, контрольСборка 4помощь команде
 
 ### Опыт · стандарт
 
-11 040 золота · патч 2.2.38
+11 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -124,7 +124,7 @@ C
 
 ### Опыт · против лечения, вампиризм
 
-11 180 золота · патч 2.2.38
+11 180 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
@@ -160,7 +160,7 @@ C
 
 ### Опыт · живучесть, контроль
 
-11 160 золота · патч 2.2.38
+11 160 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -194,6 +194,42 @@ C
 
 Вспышка
 
+### Роум · помощь команде
+
+10 980 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
 ## Как играть за Баданга
 
 ### Комбо Баданга
@@ -218,11 +254,11 @@ C
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 48,3% до 50,0%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 48,1% до 49,9%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **48,3**10–12 мин
-2.  **49,6**12–14 мин
-3.  **50,0**14–16 мин
+1.  **48,1**10–12 мин
+2.  **49,4**12–14 мин
+3.  **49,8**14–16 мин
 4.  **49,9**16–18 мин
 5.  **49,6**18–20 мин
 6.  **49,4**20+ мин
@@ -289,7 +325,7 @@ C
 
 ### Кто контрит Баданга
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ### С кем Баданг выигрывает чаще
 
@@ -354,15 +390,15 @@ C
 
 Кто контрит Баданга в MLBB?
 
-За последние 30 дней Баданга чаще всего обыгрывают Фанни, Сан, Зилонг, Хаябуса и Джой.
+За последние 30 дней Баданга чаще всего обыгрывают Фанни, Сан, Зилонг, Хаябуса и Пополь и Купа.
 
 Как играть за Баданга?
 
-В первую очередь качайте «Кулачный ветер», ульт берите, как только доступен. Сила ровная всю игру, от 48,3% до 50,0%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке, когда враги кучно, заприте нескольких барьером второго навыка и ультом раз за разом вбивайте в него. Продолжайте первым и атаками.
+В первую очередь качайте «Кулачный ветер», ульт берите, как только доступен. Сила ровная всю игру, от 48,1% до 49,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке, когда враги кучно, заприте нескольких барьером второго навыка и ультом раз за разом вбивайте в него. Продолжайте первым и атаками.
 
 Какой процент побед у Баданга сейчас?
 
-45,72% в Мифической славе за последние 7 дней и 50,07% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+46,10% в Мифической славе за последние 7 дней и 50,08% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Баданга?
 
@@ -370,7 +406,7 @@ C
 
 Стоит ли брать Баданга в текущей мете?
 
-Тир C, 48-е место из 134 героев и 12-е среди бойцов. По взвешенной статистике турниров Баданга берут или банят в 11,3% игр; в Мифической славе за 7 дней герой попадает в драфт 15,4% матчей (бан 5,3%) и выигрывает 45,7%.
+Тир C, 46-е место из 134 героев и 12-е среди бойцов. По взвешенной статистике турниров Баданга берут или банят в 11,3% игр; в Мифической славе за 7 дней герой попадает в драфт 16,2% матчей (бан 5,7%) и выигрывает 46,1%.
 
 Какая сборка на Баданга лучшая?
 

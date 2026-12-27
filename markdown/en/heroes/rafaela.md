@@ -1,6 +1,6 @@
 ---
 title: "Rafaela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.39% win rate, tier B."
+description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.71% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/rafaela.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-53.4%
+53.7%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-9.4%
+9.3%
 
 Mythical Glory, 7 days
 
--   [**#32**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#8**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#33**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#9**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 -   [**#8**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.7%**![](/images/ranks/Epic.webp)Epic
-2.  **54.8%**![](/images/ranks/Legend.webp)Legend
+1.  **55.8%**![](/images/ranks/Epic.webp)Epic
+2.  **54.9%**![](/images/ranks/Legend.webp)Legend
 3.  **54.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **54.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **54.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Rafaela[All counters](https://boostmlbb.ru/#draft)
@@ -88,7 +88,7 @@ Build 1standardBuild 2EncourageBuild 3anti healing, durability
 
 ### Roam · standard
 
-10,900 gold · patch 2.2.38
+10,900 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ Sprint
 
 ### Roam · Encourage
 
-11,030 gold · patch 2.2.38
+11,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Roam · anti healing, durability
 
-10,650 gold · patch 2.2.38
+10,650 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -215,14 +215,14 @@ Use 1st Skill to poke enemiesand 2nd to heal and create distance.
 
 ### When strongest
 
-Stronger early: 56.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 57.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **56.0**10–12 min
-2.  **55.4**12–14 min
-3.  **54.4**14–16 min
-4.  **53.3**16–18 min
-5.  **53.0**18–20 min
-6.  **51.9**20+ min
+1.  **57.5**10–12 min
+2.  **56.5**12–14 min
+3.  **55.4**14–16 min
+4.  **53.9**16–18 min
+5.  **53.4**18–20 min
+6.  **52.0**20+ min
 
 ### Level-up priority
 
@@ -410,19 +410,19 @@ Over the last 30 days the toughest opponents are Natalia, Valir, Marcel, Hylos a
 
 How do you play Rafaela?
 
-Level "Light of Retribution" first and take the ultimate whenever it is available. Stronger early: 56.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use 1st Skill to slow enemies,then her Ultimate for Control Effect,then use the 2nd Skill to restore allies' HP.
+Level "Light of Retribution" first and take the ultimate whenever it is available. Stronger early: 57.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use 1st Skill to slow enemies,then her Ultimate for Control Effect,then use the 2nd Skill to restore allies' HP.
 
 What is Rafaela’s win rate right now?
 
-53.39% at Mythical Glory over the last 7 days and 54.41% across all ranks over 30 days, as of 26 December 2026.
+53.71% at Mythical Glory over the last 7 days and 54.48% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Rafaela play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (45%) of the hero's picks over 60 days.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (43%) of the hero's picks over 60 days.
 
 Is Rafaela strong in the current meta?
 
-Tier B, #32 of 134 heroes and #6 among supports. In weighted tournament drafts Rafaela is picked or banned in 16.5% of them; at Mythical Glory over 7 days the hero is in the draft of 24.4% of matches (banned in 9.4%) and wins 53.4%.
+Tier B, #33 of 134 heroes and #7 among supports. In weighted tournament drafts Rafaela is picked or banned in 17.0% of them; at Mythical Glory over 7 days the hero is in the draft of 24.0% of matches (banned in 9.3%) and wins 53.7%.
 
 What is the best build for Rafaela?
 

@@ -1,6 +1,6 @@
 ---
 title: "Edith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 48.62% win rate, tier D."
+description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 49.14% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/edith.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.6%
+49.1%
 
 Pick rate
 
@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#71**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#17**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#16**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.5%**![](/images/ranks/Epic.webp)Epic
-2.  **53.6%**![](/images/ranks/Legend.webp)Legend
-3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **53.5%**![](/images/ranks/Legend.webp)Legend
+3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Edith[All counters](https://boostmlbb.ru/#draft)
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Edith build
 
-Build 1standardBuild 2anti burstBuild 3Conceal, pick-off
+Build 1standardBuild 2anti burstBuild 3Conceal, pick-offBuild 4Standard
 
 ### EXP · standard
 
-10,910 gold · patch 2.2.38
+10,910 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -124,7 +124,7 @@ Inspire
 
 ### EXP · anti burst
 
-11,060 gold · patch 2.2.38
+11,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -160,7 +160,7 @@ Inspire
 
 ### Roam · Conceal, pick-off
 
-10,760 gold · patch 2.2.38
+10,760 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -194,6 +194,42 @@ Support
 
 Flicker
 
+### Standard
+
+10,700 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Concussive Blast
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Edith
 
 ### Edith combos
@@ -219,14 +255,14 @@ In the laning phase, use Edith's 2nd Skill to toss the enemy behind her, then us
 
 ### When strongest
 
-Stronger early: 57.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 58.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **57.3**10–12 min
-2.  **55.7**12–14 min
-3.  **54.6**14–16 min
-4.  **52.4**16–18 min
-5.  **52.1**18–20 min
-6.  **50.7**20+ min
+1.  **58.5**10–12 min
+2.  **56.3**12–14 min
+3.  **54.9**14–16 min
+4.  **52.3**16–18 min
+5.  **51.8**18–20 min
+6.  **50.6**20+ min
 
 ### Level-up priority
 
@@ -429,11 +465,11 @@ Over the last 30 days the toughest opponents are Silvanna, Harith, Alice, Farami
 
 How do you play Edith?
 
-Level "Earth Shatter" first and take the ultimate whenever it is available. Stronger early: 57.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Edith's 2nd Skill to toss the enemy behind her, followed by her 1st Skill to knock them airborne then immediately use her Ultimate. Now use Edith's 2nd Skill in human form to immobilize the target, followed by her 1st Skill for more damage, and secure the kill with enhanced Basic Attacks.
+Level "Earth Shatter" first and take the ultimate whenever it is available. Stronger early: 58.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Edith's 2nd Skill to toss the enemy behind her, followed by her 1st Skill to knock them airborne then immediately use her Ultimate. Now use Edith's 2nd Skill in human form to immobilize the target, followed by her 1st Skill for more damage, and secure the kill with enhanced Basic Attacks.
 
 What is Edith’s win rate right now?
 
-48.62% at Mythical Glory over the last 7 days and 53.23% across all ranks over 30 days, as of 26 December 2026.
+49.14% at Mythical Glory over the last 7 days and 53.25% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Edith play?
 
@@ -441,7 +477,7 @@ Tank and marksman, played in the EXP Lane.
 
 Is Edith strong in the current meta?
 
-Tier D, #71 of 134 heroes and #17 among tanks. In weighted tournament drafts Edith is picked or banned in 5.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 48.6%.
+Tier D, #71 of 134 heroes and #16 among tanks. In weighted tournament drafts Edith is picked or banned in 5.4% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 49.1%.
 
 What is the best build for Edith?
 

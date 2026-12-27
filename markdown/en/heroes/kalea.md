@@ -1,6 +1,6 @@
 ---
 title: "Kalea MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 57.94% win rate, tier S."
+description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 57.52% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/kalea.html
 language: en
 ---
@@ -17,15 +17,15 @@ S
 
 Win rate
 
-57.9%
+57.5%
 
 Pick rate
 
-1.3%
+1.2%
 
 Ban rate
 
-47.0%
+45.1%
 
 Mythical Glory, 7 days
 
@@ -61,15 +61,15 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.9%**![](/images/ranks/Epic.webp)Epic
-2.  **51.1%**![](/images/ranks/Legend.webp)Legend
-3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **51.0%**![](/images/ranks/Legend.webp)Legend
+3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kalea[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Kalea build
 
-Build 1Encourage, sustainBuild 2Conceal, pick-offBuild 3durabilityBuild 4utility
+Build 1Encourage, sustainBuild 2Conceal, pick-offBuild 3durabilityBuild 4durability, utility
 
 ### Roam · Encourage, sustain
 
-11,240 gold · patch 2.2.38
+11,240 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · Conceal, pick-off
 
-10,860 gold · patch 2.2.38
+10,860 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### EXP · durability
 
-10,870 gold · patch 2.2.38
+10,870 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -194,22 +194,22 @@ Fighter
 
 Vengeance
 
-### Roam · utility
+### Roam · durability, utility
 
-10,690 gold · patch 2.2.38
+10,660 gold · from a previous patch
 
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
 3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20008.webp)
 
-Tank
+Support
 
 -   ![](/images/mlbb/talents/311.webp)
 
@@ -219,9 +219,9 @@ Tank
 
     Pull Yourself Together
 
--   ![](/images/mlbb/talents/331.webp)
+-   ![](/images/mlbb/talents/831.webp)
 
-    Concussive Blast
+    Focusing Mark
 
 
 #### Battle spell
@@ -254,14 +254,14 @@ In teamfights, Kalea should prioritize enemy Mages or Marksmen. Use the first pa
 
 ### When strongest
 
-Stronger early: 54.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.6**10–12 min
-2.  **51.2**12–14 min
+1.  **53.6**10–12 min
+2.  **50.9**12–14 min
 3.  **49.7**14–16 min
-4.  **49.4**16–18 min
-5.  **49.5**18–20 min
-6.  **49.8**20+ min
+4.  **49.5**16–18 min
+5.  **49.7**18–20 min
+6.  **50.0**20+ min
 
 ### Level-up priority
 
@@ -378,11 +378,11 @@ Slightly reduced the cast frequency of her control and mobility skills, and adju
 
 ### Who counters Kalea
 
-[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
+[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 
 ### Who Kalea counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
 
 ### Best teammates for Kalea
 
@@ -459,15 +459,15 @@ With the turbulent waves behind her, the shore came into sight. A child hugging 
 
 Who counters Kalea in MLBB?
 
-Over the last 30 days the toughest opponents are Yve, Fanny, Khufra, Mathilda and Valentina.
+Over the last 30 days the toughest opponents are Fanny, Yve, Khufra, Mathilda and Valentina.
 
 How do you play Kalea?
 
-Level "Tidal Strike" first and take the ultimate whenever it is available. Stronger early: 54.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Kalea should prioritize enemy Mages or Marksmen. Use the first part of her 2nd Skill to dash into an obstacle near the target, then dive down to CC them, and follow up with her Ultimate to slam them into your team. Use her 1st Skill to trigger her Passive, and unload her enhanced Basic Attacks on the target.
+Level "Tidal Strike" first and take the ultimate whenever it is available. Stronger early: 53.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Kalea should prioritize enemy Mages or Marksmen. Use the first part of her 2nd Skill to dash into an obstacle near the target, then dive down to CC them, and follow up with her Ultimate to slam them into your team. Use her 1st Skill to trigger her Passive, and unload her enhanced Basic Attacks on the target.
 
 What is Kalea’s win rate right now?
 
-57.94% at Mythical Glory over the last 7 days and 51.51% across all ranks over 30 days, as of 26 December 2026.
+57.52% at Mythical Glory over the last 7 days and 51.48% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Kalea play?
 
@@ -475,7 +475,7 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #3 of 134 heroes and #2 among fighters. In weighted tournament drafts Kalea is picked or banned in 100.0% of them; at Mythical Glory over 7 days the hero is in the draft of 59.8% of matches (banned in 47.0%) and wins 57.9%.
+Tier S, #3 of 134 heroes and #2 among fighters. In weighted tournament drafts Kalea is picked or banned in 100.0% of them; at Mythical Glory over 7 days the hero is in the draft of 57.2% of matches (banned in 45.1%) and wins 57.5%.
 
 What is the best build for Kalea?
 

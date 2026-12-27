@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 44.70% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 44.30% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.7%
+44.3%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#126**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#125**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#34**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#40**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#28**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.4%**![](/images/ranks/Epic.webp)Epic
-2.  **49.2%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **49.1%**![](/images/ranks/Legend.webp)Legend
+3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Julian[All counters](https://boostmlbb.ru/#draft)
@@ -88,11 +88,11 @@ Mythical Glory, 7 days
 
 ## Julian build
 
-Build 1burstBuild 2standardBuild 3pick-off
+Build 1burstBuild 2standardBuild 3pick-offBuild 4sustain
 
 ### EXP · burst
 
-11,780 gold · patch 2.2.38
+11,780 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -122,7 +122,7 @@ Mage
 
 ### Jungle · standard
 
-11,620 gold · patch 2.2.38
+11,620 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -158,7 +158,7 @@ Retribution
 
 ### Mid · pick-off
 
-11,070 gold · patch 2.2.38
+11,070 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -192,6 +192,42 @@ Mage
 
 Flicker
 
+### EXP · sustain
+
+10,850 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20190.webp)
+
+Vengeance
+
 ## How to play Julian
 
 ### Julian combos
@@ -215,14 +251,14 @@ In the laning phase, Julian can use his 2nd Skill to close in on the enemy, and 
 
 ### When strongest
 
-Even through the game, from 46.9% to 49.9%. Pick fights by your items rather than the clock.
+Even through the game, from 46.6% to 49.4%. Pick fights by your items rather than the clock.
 
-1.  **49.9**10–12 min
-2.  **48.1**12–14 min
-3.  **46.9**14–16 min
-4.  **48.2**16–18 min
-5.  **48.9**18–20 min
-6.  **49.6**20+ min
+1.  **49.3**10–12 min
+2.  **47.4**12–14 min
+3.  **46.6**14–16 min
+4.  **47.9**16–18 min
+5.  **48.6**18–20 min
+6.  **49.4**20+ min
 
 ### Level-up priority
 
@@ -409,11 +445,11 @@ Over the last 30 days the toughest opponents are Faramis, Esmeralda, Phoveus, Al
 
 How do you play Julian?
 
-Level "Scythe" first and take the ultimate whenever it is available. Even through the game, from 46.9% to 49.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Julian can slow the enemy with his 1st Skill before dashing into the enemy battle formation with his 2nd Skill. Then use his enhanced 3rd Skill for area CC.
+Level "Scythe" first and take the ultimate whenever it is available. Even through the game, from 46.6% to 49.4%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Julian can slow the enemy with his 1st Skill before dashing into the enemy battle formation with his 2nd Skill. Then use his enhanced 3rd Skill for area CC.
 
 What is Julian’s win rate right now?
 
-44.70% at Mythical Glory over the last 7 days and 49.36% across all ranks over 30 days, as of 26 December 2026.
+44.30% at Mythical Glory over the last 7 days and 49.33% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Julian play?
 
@@ -421,7 +457,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Julian strong in the current meta?
 
-Tier D, #126 of 134 heroes and #40 among fighters. In weighted tournament drafts Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.1%) and wins 44.7%.
+Tier D, #125 of 134 heroes and #40 among fighters. In weighted tournament drafts Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.1%) and wins 44.3%.
 
 What is the best build for Julian?
 

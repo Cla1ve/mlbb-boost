@@ -1,6 +1,6 @@
 ---
 title: "Алукард MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 47,65% побед, тир D."
+description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 48,27% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alucard.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,6%
+48,3%
 
 Выбор
 
@@ -25,13 +25,13 @@ D
 
 Баны
 
-0,2%
+0,1%
 
 Мифическая слава, 7 дней
 
--   [**№97**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№99**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№26**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№31**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№32**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -64,14 +64,14 @@ D
 1.  **49,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Алукарда[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
@@ -85,11 +85,11 @@ D
 
 ## Сборка на Алукарда
 
-Сборка 1взрывной уронСборка 2вампиризмСборка 3живучесть
+Сборка 1взрывной уронСборка 2вампиризмСборка 3живучестьСборка 4стандарт
 
 ### Лес · взрывной урон
 
-12 230 золота · патч 2.2.38
+12 230 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -125,7 +125,7 @@ D
 
 ### Лес · вампиризм
 
-12 470 золота · патч 2.2.38
+12 470 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -161,7 +161,7 @@ D
 
 ### Опыт · живучесть
 
-11 590 золота · патч 2.2.38
+11 590 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -195,6 +195,42 @@ D
 
 Месть
 
+### Лес · стандарт
+
+11 830 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Временное правление
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
 ## Как играть за Алукарда
 
 ### Комбо Алукарда
@@ -222,14 +258,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 51,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 51,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,8**10–12 мин
-2.  **49,6**12–14 мин
+1.  **47,2**10–12 мин
+2.  **49,8**12–14 мин
 3.  **50,5**14–16 мин
-4.  **51,1**16–18 мин
+4.  **50,9**16–18 мин
 5.  **51,5**18–20 мин
-6.  **51,6**20+ мин
+6.  **51,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -297,7 +333,7 @@ D
 
 ### Кто контрит Алукарда
 
-[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Кого контрит Алукард
 
@@ -352,15 +388,15 @@ D
 
 Кто контрит Алукарда в MLBB?
 
-За последние 30 дней Алукарда чаще всего обыгрывают Матильда, Наталья, Сан, Сабер и Харит.
+За последние 30 дней Алукарда чаще всего обыгрывают Матильда, Сан, Наталья, Сабер и Харит.
 
 Как играть за Алукарда?
 
-В первую очередь качайте «Круговой удар», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 51,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом усильте вампиризм и отметьте врагов, чередуйте первый и второй навыки с атаками и повторным ультом добивайте.
+В первую очередь качайте «Круговой удар», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 51,7%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом усильте вампиризм и отметьте врагов, чередуйте первый и второй навыки с атаками и повторным ультом добивайте.
 
 Какой процент побед у Алукарда сейчас?
 
-47,65% в Мифической славе за последние 7 дней и 49,46% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+48,27% в Мифической славе за последние 7 дней и 49,47% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Алукарда?
 
@@ -368,7 +404,7 @@ D
 
 Стоит ли брать Алукарда в текущей мете?
 
-Тир D, 97-е место из 134 героев и 31-е среди бойцов. По взвешенной статистике турниров Алукарда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,2%) и выигрывает 47,6%.
+Тир D, 99-е место из 134 героев и 32-е среди бойцов. По взвешенной статистике турниров Алукарда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,1%) и выигрывает 48,3%.
 
 Какая сборка на Алукарда лучшая?
 

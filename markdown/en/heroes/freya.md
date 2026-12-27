@@ -1,6 +1,6 @@
 ---
 title: "Freya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 57.82% win rate, tier S."
+description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 57.60% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/freya.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-57.8%
+57.6%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-55.0%
+51.6%
 
 Mythical Glory, 7 days
 
@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **47.6%**![](/images/ranks/Epic.webp)Epic
+1.  **47.5%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
-3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **50.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Freya[All counters](https://boostmlbb.ru/#draft)
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Freya build
 
-Build 1standardBuild 2standardBuild 3anti burst, burst
+Build 1standardBuild 2standardBuild 3anti burst, burstBuild 4standard
 
 ### EXP · standard
 
-11,430 gold · patch 2.2.38
+11,430 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
@@ -123,7 +123,7 @@ Vengeance
 
 ### Jungle · standard
 
-12,210 gold · patch 2.2.38
+12,210 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ Retribution
 
 ### EXP · anti burst, burst
 
-11,050 gold · patch 2.2.38
+11,050 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
@@ -193,6 +193,42 @@ Fighter
 
 Vengeance
 
+### EXP · standard
+
+13,430 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Swift
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Freya
 
 ### Freya combos
@@ -220,14 +256,14 @@ Use Freya's 1st Skill to close the gap on enemies and knock them Airborne while 
 
 ### When strongest
 
-Stronger early: 58.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.4**10–12 min
-2.  **52.7**12–14 min
-3.  **49.9**14–16 min
-4.  **49.3**16–18 min
-5.  **48.7**18–20 min
-6.  **49.4**20+ min
+1.  **56.4**10–12 min
+2.  **51.4**12–14 min
+3.  **49.1**14–16 min
+4.  **48.8**16–18 min
+5.  **48.3**18–20 min
+6.  **49.3**20+ min
 
 ### Level-up priority
 
@@ -432,11 +468,11 @@ Over the last 30 days the toughest opponents are Masha, Yve, Lolita, Ling and Ha
 
 How do you play Freya?
 
-Level "Valkyrie Slash" first and take the ultimate whenever it is available. Stronger early: 58.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use Freya's Ultimate to dive the enemy backline and start dealing Splash Damage. Use her 1st Skill to CC enemies and shield herself, then alternate between her 2nd Skill and AoE Basic Attacks to bring them down.
+Level "Valkyrie Slash" first and take the ultimate whenever it is available. Stronger early: 56.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Use Freya's Ultimate to dive the enemy backline and start dealing Splash Damage. Use her 1st Skill to CC enemies and shield herself, then alternate between her 2nd Skill and AoE Basic Attacks to bring them down.
 
 What is Freya’s win rate right now?
 
-57.82% at Mythical Glory over the last 7 days and 50.81% across all ranks over 30 days, as of 26 December 2026.
+57.60% at Mythical Glory over the last 7 days and 50.77% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Freya play?
 
@@ -444,7 +480,7 @@ Fighter, played in the EXP Lane or in the jungle. In professional games the hero
 
 Is Freya strong in the current meta?
 
-Tier S, #1 of 134 heroes and #1 among fighters. In weighted tournament drafts Freya is picked or banned in 99.5% of them; at Mythical Glory over 7 days the hero is in the draft of 70.9% of matches (banned in 55.0%) and wins 57.8%.
+Tier S, #1 of 134 heroes and #1 among fighters. In weighted tournament drafts Freya is picked or banned in 99.5% of them; at Mythical Glory over 7 days the hero is in the draft of 67.2% of matches (banned in 51.6%) and wins 57.6%.
 
 What is the best build for Freya?
 

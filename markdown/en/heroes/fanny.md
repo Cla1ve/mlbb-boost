@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 55.80% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 54.24% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -17,19 +17,19 @@ A
 
 Win rate
 
-55.8%
+54.2%
 
 Pick rate
 
-1.1%
+1.0%
 
 Ban rate
 
-9.4%
+8.0%
 
 Mythical Glory, 7 days
 
--   [**#14**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#15**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#2**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **43.7%**![](/images/ranks/Epic.webp)Epic
-2.  **44.2%**![](/images/ranks/Legend.webp)Legend
-3.  **42.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **42.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **42.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **44.1%**![](/images/ranks/Legend.webp)Legend
+3.  **42.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **42.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **42.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
 
@@ -87,11 +87,11 @@ Mythical Glory, 7 days
 
 ## Fanny build
 
-Build 1standardBuild 2durability, sustainBuild 3early game
+Build 1standardBuild 2durability, sustainBuild 3early gameBuild 4standard
 
 ### Jungle · standard
 
-11,110 gold · patch 2.2.38
+11,110 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -127,7 +127,7 @@ Retribution
 
 ### Jungle · durability, sustain
 
-11,320 gold · patch 2.2.38
+11,320 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -163,7 +163,7 @@ Retribution
 
 ### Jungle · early game
 
-11,270 gold · patch 2.2.38
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -197,6 +197,42 @@ Assassin
 
 Retribution
 
+### Jungle · standard
+
+10,640 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Fanny
 
 ### Fanny combos
@@ -219,14 +255,14 @@ In the laning phase, use Fanny's 2nd Skill at walls to quickly maneuver around a
 
 ### When strongest
 
-Stronger late: 47.3% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 47.6% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **35.1**10–12 min
-2.  **40.7**12–14 min
-3.  **42.8**14–16 min
-4.  **46.0**16–18 min
-5.  **46.4**18–20 min
-6.  **47.3**20+ min
+1.  **36.3**10–12 min
+2.  **41.7**12–14 min
+3.  **43.6**14–16 min
+4.  **46.4**16–18 min
+5.  **46.8**18–20 min
+6.  **47.6**20+ min
 
 ### Level-up priority
 
@@ -337,11 +373,11 @@ Over the last 30 days the toughest opponents are Granger, Gloo, Yve, Clint and A
 
 How do you play Fanny?
 
-Level "Steel Cable" first and take the ultimate whenever it is available. Stronger late: 47.3% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Fanny's 2nd Skill repeatedly to move around and use her 1st Skill when in the middle of the enemy. Look for low HP enemies to finish off with her Ultimate.
+Level "Steel Cable" first and take the ultimate whenever it is available. Stronger late: 47.6% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Fanny's 2nd Skill repeatedly to move around and use her 1st Skill when in the middle of the enemy. Look for low HP enemies to finish off with her Ultimate.
 
 What is Fanny’s win rate right now?
 
-55.80% at Mythical Glory over the last 7 days and 43.21% across all ranks over 30 days, as of 26 December 2026.
+54.24% at Mythical Glory over the last 7 days and 43.25% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Fanny play?
 
@@ -349,7 +385,7 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier A, #14 of 134 heroes and #2 among assassins. In weighted tournament drafts Fanny is picked or banned in 48.9% of them; at Mythical Glory over 7 days the hero is in the draft of 20.4% of matches (banned in 9.4%) and wins 55.8%.
+Tier A, #15 of 134 heroes and #2 among assassins. In weighted tournament drafts Fanny is picked or banned in 50.4% of them; at Mythical Glory over 7 days the hero is in the draft of 18.4% of matches (banned in 8.0%) and wins 54.2%.
 
 What is the best build for Fanny?
 

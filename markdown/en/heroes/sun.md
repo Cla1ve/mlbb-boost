@@ -1,6 +1,6 @@
 ---
 title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 40.28% win rate, tier D."
+description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 41.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-40.3%
+41.2%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-14.9%
+16.9%
 
 Mythical Glory, 7 days
 
@@ -61,16 +61,16 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.7%**![](/images/ranks/Epic.webp)Epic
-2.  **52.1%**![](/images/ranks/Legend.webp)Legend
-3.  **54.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **52.0%**![](/images/ranks/Legend.webp)Legend
+3.  **54.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Sun[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
--   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Sun build
 
-Build 1standardBuild 2standardBuild 3durability
+Build 1standardBuild 2standardBuild 3durabilityBuild 4standard
 
 ### EXP · standard
 
-10,880 gold · patch 2.2.38
+10,880 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Jungle · standard
 
-11,030 gold · patch 2.2.38
+11,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### EXP · durability
 
-11,130 gold · patch 2.2.38
+11,130 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -194,6 +194,42 @@ Fighter
 
 Vengeance
 
+### Roam · standard
+
+11,170 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Great Dragon Spear](https://boostmlbb.ru/en/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Temporal Reign
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20040.webp)
+
+Sprint
+
 ## How to play Sun
 
 ### Sun combos
@@ -218,14 +254,14 @@ Use Sun's 1st Skill to chip away at enemies, and close the distance once they're
 
 ### When strongest
 
-Stronger late: 56.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 55.5% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **47.1**10–12 min
-2.  **49.9**12–14 min
-3.  **51.4**14–16 min
-4.  **55.2**16–18 min
-5.  **56.3**18–20 min
-6.  **55.5**20+ min
+1.  **46.1**10–12 min
+2.  **49.0**12–14 min
+3.  **50.8**14–16 min
+4.  **54.5**16–18 min
+5.  **55.5**18–20 min
+6.  **54.9**20+ min
 
 ### Level-up priority
 
@@ -351,11 +387,11 @@ We've noticed that roaming Sun takes too many resources away from his teammates,
 
 ### Who counters Sun
 
-[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
 
 ### Who Sun counters
 
-[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)
+[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ### Best teammates for Sun
 
@@ -456,15 +492,15 @@ Sometimes, Sun would still get lost in thought, not realizing whether a few mome
 
 Who counters Sun in MLBB?
 
-Over the last 30 days the toughest opponents are Jawhead, Harley, Layla, Saber and Karrie.
+Over the last 30 days the toughest opponents are Jawhead, Layla, Harley, Saber and Karrie.
 
 How do you play Sun?
 
-Level "Endless Variety" first and take the ultimate whenever it is available. Stronger late: 56.3% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Sun can start with his Ultimate to summon a Doppelganger, and approach the enemy with his 2nd Skill. Finally, he can use his 2nd Skill and Basic Attacks to deal damage.
+Level "Endless Variety" first and take the ultimate whenever it is available. Stronger late: 55.5% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Sun can start with his Ultimate to summon a Doppelganger, and approach the enemy with his 2nd Skill. Finally, he can use his 2nd Skill and Basic Attacks to deal damage.
 
 What is Sun’s win rate right now?
 
-40.28% at Mythical Glory over the last 7 days and 53.09% across all ranks over 30 days, as of 26 December 2026.
+41.16% at Mythical Glory over the last 7 days and 53.01% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Sun play?
 
@@ -472,7 +508,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Sun strong in the current meta?
 
-Tier D, #123 of 134 heroes and #39 among fighters. In weighted tournament drafts Sun is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 20.7% of matches (banned in 14.9%) and wins 40.3%.
+Tier D, #123 of 134 heroes and #39 among fighters. In weighted tournament drafts Sun is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 23.2% of matches (banned in 16.9%) and wins 41.2%.
 
 What is the best build for Sun?
 

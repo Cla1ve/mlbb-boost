@@ -1,6 +1,6 @@
 ---
 title: "Тамуз MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 45,00% побед, тир D."
+description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 45,29% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/thamuz.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,0%
+45,3%
 
 Выбор
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Тамуза
 
-Сборка 1живучестьСборка 2стандартСборка 3стандарт
+Сборка 1живучестьСборка 2стандартСборка 3стандартСборка 4взрывной урон, проникновение
 
 ### Лес · живучесть
 
-11 480 золота · патч 2.2.38
+11 480 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -124,7 +124,7 @@ D
 
 ### Опыт · стандарт
 
-11 480 золота · патч 2.2.38
+11 480 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -160,7 +160,7 @@ D
 
 ### Опыт · стандарт
 
-11 050 золота · патч 2.2.38
+11 050 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -194,6 +194,42 @@ D
 
 Вспышка
 
+### Опыт · взрывной урон, проникновение
+
+12 730 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
 ## Как играть за Тамуза
 
 ### Комбо Тамуза
@@ -221,14 +257,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 50,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 49,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,4**10–12 мин
-2.  **48,2**12–14 мин
-3.  **49,0**14–16 мин
+1.  **46,9**10–12 мин
+2.  **48,0**12–14 мин
+3.  **48,8**14–16 мин
 4.  **49,4**16–18 мин
-5.  **49,9**18–20 мин
-6.  **50,0**20+ мин
+5.  **49,8**18–20 мин
+6.  **49,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -313,7 +349,7 @@ D
 
 ### Кто контрит Тамуза
 
-[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 
 ### Кого контрит Тамуз
 
@@ -374,15 +410,15 @@ D
 
 Кто контрит Тамуза в MLBB?
 
-За последние 30 дней Тамуза чаще всего обыгрывают Алукард, Алиса, Сабер, Одетта и Фарамис.
+За последние 30 дней Тамуза чаще всего обыгрывают Алукард, Алиса, Сабер, Одетта и Дигги.
 
 Как играть за Тамуза?
 
-В первую очередь качайте «Горящие косы», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке первым навыком ускорьтесь и займите позицию, вторым запрыгните в толпу. Ульт, атака и первый, соберите серпы и бейте дальше.
+В первую очередь качайте «Горящие косы», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,9%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке первым навыком ускорьтесь и займите позицию, вторым запрыгните в толпу. Ульт, атака и первый, соберите серпы и бейте дальше.
 
 Какой процент побед у Тамуза сейчас?
 
-45,00% в Мифической славе за последние 7 дней и 48,49% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+45,29% в Мифической славе за последние 7 дней и 48,46% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Тамуза?
 
@@ -390,7 +426,7 @@ D
 
 Стоит ли брать Тамуза в текущей мете?
 
-Тир D, 121-е место из 134 героев и 38-е среди бойцов. По взвешенной статистике турниров Тамуза берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,3%) и выигрывает 45,0%.
+Тир D, 121-е место из 134 героев и 38-е среди бойцов. По взвешенной статистике турниров Тамуза берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 3,7% матчей (бан 0,3%) и выигрывает 45,3%.
 
 Какая сборка на Тамуза лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Tigreal MLBB guide: build, combos and counters | MLBB Boost"
-description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 43.99% win rate, tier D."
+description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 43.88% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/tigreal.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.0%
+43.9%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.6%
+0.7%
 
 Mythical Glory, 7 days
 
@@ -59,8 +59,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.9%**![](/images/ranks/Epic.webp)Epic
-2.  **44.2%**![](/images/ranks/Legend.webp)Legend
+1.  **46.0%**![](/images/ranks/Epic.webp)Epic
+2.  **44.1%**![](/images/ranks/Legend.webp)Legend
 3.  **45.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.2%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Tigreal build
 
@@ -87,7 +87,7 @@ Build 1Encourage, durabilityBuild 2Conceal, pick-offBuild 3anti physical, utilit
 
 ### Roam · Encourage, durability
 
-11,270 gold · patch 2.2.38
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Roam · Conceal, pick-off
 
-11,200 gold · patch 2.2.38
+11,200 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · anti physical, utility
 
-11,080 gold · patch 2.2.38
+11,080 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -216,14 +216,14 @@ In the laning phase, Tigreal can use his 2nd Skill to charge the enemy target an
 
 ### When strongest
 
-Stronger late: 48.0% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 47.8% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **42.3**10–12 min
-2.  **43.9**12–14 min
-3.  **45.4**14–16 min
-4.  **46.4**16–18 min
-5.  **47.1**18–20 min
-6.  **48.0**20+ min
+1.  **41.1**10–12 min
+2.  **43.1**12–14 min
+3.  **44.8**14–16 min
+4.  **46.0**16–18 min
+5.  **46.8**18–20 min
+6.  **47.8**20+ min
 
 ### Level-up priority
 
@@ -365,11 +365,11 @@ Over the last 30 days the toughest opponents are Estes, Franco, Zilong, Alucard 
 
 How do you play Tigreal?
 
-Level "Attack Wave" first and take the ultimate whenever it is available. Stronger late: 48.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Tigreal should cast his 2nd Skill to charge in and then pull the enemy team towards him with his Ultimate. At the end of his CC, cast his 2nd Skill again to extend it, then use his 1st Skill to deal damage.
+Level "Attack Wave" first and take the ultimate whenever it is available. Stronger late: 47.8% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Tigreal should cast his 2nd Skill to charge in and then pull the enemy team towards him with his Ultimate. At the end of his CC, cast his 2nd Skill again to extend it, then use his 1st Skill to deal damage.
 
 What is Tigreal’s win rate right now?
 
-43.99% at Mythical Glory over the last 7 days and 45.19% across all ranks over 30 days, as of 26 December 2026.
+43.88% at Mythical Glory over the last 7 days and 45.15% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Tigreal play?
 
@@ -377,7 +377,7 @@ Tank, played on roam.
 
 Is Tigreal strong in the current meta?
 
-Tier D, #116 of 134 heroes and #24 among tanks. In weighted tournament drafts Tigreal is picked or banned in 2.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 0.6%) and wins 44.0%.
+Tier D, #116 of 134 heroes and #24 among tanks. In weighted tournament drafts Tigreal is picked or banned in 1.9% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.7%) and wins 43.9%.
 
 What is the best build for Tigreal?
 

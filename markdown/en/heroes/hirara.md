@@ -1,6 +1,6 @@
 ---
 title: "Hirara MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 46.73% win rate, tier S."
+description: "Hirara in Mobile Legends: ranked build, skill combos, how to play and who counters Hirara. Assassin, 46.61% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/hirara.html
 language: en
 ---
@@ -17,15 +17,15 @@ S
 
 Win rate
 
-46.7%
+46.6%
 
 Pick rate
 
-1.6%
+1.5%
 
 Ban rate
 
-66.0%
+68.3%
 
 Mythical Glory, 7 days
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.5%**![](/images/ranks/Epic.webp)Epic
-2.  **52.8%**![](/images/ranks/Legend.webp)Legend
-3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **52.9%**![](/images/ranks/Legend.webp)Legend
+3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hirara[All counters](https://boostmlbb.ru/#draft)
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Hirara build
 
-Build 1early gameBuild 2sustainBuild 3burstBuild 4damage
+Build 1early gameBuild 2sustainBuild 3burstBuild 4standard
 
 ### Jungle · early game
 
-11,400 gold · patch 2.2.38
+11,400 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · sustain
 
-11,210 gold · patch 2.2.38
+11,210 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Jungle · burst
 
-12,150 gold · patch 2.2.38
+12,150 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -194,16 +194,16 @@ Assassin
 
 Retribution
 
-### Jungle · damage
+### Jungle · standard
 
-11,950 gold · patch 2.2.38
+12,120 gold · from a previous patch
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
-3.  [_3_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
-4.  [_4_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
-5.  [_5_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
 
 #### Emblem and talents
 
@@ -215,9 +215,9 @@ Assassin
 
     Thrill
 
--   ![](/images/mlbb/talents/122.webp)
+-   ![](/images/mlbb/talents/721.webp)
 
-    Seasoned Hunter
+    Festival of Blood
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -253,14 +253,14 @@ In teamfights, wait for the enemy backline to become isolated and use Hirara's 1
 
 ### When strongest
 
-Stronger early: 54.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 56.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.3**10–12 min
-2.  **52.3**12–14 min
-3.  **50.9**14–16 min
-4.  **49.9**16–18 min
-5.  **49.4**18–20 min
-6.  **49.4**20+ min
+1.  **56.3**10–12 min
+2.  **53.6**12–14 min
+3.  **51.8**14–16 min
+4.  **50.5**16–18 min
+5.  **50.0**18–20 min
+6.  **49.7**20+ min
 
 ### Level-up priority
 
@@ -390,11 +390,11 @@ Over the last 30 days the toughest opponents are Karina, Yin, Sun, Hanzo and Alp
 
 How do you play Hirara?
 
-Level "Meisen-e" first and take the ultimate whenever it is available. Stronger early: 54.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, wait for the enemy backline to become isolated and use Hirara's 1st Skill to dive in. Use a 1st + 2nd Combo Skill to deal damage and apply CC, then follow up with a 2nd + 1st Combo Skill to burst the target down and dash out of the enemy formation. Finally, use her 2nd Skill to deal additional damage.
+Level "Meisen-e" first and take the ultimate whenever it is available. Stronger early: 56.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, wait for the enemy backline to become isolated and use Hirara's 1st Skill to dive in. Use a 1st + 2nd Combo Skill to deal damage and apply CC, then follow up with a 2nd + 1st Combo Skill to burst the target down and dash out of the enemy formation. Finally, use her 2nd Skill to deal additional damage.
 
 What is Hirara’s win rate right now?
 
-46.73% at Mythical Glory over the last 7 days and 51.36% across all ranks over 30 days, as of 26 December 2026.
+46.61% at Mythical Glory over the last 7 days and 51.45% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Hirara play?
 
@@ -402,7 +402,7 @@ Assassin, played in the jungle.
 
 Is Hirara strong in the current meta?
 
-Tier S, #4 of 134 heroes and #1 among assassins. In weighted tournament drafts Hirara is picked or banned in 82.4% of them; at Mythical Glory over 7 days the hero is in the draft of 82.0% of matches (banned in 66.0%) and wins 46.7%.
+Tier S, #4 of 134 heroes and #1 among assassins. In weighted tournament drafts Hirara is picked or banned in 83.4% of them; at Mythical Glory over 7 days the hero is in the draft of 83.4% of matches (banned in 68.3%) and wins 46.6%.
 
 What is the best build for Hirara?
 

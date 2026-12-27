@@ -1,6 +1,6 @@
 ---
 title: "Гатоткача MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 49,63% побед, тир B."
+description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 48,41% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
 ---
@@ -11,13 +11,13 @@ language: ru
 
 # Гатоткача
 
-B
+C
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роум
 
 Победы
 
-49,6%
+48,4%
 
 Выбор
 
@@ -29,10 +29,10 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№42**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№44**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№10**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№13**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№11**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№14**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,16 +62,16 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **45,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **45,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,4%**![](/images/ranks/Mythic.webp)Мифик
+2.  **44,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **44,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Гатоткачу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
+-   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
@@ -81,7 +81,7 @@ B
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Сборка на Гатоткачу
 
@@ -89,7 +89,7 @@ B
 
 ### Опыт · живучесть
 
-10 700 золота · патч 2.2.38
+10 700 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -125,7 +125,7 @@ B
 
 ### Роум · живучесть
 
-11 000 золота · патч 2.2.38
+11 000 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -161,7 +161,7 @@ B
 
 ### Опыт · гибрид
 
-10 800 золота · патч 2.2.38
+10 800 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -218,14 +218,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 48,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 48,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **40,9**10–12 мин
-2.  **44,8**12–14 мин
-3.  **47,2**14–16 мин
-4.  **47,8**16–18 мин
-5.  **48,0**18–20 мин
-6.  **48,4**20+ мин
+1.  **39,6**10–12 мин
+2.  **43,8**12–14 мин
+3.  **46,4**14–16 мин
+4.  **47,2**16–18 мин
+5.  **47,7**18–20 мин
+6.  **48,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -303,7 +303,7 @@ B
 
 ### Кто контрит Гатоткачу
 
-[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### Кого контрит Гатоткача
 
@@ -340,15 +340,15 @@ B
 
 Кто контрит Гатоткачу в MLBB?
 
-За последние 30 дней Гатоткачу чаще всего обыгрывают Одетта, Сабер, Мия, Алукард и Аргус.
+За последние 30 дней Гатоткачу чаще всего обыгрывают Одетта, Мия, Сабер, Алукард и Аргус.
 
 Как играть за Гатоткачу?
 
-В первую очередь качайте «Железный кулак», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 48,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом прыгните в команду врага, вторым спровоцируйте, первым замедлите и добивайте атаками.
+В первую очередь качайте «Железный кулак», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 48,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом прыгните в команду врага, вторым спровоцируйте, первым замедлите и добивайте атаками.
 
 Какой процент побед у Гатоткачи сейчас?
 
-49,63% в Мифической славе за последние 7 дней и 44,98% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+48,41% в Мифической славе за последние 7 дней и 44,93% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Гатоткачи?
 
@@ -356,7 +356,7 @@ B
 
 Стоит ли брать Гатоткачу в текущей мете?
 
-Тир B, 42-е место из 134 героев и 10-е среди танков. По взвешенной статистике турниров Гатоткачу берут или банят в 16,1% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 49,6%.
+Тир C, 44-е место из 134 героев и 11-е среди танков. По взвешенной статистике турниров Гатоткачу берут или банят в 15,2% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 48,4%.
 
 Какая сборка на Гатоткачу лучшая?
 

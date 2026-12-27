@@ -1,6 +1,6 @@
 ---
 title: "Клинт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 49,22% побед, тир A."
+description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 49,12% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/clint.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-49,2%
+49,1%
 
 Выбор
 
@@ -60,8 +60,8 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **49,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
+2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,7 +71,7 @@ A
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
--   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -83,11 +83,11 @@ A
 
 ## Сборка на Клинта
 
-Сборка 1критСборка 2взрывной урон, проникновениеСборка 3против взрывного урона
+Сборка 1критСборка 2взрывной урон, проникновениеСборка 3против взрывного уронаСборка 4гибрид
 
 ### Золото · крит
 
-12 710 золота · патч 2.2.38
+12 710 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
@@ -123,7 +123,7 @@ A
 
 ### Золото · взрывной урон, проникновение
 
-11 690 золота · патч 2.2.38
+11 690 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
@@ -159,7 +159,7 @@ A
 
 ### Золото · против взрывного урона
 
-11 500 золота · патч 2.2.38
+11 500 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
@@ -193,6 +193,42 @@ A
 
 Очищение
 
+### Золото · гибрид
+
+12 070 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Мастер оружий
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Квантовый заряд
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Клинта
 
 ### Комбо Клинта
@@ -219,14 +255,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 58,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 59,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **58,7**10–12 мин
-2.  **52,6**12–14 мин
-3.  **48,0**14–16 мин
-4.  **46,2**16–18 мин
-5.  **46,4**18–20 мин
-6.  **47,3**20+ мин
+1.  **59,1**10–12 мин
+2.  **53,0**12–14 мин
+3.  **48,3**14–16 мин
+4.  **46,5**16–18 мин
+5.  **46,8**18–20 мин
+6.  **47,6**20+ мин
 
 ### Приоритет прокачки
 
@@ -301,7 +337,7 @@ A
 
 ### Кто контрит Клинта
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)
 
 ### Кого контрит Клинт
 
@@ -366,15 +402,15 @@ A
 
 Кто контрит Клинта в MLBB?
 
-За последние 30 дней Клинта чаще всего обыгрывают Лолита, Карина, Белерик, Люнокс и Баксий.
+За последние 30 дней Клинта чаще всего обыгрывают Лолита, Карина, Белерик, Люнокс и Бруно.
 
 Как играть за Клинта?
 
-В первую очередь качайте «Быстрый выигрыш», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке изматывайте издалека ультом и усиленными атаками, а ослабленного добейте связкой: первый навык, атака, второй навык, атака.
+В первую очередь качайте «Быстрый выигрыш», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 59,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке изматывайте издалека ультом и усиленными атаками, а ослабленного добейте связкой: первый навык, атака, второй навык, атака.
 
 Какой процент побед у Клинта сейчас?
 
-49,22% в Мифической славе за последние 7 дней и 50,09% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+49,12% в Мифической славе за последние 7 дней и 50,12% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Клинта?
 
@@ -382,7 +418,7 @@ A
 
 Стоит ли брать Клинта в текущей мете?
 
-Тир A, 17-е место из 134 героев и 3-е среди стрелков. По взвешенной статистике турниров Клинта берут или банят в 46,9% игр; в Мифической славе за 7 дней герой попадает в драфт 13,3% матчей (бан 0,4%) и выигрывает 49,2%.
+Тир A, 17-е место из 134 героев и 3-е среди стрелков. По взвешенной статистике турниров Клинта берут или банят в 46,4% игр; в Мифической славе за 7 дней герой попадает в драфт 12,9% матчей (бан 0,4%) и выигрывает 49,1%.
 
 Какая сборка на Клинта лучшая?
 

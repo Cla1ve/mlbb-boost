@@ -1,6 +1,6 @@
 ---
 title: "Dyrroth MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 46.91% win rate, tier D."
+description: "Dyrroth in Mobile Legends: ranked build, skill combos, how to play and who counters Dyrroth. Fighter, 47.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/dyrroth.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-46.9%
+47.2%
 
 Pick rate
 
-0.3%
+0.4%
 
 Ban rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#85**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#20**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#84**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#19**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#23**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,7 +60,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.9%**![](/images/ranks/Epic.webp)Epic
+1.  **46.8%**![](/images/ranks/Epic.webp)Epic
 2.  **47.2%**![](/images/ranks/Legend.webp)Legend
 3.  **48.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.6%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -88,7 +88,7 @@ Build 1standardBuild 2pick-offBuild 3durability, sustainBuild 4sustain
 
 ### Jungle · standard
 
-10,270 gold · patch 2.2.38
+10,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### EXP · pick-off
 
-11,020 gold · patch 2.2.38
+11,020 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -160,7 +160,7 @@ Petrify
 
 ### EXP · durability, sustain
 
-11,320 gold · patch 2.2.38
+11,320 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -196,7 +196,7 @@ Petrify
 
 ### EXP · sustain
 
-11,320 gold · patch 2.2.38
+11,320 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
@@ -255,14 +255,14 @@ In the laning phase, Dyrroth can use his 2nd Skill to close in on the enemy and 
 
 ### When strongest
 
-Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.0**10–12 min
-2.  **50.9**12–14 min
-3.  **50.1**14–16 min
-4.  **49.1**16–18 min
-5.  **48.3**18–20 min
-6.  **48.4**20+ min
+1.  **51.0**10–12 min
+2.  **49.2**12–14 min
+3.  **48.6**14–16 min
+4.  **47.9**16–18 min
+5.  **47.5**18–20 min
+6.  **47.9**20+ min
 
 ### Level-up priority
 
@@ -441,11 +441,11 @@ Over the last 30 days the toughest opponents are Esmeralda, Uranus, Alice, Bruno
 
 How do you play Dyrroth?
 
-Level "Burst Strike" first and take the ultimate whenever it is available. Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Dyrroth should use his 2nd Skill to close the gap with the enemy, then use his Basic Attacks and 1st Skill to deal damage, and finish off the low HP heroes with his Ultimate.
+Level "Burst Strike" first and take the ultimate whenever it is available. Stronger early: 51.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Dyrroth should use his 2nd Skill to close the gap with the enemy, then use his Basic Attacks and 1st Skill to deal damage, and finish off the low HP heroes with his Ultimate.
 
 What is Dyrroth’s win rate right now?
 
-46.91% at Mythical Glory over the last 7 days and 48.56% across all ranks over 30 days, as of 26 December 2026.
+47.16% at Mythical Glory over the last 7 days and 48.46% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Dyrroth play?
 
@@ -453,7 +453,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Dyrroth strong in the current meta?
 
-Tier D, #85 of 134 heroes and #23 among fighters. In weighted tournament drafts Dyrroth is picked or banned in 1.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.2%) and wins 46.9%.
+Tier D, #84 of 134 heroes and #23 among fighters. In weighted tournament drafts Dyrroth is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.9% of matches (banned in 0.2%) and wins 47.2%.
 
 What is the best build for Dyrroth?
 

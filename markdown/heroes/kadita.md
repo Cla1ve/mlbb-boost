@@ -1,6 +1,6 @@
 ---
 title: "Кадита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кадита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кадиту. Убийца и маг, 51,94% побед, тир D."
+description: "Кадита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кадиту. Убийца и маг, 52,22% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/kadita.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-51,9%
+52,2%
 
 Выбор
 
@@ -25,11 +25,11 @@ D
 
 Баны
 
-1,8%
+1,9%
 
 Мифическая слава, 7 дней
 
--   [**№73**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№74**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№20**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№17**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№18**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
@@ -63,8 +63,8 @@ D
 
 1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кадиту[Все контрпики](https://boostmlbb.ru/#draft)
@@ -85,11 +85,11 @@ D
 
 ## Сборка на Кадиту
 
-Сборка 1ловляСборка 2стандартСборка 3ранний темп
+Сборка 1ловляСборка 2стандартСборка 3ранний темпСборка 4взрывной урон
 
 ### Мид · ловля
 
-12 040 золота · патч 2.2.38
+12 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -125,7 +125,7 @@ D
 
 ### Мид · стандарт
 
-11 650 золота · патч 2.2.38
+11 650 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -161,7 +161,7 @@ D
 
 ### Мид · ранний темп
 
-11 440 золота · патч 2.2.38
+11 440 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
@@ -195,6 +195,36 @@ D
 
 Оцепенение
 
+### Мид · взрывной урон
+
+11 440 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
 ## Как играть за Кадиту
 
 ### Комбо Кадиты
@@ -221,10 +251,10 @@ D
 
 1.  **52,9**10–12 мин
 2.  **52,0**12–14 мин
-3.  **51,4**14–16 мин
-4.  **50,7**16–18 мин
-5.  **49,9**18–20 мин
-6.  **50,2**20+ мин
+3.  **51,3**14–16 мин
+4.  **50,8**16–18 мин
+5.  **50,1**18–20 мин
+6.  **50,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -309,10 +339,6 @@ D
 ### Кто контрит Кадиту
 
 [![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
-
-### Кого контрит Кадита
-
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
 
 ### С кем Кадита выигрывает чаще
 
@@ -419,7 +445,7 @@ D
 
 Какой процент побед у Кадиты сейчас?
 
-51,94% в Мифической славе за последние 7 дней и 50,97% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+52,22% в Мифической славе за последние 7 дней и 50,99% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Кадиты?
 
@@ -427,7 +453,7 @@ D
 
 Стоит ли брать Кадиту в текущей мете?
 
-Тир D, 73-е место из 134 героев и 17-е среди убийц. По взвешенной статистике турниров Кадиту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,9% матчей (бан 1,8%) и выигрывает 51,9%.
+Тир D, 74-е место из 134 героев и 17-е среди убийц. По взвешенной статистике турниров Кадиту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 15,3% матчей (бан 1,9%) и выигрывает 52,2%.
 
 Какая сборка на Кадиту лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Cici MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 45.83% win rate, tier D."
+description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 46.00% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.8%
+46.0%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#74**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#73**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#21**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.8%**![](/images/ranks/Epic.webp)Epic
-2.  **48.4%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+2.  **48.3%**![](/images/ranks/Legend.webp)Legend
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Cici build
 
-Build 1durabilityBuild 2standardBuild 3anti healing, sustain
+Build 1durabilityBuild 2standardBuild 3anti healing, sustainBuild 4standard
 
 ### EXP · durability
 
-10,820 gold · patch 2.2.38
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -123,7 +123,7 @@ Vengeance
 
 ### EXP · standard
 
-11,270 gold · patch 2.2.38
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -159,7 +159,7 @@ Sprint
 
 ### EXP · anti healing, sustain
 
-11,170 gold · patch 2.2.38
+11,170 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -193,6 +193,36 @@ Fighter
 
 Vengeance
 
+### Gold · standard
+
+11,250 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/711.webp)
+
+    Firmness
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
 ## How to play Cici
 
 ### Cici combos
@@ -215,14 +245,14 @@ In the laning phase, use Cici's Basic Attacks to stack some Delight before using
 
 ### When strongest
 
-Stronger late: 50.0% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.2% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **47.5**10–12 min
-2.  **48.6**12–14 min
+1.  **46.3**10–12 min
+2.  **48.1**12–14 min
 3.  **49.2**14–16 min
-4.  **49.3**16–18 min
-5.  **49.7**18–20 min
-6.  **50.0**20+ min
+4.  **49.6**16–18 min
+5.  **50.1**18–20 min
+6.  **50.2**20+ min
 
 ### Level-up priority
 
@@ -466,11 +496,11 @@ Over the last 30 days the toughest opponents are Thamuz, Balmond, Alice, Gloo an
 
 How do you play Cici?
 
-Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Stronger late: 50.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, find two enemy heroes that are close together and toss Cici's Ultimate on one of them, then use her 2nd Skill to jump in and pop her 1st Skill mid-leap to start dealing continuous damage.
+Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Stronger late: 50.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, find two enemy heroes that are close together and toss Cici's Ultimate on one of them, then use her 2nd Skill to jump in and pop her 1st Skill mid-leap to start dealing continuous damage.
 
 What is Cici’s win rate right now?
 
-45.83% at Mythical Glory over the last 7 days and 48.53% across all ranks over 30 days, as of 26 December 2026.
+46.00% at Mythical Glory over the last 7 days and 48.51% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Cici play?
 
@@ -478,7 +508,7 @@ Fighter, played in the EXP Lane. In professional games the hero also goes in the
 
 Is Cici strong in the current meta?
 
-Tier D, #74 of 134 heroes and #21 among fighters. In weighted tournament drafts Cici is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.1%) and wins 45.8%.
+Tier D, #73 of 134 heroes and #21 among fighters. In weighted tournament drafts Cici is picked or banned in 4.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 46.0%.
 
 What is the best build for Cici?
 

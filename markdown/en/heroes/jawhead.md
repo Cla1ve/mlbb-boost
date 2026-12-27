@@ -1,6 +1,6 @@
 ---
 title: "Jawhead MLBB guide: build, combos and counters | MLBB Boost"
-description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 45.72% win rate, tier D."
+description: "Jawhead in Mobile Legends: ranked build, skill combos, how to play and who counters Jawhead. Fighter, 47.18% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/jawhead.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-45.7%
+47.2%
 
 Pick rate
 
-0.1%
+0.2%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#107**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#109**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#35**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#31**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.3%**![](/images/ranks/Epic.webp)Epic
-2.  **49.0%**![](/images/ranks/Legend.webp)Legend
+2.  **49.1%**![](/images/ranks/Legend.webp)Legend
 3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -70,9 +70,9 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
--   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -88,7 +88,7 @@ Build 1Encourage, pick-offBuild 2burst, durabilityBuild 3pick-off
 
 ### Roam · Encourage, pick-off
 
-11,270 gold · patch 2.2.38
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### EXP · burst, durability
 
-11,780 gold · patch 2.2.38
+11,780 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Jungle · pick-off
 
-11,870 gold · patch 2.2.38
+11,870 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -218,14 +218,14 @@ In the laning phase, use Jawhead's 2nd Skill to get close to the enemy, then fol
 
 ### When strongest
 
-Even through the game, from 48.9% to 50.7%. Pick fights by your items rather than the clock.
+Stronger early: 51.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **49.6**10–12 min
-2.  **50.0**12–14 min
-3.  **50.7**14–16 min
-4.  **50.0**16–18 min
-5.  **49.1**18–20 min
-6.  **48.9**20+ min
+1.  **51.5**10–12 min
+2.  **51.2**12–14 min
+3.  **51.5**14–16 min
+4.  **50.6**16–18 min
+5.  **49.8**18–20 min
+6.  **49.6**20+ min
 
 ### Level-up priority
 
@@ -295,7 +295,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Who counters Jawhead
 
-[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
 ### Who Jawhead counters
 
@@ -336,15 +336,15 @@ After ordering their Prototype One to destroy all of the experiment's data, the 
 
 Who counters Jawhead in MLBB?
 
-Over the last 30 days the toughest opponents are Zilong, Nolan, Saber, Arlott and Helcurt.
+Over the last 30 days the toughest opponents are Zilong, Nolan, Helcurt, Arlott and Saber.
 
 How do you play Jawhead?
 
-Level "Smart Missiles" first and take the ultimate whenever it is available. Even through the game, from 48.9% to 50.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Jawhead's 2nd Skill for the Movement Speed and start up his 1st Skill then immediately charge into a target using his Ultimate. Finally, use his 2nd Skill to toss the enemy back.
+Level "Smart Missiles" first and take the ultimate whenever it is available. Stronger early: 51.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Jawhead's 2nd Skill for the Movement Speed and start up his 1st Skill then immediately charge into a target using his Ultimate. Finally, use his 2nd Skill to toss the enemy back.
 
 What is Jawhead’s win rate right now?
 
-45.72% at Mythical Glory over the last 7 days and 48.61% across all ranks over 30 days, as of 26 December 2026.
+47.18% at Mythical Glory over the last 7 days and 48.69% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Jawhead play?
 
@@ -352,7 +352,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Jawhead strong in the current meta?
 
-Tier D, #107 of 134 heroes and #35 among fighters. In weighted tournament drafts Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.1%) and wins 45.7%.
+Tier D, #109 of 134 heroes and #35 among fighters. In weighted tournament drafts Jawhead is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.1%) and wins 47.2%.
 
 What is the best build for Jawhead?
 

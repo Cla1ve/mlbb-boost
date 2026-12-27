@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 57.00% win rate, tier A."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 57.10% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -17,11 +17,11 @@ A
 
 Win rate
 
-57.0%
+57.1%
 
 Pick rate
 
-0.8%
+0.7%
 
 Ban rate
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.7%**![](/images/ranks/Epic.webp)Epic
-2.  **52.8%**![](/images/ranks/Legend.webp)Legend
-3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **52.9%**![](/images/ranks/Legend.webp)Legend
+3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Melissa[All counters](https://boostmlbb.ru/#draft)
@@ -87,7 +87,7 @@ Build 1crit, pokeBuild 2standardBuild 3anti burst
 
 ### Gold · crit, poke
 
-11,180 gold · patch 2.2.38
+11,180 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ Inspire
 
 ### Gold · standard
 
-11,100 gold · patch 2.2.38
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ Purify
 
 ### Gold · anti burst
 
-11,400 gold · patch 2.2.38
+11,400 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -217,14 +217,14 @@ Link the enemy with her 2nd Skill and use Basic Attacks to deal extra damage. Ch
 
 ### When strongest
 
-Stronger late: 54.4% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Even through the game, from 52.3% to 55.2%. Pick fights by your items rather than the clock.
 
-1.  **49.9**10–12 min
-2.  **51.7**12–14 min
-3.  **53.6**14–16 min
-4.  **54.4**16–18 min
-5.  **54.4**18–20 min
-6.  **52.8**20+ min
+1.  **52.3**10–12 min
+2.  **53.5**12–14 min
+3.  **54.8**14–16 min
+4.  **55.2**16–18 min
+5.  **54.6**18–20 min
+6.  **52.6**20+ min
 
 ### Level-up priority
 
@@ -369,7 +369,7 @@ We've optimized her control experience to make chaining Skill 1 and 2 smoother. 
 
 ### Who Melissa counters
 
-[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
+[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
 
 ### Best teammates for Melissa
 
@@ -458,11 +458,11 @@ Over the last 30 days the toughest opponents are Lolita, Joy, Leomord, Alucard a
 
 How do you play Melissa?
 
-Level "Falling!" first and take the ultimate whenever it is available. Stronger late: 54.4% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Link enemies with her 2nd Skill for increased damage. Use 1st Skill to keep them linked and her Ultimate to stop enemies from getting close.
+Level "Falling!" first and take the ultimate whenever it is available. Even through the game, from 52.3% to 55.2%. Pick fights by your items rather than the clock. Teamfight combo: Link enemies with her 2nd Skill for increased damage. Use 1st Skill to keep them linked and her Ultimate to stop enemies from getting close.
 
 What is Melissa’s win rate right now?
 
-57.00% at Mythical Glory over the last 7 days and 52.26% across all ranks over 30 days, as of 26 December 2026.
+57.10% at Mythical Glory over the last 7 days and 52.32% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Melissa play?
 
@@ -470,7 +470,7 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier A, #16 of 134 heroes and #2 among marksmen. In weighted tournament drafts Melissa is picked or banned in 50.4% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 0.7%) and wins 57.0%.
+Tier A, #16 of 134 heroes and #2 among marksmen. In weighted tournament drafts Melissa is picked or banned in 51.2% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 0.7%) and wins 57.1%.
 
 What is the best build for Melissa?
 

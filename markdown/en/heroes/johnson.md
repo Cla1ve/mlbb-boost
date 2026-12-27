@@ -1,6 +1,6 @@
 ---
 title: "Johnson MLBB guide: build, combos and counters | MLBB Boost"
-description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 55.35% win rate, tier C."
+description: "Johnson in Mobile Legends: ranked build, skill combos, how to play and who counters Johnson. Tank and support, 53.88% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/johnson.html
 language: en
 ---
@@ -11,13 +11,13 @@ language: en
 
 # Johnson
 
-C
+D
 
 ![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
 
 Win rate
 
-55.4%
+53.9%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-4.7%
+3.8%
 
 Mythical Glory, 7 days
 
--   [**#68**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#15**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#20**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#82**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#23**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.3%**![](/images/ranks/Epic.webp)Epic
-2.  **49.1%**![](/images/ranks/Legend.webp)Legend
-3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
+2.  **48.9%**![](/images/ranks/Legend.webp)Legend
+3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Johnson build
 
-Build 1standardBuild 2Dire Hit, pick-offBuild 3standard
+Build 1standardBuild 2Dire Hit, pick-offBuild 3standardBuild 4standard
 
 ### Roam · standard
 
-10,960 gold · patch 2.2.38
+10,960 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
@@ -124,7 +124,7 @@ Petrify
 
 ### Roam · Dire Hit, pick-off
 
-11,030 gold · patch 2.2.38
+11,030 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -160,7 +160,7 @@ Petrify
 
 ### EXP · standard
 
-10,440 gold · patch 2.2.38
+10,440 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -194,6 +194,42 @@ Tank
 
 Flicker
 
+### Roam · standard
+
+10,200 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20040.webp)
+
+Sprint
+
 ## How to play Johnson
 
 ### Johnson combos
@@ -216,14 +252,14 @@ In the laning phase, use Johnson's 1st Skill to stun enemies, then move in and h
 
 ### When strongest
 
-Stronger late: 51.5% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 51.1% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **45.0**10–12 min
-2.  **48.4**12–14 min
-3.  **51.0**14–16 min
-4.  **51.5**16–18 min
-5.  **51.2**18–20 min
-6.  **50.4**20+ min
+1.  **44.2**10–12 min
+2.  **47.8**12–14 min
+3.  **50.4**14–16 min
+4.  **51.1**16–18 min
+5.  **50.8**18–20 min
+6.  **50.1**20+ min
 
 ### Level-up priority
 
@@ -390,11 +426,11 @@ Over the last 30 days the toughest opponents are Layla, Saber, Zilong, Franco an
 
 How do you play Johnson?
 
-Level "Electromagnetic Waves" first and take the ultimate whenever it is available. Stronger late: 51.5% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Johnson's Ultimate and pick up a teammate before engaging the enemy. Then follow up with his 2nd Skill and 1st Skill to CC the enemy again.
+Level "Electromagnetic Waves" first and take the ultimate whenever it is available. Stronger late: 51.1% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, cast Johnson's Ultimate and pick up a teammate before engaging the enemy. Then follow up with his 2nd Skill and 1st Skill to CC the enemy again.
 
 What is Johnson’s win rate right now?
 
-55.35% at Mythical Glory over the last 7 days and 49.43% across all ranks over 30 days, as of 26 December 2026.
+53.88% at Mythical Glory over the last 7 days and 49.39% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Johnson play?
 
@@ -402,7 +438,7 @@ Tank and support, played on roam.
 
 Is Johnson strong in the current meta?
 
-Tier C, #68 of 134 heroes and #15 among tanks. In weighted tournament drafts Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 4.7%) and wins 55.4%.
+Tier D, #82 of 134 heroes and #17 among tanks. In weighted tournament drafts Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.7% of matches (banned in 3.8%) and wins 53.9%.
 
 What is the best build for Johnson?
 

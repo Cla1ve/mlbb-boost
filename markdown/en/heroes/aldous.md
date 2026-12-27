@@ -1,6 +1,6 @@
 ---
 title: "Aldous MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 54.05% win rate, tier D."
+description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 54.18% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aldous.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-54.0%
+54.2%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#89**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#27**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#85**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#24**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,16 +61,16 @@ Mythical Glory, 7 days
 
 1.  **53.0%**![](/images/ranks/Epic.webp)Epic
 2.  **52.7%**![](/images/ranks/Legend.webp)Legend
-3.  **53.8%**![](/images/ranks/Mythic.webp)Mythic
+3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **52.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aldous[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 -   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Aldous build
 
-Build 1standardBuild 2burst, pick-offBuild 3standardBuild 4durability
+Build 1standardBuild 2burst, pick-offBuild 3standardBuild 4burst, sustain
 
 ### EXP · standard
 
-11,270 gold · patch 2.2.38
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### EXP · burst, pick-off
 
-11,100 gold · patch 2.2.38
+11,100 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Jungle · standard
 
-11,150 gold · patch 2.2.38
+11,150 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -193,30 +193,30 @@ Common
 
 Retribution
 
-### Roam · durability
+### EXP · burst, sustain
 
-10,670 gold · patch 2.2.38
+10,820 gold · from a previous patch
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-6.  [_6_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+3.  [_3_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+4.  [_4_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20008.webp)
+![](/images/mlbb/emblems/20005.webp)
 
-Support
+Assassin
 
 -   ![](/images/mlbb/talents/811.webp)
 
     Agility
 
--   ![](/images/mlbb/talents/821.webp)
+-   ![](/images/mlbb/talents/321.webp)
 
-    Pull Yourself Together
+    Tenacity
 
 -   ![](/images/mlbb/talents/132.webp)
 
@@ -257,12 +257,12 @@ In the laning phase, Use Aldous' 1st Skill to enhance his next Basic Attack, the
 
 Stronger late: 59.2% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **44.1**10–12 min
-2.  **50.2**12–14 min
-3.  **53.8**14–16 min
-4.  **57.8**16–18 min
+1.  **44.2**10–12 min
+2.  **50.3**12–14 min
+3.  **54.1**14–16 min
+4.  **58.0**16–18 min
 5.  **59.2**18–20 min
-6.  **59.1**20+ min
+6.  **59.0**20+ min
 
 ### Level-up priority
 
@@ -369,7 +369,7 @@ Exp Lane heroes need to serve as a primary force in early-game skirmishes. Aldou
 
 ### Who counters Aldous
 
-[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
+[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 
 ### Who Aldous counters
 
@@ -410,7 +410,7 @@ When Aldous awoke from his daze, he found his people's kingdom all gone and the 
 
 Who counters Aldous in MLBB?
 
-Over the last 30 days the toughest opponents are Uranus, Hanzo, Gatotkaca, Helcurt and Sun.
+Over the last 30 days the toughest opponents are Uranus, Hanzo, Helcurt, Gatotkaca and Sun.
 
 How do you play Aldous?
 
@@ -418,7 +418,7 @@ Level "Contract: Soul Steal" first and take the ultimate whenever it is availabl
 
 What is Aldous’s win rate right now?
 
-54.05% at Mythical Glory over the last 7 days and 53.00% across all ranks over 30 days, as of 26 December 2026.
+54.18% at Mythical Glory over the last 7 days and 52.98% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Aldous play?
 
@@ -426,7 +426,7 @@ Fighter, played in the EXP Lane.
 
 Is Aldous strong in the current meta?
 
-Tier D, #89 of 134 heroes and #27 among fighters. In weighted tournament drafts Aldous is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.3%) and wins 54.0%.
+Tier D, #85 of 134 heroes and #24 among fighters. In weighted tournament drafts Aldous is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.3%) and wins 54.2%.
 
 What is the best build for Aldous?
 

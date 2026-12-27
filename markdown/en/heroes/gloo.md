@@ -1,6 +1,6 @@
 ---
 title: "Gloo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 50.21% win rate, tier C."
+description: "Gloo in Mobile Legends: ranked build, skill combos, how to play and who counters Gloo. Tank, 49.88% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/gloo.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-50.2%
+49.9%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-4.0%
+4.4%
 
 Mythical Glory, 7 days
 
 -   [**#67**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#14**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#13**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#19**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **53.5%**![](/images/ranks/Epic.webp)Epic
 2.  **51.7%**![](/images/ranks/Legend.webp)Legend
-3.  **53.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gloo[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## Gloo build
 
@@ -88,7 +88,7 @@ Build 1standardBuild 2Encourage, durabilityBuild 3anti physical
 
 ### EXP · standard
 
-10,830 gold · patch 2.2.38
+10,830 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · Encourage, durability
 
-11,140 gold · patch 2.2.38
+11,140 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -160,7 +160,7 @@ Flameshot
 
 ### EXP · anti physical
 
-11,070 gold · patch 2.2.38
+11,070 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -220,13 +220,13 @@ In the laning phase, Gloo should use his 1st Skill to attack the target enemy an
 
 ### When strongest
 
-Even through the game, from 49.5% to 52.4%. Pick fights by your items rather than the clock.
+Even through the game, from 50.2% to 52.7%. Pick fights by your items rather than the clock.
 
-1.  **49.5**10–12 min
-2.  **51.4**12–14 min
-3.  **52.4**14–16 min
-4.  **51.9**16–18 min
-5.  **51.7**18–20 min
+1.  **50.2**10–12 min
+2.  **51.8**12–14 min
+3.  **52.7**14–16 min
+4.  **52.2**16–18 min
+5.  **51.8**18–20 min
 6.  **51.2**20+ min
 
 ### Level-up priority
@@ -411,11 +411,11 @@ Over the last 30 days the toughest opponents are Aamon, Johnson, Jawhead, Yin an
 
 How do you play Gloo?
 
-Level "Slam, Slam" first and take the ultimate whenever it is available. Even through the game, from 49.5% to 52.4%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Gloo can use his 1st + 2nd skill combo to close in on the enemy and immobilize them. Then his 1st Skill and Ultimate to add more Sticky stacks to enemy heroes, and attach himself with his Ultimate to the enemy hero with max Sticky stacks. Once ready, Gloo can use the combo to deal damage and move the host out of position. Finally, he can use the refreshed 1st Skill and his Basic Attacks to finish off the host.
+Level "Slam, Slam" first and take the ultimate whenever it is available. Even through the game, from 50.2% to 52.7%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Gloo can use his 1st + 2nd skill combo to close in on the enemy and immobilize them. Then his 1st Skill and Ultimate to add more Sticky stacks to enemy heroes, and attach himself with his Ultimate to the enemy hero with max Sticky stacks. Once ready, Gloo can use the combo to deal damage and move the host out of position. Finally, he can use the refreshed 1st Skill and his Basic Attacks to finish off the host.
 
 What is Gloo’s win rate right now?
 
-50.21% at Mythical Glory over the last 7 days and 51.85% across all ranks over 30 days, as of 26 December 2026.
+49.88% at Mythical Glory over the last 7 days and 51.86% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Gloo play?
 
@@ -423,7 +423,7 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier C, #67 of 134 heroes and #14 among tanks. In weighted tournament drafts Gloo is picked or banned in 11.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.3% of matches (banned in 4.0%) and wins 50.2%.
+Tier C, #67 of 134 heroes and #13 among tanks. In weighted tournament drafts Gloo is picked or banned in 10.4% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 4.4%) and wins 49.9%.
 
 What is the best build for Gloo?
 

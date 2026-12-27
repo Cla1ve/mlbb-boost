@@ -1,6 +1,6 @@
 ---
 title: "Ханаби MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 46,55% побед, тир D."
+description: "Ханаби, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханаби. Стрелок, 45,51% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hanabi.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,5%
+45,5%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№78**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№81**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№14**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -59,9 +59,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,0%**![](/images/ranks/Mythic.webp)Мифик
+1.  **52,9%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -83,11 +83,11 @@ D
 
 ## Сборка на Ханаби
 
-Сборка 1уронСборка 2живучестьСборка 3стандарт
+Сборка 1уронСборка 2живучестьСборка 3стандартСборка 4стандарт
 
 ### Золото · урон
 
-11 100 золота · патч 2.2.38
+11 100 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -123,7 +123,7 @@ D
 
 ### Золото · живучесть
 
-11 060 золота · патч 2.2.38
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -159,7 +159,7 @@ D
 
 ### Золото · стандарт
 
-11 100 золота · патч 2.2.38
+11 100 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -193,6 +193,42 @@ D
 
 Эгида
 
+### Золото · стандарт
+
+11 460 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20012.webp)
+
+Эмблема стрелка
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Проворность
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/1231.webp)
+
+    Точно в цель
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20060.webp)
+
+Эгида
+
 ## Как играть за Ханаби
 
 ### Комбо Ханаби
@@ -218,14 +254,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 56,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 55,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **56,8**10–12 мин
-2.  **54,6**12–14 мин
-3.  **53,9**14–16 мин
-4.  **52,4**16–18 мин
-5.  **50,8**18–20 мин
-6.  **48,2**20+ мин
+1.  **55,6**10–12 мин
+2.  **53,7**12–14 мин
+3.  **53,4**14–16 мин
+4.  **52,0**16–18 мин
+5.  **50,6**18–20 мин
+6.  **48,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -309,7 +345,7 @@ D
 
 ### Кого контрит Ханаби
 
-[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 ### С кем Ханаби выигрывает чаще
 
@@ -396,11 +432,11 @@ D
 
 Как играть за Ханаби?
 
-В первую очередь качайте «Ниндзюцу: свиток души», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните со второго навыка, чтобы замедлить, затем обездвижьте ультом и стреляйте. Первый навык используйте для урона и живучести, отскоки атак доберут остальных.
+В первую очередь качайте «Ниндзюцу: свиток души», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 55,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните со второго навыка, чтобы замедлить, затем обездвижьте ультом и стреляйте. Первый навык используйте для урона и живучести, отскоки атак доберут остальных.
 
 Какой процент побед у Ханаби сейчас?
 
-46,55% в Мифической славе за последние 7 дней и 52,48% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+45,51% в Мифической славе за последние 7 дней и 52,44% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Ханаби?
 
@@ -408,7 +444,7 @@ D
 
 Стоит ли брать Ханаби в текущей мете?
 
-Тир D, 78-е место из 134 героев и 14-е среди стрелков. По взвешенной статистике турниров Ханаби берут или банят в 2,9% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,1%) и выигрывает 46,5%.
+Тир D, 81-е место из 134 героев и 14-е среди стрелков. По взвешенной статистике турниров Ханаби берут или банят в 2,7% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,1%) и выигрывает 45,5%.
 
 Какая сборка на Ханаби лучшая?
 

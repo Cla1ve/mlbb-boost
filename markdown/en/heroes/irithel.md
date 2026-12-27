@@ -1,6 +1,6 @@
 ---
 title: "Irithel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 44.38% win rate, tier D."
+description: "Irithel in Mobile Legends: ranked build, skill combos, how to play and who counters Irithel. Marksman, 45.44% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/irithel.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.4%
+45.4%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#124**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#22**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#115**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#20**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **52.3%**![](/images/ranks/Epic.webp)Epic
 2.  **52.9%**![](/images/ranks/Legend.webp)Legend
-3.  **53.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Irithel[All counters](https://boostmlbb.ru/#draft)
@@ -87,7 +87,7 @@ Build 1critBuild 2anti burstBuild 3control
 
 ### Gold · crit
 
-11,270 gold · patch 2.2.38
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -123,7 +123,7 @@ Sprint
 
 ### Gold · anti burst
 
-11,040 gold · patch 2.2.38
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Gold · control
 
-11,160 gold · patch 2.2.38
+11,160 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -219,14 +219,14 @@ In the laning phase, Irithel should maintain distance from the enemy and use her
 
 ### When strongest
 
-Stronger early: 54.7% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.5% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
 1.  **54.1**10–12 min
-2.  **54.7**12–14 min
-3.  **54.6**14–16 min
-4.  **53.7**16–18 min
-5.  **52.5**18–20 min
-6.  **51.0**20+ min
+2.  **54.5**12–14 min
+3.  **54.4**14–16 min
+4.  **53.4**16–18 min
+5.  **52.3**18–20 min
+6.  **50.7**20+ min
 
 ### Level-up priority
 
@@ -398,11 +398,11 @@ Over the last 30 days the toughest opponents are Wanwan, Yin, Benedetta, Beatrix
 
 How do you play Irithel?
 
-Level "Strafe" first and take the ultimate whenever it is available. Stronger early: 54.7% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Irithel's Ultimate at the start to enhance her Basic Attacks, then use her 1st Skill to reduce the enemies' Defense and use her Basic Attacks to hit multiple enemies. Use her 2nd Skill to slow enemies and prevent them from getting close.
+Level "Strafe" first and take the ultimate whenever it is available. Stronger early: 54.5% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Irithel's Ultimate at the start to enhance her Basic Attacks, then use her 1st Skill to reduce the enemies' Defense and use her Basic Attacks to hit multiple enemies. Use her 2nd Skill to slow enemies and prevent them from getting close.
 
 What is Irithel’s win rate right now?
 
-44.38% at Mythical Glory over the last 7 days and 53.05% across all ranks over 30 days, as of 26 December 2026.
+45.44% at Mythical Glory over the last 7 days and 53.03% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Irithel play?
 
@@ -410,7 +410,7 @@ Marksman, played in the Gold Lane.
 
 Is Irithel strong in the current meta?
 
-Tier D, #124 of 134 heroes and #22 among marksmen. In weighted tournament drafts Irithel is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.0%) and wins 44.4%.
+Tier D, #115 of 134 heroes and #20 among marksmen. In weighted tournament drafts Irithel is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.0%) and wins 45.4%.
 
 What is the best build for Irithel?
 

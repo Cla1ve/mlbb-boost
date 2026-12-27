@@ -1,6 +1,6 @@
 ---
 title: "Kimmy MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 48.23% win rate, tier C."
+description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 48.27% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kimmy.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.2%
+48.3%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#44**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#43**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#6**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#13**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#12**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
 -   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
--   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Kimmy build
 
@@ -89,7 +89,7 @@ Build 1damageBuild 2standardBuild 3durability, control
 
 ### Gold · damage
 
-10,240 gold · patch 2.2.38
+10,240 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -125,7 +125,7 @@ Purify
 
 ### Jungle · standard
 
-10,290 gold · patch 2.2.38
+10,290 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -161,7 +161,7 @@ Retribution
 
 ### Gold · durability, control
 
-10,290 gold · patch 2.2.38
+10,290 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -218,14 +218,14 @@ In the laning phase, Build up Starlium before engaging. Use her 1st Skill to qui
 
 ### When strongest
 
-Stronger early: 55.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **55.8**10–12 min
-2.  **48.4**12–14 min
-3.  **44.7**14–16 min
-4.  **42.6**16–18 min
-5.  **42.8**18–20 min
-6.  **45.1**20+ min
+1.  **55.3**10–12 min
+2.  **48.5**12–14 min
+3.  **44.9**14–16 min
+4.  **42.8**16–18 min
+5.  **43.1**18–20 min
+6.  **45.3**20+ min
 
 ### Level-up priority
 
@@ -296,7 +296,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Kimmy
 
-[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
+[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Who Kimmy counters
 
@@ -359,15 +359,15 @@ New missions awaited on the horizon. Kimmy looked to the sky, knowing that her w
 
 Who counters Kimmy in MLBB?
 
-Over the last 30 days the toughest opponents are Sun, Yin, Hylos, Atlas and Alice.
+Over the last 30 days the toughest opponents are Sun, Yin, Hylos, Atlas and Hanzo.
 
 How do you play Kimmy?
 
-Level "Starlium Beam" first and take the ultimate whenever it is available. Stronger early: 55.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Kimmy can initiate with her Ultimate to group up enemies, then follow up with her 2nd Skill to immobilize them, and finish with her enhanced Basic Attacks for lots of damage. If enemies try to counter by closing in on Kimmy, use her 1st Skill to retreat.
+Level "Starlium Beam" first and take the ultimate whenever it is available. Stronger early: 55.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Kimmy can initiate with her Ultimate to group up enemies, then follow up with her 2nd Skill to immobilize them, and finish with her enhanced Basic Attacks for lots of damage. If enemies try to counter by closing in on Kimmy, use her 1st Skill to retreat.
 
 What is Kimmy’s win rate right now?
 
-48.23% at Mythical Glory over the last 7 days and 47.84% across all ranks over 30 days, as of 26 December 2026.
+48.27% at Mythical Glory over the last 7 days and 47.84% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Kimmy play?
 
@@ -375,7 +375,7 @@ Mage and marksman, played in the Gold Lane or in the Mid Lane.
 
 Is Kimmy strong in the current meta?
 
-Tier C, #44 of 134 heroes and #13 among mages. In weighted tournament drafts Kimmy is picked or banned in 15.4% of them; at Mythical Glory over 7 days the hero is in the draft of 6.7% of matches (banned in 0.3%) and wins 48.2%.
+Tier C, #43 of 134 heroes and #13 among mages. In weighted tournament drafts Kimmy is picked or banned in 14.5% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.3%) and wins 48.3%.
 
 What is the best build for Kimmy?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ruby MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.41% win rate, tier C."
+description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.42% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/ruby.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#63**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#19**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Ruby build
 
-Build 1sustain, controlBuild 2standardBuild 3durability, pick-off
+Build 1sustain, controlBuild 2standardBuild 3durability, pick-offBuild 4Standard
 
 ### EXP · sustain, control
 
-11,480 gold · patch 2.2.38
+11,480 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### EXP · standard
 
-11,430 gold · patch 2.2.38
+11,430 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -159,7 +159,7 @@ Vengeance
 
 ### Roam · durability, pick-off
 
-10,700 gold · patch 2.2.38
+10,700 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -193,6 +193,42 @@ Tank
 
 Flicker
 
+### Standard
+
+11,590 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Ruby
 
 ### Ruby combos
@@ -216,14 +252,14 @@ In the laning phase, Use Ruby's 1st Skill to slow down the enemy, and the dash f
 
 ### When strongest
 
-Stronger early: 54.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.1**10–12 min
-2.  **51.8**12–14 min
-3.  **49.8**14–16 min
-4.  **48.2**16–18 min
-5.  **48.1**18–20 min
-6.  **47.7**20+ min
+1.  **55.3**10–12 min
+2.  **52.4**12–14 min
+3.  **50.4**14–16 min
+4.  **48.5**16–18 min
+5.  **48.6**18–20 min
+6.  **48.0**20+ min
 
 ### Level-up priority
 
@@ -364,11 +400,11 @@ Over the last 30 days the toughest opponents are Gloo, Sun, Karina, Argus and Jo
 
 How do you play Ruby?
 
-Level "Be Good!" first and take the ultimate whenever it is available. Stronger early: 54.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Ruby's 1st Skill to slow the enemy at a distance, and close in with her Passive dash. Then use her 2nd Skill to stun the enemies in range and use her Ultimate to pull back those who try to escape.
+Level "Be Good!" first and take the ultimate whenever it is available. Stronger early: 55.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Ruby's 1st Skill to slow the enemy at a distance, and close in with her Passive dash. Then use her 2nd Skill to stun the enemies in range and use her Ultimate to pull back those who try to escape.
 
 What is Ruby’s win rate right now?
 
-49.41% at Mythical Glory over the last 7 days and 50.01% across all ranks over 30 days, as of 26 December 2026.
+49.42% at Mythical Glory over the last 7 days and 50.07% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Ruby play?
 
@@ -376,7 +412,7 @@ Fighter, played in the EXP Lane.
 
 Is Ruby strong in the current meta?
 
-Tier C, #63 of 134 heroes and #19 among fighters. In weighted tournament drafts Ruby is picked or banned in 5.6% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.2%) and wins 49.4%.
+Tier C, #64 of 134 heroes and #19 among fighters. In weighted tournament drafts Ruby is picked or banned in 5.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.2%) and wins 49.4%.
 
 What is the best build for Ruby?
 

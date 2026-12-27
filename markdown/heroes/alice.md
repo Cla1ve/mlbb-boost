@@ -1,6 +1,6 @@
 ---
 title: "Алиса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алиса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алису. Танк и маг, 49,15% побед, тир A."
+description: "Алиса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алису. Танк и маг, 48,67% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/alice.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-49,1%
+48,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ A
 
 Баны
 
-3,2%
+3,3%
 
 Мифическая слава, 7 дней
 
@@ -63,8 +63,8 @@ A
 
 1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Алису[Все контрпики](https://boostmlbb.ru/#draft)
@@ -85,11 +85,11 @@ A
 
 ## Сборка на Алису
 
-Сборка 1живучесть, вампиризмСборка 2против взрывного урона, взрывной уронСборка 3живучесть, вампиризм
+Сборка 1живучесть, вампиризмСборка 2против взрывного урона, взрывной уронСборка 3живучесть, вампиризмСборка 4стандарт
 
 ### Опыт · живучесть, вампиризм
 
-10 750 золота · патч 2.2.38
+10 750 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -125,7 +125,7 @@ A
 
 ### Опыт · против взрывного урона, взрывной урон
 
-10 780 золота · патч 2.2.38
+10 780 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -161,7 +161,7 @@ A
 
 ### Лес · живучесть, вампиризм
 
-10 800 золота · патч 2.2.38
+10 800 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
@@ -195,6 +195,42 @@ A
 
 Возмездие
 
+### Лес · стандарт
+
+10 780 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
 ## Как играть за Алису
 
 ### Комбо Алисы
@@ -219,14 +255,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 49,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 50,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,6**10–12 мин
-2.  **48,6**12–14 мин
-3.  **49,6**14–16 мин
-4.  **49,4**16–18 мин
-5.  **49,8**18–20 мин
-6.  **49,7**20+ мин
+1.  **47,0**10–12 мин
+2.  **48,4**12–14 мин
+3.  **49,8**14–16 мин
+4.  **49,6**16–18 мин
+5.  **50,0**18–20 мин
+6.  **49,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -309,7 +345,7 @@ A
 
 ### Кого контрит Алиса
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
 ### С кем Алиса выигрывает чаще
 
@@ -382,11 +418,11 @@ A
 
 Как играть за Алису?
 
-В первую очередь качайте «Роковой вальс», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 49,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Первым навыком тревожьте и повторным нажатием прыгните на врага, вторым дайте контроль и продолжайте атаку ультом.
+В первую очередь качайте «Роковой вальс», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 50,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Первым навыком тревожьте и повторным нажатием прыгните на врага, вторым дайте контроль и продолжайте атаку ультом.
 
 Какой процент побед у Алисы сейчас?
 
-49,15% в Мифической славе за последние 7 дней и 50,31% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+48,67% в Мифической славе за последние 7 дней и 50,32% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Алисы?
 
@@ -394,7 +430,7 @@ A
 
 Стоит ли брать Алису в текущей мете?
 
-Тир A, 23-е место из 134 героев и 7-е среди танков. По взвешенной статистике турниров Алису берут или банят в 34,5% игр; в Мифической славе за 7 дней герой попадает в драфт 14,1% матчей (бан 3,2%) и выигрывает 49,1%.
+Тир A, 23-е место из 134 героев и 7-е среди танков. По взвешенной статистике турниров Алису берут или банят в 35,5% игр; в Мифической славе за 7 дней герой попадает в драфт 14,0% матчей (бан 3,3%) и выигрывает 48,7%.
 
 Какая сборка на Алису лучшая?
 

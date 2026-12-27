@@ -1,6 +1,6 @@
 ---
 title: "Нана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 37,43% побед, тир D."
+description: "Нана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нану. Маг, 38,43% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/nana.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-37,4%
+38,4%
 
 Выбор
 
-0,1%
+0,2%
 
 Баны
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,6%**![](/images/ranks/Mythic.webp)Мифик
+2.  **46,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Нану
 
@@ -88,7 +88,7 @@ D
 
 ### Мид · взрывной урон, ловля
 
-12 240 золота · патч 2.2.38
+12 240 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · контроль, перезарядка
 
-12 060 золота · патч 2.2.38
+12 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона
 
-11 770 золота · патч 2.2.38
+11 770 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
@@ -215,13 +215,13 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 46,4% до 48,2%. Выбирайте драки по готовым предметам, а не по минутам.
+Сильнее в долгой игре: после 20-й минуты выигрывает 48,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **46,4**10–12 мин
-2.  **47,1**12–14 мин
-3.  **47,1**14–16 мин
-4.  **47,1**16–18 мин
-5.  **47,4**18–20 мин
+1.  **45,8**10–12 мин
+2.  **46,7**12–14 мин
+3.  **46,7**14–16 мин
+4.  **46,9**16–18 мин
+5.  **47,3**18–20 мин
 6.  **48,2**20+ мин
 
 ### Приоритет прокачки
@@ -393,11 +393,11 @@ D
 
 Как играть за Нану?
 
-В первую очередь качайте «Магический бумеранг», ульт берите, как только доступен. Сила ровная всю игру, от 46,4% до 48,2%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке замедлите вторым, оглушите ультом и добейте первым.
+В первую очередь качайте «Магический бумеранг», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 48,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке замедлите вторым, оглушите ультом и добейте первым.
 
 Какой процент побед у Наны сейчас?
 
-37,43% в Мифической славе за последние 7 дней и 46,89% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+38,43% в Мифической славе за последние 7 дней и 46,86% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Наны?
 
@@ -405,7 +405,7 @@ D
 
 Стоит ли брать Нану в текущей мете?
 
-Тир D, 132-е место из 134 героев и 33-е среди магов. По взвешенной статистике турниров Нану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,6% матчей (бан 0,1%) и выигрывает 37,4%.
+Тир D, 132-е место из 134 героев и 33-е среди магов. По взвешенной статистике турниров Нану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,1%) и выигрывает 38,4%.
 
 Какая сборка на Нану лучшая?
 

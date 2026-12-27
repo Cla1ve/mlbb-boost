@@ -1,6 +1,6 @@
 ---
 title: "Акай MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 46,78% побед, тир D."
+description: "Акай, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Акая. Танк, 47,76% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/akai.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,8%
+47,8%
 
 Выбор
 
@@ -25,13 +25,13 @@ D
 
 Баны
 
-0,3%
+0,2%
 
 Мифическая слава, 7 дней
 
--   [**№104**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№107**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№22**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№29**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№30**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
--   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
+-   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,15 +80,15 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Сборка на Акая
 
-Сборка 1Маскировка, ловляСборка 2Поощрение, живучестьСборка 3живучесть, контроль
+Сборка 1Маскировка, ловляСборка 2Поощрение, живучестьСборка 3живучесть, контрольСборка 4стандарт
 
 ### Роум · Маскировка, ловля
 
-11 310 золота · патч 2.2.38
+11 310 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -124,7 +124,7 @@ D
 
 ### Роум · Поощрение, живучесть
 
-11 600 золота · патч 2.2.38
+11 600 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · живучесть, контроль
 
-11 430 золота · патч 2.2.38
+11 430 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -178,6 +178,42 @@ D
 -   ![](/images/mlbb/talents/711.webp)
 
     Прочность
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · стандарт
+
+11 590 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
 
 -   ![](/images/mlbb/talents/122.webp)
 
@@ -216,14 +252,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 49,5% до 50,8%. Выбирайте драки по готовым предметам, а не по минутам.
+Сильнее в долгой игре: после 20-й минуты выигрывает 51,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **49,6**10–12 мин
-2.  **49,5**12–14 мин
-3.  **50,0**14–16 мин
-4.  **50,0**16–18 мин
-5.  **50,4**18–20 мин
-6.  **50,8**20+ мин
+1.  **49,4**10–12 мин
+2.  **49,2**12–14 мин
+3.  **49,7**14–16 мин
+4.  **49,8**16–18 мин
+5.  **50,3**18–20 мин
+6.  **51,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -317,7 +353,7 @@ D
 
 ### Кто контрит Акая
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 
 ### Кого контрит Акай
 
@@ -438,15 +474,15 @@ D
 
 Кто контрит Акая в MLBB?
 
-За последние 30 дней Акая чаще всего обыгрывают Грейнджер, Харит, Алукард, Сильвана и Беатрис.
+За последние 30 дней Акая чаще всего обыгрывают Грейнджер, Харит, Алукард, Беатрис и Сильвана.
 
 Как играть за Акая?
 
-В первую очередь качайте «Удар телом», ульт берите, как только доступен. Сила ровная всю игру, от 49,5% до 50,8%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке отбросьте первым навыком и вкатитесь в строй врага. Ультом ломайте их расстановку, а после него добавляйте урон вторым.
+В первую очередь качайте «Удар телом», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 51,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке отбросьте первым навыком и вкатитесь в строй врага. Ультом ломайте их расстановку, а после него добавляйте урон вторым.
 
 Какой процент побед у Акая сейчас?
 
-46,78% в Мифической славе за последние 7 дней и 50,25% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+47,76% в Мифической славе за последние 7 дней и 50,25% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Акая?
 
@@ -454,7 +490,7 @@ D
 
 Стоит ли брать Акая в текущей мете?
 
-Тир D, 104-е место из 134 героев и 22-е среди танков. По взвешенной статистике турниров Акая берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,9% матчей (бан 0,3%) и выигрывает 46,8%.
+Тир D, 107-е место из 134 героев и 22-е среди танков. По взвешенной статистике турниров Акая берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,9% матчей (бан 0,2%) и выигрывает 47,8%.
 
 Какая сборка на Акая лучшая?
 

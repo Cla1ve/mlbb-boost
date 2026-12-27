@@ -1,6 +1,6 @@
 ---
 title: "Franco MLBB guide: build, combos and counters | MLBB Boost"
-description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 39.75% win rate, tier D."
+description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 39.44% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/franco.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-39.8%
+39.4%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.6%
+0.7%
 
 Mythical Glory, 7 days
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **43.8%**![](/images/ranks/Epic.webp)Epic
-2.  **43.3%**![](/images/ranks/Legend.webp)Legend
+2.  **43.4%**![](/images/ranks/Legend.webp)Legend
 3.  **43.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **43.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **42.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **42.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Franco[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ## Franco build
 
@@ -88,7 +88,7 @@ Build 1EncourageBuild 2durabilityBuild 3anti physical
 
 ### Roam · Encourage
 
-10,960 gold · patch 2.2.38
+10,960 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · durability
 
-11,220 gold · patch 2.2.38
+11,220 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Roam · anti physical
 
-11,430 gold · patch 2.2.38
+11,430 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -217,14 +217,14 @@ Use 1st Skill to hook the enemy into a bad position. Follow up with 2nd Skill to
 
 ### When strongest
 
-Stronger late: 46.0% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 46.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **41.3**10–12 min
+1.  **41.1**10–12 min
 2.  **42.8**12–14 min
 3.  **42.7**14–16 min
 4.  **43.9**16–18 min
-5.  **44.6**18–20 min
-6.  **46.0**20+ min
+5.  **44.8**18–20 min
+6.  **46.1**20+ min
 
 ### Level-up priority
 
@@ -369,11 +369,11 @@ Over the last 30 days the toughest opponents are Diggie, Fanny, Angela, Floryn a
 
 How do you play Franco?
 
-Level "Iron Hook" first and take the ultimate whenever it is available. Stronger late: 46.0% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Use Flicker to reach key targets for his Ultimate. Follow up with 1st Skill to extend the CC, then 2nd Skill to deal damage and slow.
+Level "Iron Hook" first and take the ultimate whenever it is available. Stronger late: 46.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: Use Flicker to reach key targets for his Ultimate. Follow up with 1st Skill to extend the CC, then 2nd Skill to deal damage and slow.
 
 What is Franco’s win rate right now?
 
-39.75% at Mythical Glory over the last 7 days and 43.07% across all ranks over 30 days, as of 26 December 2026.
+39.44% at Mythical Glory over the last 7 days and 43.14% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Franco play?
 
@@ -381,7 +381,7 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier D, #119 of 134 heroes and #25 among tanks. In weighted tournament drafts Franco is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.6%) and wins 39.8%.
+Tier D, #119 of 134 heroes and #25 among tanks. In weighted tournament drafts Franco is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.7%) and wins 39.4%.
 
 What is the best build for Franco?
 

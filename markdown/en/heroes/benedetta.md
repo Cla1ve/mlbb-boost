@@ -1,6 +1,6 @@
 ---
 title: "Benedetta MLBB guide: build, combos and counters | MLBB Boost"
-description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 52.45% win rate, tier D."
+description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 52.65% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/benedetta.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-52.5%
+52.6%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.8%
+0.7%
 
 Mythical Glory, 7 days
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.5%**![](/images/ranks/Epic.webp)Epic
-2.  **52.1%**![](/images/ranks/Legend.webp)Legend
-3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **52.2%**![](/images/ranks/Legend.webp)Legend
+3.  **51.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Benedetta[All counters](https://boostmlbb.ru/#draft)
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Benedetta build
 
-Build 1standardBuild 2anti physicalBuild 3standard
+Build 1standardBuild 2anti physicalBuild 3standardBuild 4standard
 
 ### EXP · standard
 
-11,800 gold · patch 2.2.38
+11,800 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -124,7 +124,7 @@ Petrify
 
 ### EXP · anti physical
 
-11,140 gold · patch 2.2.38
+11,140 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
@@ -160,7 +160,7 @@ Petrify
 
 ### Jungle · standard
 
-11,090 gold · patch 2.2.38
+11,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -194,6 +194,42 @@ Assassin
 
 Retribution
 
+### EXP · standard
+
+11,060 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
+
 ## How to play Benedetta
 
 ### Benedetta combos
@@ -221,11 +257,11 @@ In the laning phase, gather Sword Intent by holding Benedetta's Basic Attack but
 Stronger early: 56.6% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
 1.  **56.6**10–12 min
-2.  **53.3**12–14 min
+2.  **53.2**12–14 min
 3.  **50.9**14–16 min
-4.  **50.4**16–18 min
-5.  **50.6**18–20 min
-6.  **51.2**20+ min
+4.  **50.5**16–18 min
+5.  **50.8**18–20 min
+6.  **51.5**20+ min
 
 ### Level-up priority
 
@@ -380,7 +416,7 @@ Level "Phantom Slash" first and take the ultimate whenever it is available. Stro
 
 What is Benedetta’s win rate right now?
 
-52.45% at Mythical Glory over the last 7 days and 52.07% across all ranks over 30 days, as of 26 December 2026.
+52.65% at Mythical Glory over the last 7 days and 52.08% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Benedetta play?
 
@@ -388,7 +424,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Benedetta strong in the current meta?
 
-Tier D, #70 of 134 heroes and #20 among fighters. In weighted tournament drafts Benedetta is picked or banned in 3.6% of them; at Mythical Glory over 7 days the hero is in the draft of 8.6% of matches (banned in 0.8%) and wins 52.5%.
+Tier D, #70 of 134 heroes and #20 among fighters. In weighted tournament drafts Benedetta is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 0.7%) and wins 52.6%.
 
 What is the best build for Benedetta?
 

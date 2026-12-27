@@ -1,6 +1,6 @@
 ---
 title: "Лапу-Лапу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 46,33% побед, тир D."
+description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 46,29% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lapu-lapu.html
 language: ru
 ---
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№79**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№77**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№22**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -69,8 +69,8 @@ D
 
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -83,11 +83,11 @@ D
 
 ## Сборка на Лапу-Лапу
 
-Сборка 1вампиризмСборка 2живучестьСборка 3живучесть
+Сборка 1вампиризмСборка 2живучестьСборка 3живучестьСборка 4стандарт
 
 ### Опыт · вампиризм
 
-11 040 золота · патч 2.2.38
+11 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -123,7 +123,7 @@ D
 
 ### Опыт · живучесть
 
-11 060 золота · патч 2.2.38
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -159,7 +159,7 @@ D
 
 ### Лес · живучесть
 
-11 260 золота · патч 2.2.38
+11 260 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -193,6 +193,42 @@ D
 
 Возмездие
 
+### Опыт · стандарт
+
+9 400 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2004.webp)Молот гнева](https://boostmlbb.ru/items/fury-hammer.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Лапу-Лапу
 
 ### Комбо Лапу-Лапу
@@ -218,14 +254,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 54,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 56,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,2**10–12 мин
-2.  **50,8**12–14 мин
-3.  **48,5**14–16 мин
-4.  **46,8**16–18 мин
-5.  **45,9**18–20 мин
-6.  **46,2**20+ мин
+1.  **56,3**10–12 мин
+2.  **52,4**12–14 мин
+3.  **49,6**14–16 мин
+4.  **47,6**16–18 мин
+5.  **46,7**18–20 мин
+6.  **46,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -304,7 +340,7 @@ D
 
 ### Кто контрит Лапу-Лапу
 
-[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
 ### Кого контрит Лапу-Лапу
 
@@ -371,15 +407,15 @@ D
 
 Кто контрит Лапу-Лапу в MLBB?
 
-За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Аргус, Тигрил и Вэйл.
+За последние 30 дней Лапу-Лапу чаще всего обыгрывают Сильвана, Ханаби, Тигрил, Аргус и Вэйл.
 
 Как играть за Лапу-Лапу?
 
-В первую очередь качайте «Клинки правосудия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке первым подточите, вторым подойдите и ультом начните. В стойке с большим мечом снова ульт для взрывного урона, вторым снизьте получаемый урон и первым дайте контроль.
+В первую очередь качайте «Клинки правосудия», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке первым подточите, вторым подойдите и ультом начните. В стойке с большим мечом снова ульт для взрывного урона, вторым снизьте получаемый урон и первым дайте контроль.
 
 Какой процент побед у Лапу-Лапу сейчас?
 
-46,33% в Мифической славе за последние 7 дней и 49,22% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+46,29% в Мифической славе за последние 7 дней и 49,30% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Лапу-Лапу?
 
@@ -387,7 +423,7 @@ D
 
 Стоит ли брать Лапу-Лапу в текущей мете?
 
-Тир D, 79-е место из 134 героев и 22-е среди бойцов. По взвешенной статистике турниров Лапу-Лапу берут или банят в 2,2% игр; в Мифической славе за 7 дней герой попадает в драфт 8,4% матчей (бан 0,2%) и выигрывает 46,3%.
+Тир D, 77-е место из 134 героев и 22-е среди бойцов. По взвешенной статистике турниров Лапу-Лапу берут или банят в 2,8% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 0,2%) и выигрывает 46,3%.
 
 Какая сборка на Лапу-Лапу лучшая?
 

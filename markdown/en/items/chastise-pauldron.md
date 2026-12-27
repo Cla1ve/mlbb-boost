@@ -1,6 +1,6 @@
 ---
 title: "Chastise Pauldron MLBB: 2,100 gold, recipe and effect | MLBB Boost"
-description: "Chastise Pauldron in Mobile Legends: 2,100 gold, +900 HP, +40 Physical Defense. Builds from Ares Belt and Steel Legplates. Built by Carmilla, Belerick and Uranus."
+description: "Chastise Pauldron in Mobile Legends: 2,100 gold, +900 HP, +40 Physical Defense. Builds from Ares Belt and Steel Legplates. Built by Belerick, Carmilla and Uranus."
 canonical: https://boostmlbb.ru/en/items/chastise-pauldron.html
 language: en
 ---
@@ -49,8 +49,8 @@ Parts cost 1,330, assembly adds 770 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/carmilla.webp)Carmilla58.4%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/belerick.webp)Belerick57.0%](https://boostmlbb.ru/en/heroes/belerick.html#build)
+-   [![](/images/heroes/carmilla.webp)Carmilla58.4%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/uranus.webp)Uranus57.7%](https://boostmlbb.ru/en/heroes/uranus.html#build)
 -   [![](/images/heroes/atlas.webp)Atlas55.4%](https://boostmlbb.ru/en/heroes/atlas.html#build)
 -   [![](/images/heroes/minotaur.webp)Minotaur63.1%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
@@ -60,8 +60,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/baxia.webp)Baxia54.5%](https://boostmlbb.ru/en/heroes/baxia.html#build)
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu55.8%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/grock.webp)Grock50.7%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/akai.webp)Akai54.6%](https://boostmlbb.ru/en/heroes/akai.html#build)
 -   [![](/images/heroes/khaleed.webp)Khaleed55.5%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
+-   [![](/images/heroes/akai.webp)Akai54.6%](https://boostmlbb.ru/en/heroes/akai.html#build)
 -   [![](/images/heroes/lolita.webp)Lolita65.7%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 -   [![](/images/heroes/balmond.webp)Balmond50.7%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 
@@ -99,4 +99,4 @@ What does Chastise Pauldron give?
 
 Which heroes build Chastise Pauldron?
 
-It is in the popular ranked builds of 15 heroes, among them Carmilla, Belerick, Uranus, Atlas, Minotaur and Khufra.
+It is in the popular ranked builds of 15 heroes, among them Belerick, Carmilla, Uranus, Atlas, Minotaur and Khufra.

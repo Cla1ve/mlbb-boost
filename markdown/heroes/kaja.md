@@ -1,6 +1,6 @@
 ---
 title: "Кайя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 45,00% побед, тир D."
+description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 45,60% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/kaja.html
 language: ru
 ---
@@ -11,13 +11,13 @@ language: ru
 
 # Кайя
 
-D
+C
 
 ![](/images/mlbb/filters/support.webp)Поддержка![](/images/mlbb/filters/roam.webp)Роум
 
 Победы
 
-45,0%
+45,6%
 
 Выбор
 
@@ -25,12 +25,12 @@ D
 
 Баны
 
-19,9%
+22,6%
 
 Мифическая слава, 7 дней
 
--   [**№75**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№22**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№65**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№18**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кайю[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,15 +79,15 @@ D
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 ## Сборка на Кайю
 
-Сборка 1стандартСборка 2Поощрение, живучестьСборка 3стандарт
+Сборка 1стандартСборка 2Поощрение, живучестьСборка 3стандартСборка 4стандарт
 
 ### Роум · стандарт
 
-11 150 золота · патч 2.2.38
+11 150 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
@@ -123,7 +123,7 @@ D
 
 ### Роум · Поощрение, живучесть
 
-10 950 золота · патч 2.2.38
+10 950 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
@@ -159,7 +159,7 @@ D
 
 ### Роум · стандарт
 
-10 820 золота · патч 2.2.38
+10 820 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -193,6 +193,42 @@ D
 
 Вспышка
 
+### Роум · стандарт
+
+10 920 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Щит валькирии](https://boostmlbb.ru/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Кайю
 
 ### Комбо Кайи
@@ -215,14 +251,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 53,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 54,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,5**10–12 мин
-2.  **51,4**12–14 мин
-3.  **49,0**14–16 мин
-4.  **48,5**16–18 мин
-5.  **48,3**18–20 мин
-6.  **48,4**20+ мин
+1.  **54,4**10–12 мин
+2.  **52,2**12–14 мин
+3.  **49,6**14–16 мин
+4.  **49,1**16–18 мин
+5.  **48,8**18–20 мин
+6.  **48,7**20+ мин
 
 ### Приоритет прокачки
 
@@ -423,11 +459,11 @@ D
 
 Как играть за Кайю?
 
-В первую очередь качайте «Кольцо порядка», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Чтобы начать драку, взлетите вторым навыком и смените позицию за счёт рельефа. Первым замедлите и снизьте урон врагов, сразу ультуйте и дайте команде добить.
+В первую очередь качайте «Кольцо порядка», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Чтобы начать драку, взлетите вторым навыком и смените позицию за счёт рельефа. Первым замедлите и снизьте урон врагов, сразу ультуйте и дайте команде добить.
 
 Какой процент побед у Кайи сейчас?
 
-45,00% в Мифической славе за последние 7 дней и 50,15% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+45,60% в Мифической славе за последние 7 дней и 50,26% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Кайи?
 
@@ -435,7 +471,7 @@ D
 
 Стоит ли брать Кайю в текущей мете?
 
-Тир D, 75-е место из 134 героев и 12-е среди героев поддержки. По взвешенной статистике турниров Кайю берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 27,5% матчей (бан 19,9%) и выигрывает 45,0%.
+Тир C, 65-е место из 134 героев и 10-е среди героев поддержки. По взвешенной статистике турниров Кайю берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 30,8% матчей (бан 22,6%) и выигрывает 45,6%.
 
 Какая сборка на Кайю лучшая?
 

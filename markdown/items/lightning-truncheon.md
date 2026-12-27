@@ -59,9 +59,9 @@ Lightning Truncheon
 -   [![](/images/heroes/kadita.webp)Кадита57,3%](https://boostmlbb.ru/heroes/kadita.html#build)
 -   [![](/images/heroes/gusion.webp)Госсен55,3%](https://boostmlbb.ru/heroes/gusion.html#build)
 -   [![](/images/heroes/faramis.webp)Фарамис58,1%](https://boostmlbb.ru/heroes/faramis.html#build)
--   [![](/images/heroes/change.webp)Чан'Э55,8%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/vexana.webp)Вексана54,2%](https://boostmlbb.ru/heroes/vexana.html#build)
 -   [![](/images/heroes/aurora.webp)Аврора53,4%](https://boostmlbb.ru/heroes/aurora.html#build)
+-   [![](/images/heroes/change.webp)Чан'Э55,8%](https://boostmlbb.ru/heroes/change.html#build)
 -   [![](/images/heroes/nana.webp)Нана51,3%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История

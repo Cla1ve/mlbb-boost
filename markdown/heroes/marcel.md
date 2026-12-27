@@ -1,6 +1,6 @@
 ---
 title: "Марсель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 49,67% побед, тир S."
+description: "Марсель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Марселя. Поддержка, 49,26% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/marcel.html
 language: ru
 ---
@@ -17,15 +17,15 @@ S
 
 Победы
 
-49,7%
+49,3%
 
 Выбор
 
-0,5%
+0,4%
 
 Баны
 
-82,2%
+82,5%
 
 Мифическая слава, 7 дней
 
@@ -59,10 +59,10 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **58,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **59,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **57,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **57,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **58,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **59,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **57,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **57,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **56,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Марселя[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ S
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ S
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 ## Сборка на Марселя
 
@@ -87,7 +87,7 @@ S
 
 ### Роум · Поощрение
 
-10 380 золота · патч 2.2.38
+10 380 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -123,7 +123,7 @@ S
 
 ### Роум · Маскировка, ловля
 
-10 310 золота · патч 2.2.38
+10 310 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -159,7 +159,7 @@ S
 
 ### Роум · против базовых атак, живучесть
 
-10 680 золота · патч 2.2.38
+10 680 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -219,14 +219,14 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 62,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 63,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **62,7**10–12 мин
-2.  **59,8**12–14 мин
-3.  **57,8**14–16 мин
-4.  **55,9**16–18 мин
-5.  **54,2**18–20 мин
-6.  **52,4**20+ мин
+1.  **63,8**10–12 мин
+2.  **60,7**12–14 мин
+3.  **58,4**14–16 мин
+4.  **56,5**16–18 мин
+5.  **54,6**18–20 мин
+6.  **52,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -369,7 +369,7 @@ S
 
 ### Кто контрит Марселя
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ### Кого контрит Марсель
 
@@ -478,15 +478,15 @@ S
 
 Кто контрит Марселя в MLBB?
 
-За последние 30 дней Марселя чаще всего обыгрывают Атлас, Сан, Акай, Белерик и Кадита.
+За последние 30 дней Марселя чаще всего обыгрывают Атлас, Сан, Акай, Белерик и Чип.
 
 Как играть за Марселя?
 
-В первую очередь качайте «Запечатлеть момент», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 62,7%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке нажмите второй навык, потом первый. Забегите в строй врагов, снова нажмите второй, чтобы отскочить и оставить на них первый навык. Когда враги обездвижены, используйте ульт.
+В первую очередь качайте «Запечатлеть момент», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 63,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке нажмите второй навык, потом первый. Забегите в строй врагов, снова нажмите второй, чтобы отскочить и оставить на них первый навык. Когда враги обездвижены, используйте ульт.
 
 Какой процент побед у Марселя сейчас?
 
-49,67% в Мифической славе за последние 7 дней и 57,80% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+49,26% в Мифической славе за последние 7 дней и 57,77% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Марселя?
 
@@ -494,7 +494,7 @@ S
 
 Стоит ли брать Марселя в текущей мете?
 
-Тир S, 2-е место из 134 героев и 1-е среди героев поддержки. По взвешенной статистике турниров Марселя берут или банят в 94,8% игр; в Мифической славе за 7 дней герой попадает в драфт 86,7% матчей (бан 82,2%) и выигрывает 49,7%.
+Тир S, 2-е место из 134 героев и 1-е среди героев поддержки. По взвешенной статистике турниров Марселя берут или банят в 95,1% игр; в Мифической славе за 7 дней герой попадает в драфт 86,8% матчей (бан 82,5%) и выигрывает 49,3%.
 
 Какая сборка на Марселя лучшая?
 

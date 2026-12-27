@@ -1,6 +1,6 @@
 ---
 title: "Natan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 45.43% win rate, tier D."
+description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 46.18% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natan.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.4%
+46.2%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#122**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#21**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#105**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.7%**![](/images/ranks/Epic.webp)Epic
-2.  **53.2%**![](/images/ranks/Legend.webp)Legend
-3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
+2.  **53.3%**![](/images/ranks/Legend.webp)Legend
+3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -87,7 +87,7 @@ Build 1damageBuild 2burst, utilityBuild 3control
 
 ### Gold · damage
 
-11,620 gold · patch 2.2.38
+11,620 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -123,7 +123,7 @@ Aegis
 
 ### Gold · burst, utility
 
-11,720 gold · patch 2.2.38
+11,720 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -159,7 +159,7 @@ Inspire
 
 ### Gold · control
 
-10,530 gold · patch 2.2.38
+10,530 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Feather of Heaven](https://boostmlbb.ru/en/items/feather-of-heaven.html)
@@ -218,14 +218,14 @@ In the laning phase, use Natan's 1st Skill and Basic Attacks to chip away at the
 
 ### When strongest
 
-Stronger early: 61.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 62.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **61.8**10–12 min
-2.  **54.3**12–14 min
-3.  **50.1**14–16 min
-4.  **48.3**16–18 min
-5.  **47.8**18–20 min
-6.  **49.0**20+ min
+1.  **62.5**10–12 min
+2.  **55.1**12–14 min
+3.  **50.9**14–16 min
+4.  **49.0**16–18 min
+5.  **48.4**18–20 min
+6.  **49.3**20+ min
 
 ### Level-up priority
 
@@ -421,11 +421,11 @@ Over the last 30 days the toughest opponents are Sun, Gloo, Zhask, Esmeralda and
 
 How do you play Natan?
 
-Level "Superposition" first and take the ultimate whenever it is available. Stronger early: 61.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, summon a Reverse-Clone with Natan's Ultimate, then use his 2nd Skill followed by his 1st Skill to knockback and damage enemies, and finish with a barrage of Basic Attacks. Depending on the situation, Natan's Ultimate can also be used to chase or escape.
+Level "Superposition" first and take the ultimate whenever it is available. Stronger early: 62.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, summon a Reverse-Clone with Natan's Ultimate, then use his 2nd Skill followed by his 1st Skill to knockback and damage enemies, and finish with a barrage of Basic Attacks. Depending on the situation, Natan's Ultimate can also be used to chase or escape.
 
 What is Natan’s win rate right now?
 
-45.43% at Mythical Glory over the last 7 days and 52.65% across all ranks over 30 days, as of 26 December 2026.
+46.18% at Mythical Glory over the last 7 days and 52.70% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Natan play?
 
@@ -433,7 +433,7 @@ Marksman, played in the Gold Lane.
 
 Is Natan strong in the current meta?
 
-Tier D, #122 of 134 heroes and #21 among marksmen. In weighted tournament drafts Natan is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 0.3%) and wins 45.4%.
+Tier D, #105 of 134 heroes and #18 among marksmen. In weighted tournament drafts Natan is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.3%) and wins 46.2%.
 
 What is the best build for Natan?
 

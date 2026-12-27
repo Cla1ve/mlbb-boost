@@ -1,6 +1,6 @@
 ---
 title: "Инь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 48,60% побед, тир D."
+description: "Инь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иня. Боец и убийца, 48,35% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/yin.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,6%
+48,4%
 
 Выбор
 
@@ -30,9 +30,9 @@ D
 Мифическая слава, 7 дней
 
 -   [**№95**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№25**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№29**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№22**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№24**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№30**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№21**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -85,11 +85,11 @@ D
 
 ## Сборка на Иня
 
-Сборка 1ловляСборка 2взрывной урон, поздняя играСборка 3живучесть
+Сборка 1ловляСборка 2взрывной урон, поздняя играСборка 3живучестьСборка 4вампиризм
 
 ### Лес · ловля
 
-11 950 золота · патч 2.2.38
+11 950 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -125,7 +125,7 @@ D
 
 ### Опыт · взрывной урон, поздняя игра
 
-12 060 золота · патч 2.2.38
+12 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -161,7 +161,7 @@ D
 
 ### Лес · живучесть
 
-11 170 золота · патч 2.2.38
+11 170 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -195,6 +195,42 @@ D
 
 Возмездие
 
+### Опыт · вампиризм
+
+11 170 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+5.  [_5_![](/images/mlbb/items/2207.webp)Шипованная броня](https://boostmlbb.ru/items/blade-armor.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Временное правление
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
 ## Как играть за Иня
 
 ### Комбо Иня
@@ -220,14 +256,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 51,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 50,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **48,2**10–12 мин
-2.  **48,4**12–14 мин
-3.  **48,6**14–16 мин
-4.  **49,5**16–18 мин
-5.  **50,2**18–20 мин
-6.  **51,3**20+ мин
+1.  **46,6**10–12 мин
+2.  **47,1**12–14 мин
+3.  **47,6**14–16 мин
+4.  **48,9**16–18 мин
+5.  **49,6**18–20 мин
+6.  **50,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -307,7 +343,7 @@ D
 
 ### Кого контрит Инь
 
-[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ### С кем Инь выигрывает чаще
 
@@ -414,11 +450,11 @@ D
 
 Как играть за Иня?
 
-В первую очередь качайте «Заряженный удар», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 51,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Первым навыком наберите скорость, вторым подойдите к важной цели, ударьте усиленной атакой и заприте ультом. В форме Лиэ оглушите вторым и добейте первым.
+В первую очередь качайте «Заряженный удар», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 50,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Первым навыком наберите скорость, вторым подойдите к важной цели, ударьте усиленной атакой и заприте ультом. В форме Лиэ оглушите вторым и добейте первым.
 
 Какой процент побед у Иня сейчас?
 
-48,60% в Мифической славе за последние 7 дней и 49,09% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+48,35% в Мифической славе за последние 7 дней и 49,04% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Иня?
 
@@ -426,7 +462,7 @@ D
 
 Стоит ли брать Иня в текущей мете?
 
-Тир D, 95-е место из 134 героев и 29-е среди бойцов. По взвешенной статистике турниров Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,9% матчей (бан 0,3%) и выигрывает 48,6%.
+Тир D, 95-е место из 134 героев и 30-е среди бойцов. По взвешенной статистике турниров Иня берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,3%) и выигрывает 48,4%.
 
 Какая сборка на Иня лучшая?
 

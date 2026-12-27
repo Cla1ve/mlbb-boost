@@ -1,6 +1,6 @@
 ---
 title: "Лолита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 54,94% побед, тир D."
+description: "Лолита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лолиту. Танк и поддержка, 54,11% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lolita.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-54,9%
+54,1%
 
 Выбор
 
@@ -25,11 +25,11 @@ D
 
 Баны
 
-0,4%
+0,3%
 
 Мифическая слава, 7 дней
 
--   [**№109**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№111**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№23**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№33**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **55,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **55,5%**![](/images/ranks/Legend.webp)Легенда
+2.  **55,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **55,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **55,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Сборка на Лолиту
 
@@ -88,7 +88,7 @@ D
 
 ### Роум · Благосклонность, помощь команде
 
-10 420 золота · патч 2.2.38
+10 420 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -124,7 +124,7 @@ D
 
 ### Роум · Маскировка, ловля
 
-10 570 золота · патч 2.2.38
+10 570 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -160,7 +160,7 @@ D
 
 ### Роум · против базовых атак
 
-10 450 золота · патч 2.2.38
+10 450 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -217,14 +217,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 55,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 56,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **55,5**10–12 мин
-2.  **55,2**12–14 мин
-3.  **55,5**14–16 мин
-4.  **54,8**16–18 мин
-5.  **54,1**18–20 мин
-6.  **52,3**20+ мин
+1.  **56,8**10–12 мин
+2.  **56,3**12–14 мин
+3.  **56,3**14–16 мин
+4.  **55,5**16–18 мин
+5.  **54,7**18–20 мин
+6.  **52,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -310,7 +310,7 @@ D
 
 ### Кого контрит Лолита
 
-[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)
+[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)[![](/images/heroes/art/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)
 
 ### С кем Лолита выигрывает чаще
 
@@ -417,11 +417,11 @@ D
 
 Как играть за Лолиту?
 
-В первую очередь качайте «Мощный рывок», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 55,5%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке отразите дальние атаки вторым навыком, влетите первым в гущу врагов, оглушите усиленной атакой и добавьте ульт для урона и контроля. Добивайте вместе с командой.
+В первую очередь качайте «Мощный рывок», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке отразите дальние атаки вторым навыком, влетите первым в гущу врагов, оглушите усиленной атакой и добавьте ульт для урона и контроля. Добивайте вместе с командой.
 
 Какой процент побед у Лолиты сейчас?
 
-54,94% в Мифической славе за последние 7 дней и 54,59% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+54,11% в Мифической славе за последние 7 дней и 54,68% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Лолиты?
 
@@ -429,7 +429,7 @@ D
 
 Стоит ли брать Лолиту в текущей мете?
 
-Тир D, 109-е место из 134 героев и 23-е среди танков. По взвешенной статистике турниров Лолиту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,2% матчей (бан 0,4%) и выигрывает 54,9%.
+Тир D, 111-е место из 134 героев и 23-е среди танков. По взвешенной статистике турниров Лолиту берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,2% матчей (бан 0,3%) и выигрывает 54,1%.
 
 Какая сборка на Лолиту лучшая?
 

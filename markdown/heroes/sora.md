@@ -1,6 +1,6 @@
 ---
 title: "Сора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 48,53% побед, тир A."
+description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 48,70% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/sora.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-48,5%
+48,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ A
 
 Баны
 
-1,7%
+1,8%
 
 Мифическая слава, 7 дней
 
@@ -69,8 +69,8 @@ A
 ### Кто контрит Сору[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
@@ -84,11 +84,11 @@ A
 
 ## Сборка на Сору
 
-Сборка 1стандартСборка 2живучестьСборка 3живучесть
+Сборка 1стандартСборка 2живучестьСборка 3живучестьСборка 4стандарт
 
 ### Опыт · стандарт
 
-10 940 золота · патч 2.2.38
+10 940 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
@@ -124,7 +124,7 @@ A
 
 ### Опыт · живучесть
 
-11 810 золота · патч 2.2.38
+11 810 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
@@ -160,7 +160,7 @@ A
 
 ### Лес · живучесть
 
-11 170 золота · патч 2.2.38
+11 170 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -194,6 +194,42 @@ A
 
 Возмездие
 
+### Роум · стандарт
+
+10 860 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
 ## Как играть за Сору
 
 ### Комбо Соры
@@ -224,14 +260,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 54,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 55,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,9**10–12 мин
-2.  **51,9**12–14 мин
-3.  **50,0**14–16 мин
-4.  **47,6**16–18 мин
-5.  **46,7**18–20 мин
-6.  **46,6**20+ мин
+1.  **55,0**10–12 мин
+2.  **52,0**12–14 мин
+3.  **50,2**14–16 мин
+4.  **47,9**16–18 мин
+5.  **47,1**18–20 мин
+6.  **47,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -353,11 +389,7 @@ A
 
 ### Кто контрит Сору
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
-
-### Кого контрит Сора
-
-[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)
 
 ### С кем Сора выигрывает чаще
 
@@ -440,15 +472,15 @@ A
 
 Кто контрит Сору в MLBB?
 
-За последние 30 дней Сору чаще всего обыгрывают Эстес, Пополь и Купа, Рафаэль, Карина и Гвиневра.
+За последние 30 дней Сору чаще всего обыгрывают Эстес, Рафаэль, Пополь и Купа, Карина и Гвиневра.
 
 Как играть за Сору?
 
-В первую очередь качайте «Раскалывающий удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В середине и конце игры подстраивайтесь под драку: форма грома ныряет в тыл врага, форма потока даёт много контроля и захватывает поле боя.
+В первую очередь качайте «Раскалывающий удар», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 55,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В середине и конце игры подстраивайтесь под драку: форма грома ныряет в тыл врага, форма потока даёт много контроля и захватывает поле боя.
 
 Какой процент побед у Соры сейчас?
 
-48,53% в Мифической славе за последние 7 дней и 49,71% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+48,70% в Мифической славе за последние 7 дней и 49,72% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Соры?
 
@@ -456,7 +488,7 @@ A
 
 Стоит ли брать Сору в текущей мете?
 
-Тир A, 21-е место из 134 героев и 6-е среди бойцов. По взвешенной статистике турниров Сору берут или банят в 38,0% игр; в Мифической славе за 7 дней герой попадает в драфт 15,0% матчей (бан 1,7%) и выигрывает 48,5%.
+Тир A, 21-е место из 134 героев и 6-е среди бойцов. По взвешенной статистике турниров Сору берут или банят в 39,5% игр; в Мифической славе за 7 дней герой попадает в драфт 15,0% матчей (бан 1,8%) и выигрывает 48,7%.
 
 Какая сборка на Сору лучшая?
 

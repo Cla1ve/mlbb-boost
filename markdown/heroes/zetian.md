@@ -1,6 +1,6 @@
 ---
 title: "Цзэтянь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 42,53% побед, тир C."
+description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 43,22% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/zetian.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-42,5%
+43,2%
 
 Выбор
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№54**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№56**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№17**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№15**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -62,9 +62,9 @@ C
 
 1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Цзэтянь[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,15 +80,15 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Цзэтянь
 
-Сборка 1контроль, перезарядкаСборка 2уронСборка 3контроль, помощь команде
+Сборка 1контроль, перезарядкаСборка 2уронСборка 3контроль, помощь командеСборка 4стандарт
 
 ### Мид · контроль, перезарядка
 
-12 040 золота · патч 2.2.38
+12 040 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -124,7 +124,7 @@ C
 
 ### Мид · урон
 
-12 240 золота · патч 2.2.38
+12 240 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -160,7 +160,7 @@ C
 
 ### Мид · контроль, помощь команде
 
-10 820 золота · патч 2.2.38
+10 820 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -194,6 +194,42 @@ C
 
 Очищение
 
+### Мид · стандарт
+
+12 090 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Цзэтянь
 
 ### Комбо Цзэтянь
@@ -217,12 +253,12 @@ C
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 50,3% до 52,1%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 50,4% до 52,3%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **50,3**10–12 мин
-2.  **51,4**12–14 мин
-3.  **52,1**14–16 мин
-4.  **51,6**16–18 мин
+1.  **50,6**10–12 мин
+2.  **51,7**12–14 мин
+3.  **52,3**14–16 мин
+4.  **51,7**16–18 мин
 5.  **50,9**18–20 мин
 6.  **50,4**20+ мин
 
@@ -409,11 +445,11 @@ C
 
 Как играть за Цзэтянь?
 
-В первую очередь качайте «Удар феникса», ульт берите, как только доступен. Сила ровная всю игру, от 50,3% до 52,1%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом ускорьте команду и запустите удар по всей карте, сразу замедлите врагов вторым, чтобы ульт попал. Добавьте первый по площади и снова второй, если враги уходят из зоны.
+В первую очередь качайте «Удар феникса», ульт берите, как только доступен. Сила ровная всю игру, от 50,4% до 52,3%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке ультом ускорьте команду и запустите удар по всей карте, сразу замедлите врагов вторым, чтобы ульт попал. Добавьте первый по площади и снова второй, если враги уходят из зоны.
 
 Какой процент побед у Цзэтянь сейчас?
 
-42,53% в Мифической славе за последние 7 дней и 50,92% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+43,22% в Мифической славе за последние 7 дней и 50,93% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Цзэтянь?
 
@@ -421,7 +457,7 @@ C
 
 Стоит ли брать Цзэтянь в текущей мете?
 
-Тир C, 54-е место из 134 героев и 17-е среди магов. По взвешенной статистике турниров Цзэтянь берут или банят в 9,7% игр; в Мифической славе за 7 дней герой попадает в драфт 9,1% матчей (бан 0,3%) и выигрывает 42,5%.
+Тир C, 56-е место из 134 героев и 17-е среди магов. По взвешенной статистике турниров Цзэтянь берут или банят в 9,1% игр; в Мифической славе за 7 дней герой попадает в драфт 9,7% матчей (бан 0,3%) и выигрывает 43,2%.
 
 Какая сборка на Цзэтянь лучшая?
 

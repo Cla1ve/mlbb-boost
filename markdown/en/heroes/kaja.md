@@ -1,6 +1,6 @@
 ---
 title: "Kaja MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 45.00% win rate, tier D."
+description: "Kaja in Mobile Legends: ranked build, skill combos, how to play and who counters Kaja. Support, 45.60% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kaja.html
 language: en
 ---
@@ -11,13 +11,13 @@ language: en
 
 # Kaja
 
-D
+C
 
 ![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
 
 Win rate
 
-45.0%
+45.6%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-19.9%
+22.6%
 
 Mythical Glory, 7 days
 
--   [**#75**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#22**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#65**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.9%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **51.0%**![](/images/ranks/Legend.webp)Legend
+3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kaja[All counters](https://boostmlbb.ru/#draft)
@@ -79,15 +79,15 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Kaja build
 
-Build 1standardBuild 2Encourage, durabilityBuild 3standard
+Build 1standardBuild 2Encourage, durabilityBuild 3standardBuild 4standard
 
 ### Roam · standard
 
-11,150 gold · patch 2.2.38
+11,150 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Roam · Encourage, durability
 
-10,950 gold · patch 2.2.38
+10,950 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · standard
 
-10,820 gold · patch 2.2.38
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
@@ -193,6 +193,42 @@ Support
 
 Flicker
 
+### Roam · standard
+
+10,920 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
+6.  [_6_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Kaja
 
 ### Kaja combos
@@ -215,14 +251,14 @@ In the laning phase, use Kaja's 1st Skill to poke and recover HP. If the enemy e
 
 ### When strongest
 
-Stronger early: 53.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.5**10–12 min
-2.  **51.4**12–14 min
-3.  **49.0**14–16 min
-4.  **48.5**16–18 min
-5.  **48.3**18–20 min
-6.  **48.4**20+ min
+1.  **54.4**10–12 min
+2.  **52.2**12–14 min
+3.  **49.6**14–16 min
+4.  **49.1**16–18 min
+5.  **48.8**18–20 min
+6.  **48.7**20+ min
 
 ### Level-up priority
 
@@ -421,11 +457,11 @@ Over the last 30 days the toughest opponents are Valir, Akai, Grock, Alpha and B
 
 How do you play Kaja?
 
-Level "Ring of Order" first and take the ultimate whenever it is available. Stronger early: 53.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: For initiating teamfights, use Kaja's 2nd Skill to soar, use the terrain to reposition. Follow up with his 1st Skill to slow and reduce their damage, then immediately cast his Ultimate and let the team clean up.
+Level "Ring of Order" first and take the ultimate whenever it is available. Stronger early: 54.4% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: For initiating teamfights, use Kaja's 2nd Skill to soar, use the terrain to reposition. Follow up with his 1st Skill to slow and reduce their damage, then immediately cast his Ultimate and let the team clean up.
 
 What is Kaja’s win rate right now?
 
-45.00% at Mythical Glory over the last 7 days and 50.15% across all ranks over 30 days, as of 26 December 2026.
+45.60% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Kaja play?
 
@@ -433,7 +469,7 @@ Support, played on roam.
 
 Is Kaja strong in the current meta?
 
-Tier D, #75 of 134 heroes and #12 among supports. In weighted tournament drafts Kaja is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 27.5% of matches (banned in 19.9%) and wins 45.0%.
+Tier C, #65 of 134 heroes and #10 among supports. In weighted tournament drafts Kaja is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 30.8% of matches (banned in 22.6%) and wins 45.6%.
 
 What is the best build for Kaja?
 

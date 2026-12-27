@@ -1,6 +1,6 @@
 ---
 title: "Эсмеральда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 48,46% побед, тир A."
+description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 48,00% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/esmeralda.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-48,5%
+48,0%
 
 Выбор
 
@@ -25,12 +25,12 @@ A
 
 Баны
 
-2,2%
+2,1%
 
 Мифическая слава, 7 дней
 
--   [**№15**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№3**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№13**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№2**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№5**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,7%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,9 +70,9 @@ A
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
--   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+-   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ A
 
 ## Сборка на Эсмеральду
 
-Сборка 1живучесть, вампиризмСборка 2живучесть, уронСборка 3стандарт
+Сборка 1живучесть, вампиризмСборка 2живучесть, уронСборка 3стандартСборка 4стандарт
 
 ### Опыт · живучесть, вампиризм
 
-10 640 золота · патч 2.2.38
+10 640 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ A
 
 ### Опыт · живучесть, урон
 
-11 870 золота · патч 2.2.38
+11 870 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ A
 
 ### Лес · стандарт
 
-11 470 золота · патч 2.2.38
+11 470 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -194,6 +194,42 @@ A
 
 Возмездие
 
+### Опыт · стандарт
+
+10 850 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+2.  [_2_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
 ## Как играть за Эсмеральду
 
 ### Комбо Эсмеральды
@@ -220,14 +256,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 50,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 51,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **50,1**10–12 мин
-2.  **48,8**12–14 мин
-3.  **48,0**14–16 мин
-4.  **47,0**16–18 мин
-5.  **46,7**18–20 мин
-6.  **47,0**20+ мин
+1.  **51,1**10–12 мин
+2.  **49,6**12–14 мин
+3.  **48,7**14–16 мин
+4.  **47,5**16–18 мин
+5.  **47,3**18–20 мин
+6.  **47,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -312,7 +348,7 @@ A
 
 ### Кто контрит Эсмеральду
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 
 ### Кого контрит Эсмеральда
 
@@ -351,15 +387,15 @@ A
 
 Кто контрит Эсмеральду в MLBB?
 
-За последние 30 дней Эсмеральду чаще всего обыгрывают Лолита, Матильда, Кусака, Алдос и Фовиус.
+За последние 30 дней Эсмеральду чаще всего обыгрывают Лолита, Матильда, Фовиус, Алдос и Кусака.
 
 Как играть за Эсмеральду?
 
-В первую очередь качайте «Танец звездной пыли», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 50,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке врывайтесь ультом, первым наберите скорость и украдите щиты, добейте вторым и атаками.
+В первую очередь качайте «Танец звездной пыли», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 51,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке врывайтесь ультом, первым наберите скорость и украдите щиты, добейте вторым и атаками.
 
 Какой процент побед у Эсмеральды сейчас?
 
-48,46% в Мифической славе за последние 7 дней и 47,72% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+48,00% в Мифической славе за последние 7 дней и 47,77% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Эсмеральды?
 
@@ -367,7 +403,7 @@ A
 
 Стоит ли брать Эсмеральду в текущей мете?
 
-Тир A, 15-е место из 134 героев и 5-е среди танков. По взвешенной статистике турниров Эсмеральду берут или банят в 54,9% игр; в Мифической славе за 7 дней герой попадает в драфт 12,0% матчей (бан 2,2%) и выигрывает 48,5%.
+Тир A, 13-е место из 134 героев и 5-е среди танков. По взвешенной статистике турниров Эсмеральду берут или банят в 54,5% игр; в Мифической славе за 7 дней герой попадает в драфт 11,7% матчей (бан 2,1%) и выигрывает 48,0%.
 
 Какая сборка на Эсмеральду лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Хильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 41,39% побед, тир D."
+description: "Хильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хильду. Танк и боец, 39,62% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hilda.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-41,4%
+39,6%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№87**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№88**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№25**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№19**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
+1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ D
 
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -81,7 +81,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Сборка на Хильду
 
@@ -89,7 +89,7 @@ D
 
 ### Роум · стандарт
 
-11 010 золота · патч 2.2.38
+11 010 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -125,7 +125,7 @@ D
 
 ### Роум · Маскировка, ловля
 
-10 460 золота · патч 2.2.38
+10 460 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -161,7 +161,7 @@ D
 
 ### Опыт · живучесть
 
-10 870 золота · патч 2.2.38
+10 870 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -191,7 +191,7 @@ D
 
 ### Роум · вампиризм, урон
 
-10 950 золота · патч 2.2.38
+10 950 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -249,14 +249,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 51,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 51,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **44,9**10–12 мин
-2.  **49,0**12–14 мин
-3.  **51,6**14–16 мин
-4.  **51,5**16–18 мин
-5.  **51,3**18–20 мин
-6.  **51,1**20+ мин
+1.  **44,4**10–12 мин
+2.  **48,4**12–14 мин
+3.  **51,0**14–16 мин
+4.  **51,0**16–18 мин
+5.  **50,8**18–20 мин
+6.  **50,9**20+ мин
 
 ### Приоритет прокачки
 
@@ -356,7 +356,7 @@ D
 
 ### Кто контрит Хильду
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 ### Кого контрит Хильда
 
@@ -421,15 +421,15 @@ D
 
 Кто контрит Хильду в MLBB?
 
-За последние 30 дней Хильду чаще всего обыгрывают Грейнджер, Хелкарт, Инь, Харли и Сабер.
+За последние 30 дней Хильду чаще всего обыгрывают Грейнджер, Хелкарт, Харли, Инь и Сабер.
 
 Как играть за Хильду?
 
-В первую очередь качайте «Искусство охоты», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 51,5%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом прыгните на дальние цели, вторым навыком нанесите урон и первым догоните.
+В первую очередь качайте «Искусство охоты», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 51,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом прыгните на дальние цели, вторым навыком нанесите урон и первым догоните.
 
 Какой процент побед у Хильды сейчас?
 
-41,39% в Мифической славе за последние 7 дней и 50,58% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+39,62% в Мифической славе за последние 7 дней и 50,53% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Хильды?
 
@@ -437,7 +437,7 @@ D
 
 Стоит ли брать Хильду в текущей мете?
 
-Тир D, 87-е место из 134 героев и 19-е среди танков. По взвешенной статистике турниров Хильду берут или банят в 2,1% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,1%) и выигрывает 41,4%.
+Тир D, 88-е место из 134 героев и 18-е среди танков. По взвешенной статистике турниров Хильду берут или банят в 2,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,1%) и выигрывает 39,6%.
 
 Какая сборка на Хильду лучшая?
 

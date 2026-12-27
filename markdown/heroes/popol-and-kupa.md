@@ -1,6 +1,6 @@
 ---
 title: "Пополь и Купа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 54,95% побед, тир D."
+description: "Пополь и Купа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пополя и Купу. Стрелок, 54,84% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/popol-and-kupa.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-55,0%
+54,8%
 
 Выбор
 
-0,3%
+0,4%
 
 Баны
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№90**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№22**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№86**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№15**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,9 +60,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **53,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **53,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
+1.  **54,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -88,7 +88,7 @@ D
 
 ### Лес · ловля
 
-10 940 золота · патч 2.2.38
+10 940 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -124,7 +124,7 @@ D
 
 ### Золото · ловля
 
-11 300 золота · патч 2.2.38
+11 300 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -160,7 +160,7 @@ D
 
 ### Золото · живучесть
 
-11 900 золота · патч 2.2.38
+11 900 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
@@ -219,14 +219,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 54,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 56,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **54,9**10–12 мин
-2.  **50,8**12–14 мин
-3.  **49,1**14–16 мин
-4.  **50,2**16–18 мин
-5.  **51,0**18–20 мин
-6.  **52,2**20+ мин
+1.  **56,4**10–12 мин
+2.  **51,9**12–14 мин
+3.  **49,8**14–16 мин
+4.  **50,8**16–18 мин
+5.  **51,3**18–20 мин
+6.  **52,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -369,7 +369,7 @@ D
 
 ### Кого контрит Пополь и Купа
 
-[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Пополь и Купа выигрывает чаще
 
@@ -436,11 +436,11 @@ D
 
 Как играть за Пополя и Купу?
 
-В первую очередь качайте «Кусай их, Купа!», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 54,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке сначала сядьте на Купу вторым навыком и дайте ульт. Подбросьте усиленным первым, обездвижьте третьим и расстреливайте цель обычными атаками.
+В первую очередь качайте «Кусай их, Купа!», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 56,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке сначала сядьте на Купу вторым навыком и дайте ульт. Подбросьте усиленным первым, обездвижьте третьим и расстреливайте цель обычными атаками.
 
 Какой процент побед у Пополя и Купы сейчас?
 
-54,95% в Мифической славе за последние 7 дней и 52,45% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+54,84% в Мифической славе за последние 7 дней и 52,66% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Пополя и Купы?
 
@@ -448,7 +448,7 @@ D
 
 Стоит ли брать Пополя и Купу в текущей мете?
 
-Тир D, 90-е место из 134 героев и 15-е среди стрелков. По взвешенной статистике турниров Пополя и Купу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,2%) и выигрывает 55,0%.
+Тир D, 86-е место из 134 героев и 15-е среди стрелков. По взвешенной статистике турниров Пополя и Купу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,9% матчей (бан 0,2%) и выигрывает 54,8%.
 
 Какая сборка на Пополя и Купу лучшая?
 

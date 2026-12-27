@@ -1,6 +1,6 @@
 ---
 title: "Gord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 49.48% win rate, tier D."
+description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 49.77% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gord.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.5%
+49.8%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#100**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#102**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#23**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.9%**![](/images/ranks/Epic.webp)Epic
-2.  **52.1%**![](/images/ranks/Legend.webp)Legend
+2.  **52.0%**![](/images/ranks/Legend.webp)Legend
 3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.9%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Gord build
 
-Build 1durabilityBuild 2controlBuild 3anti burst
+Build 1durabilityBuild 2controlBuild 3anti burstBuild 4control
 
 ### Mid · durability
 
-10,490 gold · patch 2.2.38
+10,490 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · control
 
-10,530 gold · patch 2.2.38
+10,530 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst
 
-10,320 gold · patch 2.2.38
+10,320 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
@@ -194,6 +194,42 @@ Common
 
 Purify
 
+### Mid · control
+
+11,100 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Agility
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Wilderness Blessing
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Gord
 
 ### Gord combos
@@ -216,14 +252,14 @@ Gord should look to stun the enemy heroes with his 1st Skill, then follow up wit
 
 ### When strongest
 
-Stronger early: 53.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 53.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.9**10–12 min
-2.  **53.3**12–14 min
+1.  **53.8**10–12 min
+2.  **53.2**12–14 min
 3.  **52.6**14–16 min
-4.  **52.4**16–18 min
-5.  **51.7**18–20 min
-6.  **50.4**20+ min
+4.  **52.2**16–18 min
+5.  **51.5**18–20 min
+6.  **50.3**20+ min
 
 ### Level-up priority
 
@@ -355,11 +391,11 @@ Over the last 30 days the toughest opponents are Barats, Fredrinn, Lolita, Phove
 
 How do you play Gord?
 
-Level "Mystic Injunction" first and take the ultimate whenever it is available. Stronger early: 53.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Gord should look to stun the enemy heroes with his 1st Skill, then follow up with his 2nd Skill and Ultimate to get a quick kill on them.
+Level "Mystic Injunction" first and take the ultimate whenever it is available. Stronger early: 53.8% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: Gord should look to stun the enemy heroes with his 1st Skill, then follow up with his 2nd Skill and Ultimate to get a quick kill on them.
 
 What is Gord’s win rate right now?
 
-49.48% at Mythical Glory over the last 7 days and 52.06% across all ranks over 30 days, as of 26 December 2026.
+49.77% at Mythical Glory over the last 7 days and 52.05% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Gord play?
 
@@ -367,7 +403,7 @@ Mage, played in the Mid Lane.
 
 Is Gord strong in the current meta?
 
-Tier D, #100 of 134 heroes and #25 among mages. In weighted tournament drafts Gord is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.0%) and wins 49.5%.
+Tier D, #102 of 134 heroes and #25 among mages. In weighted tournament drafts Gord is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.0%) and wins 49.8%.
 
 What is the best build for Gord?
 

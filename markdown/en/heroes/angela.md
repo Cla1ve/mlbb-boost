@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 42.71% win rate, tier D."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 43.44% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -17,20 +17,20 @@ D
 
 Win rate
 
-42.7%
+43.4%
 
 Pick rate
 
-2.0%
+2.1%
 
 Ban rate
 
-19.1%
+19.7%
 
 Mythical Glory, 7 days
 
--   [**#83**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#23**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#78**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **51.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.2%**![](/images/ranks/Legend.webp)Legend
-3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Angela[All counters](https://boostmlbb.ru/#draft)
@@ -79,15 +79,15 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Angela build
 
-Build 1FavorBuild 2anti healing, durabilityBuild 3standard
+Build 1FavorBuild 2anti healing, durabilityBuild 3standardBuild 4standard
 
 ### Roam · Favor
 
-11,710 gold · patch 2.2.38
+11,710 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Roam · anti healing, durability
 
-10,650 gold · patch 2.2.38
+10,650 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Roam · standard
 
-11,790 gold · patch 2.2.38
+11,790 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
@@ -193,6 +193,42 @@ Support
 
 Purify
 
+### Roam · standard
+
+11,710 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Inspire
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/831.webp)
+
+    Focusing Mark
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
+
 ## How to play Angela
 
 ### Angela combos
@@ -216,11 +252,11 @@ In the laning phase, use Angela's 1st Skill to constantly poke the enemy. When t
 
 ### When strongest
 
-Stronger late: 50.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Even through the game, from 46.6% to 52.1%. Pick fights by your items rather than the clock.
 
-1.  **45.6**10–12 min
-2.  **51.2**12–14 min
-3.  **51.9**14–16 min
+1.  **46.6**10–12 min
+2.  **51.7**12–14 min
+3.  **52.1**14–16 min
 4.  **50.9**16–18 min
 5.  **50.3**18–20 min
 6.  **49.6**20+ min
@@ -366,11 +402,11 @@ Over the last 30 days the toughest opponents are Alice, Marcel, Balmond, X.Borg 
 
 How do you play Angela?
 
-Level "Puppet-on-a-String" first and take the ultimate whenever it is available. Stronger late: 50.9% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Angela's Ultimate first to attach to a strong ally, and use her 1st Skill to deal damage or heal allies when needed. When enemies try to close in, CC them with her 2nd Skill, and follow up with her 1st Skill for sustained damage.
+Level "Puppet-on-a-String" first and take the ultimate whenever it is available. Even through the game, from 46.6% to 52.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Angela's Ultimate first to attach to a strong ally, and use her 1st Skill to deal damage or heal allies when needed. When enemies try to close in, CC them with her 2nd Skill, and follow up with her 1st Skill for sustained damage.
 
 What is Angela’s win rate right now?
 
-42.71% at Mythical Glory over the last 7 days and 49.98% across all ranks over 30 days, as of 26 December 2026.
+43.44% at Mythical Glory over the last 7 days and 49.99% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Angela play?
 
@@ -378,7 +414,7 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier D, #83 of 134 heroes and #13 among supports. In weighted tournament drafts Angela is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 39.6% of matches (banned in 19.1%) and wins 42.7%.
+Tier D, #78 of 134 heroes and #12 among supports. In weighted tournament drafts Angela is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 41.1% of matches (banned in 19.7%) and wins 43.4%.
 
 What is the best build for Angela?
 

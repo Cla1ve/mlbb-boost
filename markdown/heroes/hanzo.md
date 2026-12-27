@@ -1,6 +1,6 @@
 ---
 title: "Ханзо MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 44,79% побед, тир D."
+description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 44,11% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hanzo.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,8%
+44,1%
 
 Выбор
 
@@ -25,11 +25,11 @@ D
 
 Баны
 
-0,3%
+0,4%
 
 Мифическая слава, 7 дней
 
--   [**№125**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№124**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№33**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№27**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -60,7 +60,7 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
--   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Ханзо
 
-Сборка 1стандартСборка 2взрывной урон, ловляСборка 3ранний темп
+Сборка 1стандартСборка 2взрывной урон, ловляСборка 3ранний темпСборка 4живучесть
 
 ### Лес · стандарт
 
-11 060 золота · патч 2.2.38
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -124,7 +124,7 @@ D
 
 ### Лес · взрывной урон, ловля
 
-12 250 золота · патч 2.2.38
+12 250 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · ранний темп
 
-10 510 золота · патч 2.2.38
+10 510 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
@@ -194,6 +194,42 @@ D
 
 Возмездие
 
+### Лес · живучесть
+
+10 930 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/112.webp)
+
+    Проворность
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
 ## Как играть за Ханзо
 
 ### Комбо Ханзо
@@ -217,13 +253,13 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 47,1% до 51,5%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 47,4% до 51,3%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **47,1**10–12 мин
-2.  **51,1**12–14 мин
-3.  **51,3**14–16 мин
-4.  **51,5**16–18 мин
-5.  **50,6**18–20 мин
+1.  **47,4**10–12 мин
+2.  **51,0**12–14 мин
+3.  **51,2**14–16 мин
+4.  **51,3**16–18 мин
+5.  **50,5**18–20 мин
 6.  **49,3**20+ мин
 
 ### Приоритет прокачки
@@ -345,11 +381,11 @@ D
 
 ### Кто контрит Ханзо
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 ### Кого контрит Ханзо
 
-[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### С кем Ханзо выигрывает чаще
 
@@ -420,15 +456,15 @@ D
 
 Кто контрит Ханзо в MLBB?
 
-За последние 30 дней Ханзо чаще всего обыгрывают Дигги, Иксия, Франко, Бальмонд и Атлас.
+За последние 30 дней Ханзо чаще всего обыгрывают Дигги, Иксия, Франко, Бальмонд и Бэйн.
 
 Как играть за Ханзо?
 
-В первую очередь качайте «Ниндзюцу: пир демона», ульт берите, как только доступен. Сила ровная всю игру, от 47,1% до 51,5%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Включите ульт из безопасного места и заходите в бой призраком. Вторым навыком влетите и подбросьте, чёрным туманом и атаками накопите пассивку и бейте первым на максимуме.
+В первую очередь качайте «Ниндзюцу: пир демона», ульт берите, как только доступен. Сила ровная всю игру, от 47,4% до 51,3%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: Включите ульт из безопасного места и заходите в бой призраком. Вторым навыком влетите и подбросьте, чёрным туманом и атаками накопите пассивку и бейте первым на максимуме.
 
 Какой процент побед у Ханзо сейчас?
 
-44,79% в Мифической славе за последние 7 дней и 49,71% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+44,11% в Мифической славе за последние 7 дней и 49,71% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Ханзо?
 
@@ -436,7 +472,7 @@ D
 
 Стоит ли брать Ханзо в текущей мете?
 
-Тир D, 125-е место из 134 героев и 27-е среди убийц. По взвешенной статистике турниров Ханзо берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,3%) и выигрывает 44,8%.
+Тир D, 124-е место из 134 героев и 27-е среди убийц. По взвешенной статистике турниров Ханзо берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,8% матчей (бан 0,4%) и выигрывает 44,1%.
 
 Какая сборка на Ханзо лучшая?
 

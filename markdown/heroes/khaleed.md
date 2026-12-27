@@ -1,6 +1,6 @@
 ---
 title: "Халид MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Халид, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Халида. Боец, 43,99% побед, тир D."
+description: "Халид, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Халида. Боец, 44,87% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/khaleed.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,0%
+44,9%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№105**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№30**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№96**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№31**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№26**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,17 +61,17 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **52,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Халида[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
+-   [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Халида
 
-Сборка 1контрольСборка 2ПоощрениеСборка 3живучесть, вампиризм
+Сборка 1контрольСборка 2ПоощрениеСборка 3живучесть, вампиризмСборка 4урон
 
 ### Роум · контроль
 
-10 650 золота · патч 2.2.38
+10 650 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -124,7 +124,7 @@ D
 
 ### Роум · Поощрение
 
-10 650 золота · патч 2.2.38
+10 650 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
@@ -160,7 +160,7 @@ D
 
 ### Опыт · живучесть, вампиризм
 
-10 870 золота · патч 2.2.38
+10 870 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -194,6 +194,42 @@ D
 
 Месть
 
+### Опыт · урон
+
+11 070 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+2.  [_2_![](/images/mlbb/items/1008.webp)Перчатки эксперта](https://boostmlbb.ru/items/expert-gloves.html)
+3.  [_3_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Халида
 
 ### Комбо Халида
@@ -218,14 +254,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 48,1% до 49,8%. Выбирайте драки по готовым предметам, а не по минутам.
+Сильнее в начале: на 14–16 минутах выигрывает 50,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **48,5**10–12 мин
-2.  **49,3**12–14 мин
-3.  **49,8**14–16 мин
+1.  **49,4**10–12 мин
+2.  **49,9**12–14 мин
+3.  **50,0**14–16 мин
 4.  **49,0**16–18 мин
-5.  **48,5**18–20 мин
-6.  **48,1**20+ мин
+5.  **48,4**18–20 мин
+6.  **48,0**20+ мин
 
 ### Приоритет прокачки
 
@@ -296,11 +332,11 @@ D
 
 ### Кто контрит Халида
 
-[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
+[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 
 ### Кого контрит Халид
 
-[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### С кем Халид выигрывает чаще
 
@@ -363,15 +399,15 @@ D
 
 Кто контрит Халида в MLBB?
 
-За последние 30 дней Халида чаще всего обыгрывают Инь, Хелкарт, Вэйл, Ханаби и Зилонг.
+За последние 30 дней Халида чаще всего обыгрывают Инь, Хелкарт, Ханаби, Вэйл и Зилонг.
 
 Как играть за Халида?
 
-В первую очередь качайте «Пустынный торнадо», ульт берите, как только доступен. Сила ровная всю игру, от 48,1% до 49,8%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке начните ультом, ударьте усиленной атакой и первым навыком. Когда сила пустыни накопится, бейте снова, а вторым навыком лечитесь и снижайте получаемый урон.
+В первую очередь качайте «Пустынный торнадо», ульт берите, как только доступен. Сильнее в начале: на 14–16 минутах выигрывает 50,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните ультом, ударьте усиленной атакой и первым навыком. Когда сила пустыни накопится, бейте снова, а вторым навыком лечитесь и снижайте получаемый урон.
 
 Какой процент побед у Халида сейчас?
 
-43,99% в Мифической славе за последние 7 дней и 50,73% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+44,87% в Мифической славе за последние 7 дней и 50,76% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Халида?
 
@@ -379,7 +415,7 @@ D
 
 Стоит ли брать Халида в текущей мете?
 
-Тир D, 105-е место из 134 героев и 33-е среди бойцов. По взвешенной статистике турниров Халида берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 0,9% матчей (бан 0,0%) и выигрывает 44,0%.
+Тир D, 96-е место из 134 героев и 31-е среди бойцов. По взвешенной статистике турниров Халида берут или банят в 0,9% игр; в Мифической славе за 7 дней герой попадает в драфт 1,0% матчей (бан 0,0%) и выигрывает 44,9%.
 
 Какая сборка на Халида лучшая?
 

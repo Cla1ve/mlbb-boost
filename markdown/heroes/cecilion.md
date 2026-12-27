@@ -1,6 +1,6 @@
 ---
 title: "Сесилион MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 47,81% побед, тир D."
+description: "Сесилион, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сесилиона. Маг, 48,22% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/cecilion.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,8%
+48,2%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№80**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№79**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№22**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№20**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -63,16 +63,16 @@ D
 1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сесилиона[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
--   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
--   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,15 +80,15 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Сесилиона
 
-Сборка 1стандартСборка 2живучестьСборка 3стандарт
+Сборка 1стандартСборка 2живучестьСборка 3стандартСборка 4урон
 
 ### Мид · стандарт
 
-11 060 золота · патч 2.2.38
+11 060 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · живучесть
 
-11 020 золота · патч 2.2.38
+11 020 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -160,7 +160,7 @@ D
 
 ### Золото · стандарт
 
-12 100 золота · патч 2.2.38
+12 100 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2308.webp)Ботинки демона](https://boostmlbb.ru/items/demon-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
@@ -194,6 +194,42 @@ D
 
 Вспышка
 
+### Мид · урон
+
+11 120 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+3.  [_3_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/821.webp)
+
+    Второе дыхание
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20040.webp)
+
+Спринт
+
 ## Как играть за Сесилиона
 
 ### Комбо Сесилиона
@@ -216,14 +252,14 @@ D
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 50,0% до 51,5%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 49,7% до 50,9%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **51,5**10–12 мин
-2.  **50,1**12–14 мин
-3.  **50,0**14–16 мин
-4.  **50,5**16–18 мин
-5.  **51,1**18–20 мин
-6.  **50,7**20+ мин
+1.  **50,9**10–12 мин
+2.  **49,8**12–14 мин
+3.  **49,7**14–16 мин
+4.  **50,3**16–18 мин
+5.  **50,7**18–20 мин
+6.  **50,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -324,7 +360,7 @@ D
 
 ### Кто контрит Сесилиона
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 ### С кем Сесилион выигрывает чаще
 
@@ -379,15 +415,15 @@ D
 
 Кто контрит Сесилиона в MLBB?
 
-За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Заск, Фовиус и Циклоп.
+За последние 30 дней Сесилиона чаще всего обыгрывают Лолита, Бартс, Фовиус, Заск и Грок.
 
 Как играть за Сесилиона?
 
-В первую очередь качайте «Пир летучих мышей», ульт берите, как только доступен. Сила ровная всю игру, от 50,0% до 51,5%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке начните ультом с замедлением и бейте первым навыком. В нужный момент стяните врагов вторым и спамьте первый.
+В первую очередь качайте «Пир летучих мышей», ульт берите, как только доступен. Сила ровная всю игру, от 49,7% до 50,9%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке начните ультом с замедлением и бейте первым навыком. В нужный момент стяните врагов вторым и спамьте первый.
 
 Какой процент побед у Сесилиона сейчас?
 
-47,81% в Мифической славе за последние 7 дней и 50,32% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+48,22% в Мифической славе за последние 7 дней и 50,29% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Сесилиона?
 
@@ -395,7 +431,7 @@ D
 
 Стоит ли брать Сесилиона в текущей мете?
 
-Тир D, 80-е место из 134 героев и 22-е среди магов. По взвешенной статистике турниров Сесилиона берут или банят в 1,4% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,1%) и выигрывает 47,8%.
+Тир D, 79-е место из 134 героев и 22-е среди магов. По взвешенной статистике турниров Сесилиона берут или банят в 1,4% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,1%) и выигрывает 48,2%.
 
 Какая сборка на Сесилиона лучшая?
 

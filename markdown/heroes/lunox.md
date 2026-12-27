@@ -21,11 +21,11 @@ A
 
 Выбор
 
-1,8%
+1,7%
 
 Баны
 
-3,7%
+3,5%
 
 Мифическая слава, 7 дней
 
@@ -61,7 +61,7 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -81,15 +81,15 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Сборка на Люнокс
 
-Сборка 1проникновениеСборка 2живучесть, вампиризмСборка 3вампиризм, перезарядка
+Сборка 1проникновениеСборка 2живучесть, вампиризмСборка 3вампиризм, перезарядкаСборка 4ранний темп, поздняя игра
 
 ### Мид · проникновение
 
-11 440 золота · патч 2.2.38
+11 440 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
@@ -125,7 +125,7 @@ A
 
 ### Мид · живучесть, вампиризм
 
-10 350 золота · патч 2.2.38
+10 350 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
@@ -161,7 +161,7 @@ A
 
 ### Лес · вампиризм, перезарядка
 
-11 780 золота · патч 2.2.38
+11 780 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -195,6 +195,42 @@ A
 
 Возмездие
 
+### Мид · ранний темп, поздняя игра
+
+11 520 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Люнокс
 
 ### Комбо Люнокс
@@ -220,14 +256,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 16–18 минутах выигрывает 53,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 16–18 минутах выигрывает 53,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **50,7**10–12 мин
-2.  **51,9**12–14 мин
-3.  **52,5**14–16 мин
-4.  **53,2**16–18 мин
-5.  **52,9**18–20 мин
-6.  **52,5**20+ мин
+1.  **50,6**10–12 мин
+2.  **51,8**12–14 мин
+3.  **52,4**14–16 мин
+4.  **53,1**16–18 мин
+5.  **52,8**18–20 мин
+6.  **52,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -332,7 +368,7 @@ A
 
 ### Кого контрит Люнокс
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### С кем Люнокс выигрывает чаще
 
@@ -373,19 +409,19 @@ A
 
 Как играть за Люнокс?
 
-В первую очередь качайте «Звездный пульс», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 53,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке замедлите третьим и вторым навыком накопите силу хаоса, включите тёмный ульт и спамьте второй. Потом первым накопите силу порядка и включите светлый ульт: неуязвимость и урон вокруг.
+В первую очередь качайте «Звездный пульс», ульт берите, как только доступен. Сильнее в долгой игре: на 16–18 минутах выигрывает 53,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке замедлите третьим и вторым навыком накопите силу хаоса, включите тёмный ульт и спамьте второй. Потом первым накопите силу порядка и включите светлый ульт: неуязвимость и урон вокруг.
 
 Какой процент побед у Люнокс сейчас?
 
-52,29% в Мифической славе за последние 7 дней и 52,11% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+52,29% в Мифической славе за последние 7 дней и 52,11% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Люнокс?
 
-Маг, играет на средней линии. В турнирах героя ставят ещё и в лесу (46%) — доля от всех выходов героя за 60 дней.
+Маг, играет на средней линии. В турнирах героя ставят ещё и в лесу (44%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Люнокс в текущей мете?
 
-Тир A, 22-е место из 134 героев и 6-е среди магов. По взвешенной статистике турниров Люнокс берут или банят в 30,0% игр; в Мифической славе за 7 дней герой попадает в драфт 21,8% матчей (бан 3,7%) и выигрывает 52,3%.
+Тир A, 22-е место из 134 героев и 6-е среди магов. По взвешенной статистике турниров Люнокс берут или банят в 30,5% игр; в Мифической славе за 7 дней герой попадает в драфт 21,0% матчей (бан 3,5%) и выигрывает 52,3%.
 
 Какая сборка на Люнокс лучшая?
 

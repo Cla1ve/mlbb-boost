@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 52.49% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 52.14% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-52.5%
+52.1%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-1.5%
+1.4%
 
 Mythical Glory, 7 days
 
--   [**#52**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#54**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#11**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **48.6%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
-3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **47.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Arlott[All counters](https://boostmlbb.ru/#draft)
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Arlott build
 
-Build 1standardBuild 2burst, pick-offBuild 3durability
+Build 1standardBuild 2burst, pick-offBuild 3durabilityBuild 4standard
 
 ### EXP · standard
 
-11,040 gold · patch 2.2.38
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Petrify
 
 ### EXP · burst, pick-off
 
-10,400 gold · patch 2.2.38
+10,400 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
@@ -160,7 +160,7 @@ Petrify
 
 ### EXP · durability
 
-11,270 gold · patch 2.2.38
+11,270 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -194,6 +194,42 @@ Tank
 
 Petrify
 
+### EXP · standard
+
+11,120 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
+
 ## How to play Arlott
 
 ### Arlott combos
@@ -218,14 +254,14 @@ In the laning phase, after Arlott's Passive marks an enemy hero, use his 2nd Ski
 
 ### When strongest
 
-Stronger early: 49.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 50.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **49.5**10–12 min
-2.  **49.5**12–14 min
-3.  **49.0**14–16 min
-4.  **48.0**16–18 min
-5.  **47.1**18–20 min
-6.  **46.9**20+ min
+1.  **50.2**10–12 min
+2.  **50.1**12–14 min
+3.  **49.4**14–16 min
+4.  **48.3**16–18 min
+5.  **47.5**18–20 min
+6.  **47.2**20+ min
 
 ### Level-up priority
 
@@ -306,7 +342,7 @@ Arlott's damage was too high with the defense build, so we've slightly reduced h
 
 ### Who Arlott counters
 
-[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 
 ### Best teammates for Arlott
 
@@ -411,11 +447,11 @@ Over the last 30 days the toughest opponents are X.Borg, Natan, Cici, Zhuxin and
 
 How do you play Arlott?
 
-Level "Vengeance" first and take the ultimate whenever it is available. Stronger early: 49.5% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start by hitting a marked enemy hero with Arlott's 2nd Skill, then get into position to unleash his Ultimate on the enemy team to CC and mark them. Use Arlott's 2nd Skill to cut through the enemy from target to target. When all marks have been used up, use his 1st Skill to CC and mark enemies again, and continue to chain his 2nd Skill.
+Level "Vengeance" first and take the ultimate whenever it is available. Stronger early: 50.2% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start by hitting a marked enemy hero with Arlott's 2nd Skill, then get into position to unleash his Ultimate on the enemy team to CC and mark them. Use Arlott's 2nd Skill to cut through the enemy from target to target. When all marks have been used up, use his 1st Skill to CC and mark enemies again, and continue to chain his 2nd Skill.
 
 What is Arlott’s win rate right now?
 
-52.49% at Mythical Glory over the last 7 days and 48.00% across all ranks over 30 days, as of 26 December 2026.
+52.14% at Mythical Glory over the last 7 days and 48.03% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Arlott play?
 
@@ -423,7 +459,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Arlott strong in the current meta?
 
-Tier C, #52 of 134 heroes and #15 among fighters. In weighted tournament drafts Arlott is picked or banned in 9.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.4% of matches (banned in 1.5%) and wins 52.5%.
+Tier C, #54 of 134 heroes and #15 among fighters. In weighted tournament drafts Arlott is picked or banned in 9.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 1.4%) and wins 52.1%.
 
 What is the best build for Arlott?
 

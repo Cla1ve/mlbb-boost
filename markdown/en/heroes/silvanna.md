@@ -1,6 +1,6 @@
 ---
 title: "Silvanna MLBB guide: build, combos and counters | MLBB Boost"
-description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 45.28% win rate, tier D."
+description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 45.27% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/silvanna.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-0.1%
+0.2%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#106**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#108**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#34**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **51.7%**![](/images/ranks/Legend.webp)Legend
 3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Silvanna[All counters](https://boostmlbb.ru/#draft)
 
@@ -87,7 +87,7 @@ Build 1durability, pick-offBuild 2sustainBuild 3standard
 
 ### EXP · durability, pick-off
 
-11,680 gold · patch 2.2.38
+11,680 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -123,7 +123,7 @@ Petrify
 
 ### EXP · sustain
 
-10,730 gold · patch 2.2.38
+10,730 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -159,7 +159,7 @@ Petrify
 
 ### Jungle · standard
 
-11,890 gold · patch 2.2.38
+11,890 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -218,13 +218,13 @@ Silvanna can poke enemies with her \[2nd Skill\] and use her 1st Skill to close 
 
 ### When strongest
 
-Stronger early: 54.3% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 54.5% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **54.0**10–12 min
-2.  **54.3**12–14 min
-3.  **53.8**14–16 min
-4.  **51.9**16–18 min
-5.  **51.3**18–20 min
+1.  **54.3**10–12 min
+2.  **54.5**12–14 min
+3.  **53.7**14–16 min
+4.  **51.7**16–18 min
+5.  **51.2**18–20 min
 6.  **51.1**20+ min
 
 ### Level-up priority
@@ -301,7 +301,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Who Silvanna counters
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Best teammates for Silvanna
 
@@ -350,11 +350,11 @@ Over the last 30 days the toughest opponents are Aamon, Floryn, Angela, Cici and
 
 How do you play Silvanna?
 
-Level "Spiral Strangling" first and take the ultimate whenever it is available. Stronger early: 54.3% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Silvanna can control back-row enemies with her \[ULTIMATE\] and then stun them with her \[1st Skill\]. Finally, she can deal damage with her \[2nd Skill\] and Basic Attacks.
+Level "Spiral Strangling" first and take the ultimate whenever it is available. Stronger early: 54.5% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, Silvanna can control back-row enemies with her \[ULTIMATE\] and then stun them with her \[1st Skill\]. Finally, she can deal damage with her \[2nd Skill\] and Basic Attacks.
 
 What is Silvanna’s win rate right now?
 
-45.28% at Mythical Glory over the last 7 days and 51.84% across all ranks over 30 days, as of 26 December 2026.
+45.27% at Mythical Glory over the last 7 days and 51.87% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Silvanna play?
 
@@ -362,7 +362,7 @@ Fighter, played in the EXP Lane.
 
 Is Silvanna strong in the current meta?
 
-Tier D, #106 of 134 heroes and #34 among fighters. In weighted tournament drafts Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.5% of matches (banned in 0.1%) and wins 45.3%.
+Tier D, #108 of 134 heroes and #34 among fighters. In weighted tournament drafts Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 45.3%.
 
 What is the best build for Silvanna?
 

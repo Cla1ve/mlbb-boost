@@ -1,6 +1,6 @@
 ---
 title: "Bruno MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 56.05% win rate, tier S."
+description: "Bruno in Mobile Legends: ranked build, skill combos, how to play and who counters Bruno. Marksman, 56.23% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/bruno.html
 language: en
 ---
@@ -17,15 +17,15 @@ S
 
 Win rate
 
-56.0%
+56.2%
 
 Pick rate
 
-3.1%
+3.0%
 
 Ban rate
 
-20.2%
+20.6%
 
 Mythical Glory, 7 days
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **54.4%**![](/images/ranks/Epic.webp)Epic
 2.  **56.5%**![](/images/ranks/Legend.webp)Legend
-3.  **54.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **54.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **55.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **54.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Bruno[All counters](https://boostmlbb.ru/#draft)
@@ -87,7 +87,7 @@ Build 1standardBuild 2durability, sustainBuild 3anti burst
 
 ### Gold · standard
 
-11,160 gold · patch 2.2.38
+11,160 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · durability, sustain
 
-11,310 gold · patch 2.2.38
+11,310 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -159,7 +159,7 @@ Inspire
 
 ### Gold · anti burst
 
-11,040 gold · patch 2.2.38
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
@@ -219,14 +219,14 @@ In the laning phase, use Bruno's 1st Skill to get a Powerball, and start attacki
 
 ### When strongest
 
-Stronger early: 56.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 57.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **56.0**10–12 min
-2.  **55.5**12–14 min
-3.  **55.9**14–16 min
-4.  **55.4**16–18 min
-5.  **54.9**18–20 min
-6.  **53.3**20+ min
+1.  **57.3**10–12 min
+2.  **56.6**12–14 min
+3.  **56.8**14–16 min
+4.  **55.7**16–18 min
+5.  **54.8**18–20 min
+6.  **53.2**20+ min
 
 ### Level-up priority
 
@@ -304,7 +304,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who Bruno counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)
 
 ### Best teammates for Bruno
 
@@ -403,11 +403,11 @@ Over the last 30 days the toughest opponents are Wanwan, Ling, Joy, Benedetta an
 
 How do you play Bruno?
 
-Level "Volley Shot" first and take the ultimate whenever it is available. Stronger early: 56.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Bruno's 1st Skill to get a Powerball and try to get in as much damage as possible. Look for enemies that are close together to use his Ultimate on, then use his Basic Attacks and 2nd Skill to secure the kill or retreat from danger.
+Level "Volley Shot" first and take the ultimate whenever it is available. Stronger early: 57.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Bruno's 1st Skill to get a Powerball and try to get in as much damage as possible. Look for enemies that are close together to use his Ultimate on, then use his Basic Attacks and 2nd Skill to secure the kill or retreat from danger.
 
 What is Bruno’s win rate right now?
 
-56.05% at Mythical Glory over the last 7 days and 55.23% across all ranks over 30 days, as of 26 December 2026.
+56.23% at Mythical Glory over the last 7 days and 55.30% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Bruno play?
 
@@ -415,7 +415,7 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier S, #5 of 134 heroes and #1 among marksmen. In weighted tournament drafts Bruno is picked or banned in 77.6% of them; at Mythical Glory over 7 days the hero is in the draft of 51.0% of matches (banned in 20.2%) and wins 56.0%.
+Tier S, #5 of 134 heroes and #1 among marksmen. In weighted tournament drafts Bruno is picked or banned in 78.2% of them; at Mythical Glory over 7 days the hero is in the draft of 50.4% of matches (banned in 20.6%) and wins 56.2%.
 
 What is the best build for Bruno?
 

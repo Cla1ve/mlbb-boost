@@ -1,6 +1,6 @@
 ---
 title: "Тигрил MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тигрил, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тигрила. Танк, 43,99% побед, тир D."
+description: "Тигрил, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тигрила. Танк, 43,88% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/tigreal.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,0%
+43,9%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-0,6%
+0,7%
 
 Мифическая слава, 7 дней
 
@@ -59,8 +59,8 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **45,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **44,2%**![](/images/ranks/Legend.webp)Легенда
+1.  **46,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **44,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **45,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,2%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -79,7 +79,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Сборка на Тигрила
 
@@ -87,7 +87,7 @@ D
 
 ### Роум · Поощрение, живучесть
 
-11 270 золота · патч 2.2.38
+11 270 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -123,7 +123,7 @@ D
 
 ### Роум · Маскировка, ловля
 
-11 200 золота · патч 2.2.38
+11 200 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -159,7 +159,7 @@ D
 
 ### Роум · против физического урона, помощь команде
 
-11 080 золота · патч 2.2.38
+11 080 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -216,14 +216,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 48,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 47,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **42,3**10–12 мин
-2.  **43,9**12–14 мин
-3.  **45,4**14–16 мин
-4.  **46,4**16–18 мин
-5.  **47,1**18–20 мин
-6.  **48,0**20+ мин
+1.  **41,1**10–12 мин
+2.  **43,1**12–14 мин
+3.  **44,8**14–16 мин
+4.  **46,0**16–18 мин
+5.  **46,8**18–20 мин
+6.  **47,8**20+ мин
 
 ### Приоритет прокачки
 
@@ -365,11 +365,11 @@ D
 
 Как играть за Тигрила?
 
-В первую очередь качайте «Атакующая волна», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 48,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке рваните вторым и ультом стяните врагов. Под конец контроля продлите его вторым и добавьте первый.
+В первую очередь качайте «Атакующая волна», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 47,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке рваните вторым и ультом стяните врагов. Под конец контроля продлите его вторым и добавьте первый.
 
 Какой процент побед у Тигрила сейчас?
 
-43,99% в Мифической славе за последние 7 дней и 45,19% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+43,88% в Мифической славе за последние 7 дней и 45,15% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Тигрила?
 
@@ -377,7 +377,7 @@ D
 
 Стоит ли брать Тигрила в текущей мете?
 
-Тир D, 116-е место из 134 героев и 24-е среди танков. По взвешенной статистике турниров Тигрила берут или банят в 2,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,3% матчей (бан 0,6%) и выигрывает 44,0%.
+Тир D, 116-е место из 134 героев и 24-е среди танков. По взвешенной статистике турниров Тигрила берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 6,6% матчей (бан 0,7%) и выигрывает 43,9%.
 
 Какая сборка на Тигрила лучшая?
 

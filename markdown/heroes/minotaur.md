@@ -1,6 +1,6 @@
 ---
 title: "Минотавр MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 53,43% побед, тир A."
+description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 53,71% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/minotaur.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-53,4%
+53,7%
 
 Выбор
 
@@ -25,11 +25,11 @@ A
 
 Баны
 
-26,5%
+25,9%
 
 Мифическая слава, 7 дней
 
--   [**№26**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№27**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№8**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№6**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -79,15 +79,15 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ## Сборка на Минотавра
 
-Сборка 1Благосклонность, вампиризмСборка 2Маскировка, ловляСборка 3Поощрение, против физического урона
+Сборка 1Благосклонность, вампиризмСборка 2Маскировка, ловляСборка 3Поощрение, против физического уронаСборка 4поздняя игра, помощь команде
 
 ### Роум · Благосклонность, вампиризм
 
-10 710 золота · патч 2.2.38
+10 710 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
@@ -123,7 +123,7 @@ A
 
 ### Роум · Маскировка, ловля
 
-11 200 золота · патч 2.2.38
+11 200 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -159,7 +159,7 @@ A
 
 ### Роум · Поощрение, против физического урона
 
-10 770 золота · патч 2.2.38
+10 770 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -177,6 +177,42 @@ A
 -   ![](/images/mlbb/talents/311.webp)
 
     Живучесть
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/331.webp)
+
+    Ударная волна
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Исцеление
+
+### Роум · поздняя игра, помощь команде
+
+10 490 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3112.webp)Фляга Оазиса](https://boostmlbb.ru/items/flask-of-the-oasis.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
+5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
+6.  [_6_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
 
 -   ![](/images/mlbb/talents/321.webp)
 
@@ -217,14 +253,14 @@ A
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 57,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 58,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **57,0**10–12 мин
-2.  **55,3**12–14 мин
-3.  **55,1**14–16 мин
-4.  **53,7**16–18 мин
-5.  **53,0**18–20 мин
-6.  **51,0**20+ мин
+1.  **58,0**10–12 мин
+2.  **56,0**12–14 мин
+3.  **55,4**14–16 мин
+4.  **53,9**16–18 мин
+5.  **53,2**18–20 мин
+6.  **51,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -387,11 +423,11 @@ A
 
 Как играть за Минотавра?
 
-В первую очередь качайте «Топот отчаяния», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке впрыгните первым навыком и подбросьте врагов, ультом удержите их в контроле и войдите в ярость. Снова подбросьте первым и бейте обычными атаками. Второй навык берегите на лечение себя и команды.
+В первую очередь качайте «Топот отчаяния», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 58,0%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке впрыгните первым навыком и подбросьте врагов, ультом удержите их в контроле и войдите в ярость. Снова подбросьте первым и бейте обычными атаками. Второй навык берегите на лечение себя и команды.
 
 Какой процент побед у Минотавра сейчас?
 
-53,43% в Мифической славе за последние 7 дней и 54,59% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+53,71% в Мифической славе за последние 7 дней и 54,62% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Минотавра?
 
@@ -399,7 +435,7 @@ A
 
 Стоит ли брать Минотавра в текущей мете?
 
-Тир A, 26-е место из 134 героев и 8-е среди танков. По взвешенной статистике турниров Минотавра берут или банят в 23,7% игр; в Мифической славе за 7 дней герой попадает в драфт 43,6% матчей (бан 26,5%) и выигрывает 53,4%.
+Тир A, 27-е место из 134 героев и 8-е среди танков. По взвешенной статистике турниров Минотавра берут или банят в 22,4% игр; в Мифической славе за 7 дней герой попадает в драфт 42,7% матчей (бан 25,9%) и выигрывает 53,7%.
 
 Какая сборка на Минотавра лучшая?
 

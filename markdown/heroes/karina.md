@@ -1,6 +1,6 @@
 ---
 title: "Карина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 45,03% побед, тир D."
+description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 45,33% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karina.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,0%
+45,3%
 
 Выбор
 
@@ -25,11 +25,11 @@ D
 
 Баны
 
-4,6%
+4,9%
 
 Мифическая слава, 7 дней
 
--   [**№114**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№104**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№28**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№25**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -62,7 +62,7 @@ D
 
 1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 -   [![](/images/heroes/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ D
 
 ## Сборка на Карину
 
-Сборка 1взрывной уронСборка 2вампиризм, ранний темпСборка 3живучесть
+Сборка 1взрывной уронСборка 2вампиризм, ранний темпСборка 3живучестьСборка 4вампиризм
 
 ### Лес · взрывной урон
 
-12 080 золота · патч 2.2.38
+12 080 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -124,7 +124,7 @@ D
 
 ### Лес · вампиризм, ранний темп
 
-11 610 золота · патч 2.2.38
+11 610 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -160,7 +160,7 @@ D
 
 ### Лес · живучесть
 
-12 020 золота · патч 2.2.38
+12 020 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Старлиумовая коса](https://boostmlbb.ru/items/starlium-scythe.html)
@@ -182,6 +182,42 @@ D
 -   ![](/images/mlbb/talents/1221.webp)
 
     Мастер оружий
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Убийственный пир
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · вампиризм
+
+10 380 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3113.webp)Часы судьбы](https://boostmlbb.ru/items/clock-of-destiny.html)
+4.  [_4_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -219,14 +255,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: на 18–20 минутах выигрывает 54,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: на 18–20 минутах выигрывает 53,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **40,1**10–12 мин
-2.  **47,5**12–14 мин
-3.  **51,2**14–16 мин
-4.  **53,3**16–18 мин
-5.  **54,2**18–20 мин
-6.  **53,5**20+ мин
+1.  **39,2**10–12 мин
+2.  **46,9**12–14 мин
+3.  **50,7**14–16 мин
+4.  **52,9**16–18 мин
+5.  **53,8**18–20 мин
+6.  **53,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -297,11 +333,11 @@ D
 
 ### Кто контрит Карину
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 ### Кого контрит Карина
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### С кем Карина выигрывает чаще
 
@@ -370,15 +406,15 @@ D
 
 Кто контрит Карину в MLBB?
 
-За последние 30 дней Карину чаще всего обыгрывают Наталья, Кимми, Линг, Хелкарт и Лолита.
+За последние 30 дней Карину чаще всего обыгрывают Наталья, Кимми, Линг, Хелкарт и Сан.
 
 Как играть за Карину?
 
-В первую очередь качайте «Танец смерти», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 54,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке подойдите первым навыком и врежьтесь ультом. Вторым быстро ударьте по площади, ультом вернитесь в теневую форму, затем снова первый и усиленные атаки для погони.
+В первую очередь качайте «Танец смерти», ульт берите, как только доступен. Сильнее в долгой игре: на 18–20 минутах выигрывает 53,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке подойдите первым навыком и врежьтесь ультом. Вторым быстро ударьте по площади, ультом вернитесь в теневую форму, затем снова первый и усиленные атаки для погони.
 
 Какой процент побед у Карины сейчас?
 
-45,03% в Мифической славе за последние 7 дней и 49,06% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+45,33% в Мифической славе за последние 7 дней и 49,03% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Карины?
 
@@ -386,7 +422,7 @@ D
 
 Стоит ли брать Карину в текущей мете?
 
-Тир D, 114-е место из 134 героев и 25-е среди убийц. По взвешенной статистике турниров Карину берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,0% матчей (бан 4,6%) и выигрывает 45,0%.
+Тир D, 104-е место из 134 героев и 25-е среди убийц. По взвешенной статистике турниров Карину берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 4,9%) и выигрывает 45,3%.
 
 Какая сборка на Карину лучшая?
 

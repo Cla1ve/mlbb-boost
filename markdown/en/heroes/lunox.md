@@ -21,11 +21,11 @@ Win rate
 
 Pick rate
 
-1.8%
+1.7%
 
 Ban rate
 
-3.7%
+3.5%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.3%**![](/images/ranks/Epic.webp)Epic
+1.  **52.2%**![](/images/ranks/Epic.webp)Epic
 2.  **52.4%**![](/images/ranks/Legend.webp)Legend
 3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
@@ -81,15 +81,15 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
 ## Lunox build
 
-Build 1penetrationBuild 2durability, sustainBuild 3sustain, cooldown
+Build 1penetrationBuild 2durability, sustainBuild 3sustain, cooldownBuild 4early game, late game
 
 ### Mid · penetration
 
-11,440 gold · patch 2.2.38
+11,440 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
@@ -125,7 +125,7 @@ Flicker
 
 ### Mid · durability, sustain
 
-10,350 gold · patch 2.2.38
+10,350 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
@@ -161,7 +161,7 @@ Purify
 
 ### Jungle · sustain, cooldown
 
-11,780 gold · patch 2.2.38
+11,780 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -195,6 +195,42 @@ Common
 
 Retribution
 
+### Mid · early game, late game
+
+11,520 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Bargain Hunter
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Lunox
 
 ### Lunox combos
@@ -220,14 +256,14 @@ In teamfights, use Lunox's 3rd Skill to slow enemies first and follow up with he
 
 ### When strongest
 
-Stronger late: 53.2% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 53.1% at 16–18 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **50.7**10–12 min
-2.  **51.9**12–14 min
-3.  **52.5**14–16 min
-4.  **53.2**16–18 min
-5.  **52.9**18–20 min
-6.  **52.5**20+ min
+1.  **50.6**10–12 min
+2.  **51.8**12–14 min
+3.  **52.4**14–16 min
+4.  **53.1**16–18 min
+5.  **52.8**18–20 min
+6.  **52.4**20+ min
 
 ### Level-up priority
 
@@ -332,7 +368,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who Lunox counters
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Best teammates for Lunox
 
@@ -373,19 +409,19 @@ Over the last 30 days the toughest opponents are Wanwan, Gloo, Esmeralda, Kaja a
 
 How do you play Lunox?
 
-Level "Starlight Pulse" first and take the ultimate whenever it is available. Stronger late: 53.2% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Lunox's 3rd Skill to slow enemies first and follow up with her 2nd Skill to gain the Power of Chaos, then activate her Darkening Ultimate and spam her 2nd Skill for a lot of damage. Afterwards, use her 1st Skill to gain the Power of Order, then activate her Brilliance Ultimate to become invincible and deal damage to nearby enemies.
+Level "Starlight Pulse" first and take the ultimate whenever it is available. Stronger late: 53.1% at 16–18 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Lunox's 3rd Skill to slow enemies first and follow up with her 2nd Skill to gain the Power of Chaos, then activate her Darkening Ultimate and spam her 2nd Skill for a lot of damage. Afterwards, use her 1st Skill to gain the Power of Order, then activate her Brilliance Ultimate to become invincible and deal damage to nearby enemies.
 
 What is Lunox’s win rate right now?
 
-52.29% at Mythical Glory over the last 7 days and 52.11% across all ranks over 30 days, as of 26 December 2026.
+52.29% at Mythical Glory over the last 7 days and 52.11% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Lunox play?
 
-Mage, played in the Mid Lane. In professional games the hero also goes in the jungle (46%) of the hero's picks over 60 days.
+Mage, played in the Mid Lane. In professional games the hero also goes in the jungle (44%) of the hero's picks over 60 days.
 
 Is Lunox strong in the current meta?
 
-Tier A, #22 of 134 heroes and #6 among mages. In weighted tournament drafts Lunox is picked or banned in 30.0% of them; at Mythical Glory over 7 days the hero is in the draft of 21.8% of matches (banned in 3.7%) and wins 52.3%.
+Tier A, #22 of 134 heroes and #6 among mages. In weighted tournament drafts Lunox is picked or banned in 30.5% of them; at Mythical Glory over 7 days the hero is in the draft of 21.0% of matches (banned in 3.5%) and wins 52.3%.
 
 What is the best build for Lunox?
 

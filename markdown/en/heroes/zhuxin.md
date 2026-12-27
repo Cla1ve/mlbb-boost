@@ -1,6 +1,6 @@
 ---
 title: "Zhuxin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 53.65% win rate, tier A."
+description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 53.78% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zhuxin.html
 language: en
 ---
@@ -17,21 +17,21 @@ A
 
 Win rate
 
-53.6%
+53.8%
 
 Pick rate
 
-0.9%
+0.8%
 
 Ban rate
 
-1.9%
+1.6%
 
 Mythical Glory, 7 days
 
--   [**#25**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#9**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#7**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#24**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#8**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#6**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **50.6%**![](/images/ranks/Legend.webp)Legend
-3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhuxin[All counters](https://boostmlbb.ru/#draft)
@@ -88,7 +88,7 @@ Build 1controlBuild 2durability, damageBuild 3anti burst, utility
 
 ### Mid · control
 
-11,010 gold · patch 2.2.38
+11,010 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -124,7 +124,7 @@ Purify
 
 ### Mid · durability, damage
 
-12,090 gold · patch 2.2.38
+12,090 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst, utility
 
-10,880 gold · patch 2.2.38
+10,880 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -217,14 +217,14 @@ In teamfights, use Zhuxin's Ultimate to blink into a good position, then follow 
 
 ### When strongest
 
-Stronger early: 50.8% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 51.5% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **48.7**10–12 min
-2.  **50.8**12–14 min
-3.  **50.6**14–16 min
-4.  **49.8**16–18 min
-5.  **48.5**18–20 min
-6.  **48.1**20+ min
+1.  **49.4**10–12 min
+2.  **51.5**12–14 min
+3.  **51.2**14–16 min
+4.  **50.2**16–18 min
+5.  **48.7**18–20 min
+6.  **48.5**20+ min
 
 ### Level-up priority
 
@@ -343,7 +343,7 @@ Reduced Zhuxin's excessive sustained control capabilities, but increased her dam
 
 ### Who Zhuxin counters
 
-[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Best teammates for Zhuxin
 
@@ -432,11 +432,11 @@ Over the last 30 days the toughest opponents are Lolita, Khufra, Obsidia, Gloo a
 
 How do you play Zhuxin?
 
-Level "Lantern Flare" first and take the ultimate whenever it is available. Stronger early: 50.8% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Zhuxin's Ultimate to blink into a good position, then follow up with her 1st Skill to slow the enemy team and use her 2nd Skill to build stacks at a safe distance. Try to capture as many enemies as possible with her 2nd Skill, then throw them out of position while also grouping them up.
+Level "Lantern Flare" first and take the ultimate whenever it is available. Stronger early: 51.5% at 12–14 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Zhuxin's Ultimate to blink into a good position, then follow up with her 1st Skill to slow the enemy team and use her 2nd Skill to build stacks at a safe distance. Try to capture as many enemies as possible with her 2nd Skill, then throw them out of position while also grouping them up.
 
 What is Zhuxin’s win rate right now?
 
-53.65% at Mythical Glory over the last 7 days and 49.96% across all ranks over 30 days, as of 26 December 2026.
+53.78% at Mythical Glory over the last 7 days and 49.99% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Zhuxin play?
 
@@ -444,7 +444,7 @@ Mage, played in the Mid Lane.
 
 Is Zhuxin strong in the current meta?
 
-Tier A, #25 of 134 heroes and #9 among mages. In weighted tournament drafts Zhuxin is picked or banned in 33.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.0% of matches (banned in 1.9%) and wins 53.6%.
+Tier A, #24 of 134 heroes and #8 among mages. In weighted tournament drafts Zhuxin is picked or banned in 34.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.0% of matches (banned in 1.6%) and wins 53.8%.
 
 What is the best build for Zhuxin?
 

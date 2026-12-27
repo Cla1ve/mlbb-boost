@@ -64,8 +64,8 @@ Sea Halberd
 -   [![](/images/heroes/benedetta.webp)Бенедетта52,2%](https://boostmlbb.ru/heroes/benedetta.html#build)
 -   [![](/images/heroes/ixia.webp)Иксия53,0%](https://boostmlbb.ru/heroes/ixia.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус57,4%](https://boostmlbb.ru/heroes/dyrroth.html#build)
--   [![](/images/heroes/natalia.webp)Наталья56,3%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/yin.webp)Инь51,9%](https://boostmlbb.ru/heroes/yin.html#build)
+-   [![](/images/heroes/natalia.webp)Наталья56,3%](https://boostmlbb.ru/heroes/natalia.html#build)
 -   [![](/images/heroes/jawhead.webp)Кусака51,3%](https://boostmlbb.ru/heroes/jawhead.html#build)
 -   [![](/images/heroes/martis.webp)Мартис50,0%](https://boostmlbb.ru/heroes/martis.html#build)
 

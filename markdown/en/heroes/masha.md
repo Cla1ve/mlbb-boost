@@ -1,6 +1,6 @@
 ---
 title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 49.04% win rate, tier B."
+description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 49.44% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
 ---
@@ -17,19 +17,19 @@ B
 
 Win rate
 
-49.0%
+49.4%
 
 Pick rate
 
-0.5%
+0.4%
 
 Ban rate
 
-11.4%
+10.8%
 
 Mythical Glory, 7 days
 
--   [**#36**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#37**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#9**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#11**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.9%**![](/images/ranks/Epic.webp)Epic
+1.  **54.8%**![](/images/ranks/Epic.webp)Epic
 2.  **54.8%**![](/images/ranks/Legend.webp)Legend
-3.  **55.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **58.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **55.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **58.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **59.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Masha[All counters](https://boostmlbb.ru/#draft)
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Masha build
 
-Build 1Conceal, durabilityBuild 2durabilityBuild 3standard
+Build 1Conceal, durabilityBuild 2durabilityBuild 3standardBuild 4sustain
 
 ### Roam · Conceal, durability
 
-11,320 gold · patch 2.2.38
+11,320 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -125,7 +125,7 @@ Petrify
 
 ### EXP · durability
 
-10,880 gold · patch 2.2.38
+10,880 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -161,7 +161,7 @@ Petrify
 
 ### Jungle · standard
 
-11,230 gold · patch 2.2.38
+11,230 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -195,6 +195,42 @@ Common
 
 Retribution
 
+### EXP · sustain
+
+11,050 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Masha
 
 ### Masha combos
@@ -222,14 +258,14 @@ In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enh
 
 ### When strongest
 
-Even through the game, from 56.1% to 58.1%. Pick fights by your items rather than the clock.
+Even through the game, from 55.2% to 56.5%. Pick fights by your items rather than the clock.
 
-1.  **56.3**10–12 min
-2.  **57.3**12–14 min
-3.  **57.7**14–16 min
-4.  **58.1**16–18 min
-5.  **58.0**18–20 min
-6.  **56.1**20+ min
+1.  **55.5**10–12 min
+2.  **55.4**12–14 min
+3.  **55.6**14–16 min
+4.  **56.3**16–18 min
+5.  **56.5**18–20 min
+6.  **55.2**20+ min
 
 ### Level-up priority
 
@@ -343,7 +379,7 @@ To improve Masha's lane clear and help her push minion waves faster, we've moved
 
 ### Who Masha counters
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ### Best teammates for Masha
 
@@ -384,11 +420,11 @@ Over the last 30 days the toughest opponents are Lesley, Aamon, Cici, Eudora and
 
 How do you play Masha?
 
-Level "Feral Swipe" first and take the ultimate whenever it is available. Even through the game, from 56.1% to 58.1%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enhanced Basic Attack, then 2nd Skill to inflict Wounds on multiple enemies, and AoE them down with repeated Basic Attacks.
+Level "Feral Swipe" first and take the ultimate whenever it is available. Even through the game, from 55.2% to 56.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Masha's Ultimate to dive a squishy target. Follow with an Enhanced Basic Attack, then 2nd Skill to inflict Wounds on multiple enemies, and AoE them down with repeated Basic Attacks.
 
 What is Masha’s win rate right now?
 
-49.04% at Mythical Glory over the last 7 days and 57.78% across all ranks over 30 days, as of 26 December 2026.
+49.44% at Mythical Glory over the last 7 days and 57.68% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Masha play?
 
@@ -396,7 +432,7 @@ Tank and fighter, played in the EXP Lane. In professional games the hero also go
 
 Is Masha strong in the current meta?
 
-Tier B, #36 of 134 heroes and #9 among tanks. In weighted tournament drafts Masha is picked or banned in 16.3% of them; at Mythical Glory over 7 days the hero is in the draft of 15.9% of matches (banned in 11.4%) and wins 49.0%.
+Tier B, #37 of 134 heroes and #9 among tanks. In weighted tournament drafts Masha is picked or banned in 16.7% of them; at Mythical Glory over 7 days the hero is in the draft of 15.1% of matches (banned in 10.8%) and wins 49.4%.
 
 What is the best build for Masha?
 

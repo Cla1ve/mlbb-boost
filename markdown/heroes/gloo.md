@@ -1,6 +1,6 @@
 ---
 title: "Глу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 50,21% побед, тир C."
+description: "Глу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Глу. Танк, 49,88% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/gloo.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,2%
+49,9%
 
 Выбор
 
@@ -25,12 +25,12 @@ C
 
 Баны
 
-4,0%
+4,4%
 
 Мифическая слава, 7 дней
 
 -   [**№67**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№13**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№19**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ C
 
 1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **53,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Глу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Сборка на Глу
 
@@ -88,7 +88,7 @@ C
 
 ### Опыт · стандарт
 
-10 830 золота · патч 2.2.38
+10 830 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -124,7 +124,7 @@ C
 
 ### Роум · Поощрение, живучесть
 
-11 140 золота · патч 2.2.38
+11 140 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -160,7 +160,7 @@ C
 
 ### Опыт · против физического урона
 
-11 070 золота · патч 2.2.38
+11 070 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
@@ -220,13 +220,13 @@ C
 
 ### Когда сильнее всего
 
-Сила ровная всю игру, от 49,5% до 52,4%. Выбирайте драки по готовым предметам, а не по минутам.
+Сила ровная всю игру, от 50,2% до 52,7%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **49,5**10–12 мин
-2.  **51,4**12–14 мин
-3.  **52,4**14–16 мин
-4.  **51,9**16–18 мин
-5.  **51,7**18–20 мин
+1.  **50,2**10–12 мин
+2.  **51,8**12–14 мин
+3.  **52,7**14–16 мин
+4.  **52,2**16–18 мин
+5.  **51,8**18–20 мин
 6.  **51,2**20+ мин
 
 ### Приоритет прокачки
@@ -411,11 +411,11 @@ C
 
 Как играть за Глу?
 
-В первую очередь качайте «Шлеп, шлеп», ульт берите, как только доступен. Сила ровная всю игру, от 49,5% до 52,4%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке сблизьтесь связкой первого и второго навыка и обездвижьте врага. Первым и ультом накопите на врагах метки слизи, а ультом прицепитесь к тому, у кого их больше всего. Тащите носителя из позиции и добивайте обновлённым первым навыком и атаками.
+В первую очередь качайте «Шлеп, шлеп», ульт берите, как только доступен. Сила ровная всю игру, от 50,2% до 52,7%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке сблизьтесь связкой первого и второго навыка и обездвижьте врага. Первым и ультом накопите на врагах метки слизи, а ультом прицепитесь к тому, у кого их больше всего. Тащите носителя из позиции и добивайте обновлённым первым навыком и атаками.
 
 Какой процент побед у Глу сейчас?
 
-50,21% в Мифической славе за последние 7 дней и 51,85% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+49,88% в Мифической славе за последние 7 дней и 51,86% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Глу?
 
@@ -423,7 +423,7 @@ C
 
 Стоит ли брать Глу в текущей мете?
 
-Тир C, 67-е место из 134 героев и 14-е среди танков. По взвешенной статистике турниров Глу берут или банят в 11,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 4,0%) и выигрывает 50,2%.
+Тир C, 67-е место из 134 героев и 13-е среди танков. По взвешенной статистике турниров Глу берут или банят в 10,4% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 4,4%) и выигрывает 49,9%.
 
 Какая сборка на Глу лучшая?
 

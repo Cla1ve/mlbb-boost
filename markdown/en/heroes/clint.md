@@ -1,6 +1,6 @@
 ---
 title: "Clint MLBB guide: build, combos and counters | MLBB Boost"
-description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 49.22% win rate, tier A."
+description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 49.12% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/clint.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.2%
+49.1%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.6%**![](/images/ranks/Epic.webp)Epic
-2.  **50.7%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
+3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
--   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Clint build
 
-Build 1critBuild 2burst, penetrationBuild 3anti burst
+Build 1critBuild 2burst, penetrationBuild 3anti burstBuild 4hybrid
 
 ### Gold · crit
 
-12,710 gold · patch 2.2.38
+12,710 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -123,7 +123,7 @@ Flicker
 
 ### Gold · burst, penetration
 
-11,690 gold · patch 2.2.38
+11,690 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -159,7 +159,7 @@ Flicker
 
 ### Gold · anti burst
 
-11,500 gold · patch 2.2.38
+11,500 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
@@ -193,6 +193,42 @@ Marksman
 
 Purify
 
+### Gold · hybrid
+
+12,070 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
+2.  [_2_![](/images/mlbb/items/3004.webp)Endless Battle](https://boostmlbb.ru/en/items/endless-battle.html)
+3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+6.  [_6_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
+
+-   ![](/images/mlbb/talents/132.webp)
+
+    Quantum Charge
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Clint
 
 ### Clint combos
@@ -219,14 +255,14 @@ In the laning phase, Clint should use his 1st Skill followed by an enhanced Basi
 
 ### When strongest
 
-Stronger early: 58.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 59.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **58.7**10–12 min
-2.  **52.6**12–14 min
-3.  **48.0**14–16 min
-4.  **46.2**16–18 min
-5.  **46.4**18–20 min
-6.  **47.3**20+ min
+1.  **59.1**10–12 min
+2.  **53.0**12–14 min
+3.  **48.3**14–16 min
+4.  **46.5**16–18 min
+5.  **46.8**18–20 min
+6.  **47.6**20+ min
 
 ### Level-up priority
 
@@ -301,7 +337,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Clint
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
 
 ### Who Clint counters
 
@@ -366,15 +402,15 @@ He knew that even if he wouldn’t go to find Kane, Kane would come to find him.
 
 Who counters Clint in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Karina, Belerick, Lunox and Baxia.
+Over the last 30 days the toughest opponents are Lolita, Karina, Belerick, Lunox and Bruno.
 
 How do you play Clint?
 
-Level "Quick Draw" first and take the ultimate whenever it is available. Stronger early: 58.7% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Clint's Ultimate and enhanced Basic Attacks to whittle down enemies from a distance. Once the enemy is weakened from the constant bombardment, use Clint's 1st Skill, Basic Attack, 2nd Skill, and Basic Attack combo to finish them off.
+Level "Quick Draw" first and take the ultimate whenever it is available. Stronger early: 59.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Clint's Ultimate and enhanced Basic Attacks to whittle down enemies from a distance. Once the enemy is weakened from the constant bombardment, use Clint's 1st Skill, Basic Attack, 2nd Skill, and Basic Attack combo to finish them off.
 
 What is Clint’s win rate right now?
 
-49.22% at Mythical Glory over the last 7 days and 50.09% across all ranks over 30 days, as of 26 December 2026.
+49.12% at Mythical Glory over the last 7 days and 50.12% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Clint play?
 
@@ -382,7 +418,7 @@ Marksman, played in the Gold Lane.
 
 Is Clint strong in the current meta?
 
-Tier A, #17 of 134 heroes and #3 among marksmen. In weighted tournament drafts Clint is picked or banned in 46.9% of them; at Mythical Glory over 7 days the hero is in the draft of 13.3% of matches (banned in 0.4%) and wins 49.2%.
+Tier A, #17 of 134 heroes and #3 among marksmen. In weighted tournament drafts Clint is picked or banned in 46.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.9% of matches (banned in 0.4%) and wins 49.1%.
 
 What is the best build for Clint?
 

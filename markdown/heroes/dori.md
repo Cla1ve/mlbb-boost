@@ -1,6 +1,6 @@
 ---
 title: "Дори MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дори, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дори. Маг, 51,06% побед, тир B."
+description: "Дори, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дори. Маг, 50,85% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/dori.html
 language: ru
 ---
@@ -17,15 +17,15 @@ B
 
 Победы
 
-51,1%
+50,9%
 
 Выбор
 
-1,6%
+1,5%
 
 Баны
 
-38,5%
+37,7%
 
 Мифическая слава, 7 дней
 
@@ -64,7 +64,7 @@ B
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **50,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дори[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Сборка на Дори
 
@@ -88,7 +88,7 @@ B
 
 ### Мид · взрывной урон
 
-12 090 золота · патч 2.2.38
+12 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -124,7 +124,7 @@ B
 
 ### Мид · урон издалека, перезарядка
 
-11 160 золота · патч 2.2.38
+11 160 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ B
 
 ### Мид · против взрывного урона
 
-11 100 золота · патч 2.2.38
+11 100 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
@@ -196,7 +196,7 @@ B
 
 ### Мид · взрывной урон, урон
 
-12 150 золота · патч 2.2.38
+12 150 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
@@ -253,14 +253,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 48,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 49,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **42,7**10–12 мин
-2.  **44,4**12–14 мин
-3.  **45,7**14–16 мин
-4.  **46,7**16–18 мин
-5.  **47,8**18–20 мин
-6.  **48,8**20+ мин
+1.  **46,0**10–12 мин
+2.  **46,5**12–14 мин
+3.  **47,2**14–16 мин
+4.  **47,7**16–18 мин
+5.  **48,3**18–20 мин
+6.  **49,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -357,11 +357,11 @@ B
 
 Как играть за Дори?
 
-В первую очередь качайте «Вращение флагом», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 48,8%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+В первую очередь качайте «Вращение флагом», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 49,3%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
 Какой процент побед у Дори сейчас?
 
-51,06% в Мифической славе за последние 7 дней и 46,92% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+50,85% в Мифической славе за последние 7 дней и 47,05% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Дори?
 
@@ -369,7 +369,7 @@ B
 
 Стоит ли брать Дори в текущей мете?
 
-Тир B, 40-е место из 134 героев и 12-е среди магов. По взвешенной статистике турниров Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 54,8% матчей (бан 38,5%) и выигрывает 51,1%.
+Тир B, 40-е место из 134 героев и 12-е среди магов. По взвешенной статистике турниров Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 53,0% матчей (бан 37,7%) и выигрывает 50,9%.
 
 Какая сборка на Дори лучшая?
 

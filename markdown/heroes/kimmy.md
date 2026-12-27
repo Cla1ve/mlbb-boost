@@ -1,6 +1,6 @@
 ---
 title: "Кимми MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 48,23% побед, тир C."
+description: "Кимми, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кимми. Маг и стрелок, 48,27% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/kimmy.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,2%
+48,3%
 
 Выбор
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№44**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№43**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№6**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№13**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№12**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
@@ -73,7 +73,7 @@ C
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 -   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
--   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -81,7 +81,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Кимми
 
@@ -89,7 +89,7 @@ C
 
 ### Золото · урон
 
-10 240 золота · патч 2.2.38
+10 240 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -125,7 +125,7 @@ C
 
 ### Лес · стандарт
 
-10 290 золота · патч 2.2.38
+10 290 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -161,7 +161,7 @@ C
 
 ### Золото · живучесть, контроль
 
-10 290 золота · патч 2.2.38
+10 290 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2108.webp)Райское перо](https://boostmlbb.ru/items/feather-of-heaven.html)
@@ -218,14 +218,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 55,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 55,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **55,8**10–12 мин
-2.  **48,4**12–14 мин
-3.  **44,7**14–16 мин
-4.  **42,6**16–18 мин
-5.  **42,8**18–20 мин
-6.  **45,1**20+ мин
+1.  **55,3**10–12 мин
+2.  **48,5**12–14 мин
+3.  **44,9**14–16 мин
+4.  **42,8**16–18 мин
+5.  **43,1**18–20 мин
+6.  **45,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -296,7 +296,7 @@ C
 
 ### Кто контрит Кимми
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### Кого контрит Кимми
 
@@ -359,15 +359,15 @@ C
 
 Кто контрит Кимми в MLBB?
 
-За последние 30 дней Кимми чаще всего обыгрывают Сан, Инь, Хилос, Атлас и Алиса.
+За последние 30 дней Кимми чаще всего обыгрывают Сан, Инь, Хилос, Атлас и Ханзо.
 
 Как играть за Кимми?
 
-В первую очередь качайте «Луч старлиума», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 55,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните ультом, чтобы собрать врагов, вторым обездвижьте и добейте усиленными атаками. Если враги идут вплотную, отходите первым.
+В первую очередь качайте «Луч старлиума», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 55,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке начните ультом, чтобы собрать врагов, вторым обездвижьте и добейте усиленными атаками. Если враги идут вплотную, отходите первым.
 
 Какой процент побед у Кимми сейчас?
 
-48,23% в Мифической славе за последние 7 дней и 47,84% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+48,27% в Мифической славе за последние 7 дней и 47,84% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Кимми?
 
@@ -375,7 +375,7 @@ C
 
 Стоит ли брать Кимми в текущей мете?
 
-Тир C, 44-е место из 134 героев и 13-е среди магов. По взвешенной статистике турниров Кимми берут или банят в 15,4% игр; в Мифической славе за 7 дней герой попадает в драфт 6,7% матчей (бан 0,3%) и выигрывает 48,2%.
+Тир C, 43-е место из 134 героев и 13-е среди магов. По взвешенной статистике турниров Кимми берут или банят в 14,5% игр; в Мифической славе за 7 дней герой попадает в драфт 6,6% матчей (бан 0,3%) и выигрывает 48,3%.
 
 Какая сборка на Кимми лучшая?
 

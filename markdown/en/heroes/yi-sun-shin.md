@@ -1,6 +1,6 @@
 ---
 title: "Yi Sun-shin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 51.71% win rate, tier C."
+description: "Yi Sun-shin in Mobile Legends: ranked build, skill combos, how to play and who counters Yi Sun-shin. Assassin and marksman, 51.28% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/yi-sun-shin.html
 language: en
 ---
@@ -17,19 +17,19 @@ C
 
 Win rate
 
-51.7%
+51.3%
 
 Pick rate
 
-1.8%
+1.7%
 
 Ban rate
 
-2.5%
+2.4%
 
 Mythical Glory, 7 days
 
--   [**#60**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#62**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#10**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#14**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **51.3%**![](/images/ranks/Epic.webp)Epic
 2.  **50.6%**![](/images/ranks/Legend.webp)Legend
-3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yi Sun-shin[All counters](https://boostmlbb.ru/#draft)
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Yi Sun-shin build
 
-Build 1standardBuild 2pick-off, early gameBuild 3late game
+Build 1standardBuild 2pick-off, early gameBuild 3late gameBuild 4standard
 
 ### Jungle · standard
 
-12,230 gold · patch 2.2.38
+12,230 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### Jungle · pick-off, early game
 
-10,720 gold · patch 2.2.38
+10,720 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -161,7 +161,7 @@ Retribution
 
 ### Jungle · late game
 
-11,360 gold · patch 2.2.38
+11,360 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -183,6 +183,42 @@ Assassin
 -   ![](/images/mlbb/talents/1221.webp)
 
     Weapons Master
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+12,020 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
 
 -   ![](/images/mlbb/talents/531.webp)
 
@@ -223,14 +259,14 @@ In the laning phase, Yi Sun-shin should use his enhanced Basic Attacks from a di
 
 ### When strongest
 
-Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 55.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.0**10–12 min
-2.  **49.4**12–14 min
-3.  **48.1**14–16 min
-4.  **47.9**16–18 min
-5.  **48.0**18–20 min
-6.  **48.6**20+ min
+1.  **55.0**10–12 min
+2.  **50.8**12–14 min
+3.  **49.0**14–16 min
+4.  **48.6**16–18 min
+5.  **48.6**18–20 min
+6.  **48.9**20+ min
 
 ### Level-up priority
 
@@ -385,11 +421,11 @@ Over the last 30 days the toughest opponents are Thamuz, Wanwan, Khufra, Melissa
 
 How do you play Yi Sun-shin?
 
-Level "Traceless" first and take the ultimate whenever it is available. Stronger early: 53.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Yi Sun-shin's Ultimate, then use his enhanced 1st Skill to send his Turtle Ship into the enemy to stun them. Follow up with ranged Basic Attacks, then use his 1st Skill to get close and perform 2 enhanced Basic Attacks. Tap his 2nd Skill to perform another slash, and secure the kill with 2 more enhanced Basic Attacks.
+Level "Traceless" first and take the ultimate whenever it is available. Stronger early: 55.0% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, start with Yi Sun-shin's Ultimate, then use his enhanced 1st Skill to send his Turtle Ship into the enemy to stun them. Follow up with ranged Basic Attacks, then use his 1st Skill to get close and perform 2 enhanced Basic Attacks. Tap his 2nd Skill to perform another slash, and secure the kill with 2 more enhanced Basic Attacks.
 
 What is Yi Sun-shin’s win rate right now?
 
-51.71% at Mythical Glory over the last 7 days and 49.54% across all ranks over 30 days, as of 26 December 2026.
+51.28% at Mythical Glory over the last 7 days and 49.61% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Yi Sun-shin play?
 
@@ -397,7 +433,7 @@ Assassin and marksman, played in the jungle.
 
 Is Yi Sun-shin strong in the current meta?
 
-Tier C, #60 of 134 heroes and #14 among assassins. In weighted tournament drafts Yi Sun-shin is picked or banned in 2.8% of them; at Mythical Glory over 7 days the hero is in the draft of 20.1% of matches (banned in 2.5%) and wins 51.7%.
+Tier C, #62 of 134 heroes and #14 among assassins. In weighted tournament drafts Yi Sun-shin is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 19.7% of matches (banned in 2.4%) and wins 51.3%.
 
 What is the best build for Yi Sun-shin?
 

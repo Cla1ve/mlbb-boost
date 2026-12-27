@@ -1,6 +1,6 @@
 ---
 title: "Belerick MLBB guide: build, combos and counters | MLBB Boost"
-description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 45.10% win rate, tier S."
+description: "Belerick in Mobile Legends: ranked build, skill combos, how to play and who counters Belerick. Tank, 45.34% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/belerick.html
 language: en
 ---
@@ -17,21 +17,21 @@ S
 
 Win rate
 
-45.1%
+45.3%
 
 Pick rate
 
-1.6%
+1.5%
 
 Ban rate
 
-28.0%
+29.4%
 
 Mythical Glory, 7 days
 
--   [**#8**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#2**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#4**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#7**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#1**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#3**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **54.0%**![](/images/ranks/Epic.webp)Epic
 2.  **51.9%**![](/images/ranks/Legend.webp)Legend
-3.  **53.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Belerick[All counters](https://boostmlbb.ru/#draft)
@@ -80,15 +80,15 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Belerick build
 
-Build 1standardBuild 2anti basic attacksBuild 3Conceal
+Build 1standardBuild 2anti basic attacksBuild 3ConcealBuild 4standard
 
 ### Roam · standard
 
-11,620 gold · patch 2.2.38
+11,620 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Roam · anti basic attacks
 
-11,360 gold · patch 2.2.38
+11,360 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -160,7 +160,7 @@ Vengeance
 
 ### Roam · Conceal
 
-11,400 gold · patch 2.2.38
+11,400 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -194,6 +194,42 @@ Tank
 
 Flicker
 
+### Roam · standard
+
+11,340 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20003.webp)
+
+Tank
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Tenacity
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20050.webp)
+
+Revitalize
+
 ## How to play Belerick
 
 ### Belerick combos
@@ -216,14 +252,14 @@ In teamfights, charge into the enemy formation with Belerick's 2nd Skill and tau
 
 ### When strongest
 
-Stronger early: 53.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 52.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **53.1**10–12 min
+1.  **52.9**10–12 min
 2.  **52.6**12–14 min
 3.  **52.6**14–16 min
 4.  **52.1**16–18 min
 5.  **51.9**18–20 min
-6.  **51.1**20+ min
+6.  **51.2**20+ min
 
 ### Level-up priority
 
@@ -357,11 +393,11 @@ Over the last 30 days the toughest opponents are Miya, Zhask, Johnson, Silvanna 
 
 How do you play Belerick?
 
-Level "Ancient Seed" first and take the ultimate whenever it is available. Stronger early: 53.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, charge into the enemy formation with Belerick's 2nd Skill and taunt as many targets as possible with his Ultimate, then follow up with his 1st Skill to keep them taunted.
+Level "Ancient Seed" first and take the ultimate whenever it is available. Stronger early: 52.9% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, charge into the enemy formation with Belerick's 2nd Skill and taunt as many targets as possible with his Ultimate, then follow up with his 1st Skill to keep them taunted.
 
 What is Belerick’s win rate right now?
 
-45.10% at Mythical Glory over the last 7 days and 52.11% across all ranks over 30 days, as of 26 December 2026.
+45.34% at Mythical Glory over the last 7 days and 52.10% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Belerick play?
 
@@ -369,7 +405,7 @@ Tank, played on roam. In professional games the hero also goes in the EXP Lane (
 
 Is Belerick strong in the current meta?
 
-Tier S, #8 of 134 heroes and #2 among tanks. In weighted tournament drafts Belerick is picked or banned in 67.3% of them; at Mythical Glory over 7 days the hero is in the draft of 43.6% of matches (banned in 28.0%) and wins 45.1%.
+Tier S, #7 of 134 heroes and #1 among tanks. In weighted tournament drafts Belerick is picked or banned in 67.8% of them; at Mythical Glory over 7 days the hero is in the draft of 44.6% of matches (banned in 29.4%) and wins 45.3%.
 
 What is the best build for Belerick?
 

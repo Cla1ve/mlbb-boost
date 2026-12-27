@@ -1,6 +1,6 @@
 ---
 title: "Чу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 46,63% побед, тир C."
+description: "Чу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чу. Боец, 46,18% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/chou.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-46,6%
+46,2%
 
 Выбор
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№61**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№59**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№18**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№17**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -60,7 +60,7 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **45,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **45,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **45,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **44,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **44,9%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ C
 
 ## Сборка на Чу
 
-Сборка 1взрывной уронСборка 2Поощрение, живучестьСборка 3живучесть
+Сборка 1взрывной уронСборка 2Поощрение, живучестьСборка 3живучестьСборка 4Урон
 
 ### Опыт · взрывной урон
 
-12 120 золота · патч 2.2.38
+12 120 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -124,7 +124,7 @@ C
 
 ### Роум · Поощрение, живучесть
 
-11 000 золота · патч 2.2.38
+11 000 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
@@ -160,7 +160,7 @@ C
 
 ### Опыт · живучесть
 
-11 390 золота · патч 2.2.38
+11 390 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
@@ -194,6 +194,42 @@ C
 
 Вспышка
 
+### Урон
+
+12 080 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+4.  [_4_![](/images/mlbb/items/3004.webp)Бесконечная битва](https://boostmlbb.ru/items/endless-battle.html)
+5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+6.  [_6_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Мастер-убийца
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Смертельное воспламенение
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Чу
 
 ### Комбо Чу
@@ -219,11 +255,11 @@ C
 
 Сильнее в долгой игре: после 20-й минуты выигрывает 49,6%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **42,6**10–12 мин
+1.  **42,8**10–12 мин
 2.  **44,4**12–14 мин
 3.  **45,3**14–16 мин
 4.  **46,7**16–18 мин
-5.  **47,7**18–20 мин
+5.  **47,6**18–20 мин
 6.  **49,6**20+ мин
 
 ### Приоритет прокачки
@@ -314,7 +350,7 @@ C
 
 ### Кто контрит Чу
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Чу выигрывает чаще
 
@@ -349,7 +385,7 @@ C
 
 Кто контрит Чу в MLBB?
 
-За последние 30 дней Чу чаще всего обыгрывают Икс.Борг, Фанни, Беатрис, Ив и Иксия.
+За последние 30 дней Чу чаще всего обыгрывают Икс.Борг, Фанни, Беатрис, Иксия и Ив.
 
 Как играть за Чу?
 
@@ -357,15 +393,15 @@ C
 
 Какой процент побед у Чу сейчас?
 
-46,63% в Мифической славе за последние 7 дней и 44,87% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+46,18% в Мифической славе за последние 7 дней и 44,88% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Чу?
 
-Боец, играет на линии опыта или в роуме. В турнирах героя ставят ещё и на линии золота (63%) — доля от всех выходов героя за 60 дней.
+Боец, играет на линии опыта или в роуме. В турнирах героя ставят ещё и на линии золота (60%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Чу в текущей мете?
 
-Тир C, 61-е место из 134 героев и 18-е среди бойцов. По взвешенной статистике турниров Чу берут или банят в 8,0% игр; в Мифической славе за 7 дней герой попадает в драфт 7,0% матчей (бан 0,4%) и выигрывает 46,6%.
+Тир C, 59-е место из 134 героев и 18-е среди бойцов. По взвешенной статистике турниров Чу берут или банят в 9,8% игр; в Мифической славе за 7 дней герой попадает в драфт 7,2% матчей (бан 0,4%) и выигрывает 46,2%.
 
 Какая сборка на Чу лучшая?
 

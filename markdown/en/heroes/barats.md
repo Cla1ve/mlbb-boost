@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 48.78% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 49.43% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-48.8%
+49.4%
 
 Pick rate
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.4%**![](/images/ranks/Epic.webp)Epic
-2.  **50.6%**![](/images/ranks/Legend.webp)Legend
-3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.5%**![](/images/ranks/Legend.webp)Legend
+3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -84,11 +84,11 @@ Mythical Glory, 7 days
 
 ## Barats build
 
-Build 1durabilityBuild 2anti healing, durabilityBuild 3Conceal
+Build 1durabilityBuild 2anti healing, durabilityBuild 3ConcealBuild 4early game
 
 ### Jungle · durability
 
-11,330 gold · patch 2.2.38
+11,330 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · anti healing, durability
 
-11,320 gold · patch 2.2.38
+11,320 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Roam · Conceal
 
-11,080 gold · patch 2.2.38
+11,080 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
@@ -194,6 +194,42 @@ Tank
 
 Flicker
 
+### EXP · early game
+
+11,740 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/133.webp)
+
+    War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
+
 ## How to play Barats
 
 ### Barats combos
@@ -217,14 +253,14 @@ In the laning phase, spam Barats' low Mana cost 1st Skill to build Big Guy stack
 
 ### When strongest
 
-Stronger early: 60.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
+Stronger early: 59.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades.
 
-1.  **60.3**10–12 min
-2.  **54.6**12–14 min
-3.  **50.9**14–16 min
-4.  **48.2**16–18 min
-5.  **47.2**18–20 min
-6.  **47.2**20+ min
+1.  **59.1**10–12 min
+2.  **53.4**12–14 min
+3.  **50.0**14–16 min
+4.  **47.6**16–18 min
+5.  **46.9**18–20 min
+6.  **47.1**20+ min
 
 ### Level-up priority
 
@@ -379,11 +415,11 @@ Over the last 30 days the toughest opponents are Argus, Silvanna, Phoveus, Aluca
 
 How do you play Barats?
 
-Level "So-Called Teamwork" first and take the ultimate whenever it is available. Stronger early: 60.3% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Barats' 1st Skill to maintain Big Guy stacks. Approach the enemy and use his 2nd Skill to push them close before using his Ultimate to minimize their chance of escape, then finish them off with Basic Attacks.
+Level "So-Called Teamwork" first and take the ultimate whenever it is available. Stronger early: 59.1% at 10–12 minutes. Push your lane, take objectives and close the game before the lead fades. Teamfight combo: In teamfights, use Barats' 1st Skill to maintain Big Guy stacks. Approach the enemy and use his 2nd Skill to push them close before using his Ultimate to minimize their chance of escape, then finish them off with Basic Attacks.
 
 What is Barats’s win rate right now?
 
-48.78% at Mythical Glory over the last 7 days and 51.47% across all ranks over 30 days, as of 26 December 2026.
+49.43% at Mythical Glory over the last 7 days and 51.42% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Barats play?
 
@@ -391,7 +427,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #20 of 134 heroes and #6 among tanks. In weighted tournament drafts Barats is picked or banned in 41.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.6% of matches (banned in 0.5%) and wins 48.8%.
+Tier A, #20 of 134 heroes and #6 among tanks. In weighted tournament drafts Barats is picked or banned in 41.7% of them; at Mythical Glory over 7 days the hero is in the draft of 5.5% of matches (banned in 0.5%) and wins 49.4%.
 
 What is the best build for Barats?
 

@@ -1,6 +1,6 @@
 ---
 title: "Эйдора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эйдора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эйдору. Маг, 48,30% побед, тир B."
+description: "Эйдора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эйдору. Маг, 48,66% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/eudora.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,3%
+48,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-3,4%
+3,8%
 
 Мифическая слава, 7 дней
 
@@ -60,7 +60,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,4%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -69,8 +69,8 @@ B
 ### Кто контрит Эйдору[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
--   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 
@@ -80,15 +80,15 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
 ## Сборка на Эйдору
 
-Сборка 1взрывной урон, ловляСборка 2контроль, командные боиСборка 3против взрывного урона
+Сборка 1взрывной урон, ловляСборка 2контроль, командные боиСборка 3против взрывного уронаСборка 4стандарт
 
 ### Мид · взрывной урон, ловля
 
-11 090 золота · патч 2.2.38
+11 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -124,7 +124,7 @@ B
 
 ### Мид · контроль, командные бои
 
-11 090 золота · патч 2.2.38
+11 090 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -160,7 +160,7 @@ B
 
 ### Мид · против взрывного урона
 
-11 720 золота · патч 2.2.38
+11 720 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
@@ -194,6 +194,42 @@ B
 
 Очищение
 
+### Мид · стандарт
+
+11 990 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Эйдору
 
 ### Комбо Эйдоры
@@ -217,13 +253,13 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 51,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сила ровная всю игру, от 49,3% до 50,6%. Выбирайте драки по готовым предметам, а не по минутам.
 
-1.  **51,2**10–12 мин
-2.  **51,2**12–14 мин
-3.  **51,0**14–16 мин
-4.  **50,2**16–18 мин
-5.  **49,4**18–20 мин
+1.  **50,5**10–12 мин
+2.  **50,6**12–14 мин
+3.  **50,6**14–16 мин
+4.  **49,9**16–18 мин
+5.  **49,3**18–20 мин
 6.  **49,6**20+ мин
 
 ### Приоритет прокачки
@@ -354,11 +390,11 @@ B
 
 ### Кто контрит Эйдору
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 
 ### Кого контрит Эйдора
 
-[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
+[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 
 ### С кем Эйдора выигрывает чаще
 
@@ -419,15 +455,15 @@ B
 
 Кто контрит Эйдору в MLBB?
 
-За последние 30 дней Эйдору чаще всего обыгрывают Хелкарт, Флорин, Наталья, Зилонг и Иритель.
+За последние 30 дней Эйдору чаще всего обыгрывают Хелкарт, Наталья, Флорин, Зилонг и Иритель.
 
 Как играть за Эйдору?
 
-В первую очередь качайте «Разветвленная молния», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 51,2%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке первым навыком наложите сверхпроводник, вторым по нужной цели оглушите по площади и ультом дайте огромный взрывной урон. Первым добейте.
+В первую очередь качайте «Разветвленная молния», ульт берите, как только доступен. Сила ровная всю игру, от 49,3% до 50,6%. Выбирайте драки по готовым предметам, а не по минутам. Комбо для драки: В драке первым навыком наложите сверхпроводник, вторым по нужной цели оглушите по площади и ультом дайте огромный взрывной урон. Первым добейте.
 
 Какой процент побед у Эйдоры сейчас?
 
-48,30% в Мифической славе за последние 7 дней и 50,24% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+48,66% в Мифической славе за последние 7 дней и 50,22% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Эйдоры?
 
@@ -435,7 +471,7 @@ B
 
 Стоит ли брать Эйдору в текущей мете?
 
-Тир B, 38-е место из 134 героев и 11-е среди магов. По взвешенной статистике турниров Эйдору берут или банят в 17,5% игр; в Мифической славе за 7 дней герой попадает в драфт 11,0% матчей (бан 3,4%) и выигрывает 48,3%.
+Тир B, 38-е место из 134 героев и 11-е среди магов. По взвешенной статистике турниров Эйдору берут или банят в 17,2% игр; в Мифической славе за 7 дней герой попадает в драфт 11,7% матчей (бан 3,8%) и выигрывает 48,7%.
 
 Какая сборка на Эйдору лучшая?
 

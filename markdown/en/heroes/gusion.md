@@ -1,6 +1,6 @@
 ---
 title: "Gusion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 50.20% win rate, tier D."
+description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 49.78% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gusion.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.2%
+49.8%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-0.7%
+0.8%
 
 Mythical Glory, 7 days
 
--   [**#81**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#80**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#18**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#21**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
@@ -65,7 +65,7 @@ Mythical Glory, 7 days
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gusion[All counters](https://boostmlbb.ru/#draft)
 
@@ -88,11 +88,11 @@ Mythical Glory, 7 days
 
 ## Gusion build
 
-Build 1burstBuild 2burstBuild 3early game
+Build 1burstBuild 2burstBuild 3early gameBuild 4standard
 
 ### Jungle · burst
 
-11,850 gold · patch 2.2.38
+11,850 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -128,7 +128,7 @@ Retribution
 
 ### Mid · burst
 
-12,040 gold · patch 2.2.38
+12,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -164,7 +164,7 @@ Petrify
 
 ### Jungle · early game
 
-11,440 gold · patch 2.2.38
+11,440 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
@@ -190,6 +190,42 @@ Assassin
 -   ![](/images/mlbb/talents/131.webp)
 
     Impure Rage
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
+### Jungle · standard
+
+12,040 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
+3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/1211.webp)
+
+    Fatal
+
+-   ![](/images/mlbb/talents/521.webp)
+
+    Master Assassin
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
 
 
 #### Battle spell
@@ -226,14 +262,14 @@ In the laning phase, Gusion can use his 1st Skill to mark the enemies, then use 
 
 ### When strongest
 
-Stronger late: 50.7% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.9% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **42.0**10–12 min
-2.  **46.0**12–14 min
-3.  **48.3**14–16 min
-4.  **50.1**16–18 min
+1.  **42.7**10–12 min
+2.  **46.5**12–14 min
+3.  **48.6**14–16 min
+4.  **50.3**16–18 min
 5.  **50.5**18–20 min
-6.  **50.7**20+ min
+6.  **50.9**20+ min
 
 ### Level-up priority
 
@@ -378,11 +414,11 @@ Over the last 30 days the toughest opponents are Aamon, Valir, Yve, Natalia and 
 
 How do you play Gusion?
 
-Level "Shadowblade Slaughter" first and take the ultimate whenever it is available. Stronger late: 50.7% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Gusion should first use his 2nd Skill for damage, then his Ultimate to reset the cooldown for his 2nd Skill. Follow up with his 2nd and 1st Skill combo for more damage. And use his 2nd Skill again to recall all 10 daggers right after moving behind a target with his 1st Skill for massive damage. He can then finish off any remaining low-HP heroes and escape with his Ultimate.
+Level "Shadowblade Slaughter" first and take the ultimate whenever it is available. Stronger late: 50.9% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Gusion should first use his 2nd Skill for damage, then his Ultimate to reset the cooldown for his 2nd Skill. Follow up with his 2nd and 1st Skill combo for more damage. And use his 2nd Skill again to recall all 10 daggers right after moving behind a target with his 1st Skill for massive damage. He can then finish off any remaining low-HP heroes and escape with his Ultimate.
 
 What is Gusion’s win rate right now?
 
-50.20% at Mythical Glory over the last 7 days and 48.61% across all ranks over 30 days, as of 26 December 2026.
+49.78% at Mythical Glory over the last 7 days and 48.61% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Gusion play?
 
@@ -390,7 +426,7 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier D, #81 of 134 heroes and #18 among assassins. In weighted tournament drafts Gusion is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.4% of matches (banned in 0.7%) and wins 50.2%.
+Tier D, #80 of 134 heroes and #18 among assassins. In weighted tournament drafts Gusion is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.8% of matches (banned in 0.8%) and wins 49.8%.
 
 What is the best build for Gusion?
 

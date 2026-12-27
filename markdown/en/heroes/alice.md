@@ -1,6 +1,6 @@
 ---
 title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 49.15% win rate, tier A."
+description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 48.67% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.1%
+48.7%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.2%
+3.3%
 
 Mythical Glory, 7 days
 
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 
 1.  **50.9%**![](/images/ranks/Epic.webp)Epic
 2.  **50.4%**![](/images/ranks/Legend.webp)Legend
-3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Alice[All counters](https://boostmlbb.ru/#draft)
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Alice build
 
-Build 1durability, sustainBuild 2anti burst, burstBuild 3durability, sustain
+Build 1durability, sustainBuild 2anti burst, burstBuild 3durability, sustainBuild 4standard
 
 ### EXP · durability, sustain
 
-10,750 gold · patch 2.2.38
+10,750 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -125,7 +125,7 @@ Vengeance
 
 ### EXP · anti burst, burst
 
-10,780 gold · patch 2.2.38
+10,780 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
@@ -161,7 +161,7 @@ Flicker
 
 ### Jungle · durability, sustain
 
-10,800 gold · patch 2.2.38
+10,800 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
@@ -195,6 +195,42 @@ Tank
 
 Retribution
 
+### Jungle · standard
+
+10,780 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
+3.  [_3_![](/images/mlbb/items/3113.webp)Clock of Destiny](https://boostmlbb.ru/en/items/clock-of-destiny.html)
+4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+6.  [_6_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20001.webp)
+
+Common
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Thrill
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Seasoned Hunter
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20020.webp)
+
+Retribution
+
 ## How to play Alice
 
 ### Alice combos
@@ -219,14 +255,14 @@ Use Alice's 1st Skill to poke the opponent and recast it to blink on top of them
 
 ### When strongest
 
-Stronger late: 49.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team.
 
-1.  **47.6**10–12 min
-2.  **48.6**12–14 min
-3.  **49.6**14–16 min
-4.  **49.4**16–18 min
-5.  **49.8**18–20 min
-6.  **49.7**20+ min
+1.  **47.0**10–12 min
+2.  **48.4**12–14 min
+3.  **49.8**14–16 min
+4.  **49.6**16–18 min
+5.  **50.0**18–20 min
+6.  **49.8**20+ min
 
 ### Level-up priority
 
@@ -309,7 +345,7 @@ New: Damage Dealt -6%
 
 ### Who Alice counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 
 ### Best teammates for Alice
 
@@ -382,11 +418,11 @@ Over the last 30 days the toughest opponents are Gloo, Tigreal, Chip, Phoveus an
 
 How do you play Alice?
 
-Level "Doom Waltz" first and take the ultimate whenever it is available. Stronger late: 49.8% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Use Alice's 1st Skill to poke the opponent and recast it to blink on top of them, then follow up with her 2nd Skill to CC the enemies and finish with her Ultimate to continue the attack.
+Level "Doom Waltz" first and take the ultimate whenever it is available. Stronger late: 50.0% at 18–20 minutes. Do not take risks early, farm and fight together with your team. Teamfight combo: Use Alice's 1st Skill to poke the opponent and recast it to blink on top of them, then follow up with her 2nd Skill to CC the enemies and finish with her Ultimate to continue the attack.
 
 What is Alice’s win rate right now?
 
-49.15% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 26 December 2026.
+48.67% at Mythical Glory over the last 7 days and 50.32% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Alice play?
 
@@ -394,7 +430,7 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #23 of 134 heroes and #7 among tanks. In weighted tournament drafts Alice is picked or banned in 34.5% of them; at Mythical Glory over 7 days the hero is in the draft of 14.1% of matches (banned in 3.2%) and wins 49.1%.
+Tier A, #23 of 134 heroes and #7 among tanks. In weighted tournament drafts Alice is picked or banned in 35.5% of them; at Mythical Glory over 7 days the hero is in the draft of 14.0% of matches (banned in 3.3%) and wins 48.7%.
 
 What is the best build for Alice?
 

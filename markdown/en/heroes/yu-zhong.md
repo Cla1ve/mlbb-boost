@@ -1,6 +1,6 @@
 ---
 title: "Yu Zhong MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yu Zhong in Mobile Legends: ranked build, skill combos, how to play and who counters Yu Zhong. Fighter, 48.77% win rate, tier C."
+description: "Yu Zhong in Mobile Legends: ranked build, skill combos, how to play and who counters Yu Zhong. Fighter, 48.76% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/yu-zhong.html
 language: en
 ---
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-1.0%
+0.9%
 
 Mythical Glory, 7 days
 
--   [**#50**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#47**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#13**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -83,11 +83,11 @@ Mythical Glory, 7 days
 
 ## Yu Zhong build
 
-Build 1sustainBuild 2anti healing, durabilityBuild 3damage
+Build 1sustainBuild 2anti healing, durabilityBuild 3damageBuild 4durability
 
 ### EXP · sustain
 
-11,010 gold · patch 2.2.38
+11,010 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -123,7 +123,7 @@ Petrify
 
 ### EXP · anti healing, durability
 
-11,040 gold · patch 2.2.38
+11,040 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -159,7 +159,7 @@ Petrify
 
 ### EXP · damage
 
-11,190 gold · patch 2.2.38
+11,190 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -185,6 +185,42 @@ Fighter
 -   ![](/images/mlbb/talents/133.webp)
 
     War Cry
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20070.webp)
+
+Petrify
+
+### EXP · durability
+
+10,820 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
+3.  [_3_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
+4.  [_4_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+5.  [_5_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Vitality
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Brave Smite
 
 
 #### Battle spell
@@ -219,14 +255,14 @@ In the laning phase, use Yu Zhong's 2nd Skill to slow the enemy and leap on them
 
 ### When strongest
 
-Even through the game, from 48.9% to 50.5%. Pick fights by your items rather than the clock.
+Even through the game, from 49.2% to 50.8%. Pick fights by your items rather than the clock.
 
-1.  **49.0**10–12 min
-2.  **50.0**12–14 min
-3.  **50.5**14–16 min
-4.  **49.9**16–18 min
-5.  **49.2**18–20 min
-6.  **48.9**20+ min
+1.  **49.5**10–12 min
+2.  **50.3**12–14 min
+3.  **50.8**14–16 min
+4.  **50.2**16–18 min
+5.  **49.6**18–20 min
+6.  **49.2**20+ min
 
 ### Level-up priority
 
@@ -378,11 +414,11 @@ Over the last 30 days the toughest opponents are Gloo, Silvanna, Minsitthar, Pop
 
 How do you play Yu Zhong?
 
-Level "Dragon Tail" first and take the ultimate whenever it is available. Even through the game, from 48.9% to 50.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, open with Yu Zhong's Ultimate and run into the enemy's formation while knocking them around. When the enemy's backline heroes are exposed, use his Ultimate again to enter Dragonoid Form, and unleash his combo starting with his 2nd Skill then 3rd Skill, then 1st Skill to deal tons of damage. Finally, use the enhanced Basic Attack from his 2nd Skill to finish off the enemy.
+Level "Dragon Tail" first and take the ultimate whenever it is available. Even through the game, from 49.2% to 50.8%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, open with Yu Zhong's Ultimate and run into the enemy's formation while knocking them around. When the enemy's backline heroes are exposed, use his Ultimate again to enter Dragonoid Form, and unleash his combo starting with his 2nd Skill then 3rd Skill, then 1st Skill to deal tons of damage. Finally, use the enhanced Basic Attack from his 2nd Skill to finish off the enemy.
 
 What is Yu Zhong’s win rate right now?
 
-48.77% at Mythical Glory over the last 7 days and 49.27% across all ranks over 30 days, as of 26 December 2026.
+48.76% at Mythical Glory over the last 7 days and 49.28% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Yu Zhong play?
 
@@ -390,7 +426,7 @@ Fighter, played in the EXP Lane.
 
 Is Yu Zhong strong in the current meta?
 
-Tier C, #50 of 134 heroes and #13 among fighters. In weighted tournament drafts Yu Zhong is picked or banned in 9.8% of them; at Mythical Glory over 7 days the hero is in the draft of 11.4% of matches (banned in 1.0%) and wins 48.8%.
+Tier C, #47 of 134 heroes and #13 among fighters. In weighted tournament drafts Yu Zhong is picked or banned in 10.7% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 0.9%) and wins 48.8%.
 
 What is the best build for Yu Zhong?
 

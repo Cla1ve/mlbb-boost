@@ -50,15 +50,15 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/uranus.webp)Uranus59.5%](https://boostmlbb.ru/en/heroes/uranus.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus56.2%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
 -   [![](/images/heroes/masha.webp)Masha59.6%](https://boostmlbb.ru/en/heroes/masha.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca56.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/khufra.webp)Khufra61.4%](https://boostmlbb.ru/en/heroes/khufra.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca56.8%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/badang.webp)Badang55.7%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/kaja.webp)Kaja54.0%](https://boostmlbb.ru/en/heroes/kaja.html#build)
--   [![](/images/heroes/grock.webp)Grock50.7%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/hilda.webp)Hilda57.3%](https://boostmlbb.ru/en/heroes/hilda.html#build)
 -   [![](/images/heroes/aldous.webp)Aldous57.5%](https://boostmlbb.ru/en/heroes/aldous.html#build)
--   [![](/images/heroes/hylos.webp)Hylos54.5%](https://boostmlbb.ru/en/heroes/hylos.html#build)
+-   [![](/images/heroes/hilda.webp)Hilda57.3%](https://boostmlbb.ru/en/heroes/hilda.html#build)
+-   [![](/images/heroes/grock.webp)Grock50.7%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/khaleed.webp)Khaleed55.5%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos54.5%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo50.7%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 
 ## Story
@@ -85,4 +85,4 @@ What does Thunder Belt give?
 
 Which heroes build Thunder Belt?
 
-It is in the popular ranked builds of 15 heroes, among them Marcel, Belerick, Uranus, Phoveus, Masha and Gatotkaca.
+It is in the popular ranked builds of 15 heroes, among them Marcel, Belerick, Uranus, Phoveus, Masha and Khufra.

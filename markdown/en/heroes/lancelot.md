@@ -1,6 +1,6 @@
 ---
 title: "Lancelot MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 45.62% win rate, tier C."
+description: "Lancelot in Mobile Legends: ranked build, skill combos, how to play and who counters Lancelot. Assassin, 45.31% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/lancelot.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-45.6%
+45.3%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-1.7%
+1.5%
 
 Mythical Glory, 7 days
 
--   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#58**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#13**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#13**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **48.1%**![](/images/ranks/Epic.webp)Epic
 2.  **46.5%**![](/images/ranks/Legend.webp)Legend
-3.  **43.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **43.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **43.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **43.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lancelot[All counters](https://boostmlbb.ru/#draft)
@@ -88,7 +88,7 @@ Build 1pick-offBuild 2early gameBuild 3durability
 
 ### Jungle · pick-off
 
-12,290 gold · patch 2.2.38
+12,290 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -124,7 +124,7 @@ Retribution
 
 ### Jungle · early game
 
-11,720 gold · patch 2.2.38
+11,720 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -160,7 +160,7 @@ Retribution
 
 ### Jungle · durability
 
-11,530 gold · patch 2.2.38
+11,530 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
@@ -216,14 +216,14 @@ In the laning phase, clear Minions by repeatedly using Lancelot's 1st Skill than
 
 ### When strongest
 
-Stronger late: 49.4% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 50.1% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **40.2**10–12 min
-2.  **42.9**12–14 min
-3.  **44.3**14–16 min
-4.  **46.5**16–18 min
-5.  **48.1**18–20 min
-6.  **49.4**20+ min
+1.  **43.2**10–12 min
+2.  **45.4**12–14 min
+3.  **46.1**14–16 min
+4.  **47.7**16–18 min
+5.  **49.1**18–20 min
+6.  **50.1**20+ min
 
 ### Level-up priority
 
@@ -381,11 +381,11 @@ Over the last 30 days the toughest opponents are Yin, Atlas, Alpha, Johnson and 
 
 How do you play Lancelot?
 
-Level "Thorned Rose" first and take the ultimate whenever it is available. Stronger late: 49.4% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Lancelot's 1st Skill on frontline enemies to springboard into their backline, then unleash his 2nd Skill on the backline for heavy damage. Follow up with his Ultimate to charge through the target and block their escape, and use his 1st Skill to continue to chase or retreat.
+Level "Thorned Rose" first and take the ultimate whenever it is available. Stronger late: 50.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Lancelot's 1st Skill on frontline enemies to springboard into their backline, then unleash his 2nd Skill on the backline for heavy damage. Follow up with his Ultimate to charge through the target and block their escape, and use his 1st Skill to continue to chase or retreat.
 
 What is Lancelot’s win rate right now?
 
-45.62% at Mythical Glory over the last 7 days and 45.22% across all ranks over 30 days, as of 26 December 2026.
+45.31% at Mythical Glory over the last 7 days and 45.34% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Lancelot play?
 
@@ -393,7 +393,7 @@ Assassin, played in the jungle.
 
 Is Lancelot strong in the current meta?
 
-Tier C, #57 of 134 heroes and #13 among assassins. In weighted tournament drafts Lancelot is picked or banned in 10.5% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 1.7%) and wins 45.6%.
+Tier C, #58 of 134 heroes and #13 among assassins. In weighted tournament drafts Lancelot is picked or banned in 10.6% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 1.5%) and wins 45.3%.
 
 What is the best build for Lancelot?
 

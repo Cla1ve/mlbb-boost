@@ -1,6 +1,6 @@
 ---
 title: "Белерик MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Белерик, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Белерика. Танк, 45,10% побед, тир S."
+description: "Белерик, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Белерика. Танк, 45,34% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/belerick.html
 language: ru
 ---
@@ -17,21 +17,21 @@ S
 
 Победы
 
-45,1%
+45,3%
 
 Выбор
 
-1,6%
+1,5%
 
 Баны
 
-28,0%
+29,4%
 
 Мифическая слава, 7 дней
 
--   [**№8**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№2**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№4**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№7**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№1**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№3**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ S
 
 1.  **54,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **52,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Белерика[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,15 +80,15 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ## Сборка на Белерика
 
-Сборка 1стандартСборка 2против базовых атакСборка 3Маскировка
+Сборка 1стандартСборка 2против базовых атакСборка 3МаскировкаСборка 4стандарт
 
 ### Роум · стандарт
 
-11 620 золота · патч 2.2.38
+11 620 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -124,7 +124,7 @@ S
 
 ### Роум · против базовых атак
 
-11 360 золота · патч 2.2.38
+11 360 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -160,7 +160,7 @@ S
 
 ### Роум · Маскировка
 
-11 400 золота · патч 2.2.38
+11 400 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -194,6 +194,42 @@ S
 
 Вспышка
 
+### Роум · стандарт
+
+11 340 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
+3.  [_3_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Защитный шлем](https://boostmlbb.ru/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3201.webp)Проклятый шлем](https://boostmlbb.ru/items/cursed-helmet.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20003.webp)
+
+Эмблема танка
+
+-   ![](/images/mlbb/talents/311.webp)
+
+    Живучесть
+
+-   ![](/images/mlbb/talents/321.webp)
+
+    Стойкость
+
+-   ![](/images/mlbb/talents/731.webp)
+
+    Отвага
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20050.webp)
+
+Исцеление
+
 ## Как играть за Белерика
 
 ### Комбо Белерика
@@ -216,14 +252,14 @@ S
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 53,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 52,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,1**10–12 мин
+1.  **52,9**10–12 мин
 2.  **52,6**12–14 мин
 3.  **52,6**14–16 мин
 4.  **52,1**16–18 мин
 5.  **51,9**18–20 мин
-6.  **51,1**20+ мин
+6.  **51,2**20+ мин
 
 ### Приоритет прокачки
 
@@ -357,11 +393,11 @@ S
 
 Как играть за Белерика?
 
-В первую очередь качайте «Древнее семя», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,1%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке влетите вторым навыком в строй врагов, спровоцируйте ультом как можно больше целей и продлите провокацию первым.
+В первую очередь качайте «Древнее семя», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 52,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке влетите вторым навыком в строй врагов, спровоцируйте ультом как можно больше целей и продлите провокацию первым.
 
 Какой процент побед у Белерика сейчас?
 
-45,10% в Мифической славе за последние 7 дней и 52,11% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+45,34% в Мифической славе за последние 7 дней и 52,10% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Белерика?
 
@@ -369,7 +405,7 @@ S
 
 Стоит ли брать Белерика в текущей мете?
 
-Тир S, 8-е место из 134 героев и 2-е среди танков. По взвешенной статистике турниров Белерика берут или банят в 67,3% игр; в Мифической славе за 7 дней герой попадает в драфт 43,6% матчей (бан 28,0%) и выигрывает 45,1%.
+Тир S, 7-е место из 134 героев и 1-е среди танков. По взвешенной статистике турниров Белерика берут или банят в 67,8% игр; в Мифической славе за 7 дней герой попадает в драфт 44,6% матчей (бан 29,4%) и выигрывает 45,3%.
 
 Какая сборка на Белерика лучшая?
 

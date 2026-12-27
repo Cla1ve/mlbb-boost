@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-27",
  "source": "https://mlbbhub.com/builds",
  "heroes": {
   "aamon": {
@@ -32,7 +32,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -63,7 +63,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -94,7 +94,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -280,7 +280,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -311,7 +311,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -342,7 +342,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -432,8 +432,35 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
+    },
+    {
+     "id": "5dc1f015-75b8-4381-98a4-a2d60c0fca00",
+     "title": "Sustain burst build",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 10820,
+     "items": [
+      "rapid-boots",
+      "thunder-belt",
+      "endless-battle",
+      "radiant-armor",
+      "malefic-roar",
+      "dominance-ice"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "agility",
+      "tenacity",
+      "quantum-charge"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.16",
+     "stale": true,
+     "published": "2026-09-29"
     },
     {
      "id": "39a1b6a0-2e72-4446-9781-142949196a75",
@@ -463,7 +490,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -494,7 +521,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -524,35 +551,8 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-12-20"
-    },
-    {
-     "id": "5dc1f015-75b8-4381-98a4-a2d60c0fca00",
-     "title": "Sustain burst build",
-     "lane": "EXP Lane",
-     "source": "community",
-     "official": false,
-     "cost": 10820,
-     "items": [
-      "rapid-boots",
-      "thunder-belt",
-      "endless-battle",
-      "radiant-armor",
-      "malefic-roar",
-      "dominance-ice"
-     ],
-     "core": [],
-     "emblem": "assassin",
-     "talents": [
-      "agility",
-      "tenacity",
-      "quantum-charge"
-     ],
-     "spell": "flicker",
-     "patch": "2.2.16",
      "stale": true,
-     "published": "2026-09-29"
+     "published": "2026-12-20"
     },
     {
      "id": "fd74268a-4abf-4c17-bfdd-fdf2193449ce",
@@ -641,7 +641,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -672,8 +672,35 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
+    },
+    {
+     "id": "392fde75-8dbd-45ce-a3c7-c58d546c7bcf",
+     "title": "Junge Alice",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 10780,
+     "items": [
+      "magic-boots",
+      "cursed-helmet",
+      "clock-of-destiny",
+      "oracle",
+      "dominance-ice",
+      "queens-wings"
+     ],
+     "core": [],
+     "emblem": "common",
+     "talents": [
+      "thrill",
+      "seasoned-hunter",
+      "lethal-ignition"
+     ],
+     "spell": "retribution",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-07-30"
     },
     {
      "id": "a28359b7-129a-4deb-b242-409b6e4c645a",
@@ -703,35 +730,8 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "392fde75-8dbd-45ce-a3c7-c58d546c7bcf",
-     "title": "Junge Alice",
-     "lane": "Jungle",
-     "source": "community",
-     "official": false,
-     "cost": 10780,
-     "items": [
-      "magic-boots",
-      "cursed-helmet",
-      "clock-of-destiny",
-      "oracle",
-      "dominance-ice",
-      "queens-wings"
-     ],
-     "core": [],
-     "emblem": "common",
-     "talents": [
-      "thrill",
-      "seasoned-hunter",
-      "lethal-ignition"
-     ],
-     "spell": "retribution",
-     "patch": "2.1.90",
      "stale": true,
-     "published": "2026-07-30"
+     "published": "2026-06-22"
     },
     {
      "id": "87ca6237-c271-4809-9b92-e7c699006397",
@@ -879,7 +879,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -910,7 +910,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -941,7 +941,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -1093,8 +1093,35 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
+    },
+    {
+     "id": "10036aaa-eaa9-4130-b942-b58fc5a4d944",
+     "title": "Raf's Build",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 11830,
+     "items": [
+      "magic-boots",
+      "war-axe",
+      "blade-of-despair",
+      "haass-claws",
+      "oracle",
+      "malefic-gun"
+     ],
+     "core": [],
+     "emblem": "common",
+     "talents": [
+      "agility",
+      "festival-of-blood",
+      "temporal-reign"
+     ],
+     "spell": "retribution",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-07-15"
     },
     {
      "id": "21d2aca3-3b91-4796-aa91-415a6a0914d0",
@@ -1124,7 +1151,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -1155,35 +1182,8 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "10036aaa-eaa9-4130-b942-b58fc5a4d944",
-     "title": "Raf's Build",
-     "lane": "Jungle",
-     "source": "community",
-     "official": false,
-     "cost": 11830,
-     "items": [
-      "magic-boots",
-      "war-axe",
-      "blade-of-despair",
-      "haass-claws",
-      "oracle",
-      "malefic-gun"
-     ],
-     "core": [],
-     "emblem": "common",
-     "talents": [
-      "agility",
-      "festival-of-blood",
-      "temporal-reign"
-     ],
-     "spell": "retribution",
-     "patch": "2.1.90",
      "stale": true,
-     "published": "2026-07-15"
+     "published": "2026-06-22"
     },
     {
      "id": "802205a9-c212-4c47-8d4f-b1ae1f643e0d",
@@ -1308,6 +1308,33 @@
   "angela": {
    "builds": [
     {
+     "id": "755c406f-e973-46b6-9a5d-43afcb30933e",
+     "title": "Extra HP Bar",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 11710,
+     "items": [
+      "rapid-boots",
+      "flask-of-the-oasis",
+      "fleeting-time",
+      "glowing-wand",
+      "holy-crystal",
+      "ice-queen-wand"
+     ],
+     "core": [],
+     "emblem": "support",
+     "talents": [
+      "inspire",
+      "bargain-hunter",
+      "focusing-mark"
+     ],
+     "spell": "revitalize",
+     "patch": "2.1.88",
+     "stale": true,
+     "published": "2026-06-30"
+    },
+    {
      "id": "ccc2bff5-290d-40ae-a6da-345e952218cc",
      "title": "Roam Favor Default",
      "lane": "Roam",
@@ -1335,7 +1362,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -1366,7 +1393,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -1397,35 +1424,8 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "755c406f-e973-46b6-9a5d-43afcb30933e",
-     "title": "Extra HP Bar",
-     "lane": "Roam",
-     "source": "community",
-     "official": false,
-     "cost": 11710,
-     "items": [
-      "rapid-boots",
-      "flask-of-the-oasis",
-      "fleeting-time",
-      "glowing-wand",
-      "holy-crystal",
-      "ice-queen-wand"
-     ],
-     "core": [],
-     "emblem": "support",
-     "talents": [
-      "inspire",
-      "bargain-hunter",
-      "focusing-mark"
-     ],
-     "spell": "revitalize",
-     "patch": "2.1.88",
      "stale": true,
-     "published": "2026-06-30"
+     "published": "2026-06-22"
     },
     {
      "id": "3627af4b-2f92-4ee5-b883-6c9cdf58545a",
@@ -1541,7 +1541,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -1572,7 +1572,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -1603,7 +1603,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2039,7 +2039,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2070,7 +2070,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2101,7 +2101,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2290,7 +2290,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2321,7 +2321,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2352,7 +2352,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2388,6 +2388,33 @@
   "aulus": {
    "builds": [
     {
+     "id": "7f8e84e8-ea0d-4a0b-b390-83420241bf04",
+     "title": "Sustain",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 10960,
+     "items": [
+      "tough-boots",
+      "war-axe",
+      "rose-gold-meteor",
+      "golden-staff",
+      "queens-wings",
+      "oracle"
+     ],
+     "core": [],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "killing-spree"
+     ],
+     "spell": "vengeance",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-07-17"
+    },
+    {
      "id": "0e83b99e-0322-4837-a8cf-d8ad2f7df86e",
      "title": "Jungle Default Chase",
      "lane": "Jungle",
@@ -2415,7 +2442,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2446,7 +2473,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2477,35 +2504,8 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "7f8e84e8-ea0d-4a0b-b390-83420241bf04",
-     "title": "Sustain",
-     "lane": "EXP Lane",
-     "source": "community",
-     "official": false,
-     "cost": 10960,
-     "items": [
-      "tough-boots",
-      "war-axe",
-      "rose-gold-meteor",
-      "golden-staff",
-      "queens-wings",
-      "oracle"
-     ],
-     "core": [],
-     "emblem": "fighter",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "killing-spree"
-     ],
-     "spell": "vengeance",
-     "patch": "2.1.90",
      "stale": true,
-     "published": "2026-07-17"
+     "published": "2026-06-22"
     },
     {
      "id": "53a1c397-867b-492b-bb1b-a42654659a13",
@@ -2625,7 +2625,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2656,7 +2656,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2687,7 +2687,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2777,7 +2777,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2808,7 +2808,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2839,7 +2839,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -2999,7 +2999,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3030,7 +3030,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3061,7 +3061,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3124,7 +3124,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3155,7 +3155,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3186,7 +3186,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3365,7 +3365,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3396,7 +3396,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3427,7 +3427,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3495,7 +3495,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3526,7 +3526,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3557,7 +3557,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3620,7 +3620,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3651,7 +3651,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3682,7 +3682,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3780,7 +3780,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3811,38 +3811,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "fccf0aa8-023b-4392-965c-a03e35fd46dd",
-     "title": "Conceal Engage",
-     "lane": "Roam",
-     "source": "curated",
-     "official": null,
-     "cost": 11400,
-     "items": [
-      "tough-boots",
-      "dominance-ice",
-      "antique-cuirass",
-      "radiant-armor",
-      "guardian-helmet",
-      "immortality"
-     ],
-     "core": [
-      "dominance-ice",
-      "antique-cuirass",
-      "radiant-armor"
-     ],
-     "emblem": "tank",
-     "talents": [
-      "vitality",
-      "tenacity",
-      "brave-smite"
-     ],
-     "spell": "flicker",
-     "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3898,6 +3867,37 @@
      "patch": "2.1.90",
      "stale": true,
      "published": "2026-07-30"
+    },
+    {
+     "id": "fccf0aa8-023b-4392-965c-a03e35fd46dd",
+     "title": "Conceal Engage",
+     "lane": "Roam",
+     "source": "curated",
+     "official": null,
+     "cost": 11400,
+     "items": [
+      "tough-boots",
+      "dominance-ice",
+      "antique-cuirass",
+      "radiant-armor",
+      "guardian-helmet",
+      "immortality"
+     ],
+     "core": [
+      "dominance-ice",
+      "antique-cuirass",
+      "radiant-armor"
+     ],
+     "emblem": "tank",
+     "talents": [
+      "vitality",
+      "tenacity",
+      "brave-smite"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
     }
    ],
    "pros": []
@@ -3932,7 +3932,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3963,7 +3963,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -3994,7 +3994,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4091,7 +4091,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4122,7 +4122,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4153,7 +4153,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4273,7 +4273,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4304,7 +4304,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4335,7 +4335,7 @@
      ],
      "spell": "aegis",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -4343,6 +4343,33 @@
   },
   "carmilla": {
    "builds": [
+    {
+     "id": "18c4f92f-2f83-48c4-8fed-ab6185730093",
+     "title": "Magical Build (trust)",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 11310,
+     "items": [
+      "rapid-boots",
+      "clock-of-destiny",
+      "cursed-helmet",
+      "glowing-wand",
+      "guardian-helmet",
+      "chastise-pauldron"
+     ],
+     "core": [],
+     "emblem": "common",
+     "talents": [
+      "thrill",
+      "wilderness-blessing",
+      "concussive-blast"
+     ],
+     "spell": "petrify",
+     "patch": "2.1.88",
+     "stale": true,
+     "published": "2026-06-27"
+    },
     {
      "id": "51b5ecb9-1eb0-42b7-8195-189fa75e7a3c",
      "title": "Roam Encourage Tank Default",
@@ -4371,7 +4398,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4402,7 +4429,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4433,35 +4460,8 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "18c4f92f-2f83-48c4-8fed-ab6185730093",
-     "title": "Magical Build (trust)",
-     "lane": "Roam",
-     "source": "community",
-     "official": false,
-     "cost": 11310,
-     "items": [
-      "rapid-boots",
-      "clock-of-destiny",
-      "cursed-helmet",
-      "glowing-wand",
-      "guardian-helmet",
-      "chastise-pauldron"
-     ],
-     "core": [],
-     "emblem": "common",
-     "talents": [
-      "thrill",
-      "wilderness-blessing",
-      "concussive-blast"
-     ],
-     "spell": "petrify",
-     "patch": "2.1.88",
      "stale": true,
-     "published": "2026-06-27"
+     "published": "2026-06-22"
     }
    ],
    "pros": []
@@ -4496,7 +4496,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4527,7 +4527,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4558,7 +4558,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4712,7 +4712,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4743,7 +4743,7 @@
      ],
      "spell": "sprint",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4774,7 +4774,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4842,7 +4842,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4873,7 +4873,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4904,7 +4904,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -4912,6 +4912,33 @@
   },
   "chou": {
    "builds": [
+    {
+     "id": "4b43aa0e-9be3-4880-8b57-835d90e39604",
+     "title": "Full Damage",
+     "lane": null,
+     "source": "community",
+     "official": false,
+     "cost": 12080,
+     "items": [
+      "tough-boots",
+      "blade-of-the-heptaseas",
+      "blade-of-despair",
+      "endless-battle",
+      "malefic-roar",
+      "hunter-strike"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "thrill",
+      "master-assassin",
+      "lethal-ignition"
+     ],
+     "spell": "flicker",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-07-26"
+    },
     {
      "id": "85d27123-3c7a-4c50-bb43-b0095e1fa0fd",
      "title": "EXP Burst Kicker",
@@ -4940,7 +4967,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -4971,7 +4998,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5002,35 +5029,8 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "4b43aa0e-9be3-4880-8b57-835d90e39604",
-     "title": "Full Damage",
-     "lane": null,
-     "source": "community",
-     "official": false,
-     "cost": 12080,
-     "items": [
-      "tough-boots",
-      "blade-of-the-heptaseas",
-      "blade-of-despair",
-      "endless-battle",
-      "malefic-roar",
-      "hunter-strike"
-     ],
-     "core": [],
-     "emblem": "assassin",
-     "talents": [
-      "thrill",
-      "master-assassin",
-      "lethal-ignition"
-     ],
-     "spell": "flicker",
-     "patch": "2.1.90",
      "stale": true,
-     "published": "2026-07-26"
+     "published": "2026-06-22"
     }
    ],
    "pros": []
@@ -5065,7 +5065,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5096,7 +5096,7 @@
      ],
      "spell": "sprint",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5127,7 +5127,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5190,7 +5190,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5221,7 +5221,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5252,7 +5252,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -5288,69 +5288,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "77be9889-f327-426e-b206-814db26139a1",
-     "title": "Penetration Burst",
-     "lane": "Gold",
-     "source": "curated",
-     "official": null,
-     "cost": 11690,
-     "items": [
-      "warrior-boots",
-      "endless-battle",
-      "hunter-strike",
-      "sky-piercer",
-      "malefic-gun",
-      "blade-of-despair"
-     ],
-     "core": [
-      "endless-battle",
-      "hunter-strike",
-      "sky-piercer"
-     ],
-     "emblem": "assassin",
-     "talents": [
-      "rupture",
-      "weapon-master",
-      "quantum-charge"
-     ],
-     "spell": "flicker",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "5e894fff-95a7-4b28-9907-2255d1ed97d8",
-     "title": "Anti-Dive Survival",
-     "lane": "Gold",
-     "source": "curated",
-     "official": null,
-     "cost": 11500,
-     "items": [
-      "tough-boots",
-      "endless-battle",
-      "berserkers-fury",
-      "rose-gold-meteor",
-      "malefic-gun",
-      "wind-of-nature"
-     ],
-     "core": [
-      "endless-battle",
-      "berserkers-fury",
-      "malefic-gun"
-     ],
-     "emblem": "marksman",
-     "talents": [
-      "fatal",
-      "weapon-master",
-      "weakness-finder"
-     ],
-     "spell": "purify",
-     "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5410,6 +5348,68 @@
      "patch": "2.1.88a",
      "stale": true,
      "published": "2026-07-11"
+    },
+    {
+     "id": "77be9889-f327-426e-b206-814db26139a1",
+     "title": "Penetration Burst",
+     "lane": "Gold",
+     "source": "curated",
+     "official": null,
+     "cost": 11690,
+     "items": [
+      "warrior-boots",
+      "endless-battle",
+      "hunter-strike",
+      "sky-piercer",
+      "malefic-gun",
+      "blade-of-despair"
+     ],
+     "core": [
+      "endless-battle",
+      "hunter-strike",
+      "sky-piercer"
+     ],
+     "emblem": "assassin",
+     "talents": [
+      "rupture",
+      "weapon-master",
+      "quantum-charge"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "5e894fff-95a7-4b28-9907-2255d1ed97d8",
+     "title": "Anti-Dive Survival",
+     "lane": "Gold",
+     "source": "curated",
+     "official": null,
+     "cost": 11500,
+     "items": [
+      "tough-boots",
+      "endless-battle",
+      "berserkers-fury",
+      "rose-gold-meteor",
+      "malefic-gun",
+      "wind-of-nature"
+     ],
+     "core": [
+      "endless-battle",
+      "berserkers-fury",
+      "malefic-gun"
+     ],
+     "emblem": "marksman",
+     "talents": [
+      "fatal",
+      "weapon-master",
+      "weakness-finder"
+     ],
+     "spell": "purify",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
     },
     {
      "id": "faff32ff-f7fd-4676-8f36-f0a6ff4530dc",
@@ -5537,8 +5537,35 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
+    },
+    {
+     "id": "91e54b53-1917-4c7f-a4a3-286eff6e930c",
+     "title": "Easy Cood-Down",
+     "lane": "Mid Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11830,
+     "items": [
+      "magic-boots",
+      "enchanted-talisman",
+      "brute-force-breastplate",
+      "genius-wand",
+      "divine-glaive",
+      "holy-crystal"
+     ],
+     "core": [],
+     "emblem": "mage",
+     "talents": [
+      "rupture",
+      "weapon-master",
+      "lethal-ignition"
+     ],
+     "spell": "flicker",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-08-06"
     },
     {
      "id": "a4574ad9-377a-4aec-b929-f6fe1b1f2c7f",
@@ -5568,7 +5595,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5599,35 +5626,8 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "91e54b53-1917-4c7f-a4a3-286eff6e930c",
-     "title": "Easy Cood-Down",
-     "lane": "Mid Lane",
-     "source": "community",
-     "official": false,
-     "cost": 11830,
-     "items": [
-      "magic-boots",
-      "enchanted-talisman",
-      "brute-force-breastplate",
-      "genius-wand",
-      "divine-glaive",
-      "holy-crystal"
-     ],
-     "core": [],
-     "emblem": "mage",
-     "talents": [
-      "rupture",
-      "weapon-master",
-      "lethal-ignition"
-     ],
-     "spell": "flicker",
-     "patch": "2.1.90",
      "stale": true,
-     "published": "2026-08-06"
+     "published": "2026-06-22"
     }
    ],
    "pros": []
@@ -5662,7 +5662,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5693,7 +5693,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5724,7 +5724,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -5760,7 +5760,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-12-23"
     },
     {
@@ -5791,7 +5791,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-12-23"
     },
     {
@@ -5822,7 +5822,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-12-23"
     },
     {
@@ -5854,7 +5854,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-12-23"
     },
     {
@@ -5881,7 +5881,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-12-22"
     }
    ],
@@ -5917,7 +5917,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5948,7 +5948,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -5979,7 +5979,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6008,7 +6008,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-12-23"
     },
     {
@@ -6071,8 +6071,35 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
+    },
+    {
+     "id": "d2aabb72-f006-406f-a94f-0b3c91e0b358",
+     "title": "God Mode Edith",
+     "lane": null,
+     "source": "community",
+     "official": false,
+     "cost": 10700,
+     "items": [
+      "tough-boots",
+      "thunder-belt",
+      "dominance-ice",
+      "oracle",
+      "antique-cuirass",
+      "immortality"
+     ],
+     "core": [],
+     "emblem": "tank",
+     "talents": [
+      "vitality",
+      "tenacity",
+      "concussive-blast"
+     ],
+     "spell": "flicker",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-08-06"
     },
     {
      "id": "d75dc093-72b6-4f58-ab68-401e00f5e958",
@@ -6102,7 +6129,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6133,35 +6160,8 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "d2aabb72-f006-406f-a94f-0b3c91e0b358",
-     "title": "God Mode Edith",
-     "lane": null,
-     "source": "community",
-     "official": false,
-     "cost": 10700,
-     "items": [
-      "tough-boots",
-      "thunder-belt",
-      "dominance-ice",
-      "oracle",
-      "antique-cuirass",
-      "immortality"
-     ],
-     "core": [],
-     "emblem": "tank",
-     "talents": [
-      "vitality",
-      "tenacity",
-      "concussive-blast"
-     ],
-     "spell": "flicker",
-     "patch": "2.1.90",
      "stale": true,
-     "published": "2026-08-06"
+     "published": "2026-06-22"
     },
     {
      "id": "d020952a-be17-4541-b89c-ae88441a6f3d",
@@ -6285,7 +6285,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6316,7 +6316,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6347,7 +6347,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6383,6 +6383,33 @@
   "estes": {
    "builds": [
     {
+     "id": "315cc426-e1db-4a65-aee0-8ff6704c971d",
+     "title": "Durability in Late Game",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 11010,
+     "items": [
+      "rapid-boots",
+      "enchanted-talisman",
+      "flask-of-the-oasis",
+      "oracle",
+      "dominance-ice",
+      "guardian-helmet"
+     ],
+     "core": [],
+     "emblem": "support",
+     "talents": [
+      "vitality",
+      "tenacity",
+      "focusing-mark"
+     ],
+     "spell": "flicker",
+     "patch": "2.1.88a",
+     "stale": true,
+     "published": "2026-07-11"
+    },
+    {
      "id": "700c4e02-da87-45ae-8e87-959127dbb6c0",
      "title": "Roam Favor Purify Default",
      "lane": "Roam",
@@ -6410,7 +6437,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6441,7 +6468,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6472,35 +6499,8 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "315cc426-e1db-4a65-aee0-8ff6704c971d",
-     "title": "Durability in Late Game",
-     "lane": "Roam",
-     "source": "community",
-     "official": false,
-     "cost": 11010,
-     "items": [
-      "rapid-boots",
-      "enchanted-talisman",
-      "flask-of-the-oasis",
-      "oracle",
-      "dominance-ice",
-      "guardian-helmet"
-     ],
-     "core": [],
-     "emblem": "support",
-     "talents": [
-      "vitality",
-      "tenacity",
-      "focusing-mark"
-     ],
-     "spell": "flicker",
-     "patch": "2.1.88a",
      "stale": true,
-     "published": "2026-07-11"
+     "published": "2026-06-22"
     },
     {
      "id": "66ced04f-c164-4bdf-9b49-6d3f54dc0083",
@@ -6593,7 +6593,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6624,7 +6624,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6655,7 +6655,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6696,99 +6696,6 @@
   "fanny": {
    "builds": [
     {
-     "id": "a008938e-609f-45b8-a3e0-6d3efb8dc0d4",
-     "title": "Jungle Default",
-     "lane": "Jungle",
-     "source": "curated",
-     "official": true,
-     "cost": 11110,
-     "items": [
-      "tough-boots",
-      "blade-of-the-heptaseas",
-      "war-axe",
-      "malefic-roar",
-      "queens-wings",
-      "rose-gold-meteor"
-     ],
-     "core": [
-      "blade-of-the-heptaseas",
-      "malefic-roar",
-      "queens-wings"
-     ],
-     "emblem": "assassin",
-     "talents": [
-      "rupture",
-      "festival-of-blood",
-      "lethal-ignition"
-     ],
-     "spell": "retribution",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "e0edfff8-13ee-420d-b93b-d6514c05cd91",
-     "title": "Sustain Cable Bruiser",
-     "lane": "Jungle",
-     "source": "curated",
-     "official": null,
-     "cost": 11320,
-     "items": [
-      "tough-boots",
-      "war-axe",
-      "queens-wings",
-      "brute-force-breastplate",
-      "malefic-roar",
-      "immortality"
-     ],
-     "core": [
-      "war-axe",
-      "queens-wings",
-      "brute-force-breastplate"
-     ],
-     "emblem": "fighter",
-     "talents": [
-      "rupture",
-      "festival-of-blood",
-      "lethal-ignition"
-     ],
-     "spell": "retribution",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "57a0aa3c-4c9e-417e-ad03-be6dde761557",
-     "title": "Snowball Execute",
-     "lane": "Jungle",
-     "source": "curated",
-     "official": null,
-     "cost": 11270,
-     "items": [
-      "tough-boots",
-      "blade-of-the-heptaseas",
-      "sky-piercer",
-      "malefic-roar",
-      "rose-gold-meteor",
-      "blade-of-despair"
-     ],
-     "core": [
-      "blade-of-the-heptaseas",
-      "sky-piercer",
-      "blade-of-despair"
-     ],
-     "emblem": "assassin",
-     "talents": [
-      "rupture",
-      "festival-of-blood",
-      "lethal-ignition"
-     ],
-     "spell": "retribution",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
      "id": "5e754bfa-874f-4b08-beee-3aef68844539",
      "title": "No Ultimate Challenge",
      "lane": "Jungle",
@@ -6821,6 +6728,99 @@
      "patch": "2.2.16",
      "stale": true,
      "published": "2026-10-13"
+    },
+    {
+     "id": "a008938e-609f-45b8-a3e0-6d3efb8dc0d4",
+     "title": "Jungle Default",
+     "lane": "Jungle",
+     "source": "curated",
+     "official": true,
+     "cost": 11110,
+     "items": [
+      "tough-boots",
+      "blade-of-the-heptaseas",
+      "war-axe",
+      "malefic-roar",
+      "queens-wings",
+      "rose-gold-meteor"
+     ],
+     "core": [
+      "blade-of-the-heptaseas",
+      "malefic-roar",
+      "queens-wings"
+     ],
+     "emblem": "assassin",
+     "talents": [
+      "rupture",
+      "festival-of-blood",
+      "lethal-ignition"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "e0edfff8-13ee-420d-b93b-d6514c05cd91",
+     "title": "Sustain Cable Bruiser",
+     "lane": "Jungle",
+     "source": "curated",
+     "official": null,
+     "cost": 11320,
+     "items": [
+      "tough-boots",
+      "war-axe",
+      "queens-wings",
+      "brute-force-breastplate",
+      "malefic-roar",
+      "immortality"
+     ],
+     "core": [
+      "war-axe",
+      "queens-wings",
+      "brute-force-breastplate"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "rupture",
+      "festival-of-blood",
+      "lethal-ignition"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "57a0aa3c-4c9e-417e-ad03-be6dde761557",
+     "title": "Snowball Execute",
+     "lane": "Jungle",
+     "source": "curated",
+     "official": null,
+     "cost": 11270,
+     "items": [
+      "tough-boots",
+      "blade-of-the-heptaseas",
+      "sky-piercer",
+      "malefic-roar",
+      "rose-gold-meteor",
+      "blade-of-despair"
+     ],
+     "core": [
+      "blade-of-the-heptaseas",
+      "sky-piercer",
+      "blade-of-despair"
+     ],
+     "emblem": "assassin",
+     "talents": [
+      "rupture",
+      "festival-of-blood",
+      "lethal-ignition"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
     },
     {
      "id": "6c4fc99b-7a3e-475d-9c49-25bbdac867db",
@@ -6886,7 +6886,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6917,7 +6917,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -6948,7 +6948,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7011,7 +7011,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7042,7 +7042,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7073,7 +7073,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7136,7 +7136,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7167,7 +7167,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7198,7 +7198,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -7234,7 +7234,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7265,7 +7265,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7296,7 +7296,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7475,99 +7475,6 @@
   "freya": {
    "builds": [
     {
-     "id": "d1459399-0590-4078-aa0d-4b06e7afd1ce",
-     "title": "EXP Fighter Default",
-     "lane": "EXP",
-     "source": "curated",
-     "official": true,
-     "cost": 11430,
-     "items": [
-      "tough-boots",
-      "golden-staff",
-      "war-axe",
-      "endless-battle",
-      "rose-gold-meteor",
-      "queens-wings"
-     ],
-     "core": [
-      "golden-staff",
-      "war-axe",
-      "rose-gold-meteor"
-     ],
-     "emblem": "fighter",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "war-cry"
-     ],
-     "spell": "vengeance",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "e7cc45e6-eb00-4317-b5a9-acc88941d5ba",
-     "title": "Jungle Flame Retribution Cleanup",
-     "lane": "Jungle",
-     "source": "curated",
-     "official": null,
-     "cost": 12210,
-     "items": [
-      "tough-boots",
-      "corrosion-scythe",
-      "war-axe",
-      "golden-staff",
-      "endless-battle",
-      "blade-of-despair"
-     ],
-     "core": [
-      "corrosion-scythe",
-      "war-axe",
-      "endless-battle"
-     ],
-     "emblem": "marksman",
-     "talents": [
-      "thrill",
-      "seasoned-hunter",
-      "war-cry"
-     ],
-     "spell": "retribution",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "3d0010e7-8817-4ffc-889c-6447dc317f92",
-     "title": "EXP Anti-Burst Bruiser",
-     "lane": "EXP",
-     "source": "curated",
-     "official": null,
-     "cost": 11050,
-     "items": [
-      "tough-boots",
-      "golden-staff",
-      "war-axe",
-      "queens-wings",
-      "oracle",
-      "immortality"
-     ],
-     "core": [
-      "golden-staff",
-      "war-axe",
-      "queens-wings"
-     ],
-     "emblem": "fighter",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "war-cry"
-     ],
-     "spell": "vengeance",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
      "id": "c758303f-e064-4383-be2a-c23423542598",
      "title": "idk",
      "lane": "EXP Lane",
@@ -7620,6 +7527,133 @@
      "patch": "2.1.90",
      "stale": true,
      "published": "2026-07-15"
+    },
+    {
+     "id": "d1459399-0590-4078-aa0d-4b06e7afd1ce",
+     "title": "EXP Fighter Default",
+     "lane": "EXP",
+     "source": "curated",
+     "official": true,
+     "cost": 11430,
+     "items": [
+      "tough-boots",
+      "golden-staff",
+      "war-axe",
+      "endless-battle",
+      "rose-gold-meteor",
+      "queens-wings"
+     ],
+     "core": [
+      "golden-staff",
+      "war-axe",
+      "rose-gold-meteor"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "war-cry"
+     ],
+     "spell": "vengeance",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "e7cc45e6-eb00-4317-b5a9-acc88941d5ba",
+     "title": "Jungle Flame Retribution Cleanup",
+     "lane": "Jungle",
+     "source": "curated",
+     "official": null,
+     "cost": 12210,
+     "items": [
+      "tough-boots",
+      "corrosion-scythe",
+      "war-axe",
+      "golden-staff",
+      "endless-battle",
+      "blade-of-despair"
+     ],
+     "core": [
+      "corrosion-scythe",
+      "war-axe",
+      "endless-battle"
+     ],
+     "emblem": "marksman",
+     "talents": [
+      "thrill",
+      "seasoned-hunter",
+      "war-cry"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "3d0010e7-8817-4ffc-889c-6447dc317f92",
+     "title": "EXP Anti-Burst Bruiser",
+     "lane": "EXP",
+     "source": "curated",
+     "official": null,
+     "cost": 11050,
+     "items": [
+      "tough-boots",
+      "golden-staff",
+      "war-axe",
+      "queens-wings",
+      "oracle",
+      "immortality"
+     ],
+     "core": [
+      "golden-staff",
+      "war-axe",
+      "queens-wings"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "war-cry"
+     ],
+     "spell": "vengeance",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "8f6893ab-4ede-4ee4-8d8b-4755ade48abb",
+     "title": "Character",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11230,
+     "items": [
+      "tough-boots",
+      "golden-staff",
+      "war-axe",
+      "corrosion-scythe",
+      "endless-battle",
+      "rose-gold-meteor"
+     ],
+     "core": [
+      "tough-boots",
+      "war-axe",
+      "endless-battle",
+      "golden-staff",
+      "corrosion-scythe",
+      "rose-gold-meteor"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "war-cry"
+     ],
+     "spell": "vengeance",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-12-24"
     },
     {
      "id": "26a69aaa-bab5-4f5a-b993-88f38b52bfb7",
@@ -7712,7 +7746,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7743,7 +7777,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7774,7 +7808,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -7810,7 +7844,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7841,7 +7875,7 @@
      ],
      "spell": "flameshot",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7872,7 +7906,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -7908,7 +7942,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7939,7 +7973,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -7970,7 +8004,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8010,6 +8044,33 @@
   "granger": {
    "builds": [
     {
+     "id": "bad46b7d-4e88-4808-a93c-22df18debbe6",
+     "title": "Full Damage",
+     "lane": "Gold Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11250,
+     "items": [
+      "sky-piercer",
+      "hunter-strike",
+      "rapid-boots",
+      "malefic-roar",
+      "blade-of-despair",
+      "blade-of-the-heptaseas"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "war-cry"
+     ],
+     "spell": "flicker",
+     "patch": "2.1.88a",
+     "stale": true,
+     "published": "2026-07-11"
+    },
+    {
      "id": "6a3eb20b-a716-4944-a1c8-ed304aba573f",
      "title": "Gold Lane Burst",
      "lane": "Gold",
@@ -8037,97 +8098,8 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "b7747fe6-7892-4903-8e74-b84866454d26",
-     "title": "Anti-Frontline Gold",
-     "lane": "Gold",
-     "source": "curated",
-     "official": null,
-     "cost": 11350,
-     "items": [
-      "magic-boots",
-      "hunter-strike",
-      "sky-piercer",
-      "malefic-roar",
-      "blade-of-despair",
-      "sea-halberd"
-     ],
-     "core": [
-      "hunter-strike",
-      "malefic-roar",
-      "sea-halberd"
-     ],
-     "emblem": "assassin",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "impure-rage"
-     ],
-     "spell": "flicker",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "48bb9e08-b2a9-4e39-8968-f8629d230b35",
-     "title": "Jungle Tempo",
-     "lane": "Jungle",
-     "source": "curated",
-     "official": null,
-     "cost": 12200,
-     "items": [
-      "magic-boots",
-      "hunter-strike",
-      "endless-battle",
-      "blade-of-despair",
-      "malefic-roar",
-      "brute-force-breastplate"
-     ],
-     "core": [
-      "hunter-strike",
-      "endless-battle",
-      "blade-of-despair"
-     ],
-     "emblem": "assassin",
-     "talents": [
-      "rupture",
-      "seasoned-hunter",
-      "killing-spree"
-     ],
-     "spell": "retribution",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "bad46b7d-4e88-4808-a93c-22df18debbe6",
-     "title": "Full Damage",
-     "lane": "Gold Lane",
-     "source": "community",
-     "official": false,
-     "cost": 11250,
-     "items": [
-      "sky-piercer",
-      "hunter-strike",
-      "rapid-boots",
-      "malefic-roar",
-      "blade-of-despair",
-      "blade-of-the-heptaseas"
-     ],
-     "core": [],
-     "emblem": "assassin",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "war-cry"
-     ],
-     "spell": "flicker",
-     "patch": "2.1.88a",
      "stale": true,
-     "published": "2026-07-11"
+     "published": "2026-06-22"
     },
     {
      "id": "119f3815-91db-496b-9247-7ad581ebe2de",
@@ -8159,6 +8131,68 @@
      "patch": "2.2.16a",
      "stale": true,
      "published": "2026-10-17"
+    },
+    {
+     "id": "b7747fe6-7892-4903-8e74-b84866454d26",
+     "title": "Anti-Frontline Gold",
+     "lane": "Gold",
+     "source": "curated",
+     "official": null,
+     "cost": 11350,
+     "items": [
+      "magic-boots",
+      "hunter-strike",
+      "sky-piercer",
+      "malefic-roar",
+      "blade-of-despair",
+      "sea-halberd"
+     ],
+     "core": [
+      "hunter-strike",
+      "malefic-roar",
+      "sea-halberd"
+     ],
+     "emblem": "assassin",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "impure-rage"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "48bb9e08-b2a9-4e39-8968-f8629d230b35",
+     "title": "Jungle Tempo",
+     "lane": "Jungle",
+     "source": "curated",
+     "official": null,
+     "cost": 12200,
+     "items": [
+      "magic-boots",
+      "hunter-strike",
+      "endless-battle",
+      "blade-of-despair",
+      "malefic-roar",
+      "brute-force-breastplate"
+     ],
+     "core": [
+      "hunter-strike",
+      "endless-battle",
+      "blade-of-despair"
+     ],
+     "emblem": "assassin",
+     "talents": [
+      "rupture",
+      "seasoned-hunter",
+      "killing-spree"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
     },
     {
      "id": "2161fe74-359f-40e2-8406-98776c101071",
@@ -8338,7 +8372,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8369,7 +8403,7 @@
      ],
      "spell": "execute",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8400,7 +8434,7 @@
      ],
      "spell": "execute",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8463,7 +8497,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8494,7 +8528,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8525,7 +8559,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8588,6 +8622,37 @@
   "gusion": {
    "builds": [
     {
+     "id": "41b7f86f-c07e-4a2f-afbb-82941e7180ab",
+     "title": "One shot gusion",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 12040,
+     "items": [
+      "arcane-boots",
+      "genius-wand",
+      "holy-crystal",
+      "divine-glaive",
+      "lightning-truncheon",
+      "blood-wings"
+     ],
+     "core": [
+      "arcane-boots",
+      "genius-wand",
+      "holy-crystal"
+     ],
+     "emblem": "assassin",
+     "talents": [
+      "fatal",
+      "master-assassin",
+      "lethal-ignition"
+     ],
+     "spell": "retribution",
+     "patch": "2.1.95a",
+     "stale": true,
+     "published": "2026-09-11"
+    },
+    {
      "id": "6c8876fa-9eda-4352-a115-538b762d85d6",
      "title": "Jungle Burst Default",
      "lane": "Jungle",
@@ -8615,7 +8680,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8646,7 +8711,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8677,39 +8742,8 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "41b7f86f-c07e-4a2f-afbb-82941e7180ab",
-     "title": "One shot gusion",
-     "lane": "Jungle",
-     "source": "community",
-     "official": false,
-     "cost": 12040,
-     "items": [
-      "arcane-boots",
-      "genius-wand",
-      "holy-crystal",
-      "divine-glaive",
-      "lightning-truncheon",
-      "blood-wings"
-     ],
-     "core": [
-      "arcane-boots",
-      "genius-wand",
-      "holy-crystal"
-     ],
-     "emblem": "assassin",
-     "talents": [
-      "fatal",
-      "master-assassin",
-      "lethal-ignition"
-     ],
-     "spell": "retribution",
-     "patch": "2.1.95a",
      "stale": true,
-     "published": "2026-09-11"
+     "published": "2026-06-22"
     },
     {
      "id": "3a6fd636-7fd5-4cc9-9819-696d683cab6d",
@@ -8802,7 +8836,7 @@
      ],
      "spell": "aegis",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8833,7 +8867,7 @@
      ],
      "spell": "aegis",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8864,7 +8898,7 @@
      ],
      "spell": "aegis",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8957,7 +8991,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -8988,7 +9022,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9019,7 +9053,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9113,7 +9147,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9144,7 +9178,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9175,7 +9209,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -9211,7 +9245,7 @@
      ],
      "spell": "flameshot",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9242,7 +9276,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9273,7 +9307,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -9281,6 +9315,33 @@
   },
   "hayabusa": {
    "builds": [
+    {
+     "id": "ffc0fdfe-3e79-4c7e-a272-c95f6d7ca67b",
+     "title": "mungkin",
+     "lane": null,
+     "source": "community",
+     "official": false,
+     "cost": 11330,
+     "items": [
+      "tough-boots",
+      "hunter-strike",
+      "sky-piercer",
+      "malefic-roar",
+      "blade-of-despair",
+      "rose-gold-meteor"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "rupture",
+      "master-assassin",
+      "temporal-reign"
+     ],
+     "spell": "retribution",
+     "patch": "2.1.95",
+     "stale": true,
+     "published": "2026-08-15"
+    },
     {
      "id": "e8d7797d-c37c-4327-b188-def83aa40cce",
      "title": "Jungle Pickoff Default",
@@ -9309,7 +9370,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9340,7 +9401,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9371,35 +9432,8 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "ffc0fdfe-3e79-4c7e-a272-c95f6d7ca67b",
-     "title": "mungkin",
-     "lane": null,
-     "source": "community",
-     "official": false,
-     "cost": 11330,
-     "items": [
-      "tough-boots",
-      "hunter-strike",
-      "sky-piercer",
-      "malefic-roar",
-      "blade-of-despair",
-      "rose-gold-meteor"
-     ],
-     "core": [],
-     "emblem": "assassin",
-     "talents": [
-      "rupture",
-      "master-assassin",
-      "temporal-reign"
-     ],
-     "spell": "retribution",
-     "patch": "2.1.95",
      "stale": true,
-     "published": "2026-08-15"
+     "published": "2026-06-22"
     }
    ],
    "pros": []
@@ -9434,7 +9468,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9465,7 +9499,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9496,7 +9530,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9592,7 +9626,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9623,7 +9657,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9654,7 +9688,7 @@
      ],
      "spell": "execute",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9686,7 +9720,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-12-19"
     },
     {
@@ -9722,6 +9756,33 @@
   "hirara": {
    "builds": [
     {
+     "id": "194213f3-2524-465e-96cb-1d434fe57f91",
+     "title": "Raf's Build",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 12120,
+     "items": [
+      "magic-boots",
+      "war-axe",
+      "hunter-strike",
+      "rose-gold-meteor",
+      "blade-of-despair",
+      "queens-wings"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "killing-spree"
+     ],
+     "spell": "retribution",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-07-15"
+    },
+    {
      "id": "71fb6bac-c59d-4220-acc6-f803b874c67f",
      "title": "Snowball Execute",
      "lane": "Jungle",
@@ -9749,7 +9810,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -9780,93 +9841,8 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "34fcb319-f71b-4a86-a4d1-b610c67b2e0a",
-     "title": "Jungle Burst Default",
-     "lane": "Jungle",
-     "source": "curated",
-     "official": null,
-     "cost": 12150,
-     "items": [
-      "magic-boots",
-      "hunter-strike",
-      "war-axe",
-      "malefic-roar",
-      "queens-wings",
-      "blade-of-despair"
-     ],
-     "core": [
-      "hunter-strike",
-      "war-axe",
-      "malefic-roar"
-     ],
-     "emblem": "assassin",
-     "talents": [
-      "thrill",
-      "seasoned-hunter",
-      "impure-rage"
-     ],
-     "spell": "retribution",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "0a224234-38c9-400a-a8b8-b7ac7f386374",
-     "title": "damage",
-     "lane": "Jungle",
-     "source": "community",
-     "official": false,
-     "cost": 11950,
-     "items": [
-      "tough-boots",
-      "blade-of-despair",
-      "malefic-roar",
-      "hunter-strike",
-      "war-axe",
-      "sea-halberd"
-     ],
-     "core": [],
-     "emblem": "assassin",
-     "talents": [
-      "thrill",
-      "seasoned-hunter",
-      "killing-spree"
-     ],
-     "spell": "retribution",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-12-20"
-    },
-    {
-     "id": "194213f3-2524-465e-96cb-1d434fe57f91",
-     "title": "Raf's Build",
-     "lane": "Jungle",
-     "source": "community",
-     "official": false,
-     "cost": 12120,
-     "items": [
-      "magic-boots",
-      "war-axe",
-      "hunter-strike",
-      "rose-gold-meteor",
-      "blade-of-despair",
-      "queens-wings"
-     ],
-     "core": [],
-     "emblem": "assassin",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "killing-spree"
-     ],
-     "spell": "retribution",
-     "patch": "2.1.90",
      "stale": true,
-     "published": "2026-07-15"
+     "published": "2026-06-22"
     },
     {
      "id": "e4ca4ff7-a142-4422-8d0c-b9ae9520786e",
@@ -9925,6 +9901,64 @@
      "patch": "2.1.90",
      "stale": true,
      "published": "2026-07-28"
+    },
+    {
+     "id": "34fcb319-f71b-4a86-a4d1-b610c67b2e0a",
+     "title": "Jungle Burst Default",
+     "lane": "Jungle",
+     "source": "curated",
+     "official": null,
+     "cost": 12150,
+     "items": [
+      "magic-boots",
+      "hunter-strike",
+      "war-axe",
+      "malefic-roar",
+      "queens-wings",
+      "blade-of-despair"
+     ],
+     "core": [
+      "hunter-strike",
+      "war-axe",
+      "malefic-roar"
+     ],
+     "emblem": "assassin",
+     "talents": [
+      "thrill",
+      "seasoned-hunter",
+      "impure-rage"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "0a224234-38c9-400a-a8b8-b7ac7f386374",
+     "title": "damage",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 11950,
+     "items": [
+      "tough-boots",
+      "blade-of-despair",
+      "malefic-roar",
+      "hunter-strike",
+      "war-axe",
+      "sea-halberd"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "thrill",
+      "seasoned-hunter",
+      "killing-spree"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-12-20"
     },
     {
      "id": "f7badb58-f426-4a7d-9547-004860878a50",
@@ -10018,7 +10052,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10049,7 +10083,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10080,7 +10114,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10235,7 +10269,7 @@
      ],
      "spell": "sprint",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10266,7 +10300,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10297,7 +10331,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -10333,7 +10367,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10364,7 +10398,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10395,7 +10429,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10458,7 +10492,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10489,7 +10523,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10520,7 +10554,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -10528,99 +10562,6 @@
   },
   "johnson": {
    "builds": [
-    {
-     "id": "9ec1c518-0e40-48ef-a756-8db81bacfd59",
-     "title": "Roam Armor Crash",
-     "lane": "Roam",
-     "source": "curated",
-     "official": true,
-     "cost": 10960,
-     "items": [
-      "magic-boots",
-      "fleeting-time",
-      "dominance-ice",
-      "blade-armor",
-      "athenas-shield",
-      "immortality"
-     ],
-     "core": [
-      "dominance-ice",
-      "blade-armor",
-      "fleeting-time"
-     ],
-     "emblem": "tank",
-     "talents": [
-      "firmness",
-      "tenacity",
-      "concussive-blast"
-     ],
-     "spell": "petrify",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "18ad1ab8-b8d2-4164-88c0-9dfc105259b5",
-     "title": "Roam Pickoff Dire Hit",
-     "lane": "Roam",
-     "source": "curated",
-     "official": null,
-     "cost": 11030,
-     "items": [
-      "rapid-boots",
-      "dominance-ice",
-      "antique-cuirass",
-      "blade-armor",
-      "immortality",
-      "chastise-pauldron"
-     ],
-     "core": [
-      "dominance-ice",
-      "antique-cuirass",
-      "blade-armor"
-     ],
-     "emblem": "tank",
-     "talents": [
-      "inspire",
-      "wilderness-blessing",
-      "concussive-blast"
-     ],
-     "spell": "petrify",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "e280bd30-288b-49a9-9b14-3ea287954876",
-     "title": "EXP Thunder Armor",
-     "lane": "EXP",
-     "source": "curated",
-     "official": null,
-     "cost": 10440,
-     "items": [
-      "warrior-boots",
-      "thunder-belt",
-      "cursed-helmet",
-      "dominance-ice",
-      "oracle",
-      "immortality"
-     ],
-     "core": [
-      "thunder-belt",
-      "cursed-helmet",
-      "dominance-ice"
-     ],
-     "emblem": "tank",
-     "talents": [
-      "firmness",
-      "tenacity",
-      "brave-smite"
-     ],
-     "spell": "flicker",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
     {
      "id": "389604c4-35f6-4f34-82c2-606c97a4b47e",
      "title": "JohnsonX 1Shot build",
@@ -10677,6 +10618,99 @@
      "patch": "2.2.16",
      "stale": true,
      "published": "2026-09-15"
+    },
+    {
+     "id": "9ec1c518-0e40-48ef-a756-8db81bacfd59",
+     "title": "Roam Armor Crash",
+     "lane": "Roam",
+     "source": "curated",
+     "official": true,
+     "cost": 10960,
+     "items": [
+      "magic-boots",
+      "fleeting-time",
+      "dominance-ice",
+      "blade-armor",
+      "athenas-shield",
+      "immortality"
+     ],
+     "core": [
+      "dominance-ice",
+      "blade-armor",
+      "fleeting-time"
+     ],
+     "emblem": "tank",
+     "talents": [
+      "firmness",
+      "tenacity",
+      "concussive-blast"
+     ],
+     "spell": "petrify",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "18ad1ab8-b8d2-4164-88c0-9dfc105259b5",
+     "title": "Roam Pickoff Dire Hit",
+     "lane": "Roam",
+     "source": "curated",
+     "official": null,
+     "cost": 11030,
+     "items": [
+      "rapid-boots",
+      "dominance-ice",
+      "antique-cuirass",
+      "blade-armor",
+      "immortality",
+      "chastise-pauldron"
+     ],
+     "core": [
+      "dominance-ice",
+      "antique-cuirass",
+      "blade-armor"
+     ],
+     "emblem": "tank",
+     "talents": [
+      "inspire",
+      "wilderness-blessing",
+      "concussive-blast"
+     ],
+     "spell": "petrify",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "e280bd30-288b-49a9-9b14-3ea287954876",
+     "title": "EXP Thunder Armor",
+     "lane": "EXP",
+     "source": "curated",
+     "official": null,
+     "cost": 10440,
+     "items": [
+      "warrior-boots",
+      "thunder-belt",
+      "cursed-helmet",
+      "dominance-ice",
+      "oracle",
+      "immortality"
+     ],
+     "core": [
+      "thunder-belt",
+      "cursed-helmet",
+      "dominance-ice"
+     ],
+     "emblem": "tank",
+     "talents": [
+      "firmness",
+      "tenacity",
+      "brave-smite"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
     },
     {
      "id": "9c0ceaf3-ce7f-4bbf-9159-4b7b899b9e01",
@@ -10742,7 +10776,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10773,7 +10807,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10804,7 +10838,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10871,8 +10905,35 @@
      ],
      "spell": "execute",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
+    },
+    {
+     "id": "0060e212-cedb-49be-b444-6f49c56be64d",
+     "title": "Sustain",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 10850,
+     "items": [
+      "arcane-boots",
+      "concentrated-energy",
+      "feather-of-heaven",
+      "divine-glaive",
+      "queens-wings",
+      "oracle"
+     ],
+     "core": [],
+     "emblem": "mage",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "impure-rage"
+     ],
+     "spell": "vengeance",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-07-17"
     },
     {
      "id": "d881e1f3-dea1-46f3-8a1c-b14f0f60ed5b",
@@ -10902,7 +10963,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -10933,35 +10994,8 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "0060e212-cedb-49be-b444-6f49c56be64d",
-     "title": "Sustain",
-     "lane": "EXP Lane",
-     "source": "community",
-     "official": false,
-     "cost": 10850,
-     "items": [
-      "arcane-boots",
-      "concentrated-energy",
-      "feather-of-heaven",
-      "divine-glaive",
-      "queens-wings",
-      "oracle"
-     ],
-     "core": [],
-     "emblem": "mage",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "impure-rage"
-     ],
-     "spell": "vengeance",
-     "patch": "2.1.90",
      "stale": true,
-     "published": "2026-07-17"
+     "published": "2026-06-22"
     },
     {
      "id": "3eb1d9ea-df36-4958-94a0-6556f48b674c",
@@ -11023,7 +11057,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11054,7 +11088,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11085,7 +11119,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11175,7 +11209,7 @@
      ],
      "spell": "flameshot",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11206,7 +11240,7 @@
      ],
      "spell": "flameshot",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11237,7 +11271,7 @@
      ],
      "spell": "flameshot",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11304,7 +11338,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11335,7 +11369,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11366,7 +11400,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11429,102 +11463,8 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
-    },
-    {
-     "id": "5dbac5ad-5427-4df5-8025-3aa55c6798ec",
-     "title": "Roam Conceal Pickoff",
-     "lane": "Roam",
-     "source": "curated",
-     "official": null,
-     "cost": 10860,
-     "items": [
-      "rapid-boots",
-      "chastise-pauldron",
-      "oracle",
-      "fleeting-time",
-      "dominance-ice",
-      "immortality"
-     ],
-     "core": [
-      "chastise-pauldron",
-      "oracle",
-      "fleeting-time"
-     ],
-     "emblem": "tank",
-     "talents": [
-      "vitality",
-      "pull-yourself-together",
-      "concussive-blast"
-     ],
-     "spell": "flicker",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "d8b5cf2c-db74-439a-8acb-8f72fb31e181",
-     "title": "EXP Bruiser War Axe",
-     "lane": "EXP",
-     "source": "curated",
-     "official": null,
-     "cost": 10870,
-     "items": [
-      "warrior-boots",
-      "war-axe",
-      "thunder-belt",
-      "oracle",
-      "queens-wings",
-      "immortality"
-     ],
-     "core": [
-      "war-axe",
-      "thunder-belt",
-      "oracle"
-     ],
-     "emblem": "fighter",
-     "talents": [
-      "firmness",
-      "festival-of-blood",
-      "brave-smite"
-     ],
-     "spell": "vengeance",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "b394ae68-04ba-48f3-9e5a-451c4db00273",
-     "title": "Team Heal",
-     "lane": "Roam",
-     "source": "community",
-     "official": false,
-     "cost": 10690,
-     "items": [
-      "rapid-boots",
-      "oracle",
-      "dominance-ice",
-      "flask-of-the-oasis",
-      "chastise-pauldron",
-      "athenas-shield"
-     ],
-     "core": [
-      "oracle",
-      "flask-of-the-oasis",
-      "chastise-pauldron",
-      "rapid-boots"
-     ],
-     "emblem": "tank",
-     "talents": [
-      "vitality",
-      "pull-yourself-together",
-      "concussive-blast"
-     ],
-     "spell": "revitalize",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-12-22"
     },
     {
      "id": "145e1863-4454-4eed-b80d-6ad3fa9f8cd1",
@@ -11556,6 +11496,100 @@
      "patch": "2.1.95a",
      "stale": true,
      "published": "2026-09-08"
+    },
+    {
+     "id": "5dbac5ad-5427-4df5-8025-3aa55c6798ec",
+     "title": "Roam Conceal Pickoff",
+     "lane": "Roam",
+     "source": "curated",
+     "official": null,
+     "cost": 10860,
+     "items": [
+      "rapid-boots",
+      "chastise-pauldron",
+      "oracle",
+      "fleeting-time",
+      "dominance-ice",
+      "immortality"
+     ],
+     "core": [
+      "chastise-pauldron",
+      "oracle",
+      "fleeting-time"
+     ],
+     "emblem": "tank",
+     "talents": [
+      "vitality",
+      "pull-yourself-together",
+      "concussive-blast"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "d8b5cf2c-db74-439a-8acb-8f72fb31e181",
+     "title": "EXP Bruiser War Axe",
+     "lane": "EXP",
+     "source": "curated",
+     "official": null,
+     "cost": 10870,
+     "items": [
+      "warrior-boots",
+      "war-axe",
+      "thunder-belt",
+      "oracle",
+      "queens-wings",
+      "immortality"
+     ],
+     "core": [
+      "war-axe",
+      "thunder-belt",
+      "oracle"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "firmness",
+      "festival-of-blood",
+      "brave-smite"
+     ],
+     "spell": "vengeance",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "b394ae68-04ba-48f3-9e5a-451c4db00273",
+     "title": "Team Heal",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 10690,
+     "items": [
+      "rapid-boots",
+      "oracle",
+      "dominance-ice",
+      "flask-of-the-oasis",
+      "chastise-pauldron",
+      "athenas-shield"
+     ],
+     "core": [
+      "oracle",
+      "flask-of-the-oasis",
+      "chastise-pauldron",
+      "rapid-boots"
+     ],
+     "emblem": "tank",
+     "talents": [
+      "vitality",
+      "pull-yourself-together",
+      "concussive-blast"
+     ],
+     "spell": "revitalize",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-12-22"
     },
     {
      "id": "ee1f113d-92a6-4312-961a-957203c35df3",
@@ -11651,7 +11685,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11682,7 +11716,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11713,7 +11747,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11803,8 +11837,35 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
+    },
+    {
+     "id": "ff101894-450e-4281-a9df-7d5b65624e4a",
+     "title": "Full Attack Speed & Damage",
+     "lane": "Gold Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11120,
+     "items": [
+      "demon-hunter-sword",
+      "swift-boots",
+      "corrosion-scythe",
+      "golden-staff",
+      "malefic-gun",
+      "sea-halberd"
+     ],
+     "core": [],
+     "emblem": "marksman",
+     "talents": [
+      "swift",
+      "weapon-master",
+      "war-cry"
+     ],
+     "spell": "aegis",
+     "patch": "2.1.88a",
+     "stale": true,
+     "published": "2026-07-11"
     },
     {
      "id": "dcb2e437-65ee-4e92-9341-484256b37c3a",
@@ -11834,7 +11895,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11865,35 +11926,8 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "ff101894-450e-4281-a9df-7d5b65624e4a",
-     "title": "Full Attack Speed & Damage",
-     "lane": "Gold Lane",
-     "source": "community",
-     "official": false,
-     "cost": 11120,
-     "items": [
-      "demon-hunter-sword",
-      "swift-boots",
-      "corrosion-scythe",
-      "golden-staff",
-      "malefic-gun",
-      "sea-halberd"
-     ],
-     "core": [],
-     "emblem": "marksman",
-     "talents": [
-      "swift",
-      "weapon-master",
-      "war-cry"
-     ],
-     "spell": "aegis",
-     "patch": "2.1.88a",
      "stale": true,
-     "published": "2026-07-11"
+     "published": "2026-06-22"
     },
     {
      "id": "2c7a3c00-5a22-48c6-838b-83f0c346a174",
@@ -11959,7 +11993,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -11990,7 +12024,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12021,7 +12055,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12084,7 +12118,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12115,7 +12149,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12146,7 +12180,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12238,7 +12272,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12269,7 +12303,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12300,7 +12334,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -12336,7 +12370,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12367,7 +12401,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12398,7 +12432,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -12434,7 +12468,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12465,7 +12499,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12496,7 +12530,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12591,7 +12625,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12622,38 +12656,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "06ed91d9-13d4-4ece-ba3e-aa8b740539e7",
-     "title": "Anti-Dive Cleanse",
-     "lane": "Gold",
-     "source": "curated",
-     "official": null,
-     "cost": 11040,
-     "items": [
-      "tough-boots",
-      "berserkers-fury",
-      "windtalker",
-      "haass-claws",
-      "malefic-gun",
-      "wind-of-nature"
-     ],
-     "core": [
-      "berserkers-fury",
-      "windtalker",
-      "haass-claws"
-     ],
-     "emblem": "assassin",
-     "talents": [
-      "fatal",
-      "bargain-hunter",
-      "quantum-charge"
-     ],
-     "spell": "purify",
-     "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12714,6 +12717,37 @@
      "patch": "2.2.16",
      "stale": true,
      "published": "2026-09-21"
+    },
+    {
+     "id": "06ed91d9-13d4-4ece-ba3e-aa8b740539e7",
+     "title": "Anti-Dive Cleanse",
+     "lane": "Gold",
+     "source": "curated",
+     "official": null,
+     "cost": 11040,
+     "items": [
+      "tough-boots",
+      "berserkers-fury",
+      "windtalker",
+      "haass-claws",
+      "malefic-gun",
+      "wind-of-nature"
+     ],
+     "core": [
+      "berserkers-fury",
+      "windtalker",
+      "haass-claws"
+     ],
+     "emblem": "assassin",
+     "talents": [
+      "fatal",
+      "bargain-hunter",
+      "quantum-charge"
+     ],
+     "spell": "purify",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
     },
     {
      "id": "c0c9f13c-e9cd-44a7-8ecf-b11098d6c8ae",
@@ -12779,7 +12813,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12810,7 +12844,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12841,7 +12875,7 @@
      ],
      "spell": "sprint",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12962,7 +12996,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -12993,7 +13027,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13024,7 +13058,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13090,7 +13124,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13121,7 +13155,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13152,7 +13186,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13245,7 +13279,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13276,7 +13310,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13307,7 +13341,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -13315,99 +13349,6 @@
   },
   "lukas": {
    "builds": [
-    {
-     "id": "ce9fcace-676d-4d49-b581-aafc3c20b876",
-     "title": "EXP Default Sustain",
-     "lane": "EXP",
-     "source": "curated",
-     "official": true,
-     "cost": 11150,
-     "items": [
-      "tough-boots",
-      "war-axe",
-      "queens-wings",
-      "oracle",
-      "chastise-pauldron",
-      "immortality"
-     ],
-     "core": [
-      "war-axe",
-      "queens-wings",
-      "oracle"
-     ],
-     "emblem": "fighter",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "brave-smite"
-     ],
-     "spell": "vengeance",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "4e25b273-997e-4590-82fe-a966ecda3f80",
-     "title": "EXP Anti-Sustain Frontline",
-     "lane": "EXP",
-     "source": "curated",
-     "official": null,
-     "cost": 11210,
-     "items": [
-      "tough-boots",
-      "war-axe",
-      "hunter-strike",
-      "dominance-ice",
-      "queens-wings",
-      "immortality"
-     ],
-     "core": [
-      "war-axe",
-      "hunter-strike",
-      "dominance-ice"
-     ],
-     "emblem": "fighter",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "brave-smite"
-     ],
-     "spell": "vengeance",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "4178ea4d-ec45-4b31-97f4-bd7b73f1cdde",
-     "title": "Jungle Tempo Dive",
-     "lane": "Jungle",
-     "source": "curated",
-     "official": null,
-     "cost": 11170,
-     "items": [
-      "tough-boots",
-      "war-axe",
-      "hunter-strike",
-      "queens-wings",
-      "rose-gold-meteor",
-      "malefic-roar"
-     ],
-     "core": [
-      "war-axe",
-      "hunter-strike",
-      "queens-wings"
-     ],
-     "emblem": "assassin",
-     "talents": [
-      "thrill",
-      "seasoned-hunter",
-      "temporal-reign"
-     ],
-     "spell": "retribution",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
     {
      "id": "866b23ae-c54d-41e7-a9a5-63e47ff21b2d",
      "title": "Exp Line",
@@ -13439,6 +13380,99 @@
      "patch": "2.2.16",
      "stale": true,
      "published": "2026-09-22"
+    },
+    {
+     "id": "ce9fcace-676d-4d49-b581-aafc3c20b876",
+     "title": "EXP Default Sustain",
+     "lane": "EXP",
+     "source": "curated",
+     "official": true,
+     "cost": 11150,
+     "items": [
+      "tough-boots",
+      "war-axe",
+      "queens-wings",
+      "oracle",
+      "chastise-pauldron",
+      "immortality"
+     ],
+     "core": [
+      "war-axe",
+      "queens-wings",
+      "oracle"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "brave-smite"
+     ],
+     "spell": "vengeance",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "4e25b273-997e-4590-82fe-a966ecda3f80",
+     "title": "EXP Anti-Sustain Frontline",
+     "lane": "EXP",
+     "source": "curated",
+     "official": null,
+     "cost": 11210,
+     "items": [
+      "tough-boots",
+      "war-axe",
+      "hunter-strike",
+      "dominance-ice",
+      "queens-wings",
+      "immortality"
+     ],
+     "core": [
+      "war-axe",
+      "hunter-strike",
+      "dominance-ice"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "brave-smite"
+     ],
+     "spell": "vengeance",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "4178ea4d-ec45-4b31-97f4-bd7b73f1cdde",
+     "title": "Jungle Tempo Dive",
+     "lane": "Jungle",
+     "source": "curated",
+     "official": null,
+     "cost": 11170,
+     "items": [
+      "tough-boots",
+      "war-axe",
+      "hunter-strike",
+      "queens-wings",
+      "rose-gold-meteor",
+      "malefic-roar"
+     ],
+     "core": [
+      "war-axe",
+      "hunter-strike",
+      "queens-wings"
+     ],
+     "emblem": "assassin",
+     "talents": [
+      "thrill",
+      "seasoned-hunter",
+      "temporal-reign"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
     }
    ],
    "pros": []
@@ -13473,7 +13507,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13504,7 +13538,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13535,7 +13569,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13629,7 +13663,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13660,7 +13694,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13691,7 +13725,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -13727,7 +13761,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13758,7 +13792,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13789,7 +13823,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -13825,7 +13859,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13856,7 +13890,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13887,7 +13921,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13954,7 +13988,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -13985,7 +14019,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14016,7 +14050,7 @@
      ],
      "spell": "execute",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14050,7 +14084,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-12-23"
     },
     {
@@ -14086,6 +14120,33 @@
   "masha": {
    "builds": [
     {
+     "id": "8244071e-7a7e-48c2-81bc-ba324ab126b9",
+     "title": "Sustain",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11050,
+     "items": [
+      "tough-boots",
+      "corrosion-scythe",
+      "war-axe",
+      "brute-force-breastplate",
+      "queens-wings",
+      "oracle"
+     ],
+     "core": [],
+     "emblem": "tank",
+     "talents": [
+      "vitality",
+      "tenacity",
+      "brave-smite"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.16",
+     "stale": true,
+     "published": "2026-09-19"
+    },
+    {
      "id": "05697e15-3e7a-4ed0-9f77-5ff7af505a9c",
      "title": "Roam Bruiser Conceal",
      "lane": "Roam",
@@ -14113,7 +14174,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14144,7 +14205,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14175,35 +14236,40 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
-     "id": "8244071e-7a7e-48c2-81bc-ba324ab126b9",
-     "title": "Sustain",
+     "id": "7227b0ad-83ca-492e-b4c2-de23a4f4e62d",
+     "title": "BRUISER",
      "lane": "EXP Lane",
      "source": "community",
      "official": false,
-     "cost": 11050,
+     "cost": 11160,
      "items": [
-      "tough-boots",
+      "rapid-boots",
+      "sea-halberd",
       "corrosion-scythe",
-      "war-axe",
-      "brute-force-breastplate",
-      "queens-wings",
-      "oracle"
+      "blade-of-the-heptaseas",
+      "endless-battle",
+      "malefic-roar"
      ],
-     "core": [],
-     "emblem": "tank",
+     "core": [
+      "sea-halberd",
+      "corrosion-scythe",
+      "blade-of-the-heptaseas",
+      "malefic-roar"
+     ],
+     "emblem": "marksman",
      "talents": [
-      "vitality",
-      "tenacity",
-      "brave-smite"
+      "thrill",
+      "weapon-master",
+      "war-cry"
      ],
      "spell": "flicker",
-     "patch": "2.2.16",
+     "patch": "2.2.38",
      "stale": true,
-     "published": "2026-09-19"
+     "published": "2026-12-24"
     },
     {
      "id": "96af2ce1-4308-41ed-bbb3-c68a4998bf06",
@@ -14329,7 +14395,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14360,7 +14426,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14391,7 +14457,7 @@
      ],
      "spell": "execute",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14485,7 +14551,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14516,7 +14582,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14547,7 +14613,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -14583,8 +14649,35 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
+    },
+    {
+     "id": "9edb5003-1d7b-4b85-b430-957b8c2968cd",
+     "title": "Late Game Healer",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 10490,
+     "items": [
+      "tough-boots",
+      "flask-of-the-oasis",
+      "oracle",
+      "dominance-ice",
+      "antique-cuirass",
+      "radiant-armor"
+     ],
+     "core": [],
+     "emblem": "tank",
+     "talents": [
+      "agility",
+      "tenacity",
+      "concussive-blast"
+     ],
+     "spell": "revitalize",
+     "patch": "2.1.88",
+     "stale": true,
+     "published": "2026-07-01"
     },
     {
      "id": "e63bacff-3941-43cd-b1a5-6dd9718278ab",
@@ -14614,7 +14707,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14645,35 +14738,8 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "9edb5003-1d7b-4b85-b430-957b8c2968cd",
-     "title": "Late Game Healer",
-     "lane": "Roam",
-     "source": "community",
-     "official": false,
-     "cost": 10490,
-     "items": [
-      "tough-boots",
-      "flask-of-the-oasis",
-      "oracle",
-      "dominance-ice",
-      "antique-cuirass",
-      "radiant-armor"
-     ],
-     "core": [],
-     "emblem": "tank",
-     "talents": [
-      "agility",
-      "tenacity",
-      "concussive-blast"
-     ],
-     "spell": "revitalize",
-     "patch": "2.1.88",
      "stale": true,
-     "published": "2026-07-01"
+     "published": "2026-06-22"
     },
     {
      "id": "a9f492f3-1be4-4857-b7ec-5ca63cf1fad8",
@@ -14739,7 +14805,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14770,7 +14836,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14801,7 +14867,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -14955,6 +15021,33 @@
   "miya": {
    "builds": [
     {
+     "id": "357eb7c3-7810-4822-a9ae-9b44ec11381b",
+     "title": "Full Crit Chance",
+     "lane": "Gold Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11270,
+     "items": [
+      "windtalker",
+      "berserkers-fury",
+      "swift-boots",
+      "haass-claws",
+      "great-dragon-spear",
+      "malefic-gun"
+     ],
+     "core": [],
+     "emblem": "fighter",
+     "talents": [
+      "fatal",
+      "weapon-master",
+      "war-cry"
+     ],
+     "spell": "inspire",
+     "patch": "2.1.88a",
+     "stale": true,
+     "published": "2026-07-11"
+    },
+    {
      "id": "071720ec-6ae0-4bec-b5fa-19af781961d6",
      "title": "Front-to-Back On-Hit",
      "lane": "Gold",
@@ -14982,7 +15075,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15013,8 +15106,35 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
+    },
+    {
+     "id": "32ddcc5b-5a15-43ee-973a-16f86d0b9474",
+     "title": "GOD MIYA",
+     "lane": "Gold Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11700,
+     "items": [
+      "swift-boots",
+      "haass-claws",
+      "berserkers-fury",
+      "sky-piercer",
+      "blade-of-despair",
+      "malefic-roar"
+     ],
+     "core": [],
+     "emblem": "marksman",
+     "talents": [
+      "swift",
+      "weapon-master",
+      "weakness-finder"
+     ],
+     "spell": "inspire",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-08-09"
     },
     {
      "id": "5af34320-1677-443e-960b-41e2b37f3a57",
@@ -15044,62 +15164,8 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
-    },
-    {
-     "id": "357eb7c3-7810-4822-a9ae-9b44ec11381b",
-     "title": "Full Crit Chance",
-     "lane": "Gold Lane",
-     "source": "community",
-     "official": false,
-     "cost": 11270,
-     "items": [
-      "windtalker",
-      "berserkers-fury",
-      "swift-boots",
-      "haass-claws",
-      "great-dragon-spear",
-      "malefic-gun"
-     ],
-     "core": [],
-     "emblem": "fighter",
-     "talents": [
-      "fatal",
-      "weapon-master",
-      "war-cry"
-     ],
-     "spell": "inspire",
-     "patch": "2.1.88a",
-     "stale": true,
-     "published": "2026-07-11"
-    },
-    {
-     "id": "32ddcc5b-5a15-43ee-973a-16f86d0b9474",
-     "title": "GOD MIYA",
-     "lane": "Gold Lane",
-     "source": "community",
-     "official": false,
-     "cost": 11700,
-     "items": [
-      "swift-boots",
-      "haass-claws",
-      "berserkers-fury",
-      "sky-piercer",
-      "blade-of-despair",
-      "malefic-roar"
-     ],
-     "core": [],
-     "emblem": "marksman",
-     "talents": [
-      "swift",
-      "weapon-master",
-      "weakness-finder"
-     ],
-     "spell": "inspire",
-     "patch": "2.1.90",
-     "stale": true,
-     "published": "2026-08-09"
     },
     {
      "id": "9aba76a5-4a2f-491d-ab4a-c50642eb6a71",
@@ -15161,7 +15227,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15192,7 +15258,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15223,7 +15289,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15317,7 +15383,7 @@
      ],
      "spell": "flameshot",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15348,7 +15414,7 @@
      ],
      "spell": "flameshot",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15379,7 +15445,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -15387,6 +15453,33 @@
   },
   "natalia": {
    "builds": [
+    {
+     "id": "606710c3-3947-401f-867a-8116841554d4",
+     "title": "Sustainable Natalia",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 12150,
+     "items": [
+      "rapid-boots",
+      "blade-of-the-heptaseas",
+      "berserkers-fury",
+      "haass-claws",
+      "malefic-roar",
+      "blade-of-despair"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "fatal",
+      "master-assassin",
+      "lethal-ignition"
+     ],
+     "spell": "retribution",
+     "patch": "2.1.88",
+     "stale": true,
+     "published": "2026-07-05"
+    },
     {
      "id": "32b2239e-56f5-467e-a810-669ed9697af3",
      "title": "Jungle Pickoff Default",
@@ -15415,7 +15508,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15446,7 +15539,7 @@
      ],
      "spell": "execute",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15477,35 +15570,8 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "606710c3-3947-401f-867a-8116841554d4",
-     "title": "Sustainable Natalia",
-     "lane": "Jungle",
-     "source": "community",
-     "official": false,
-     "cost": 12150,
-     "items": [
-      "rapid-boots",
-      "blade-of-the-heptaseas",
-      "berserkers-fury",
-      "haass-claws",
-      "malefic-roar",
-      "blade-of-despair"
-     ],
-     "core": [],
-     "emblem": "assassin",
-     "talents": [
-      "fatal",
-      "master-assassin",
-      "lethal-ignition"
-     ],
-     "spell": "retribution",
-     "patch": "2.1.88",
      "stale": true,
-     "published": "2026-07-05"
+     "published": "2026-06-22"
     },
     {
      "id": "b4c09607-4a67-4bf2-be19-c13428f89dc7",
@@ -15571,7 +15637,7 @@
      ],
      "spell": "aegis",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15602,7 +15668,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15633,7 +15699,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -15641,6 +15707,33 @@
   },
   "nolan": {
    "builds": [
+    {
+     "id": "ecdbed94-0fb8-41c9-a86c-6bef42b587ac",
+     "title": "nolan best build",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 11890,
+     "items": [
+      "magic-boots",
+      "blade-of-the-heptaseas",
+      "hunter-strike",
+      "blade-of-despair",
+      "great-dragon-spear",
+      "malefic-roar"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "thrill",
+      "seasoned-hunter",
+      "temporal-reign"
+     ],
+     "spell": "retribution",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-07-30"
+    },
     {
      "id": "8be1d786-4ef0-4be4-8a16-9cc59af71bc3",
      "title": "Jungle Rift Burst",
@@ -15669,7 +15762,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15700,7 +15793,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15731,35 +15824,8 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "ecdbed94-0fb8-41c9-a86c-6bef42b587ac",
-     "title": "nolan best build",
-     "lane": "Jungle",
-     "source": "community",
-     "official": false,
-     "cost": 11890,
-     "items": [
-      "magic-boots",
-      "blade-of-the-heptaseas",
-      "hunter-strike",
-      "blade-of-despair",
-      "great-dragon-spear",
-      "malefic-roar"
-     ],
-     "core": [],
-     "emblem": "assassin",
-     "talents": [
-      "thrill",
-      "seasoned-hunter",
-      "temporal-reign"
-     ],
-     "spell": "retribution",
-     "patch": "2.1.90",
      "stale": true,
-     "published": "2026-07-30"
+     "published": "2026-06-22"
     },
     {
      "id": "56626edc-fb93-4788-8599-96edac1843cc",
@@ -15794,6 +15860,33 @@
   "novaria": {
    "builds": [
     {
+     "id": "10cf4111-af5c-452a-97c4-bf02d15c2697",
+     "title": "Damage/anti heal",
+     "lane": "Mid Lane",
+     "source": "community",
+     "official": false,
+     "cost": 12240,
+     "items": [
+      "arcane-boots",
+      "lightning-truncheon",
+      "glowing-wand",
+      "wishing-lantern",
+      "divine-glaive",
+      "holy-crystal"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "rupture",
+      "bargain-hunter",
+      "impure-rage"
+     ],
+     "spell": "flameshot",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-07-23"
+    },
+    {
      "id": "76fcc10f-263a-4b37-b8b6-42e87e14fd35",
      "title": "Mid Lane Standard",
      "lane": "Mid",
@@ -15821,7 +15914,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15852,7 +15945,7 @@
      ],
      "spell": "flameshot",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -15883,35 +15976,8 @@
      ],
      "spell": "flameshot",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "10cf4111-af5c-452a-97c4-bf02d15c2697",
-     "title": "Damage/anti heal",
-     "lane": "Mid Lane",
-     "source": "community",
-     "official": false,
-     "cost": 12240,
-     "items": [
-      "arcane-boots",
-      "lightning-truncheon",
-      "glowing-wand",
-      "wishing-lantern",
-      "divine-glaive",
-      "holy-crystal"
-     ],
-     "core": [],
-     "emblem": "assassin",
-     "talents": [
-      "rupture",
-      "bargain-hunter",
-      "impure-rage"
-     ],
-     "spell": "flameshot",
-     "patch": "2.1.90",
      "stale": true,
-     "published": "2026-07-23"
+     "published": "2026-06-22"
     },
     {
      "id": "bc00895e-5c39-42e1-b91f-c30aefc0944e",
@@ -16004,7 +16070,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16035,7 +16101,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16066,7 +16132,7 @@
      ],
      "spell": "aegis",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16134,7 +16200,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16165,7 +16231,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16196,7 +16262,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -16204,6 +16270,33 @@
   },
   "paquito": {
    "builds": [
+    {
+     "id": "dc14c76d-349f-4c23-9221-72799f30c836",
+     "title": "Paquito Sustain",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11910,
+     "items": [
+      "tough-boots",
+      "hunter-strike",
+      "malefic-roar",
+      "blade-of-despair",
+      "queens-wings",
+      "oracle"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "rupture",
+      "festival-of-blood",
+      "killing-spree"
+     ],
+     "spell": "flicker",
+     "patch": "2.1.88",
+     "stale": true,
+     "published": "2026-06-22"
+    },
     {
      "id": "41518721-c601-4e81-b394-07e5e2243f0b",
      "title": "Jungle Tempo",
@@ -16232,7 +16325,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16263,7 +16356,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16294,33 +16387,6 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "dc14c76d-349f-4c23-9221-72799f30c836",
-     "title": "Paquito Sustain",
-     "lane": "EXP Lane",
-     "source": "community",
-     "official": false,
-     "cost": 11910,
-     "items": [
-      "tough-boots",
-      "hunter-strike",
-      "malefic-roar",
-      "blade-of-despair",
-      "queens-wings",
-      "oracle"
-     ],
-     "core": [],
-     "emblem": "assassin",
-     "talents": [
-      "rupture",
-      "festival-of-blood",
-      "killing-spree"
-     ],
-     "spell": "flicker",
-     "patch": "2.1.88",
      "stale": true,
      "published": "2026-06-22"
     },
@@ -16477,7 +16543,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16508,7 +16574,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16539,7 +16605,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -16575,7 +16641,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16606,7 +16672,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16637,7 +16703,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16727,7 +16793,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16758,7 +16824,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16789,7 +16855,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -16825,7 +16891,7 @@
      ],
      "spell": "sprint",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16856,7 +16922,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16887,7 +16953,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -16923,7 +16989,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16954,7 +17020,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -16985,7 +17051,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17016,7 +17082,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-12-19"
     },
     {
@@ -17083,7 +17149,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17114,7 +17180,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17145,7 +17211,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17235,7 +17301,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17266,7 +17332,7 @@
      ],
      "spell": "execute",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17297,7 +17363,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17417,7 +17483,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17448,7 +17514,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17479,7 +17545,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17542,7 +17608,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17573,7 +17639,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17604,7 +17670,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -17612,6 +17678,33 @@
   },
   "sora": {
    "builds": [
+    {
+     "id": "8661b80a-758a-49fe-9dc6-ddc74d428a1f",
+     "title": "Raf's Build",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 10860,
+     "items": [
+      "rapid-boots",
+      "fleeting-time",
+      "queens-wings",
+      "oracle",
+      "brute-force-breastplate",
+      "cursed-helmet"
+     ],
+     "core": [],
+     "emblem": "tank",
+     "talents": [
+      "vitality",
+      "tenacity",
+      "brave-smite"
+     ],
+     "spell": "vengeance",
+     "patch": "2.1.88a",
+     "stale": true,
+     "published": "2026-07-11"
+    },
     {
      "id": "bc58641b-2a00-4b2d-823c-8f2d2db63c89",
      "title": "EXP Lane Default",
@@ -17640,7 +17733,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17671,7 +17764,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17702,35 +17795,8 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "8661b80a-758a-49fe-9dc6-ddc74d428a1f",
-     "title": "Raf's Build",
-     "lane": "Roam",
-     "source": "community",
-     "official": false,
-     "cost": 10860,
-     "items": [
-      "rapid-boots",
-      "fleeting-time",
-      "queens-wings",
-      "oracle",
-      "brute-force-breastplate",
-      "cursed-helmet"
-     ],
-     "core": [],
-     "emblem": "tank",
-     "talents": [
-      "vitality",
-      "tenacity",
-      "brave-smite"
-     ],
-     "spell": "vengeance",
-     "patch": "2.1.88a",
      "stale": true,
-     "published": "2026-07-11"
+     "published": "2026-06-22"
     },
     {
      "id": "2f0fcc97-5a8f-4729-8cea-afdcb4d452fc",
@@ -17819,6 +17885,33 @@
   "sun": {
    "builds": [
     {
+     "id": "2c2b0af6-2821-4d7e-b29a-324ad406d656",
+     "title": "Roam Sun (Movement Speed)",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 11170,
+     "items": [
+      "rapid-boots",
+      "windtalker",
+      "endless-battle",
+      "corrosion-scythe",
+      "great-dragon-spear",
+      "sea-halberd"
+     ],
+     "core": [],
+     "emblem": "support",
+     "talents": [
+      "agility",
+      "wilderness-blessing",
+      "temporal-reign"
+     ],
+     "spell": "sprint",
+     "patch": "2.1.88",
+     "stale": true,
+     "published": "2026-07-01"
+    },
+    {
      "id": "7501849e-6644-4c4f-9f25-97f1bc9b2af3",
      "title": "EXP Lane Default",
      "lane": "EXP",
@@ -17846,8 +17939,35 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
+    },
+    {
+     "id": "83de83d4-bb66-4404-8ce7-9f1217d50b4d",
+     "title": "Sun brust and heal",
+     "lane": null,
+     "source": "community",
+     "official": false,
+     "cost": 11230,
+     "items": [
+      "rapid-boots",
+      "windtalker",
+      "corrosion-scythe",
+      "berserkers-fury",
+      "endless-battle",
+      "oracle"
+     ],
+     "core": [],
+     "emblem": "support",
+     "talents": [
+      "agility",
+      "wilderness-blessing",
+      "temporal-reign"
+     ],
+     "spell": "petrify",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-08-06"
     },
     {
      "id": "a669427d-e9f3-4f55-8ac2-2eb8ea89c9ac",
@@ -17877,7 +17997,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -17908,62 +18028,8 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
-    },
-    {
-     "id": "2c2b0af6-2821-4d7e-b29a-324ad406d656",
-     "title": "Roam Sun (Movement Speed)",
-     "lane": "Roam",
-     "source": "community",
-     "official": false,
-     "cost": 11170,
-     "items": [
-      "rapid-boots",
-      "windtalker",
-      "endless-battle",
-      "corrosion-scythe",
-      "great-dragon-spear",
-      "sea-halberd"
-     ],
-     "core": [],
-     "emblem": "support",
-     "talents": [
-      "agility",
-      "wilderness-blessing",
-      "temporal-reign"
-     ],
-     "spell": "sprint",
-     "patch": "2.1.88",
-     "stale": true,
-     "published": "2026-07-01"
-    },
-    {
-     "id": "83de83d4-bb66-4404-8ce7-9f1217d50b4d",
-     "title": "Sun brust and heal",
-     "lane": null,
-     "source": "community",
-     "official": false,
-     "cost": 11230,
-     "items": [
-      "rapid-boots",
-      "windtalker",
-      "corrosion-scythe",
-      "berserkers-fury",
-      "endless-battle",
-      "oracle"
-     ],
-     "core": [],
-     "emblem": "support",
-     "talents": [
-      "agility",
-      "wilderness-blessing",
-      "temporal-reign"
-     ],
-     "spell": "petrify",
-     "patch": "2.1.90",
-     "stale": true,
-     "published": "2026-08-06"
     },
     {
      "id": "4b7e7aa0-3ca4-4f60-89df-bdf74e2c2bb2",
@@ -18171,7 +18237,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -18202,7 +18268,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -18233,7 +18299,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -18332,7 +18398,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -18363,7 +18429,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -18394,7 +18460,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -18402,99 +18468,6 @@
   },
   "thamuz": {
    "builds": [
-    {
-     "id": "39531565-4fd3-4978-a7d2-e684ea32af5d",
-     "title": "Jungle Tempo Bruiser",
-     "lane": "Jungle",
-     "source": "curated",
-     "official": true,
-     "cost": 11480,
-     "items": [
-      "tough-boots",
-      "war-axe",
-      "corrosion-scythe",
-      "oracle",
-      "queens-wings",
-      "guardian-helmet"
-     ],
-     "core": [
-      "war-axe",
-      "corrosion-scythe",
-      "queens-wings"
-     ],
-     "emblem": "fighter",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "temporal-reign"
-     ],
-     "spell": "retribution",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "9cab9c58-6cbe-4d7f-800c-29efef767378",
-     "title": "EXP Contact Default",
-     "lane": "EXP",
-     "source": "curated",
-     "official": null,
-     "cost": 11480,
-     "items": [
-      "tough-boots",
-      "corrosion-scythe",
-      "war-axe",
-      "oracle",
-      "queens-wings",
-      "guardian-helmet"
-     ],
-     "core": [
-      "corrosion-scythe",
-      "war-axe",
-      "oracle"
-     ],
-     "emblem": "fighter",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "temporal-reign"
-     ],
-     "spell": "vengeance",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "fe0b008e-21b8-4bb1-96d1-f30cb8a5fd32",
-     "title": "EXP Flicker Chase",
-     "lane": "EXP",
-     "source": "curated",
-     "official": null,
-     "cost": 11050,
-     "items": [
-      "tough-boots",
-      "corrosion-scythe",
-      "war-axe",
-      "brute-force-breastplate",
-      "queens-wings",
-      "oracle"
-     ],
-     "core": [
-      "corrosion-scythe",
-      "war-axe",
-      "brute-force-breastplate"
-     ],
-     "emblem": "fighter",
-     "talents": [
-      "thrill",
-      "festival-of-blood",
-      "temporal-reign"
-     ],
-     "spell": "flicker",
-     "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
     {
      "id": "cc8fe46e-9427-4568-8880-f17bcd556832",
      "title": "Tank Penetrator and Burst Build",
@@ -18525,6 +18498,99 @@
      "patch": "2.1.95",
      "stale": true,
      "published": "2026-08-20"
+    },
+    {
+     "id": "39531565-4fd3-4978-a7d2-e684ea32af5d",
+     "title": "Jungle Tempo Bruiser",
+     "lane": "Jungle",
+     "source": "curated",
+     "official": true,
+     "cost": 11480,
+     "items": [
+      "tough-boots",
+      "war-axe",
+      "corrosion-scythe",
+      "oracle",
+      "queens-wings",
+      "guardian-helmet"
+     ],
+     "core": [
+      "war-axe",
+      "corrosion-scythe",
+      "queens-wings"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "temporal-reign"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "9cab9c58-6cbe-4d7f-800c-29efef767378",
+     "title": "EXP Contact Default",
+     "lane": "EXP",
+     "source": "curated",
+     "official": null,
+     "cost": 11480,
+     "items": [
+      "tough-boots",
+      "corrosion-scythe",
+      "war-axe",
+      "oracle",
+      "queens-wings",
+      "guardian-helmet"
+     ],
+     "core": [
+      "corrosion-scythe",
+      "war-axe",
+      "oracle"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "temporal-reign"
+     ],
+     "spell": "vengeance",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
+    },
+    {
+     "id": "fe0b008e-21b8-4bb1-96d1-f30cb8a5fd32",
+     "title": "EXP Flicker Chase",
+     "lane": "EXP",
+     "source": "curated",
+     "official": null,
+     "cost": 11050,
+     "items": [
+      "tough-boots",
+      "corrosion-scythe",
+      "war-axe",
+      "brute-force-breastplate",
+      "queens-wings",
+      "oracle"
+     ],
+     "core": [
+      "corrosion-scythe",
+      "war-axe",
+      "brute-force-breastplate"
+     ],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "temporal-reign"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38",
+     "stale": true,
+     "published": "2026-06-22"
     },
     {
      "id": "4e9689d4-46f5-4528-8455-10050297ac3b",
@@ -18798,7 +18864,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -18829,7 +18895,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -18860,7 +18926,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -18896,7 +18962,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -18927,7 +18993,7 @@
      ],
      "spell": "revitalize",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -18958,7 +19024,7 @@
      ],
      "spell": "vengeance",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -18994,7 +19060,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19025,7 +19091,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19056,7 +19122,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -19092,7 +19158,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19123,7 +19189,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19154,7 +19220,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19222,7 +19288,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19253,7 +19319,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19284,7 +19350,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19315,7 +19381,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-12-16"
     }
    ],
@@ -19351,7 +19417,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19382,7 +19448,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19413,7 +19479,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -19449,7 +19515,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19480,7 +19546,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19511,7 +19577,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -19519,6 +19585,33 @@
   },
   "x-borg": {
    "builds": [
+    {
+     "id": "d8256073-d862-4fd9-8921-b08e098fe91e",
+     "title": "x.borg sustain\\damage build",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 10560,
+     "items": [
+      "tough-boots",
+      "war-axe",
+      "sky-piercer",
+      "immortality",
+      "brute-force-breastplate",
+      "fleeting-time"
+     ],
+     "core": [],
+     "emblem": "tank",
+     "talents": [
+      "thrill",
+      "seasoned-hunter",
+      "impure-rage"
+     ],
+     "spell": "retribution",
+     "patch": "2.1.90",
+     "stale": true,
+     "published": "2026-08-06"
+    },
     {
      "id": "400e8058-c73d-48c1-976f-dd58c3379e95",
      "title": "EXP War Axe Control",
@@ -19547,7 +19640,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19578,7 +19671,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19609,35 +19702,8 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
-     "published": "2026-06-22"
-    },
-    {
-     "id": "d8256073-d862-4fd9-8921-b08e098fe91e",
-     "title": "x.borg sustain\\damage build",
-     "lane": "EXP Lane",
-     "source": "community",
-     "official": false,
-     "cost": 10560,
-     "items": [
-      "tough-boots",
-      "war-axe",
-      "sky-piercer",
-      "immortality",
-      "brute-force-breastplate",
-      "fleeting-time"
-     ],
-     "core": [],
-     "emblem": "tank",
-     "talents": [
-      "thrill",
-      "seasoned-hunter",
-      "impure-rage"
-     ],
-     "spell": "retribution",
-     "patch": "2.1.90",
      "stale": true,
-     "published": "2026-08-06"
+     "published": "2026-06-22"
     },
     {
      "id": "cab64b22-6356-47dc-bcc0-8c5cb85b1728",
@@ -19699,7 +19765,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19730,7 +19796,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19761,7 +19827,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19828,7 +19894,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19859,7 +19925,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19890,7 +19956,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19957,7 +20023,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -19988,7 +20054,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20019,7 +20085,7 @@
      ],
      "spell": "retribution",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20087,7 +20153,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20118,7 +20184,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20149,7 +20215,7 @@
      ],
      "spell": "petrify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20270,7 +20336,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20301,7 +20367,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20332,7 +20398,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -20369,7 +20435,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20400,7 +20466,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20432,7 +20498,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20495,7 +20561,7 @@
      ],
      "spell": "flameshot",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20526,7 +20592,7 @@
      ],
      "spell": "flameshot",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20557,7 +20623,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -20593,7 +20659,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20624,7 +20690,7 @@
      ],
      "spell": "flicker",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20655,7 +20721,7 @@
      ],
      "spell": "purify",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     }
    ],
@@ -20663,6 +20729,40 @@
   },
   "zilong": {
    "builds": [
+    {
+     "id": "60139710-676d-4fa0-8897-35b1d339d76a",
+     "title": "crit chance .damage",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 13050,
+     "items": [
+      "windtalker",
+      "corrosion-scythe",
+      "blade-of-the-heptaseas",
+      "haass-claws",
+      "great-dragon-spear",
+      "blade-of-despair"
+     ],
+     "core": [
+      "corrosion-scythe",
+      "windtalker",
+      "blade-of-the-heptaseas",
+      "haass-claws",
+      "great-dragon-spear",
+      "blade-of-despair"
+     ],
+     "emblem": "marksman",
+     "talents": [
+      "swift",
+      "master-assassin",
+      "weakness-finder"
+     ],
+     "spell": "petrify",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-25"
+    },
     {
      "id": "b2de033f-0b19-4247-b49b-9c58734c6a6a",
      "title": "EXP Pickoff Default",
@@ -20691,7 +20791,7 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
@@ -20722,8 +20822,35 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
+    },
+    {
+     "id": "51acd167-9e26-4a59-997b-52f7cc55e2f6",
+     "title": "Damage+sustain",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 12490,
+     "items": [
+      "windtalker",
+      "sea-halberd",
+      "haass-claws",
+      "endless-battle",
+      "rose-gold-meteor",
+      "demon-hunter-sword"
+     ],
+     "core": [],
+     "emblem": "fighter",
+     "talents": [
+      "thrill",
+      "festival-of-blood",
+      "killing-spree"
+     ],
+     "spell": "vengeance",
+     "patch": "2.1.88",
+     "stale": true,
+     "published": "2026-07-11"
     },
     {
      "id": "68727521-e22f-44cc-bc94-083cd1bdbaec",
@@ -20753,35 +20880,42 @@
      ],
      "spell": "inspire",
      "patch": "2.2.38",
-     "stale": false,
+     "stale": true,
      "published": "2026-06-22"
     },
     {
-     "id": "51acd167-9e26-4a59-997b-52f7cc55e2f6",
-     "title": "Damage+sustain",
+     "id": "0fb20c29-2407-4cc0-92fa-31cc2d2df9f4",
+     "title": "Tanky+damage",
      "lane": "EXP Lane",
      "source": "community",
      "official": false,
-     "cost": 12490,
+     "cost": 11360,
      "items": [
-      "windtalker",
-      "sea-halberd",
-      "haass-claws",
-      "endless-battle",
-      "rose-gold-meteor",
-      "demon-hunter-sword"
+      "swift-boots",
+      "cursed-helmet",
+      "demon-hunter-sword",
+      "guardian-helmet",
+      "golden-staff",
+      "corrosion-scythe"
      ],
-     "core": [],
-     "emblem": "fighter",
+     "core": [
+      "cursed-helmet",
+      "demon-hunter-sword",
+      "golden-staff",
+      "guardian-helmet",
+      "corrosion-scythe",
+      "swift-boots"
+     ],
+     "emblem": "marksman",
      "talents": [
-      "thrill",
-      "festival-of-blood",
-      "killing-spree"
+      "swift",
+      "tenacity",
+      "concussive-blast"
      ],
      "spell": "vengeance",
-     "patch": "2.1.88",
+     "patch": "2.2.38",
      "stale": true,
-     "published": "2026-07-11"
+     "published": "2026-12-24"
     },
     {
      "id": "82b9871a-17dc-4be8-b431-3576c90436d1",

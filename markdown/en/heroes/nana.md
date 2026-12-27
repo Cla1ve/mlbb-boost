@@ -1,6 +1,6 @@
 ---
 title: "Nana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 37.43% win rate, tier D."
+description: "Nana in Mobile Legends: ranked build, skill combos, how to play and who counters Nana. Mage, 38.43% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/nana.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-37.4%
+38.4%
 
 Pick rate
 
-0.1%
+0.2%
 
 Ban rate
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.9%**![](/images/ranks/Epic.webp)Epic
-2.  **46.8%**![](/images/ranks/Legend.webp)Legend
-3.  **47.6%**![](/images/ranks/Mythic.webp)Mythic
+2.  **46.6%**![](/images/ranks/Legend.webp)Legend
+3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **46.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Nana build
 
@@ -88,7 +88,7 @@ Build 1burst, pick-offBuild 2control, cooldownBuild 3anti burst
 
 ### Mid · burst, pick-off
 
-12,240 gold · patch 2.2.38
+12,240 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ Flameshot
 
 ### Mid · control, cooldown
 
-12,060 gold · patch 2.2.38
+12,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Flameshot
 
 ### Mid · anti burst
 
-11,770 gold · patch 2.2.38
+11,770 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
@@ -215,13 +215,13 @@ In the laning phase, Nana can use her 2nd Skill to harass enemy heroes and her 1
 
 ### When strongest
 
-Even through the game, from 46.4% to 48.2%. Pick fights by your items rather than the clock.
+Stronger late: 48.2% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **46.4**10–12 min
-2.  **47.1**12–14 min
-3.  **47.1**14–16 min
-4.  **47.1**16–18 min
-5.  **47.4**18–20 min
+1.  **45.8**10–12 min
+2.  **46.7**12–14 min
+3.  **46.7**14–16 min
+4.  **46.9**16–18 min
+5.  **47.3**18–20 min
 6.  **48.2**20+ min
 
 ### Level-up priority
@@ -393,11 +393,11 @@ Over the last 30 days the toughest opponents are Odette, Lolita, Saber, Freya an
 
 How do you play Nana?
 
-Level "Magic Boomerang" first and take the ultimate whenever it is available. Even through the game, from 46.4% to 48.2%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Nana can use her 2nd Skill to slow the enemy first so she can hit and stun them with her Ultimate. She can then use her 1st Skill to finish off the low HP enemy.
+Level "Magic Boomerang" first and take the ultimate whenever it is available. Stronger late: 48.2% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, Nana can use her 2nd Skill to slow the enemy first so she can hit and stun them with her Ultimate. She can then use her 1st Skill to finish off the low HP enemy.
 
 What is Nana’s win rate right now?
 
-37.43% at Mythical Glory over the last 7 days and 46.89% across all ranks over 30 days, as of 26 December 2026.
+38.43% at Mythical Glory over the last 7 days and 46.86% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Nana play?
 
@@ -405,7 +405,7 @@ Mage, played in the Mid Lane.
 
 Is Nana strong in the current meta?
 
-Tier D, #132 of 134 heroes and #33 among mages. In weighted tournament drafts Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.6% of matches (banned in 0.1%) and wins 37.4%.
+Tier D, #132 of 134 heroes and #33 among mages. In weighted tournament drafts Nana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.1%) and wins 38.4%.
 
 What is the best build for Nana?
 

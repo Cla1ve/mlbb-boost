@@ -1,6 +1,6 @@
 ---
 title: "Wanwan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 43.92% win rate, tier D."
+description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 43.71% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/wanwan.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-43.9%
+43.7%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#113**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#18**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#122**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **49.6%**![](/images/ranks/Legend.webp)Legend
+3.  **47.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Wanwan[All counters](https://boostmlbb.ru/#draft)
@@ -87,7 +87,7 @@ Build 1standardBuild 2durabilityBuild 3burst
 
 ### Gold · standard
 
-12,490 gold · patch 2.2.38
+12,490 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -123,7 +123,7 @@ Inspire
 
 ### Gold · durability
 
-12,300 gold · patch 2.2.38
+12,300 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
 2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
@@ -159,7 +159,7 @@ Inspire
 
 ### Gold · burst
 
-10,820 gold · patch 2.2.38
+10,820 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
@@ -216,14 +216,14 @@ In the laning phase, Wanwan can poke enemies with her 1st Skill and then use Bas
 
 ### When strongest
 
-Stronger late: 52.1% after minute 20. Do not take risks early, farm and fight together with your team.
+Stronger late: 52.5% after minute 20. Do not take risks early, farm and fight together with your team.
 
-1.  **44.9**10–12 min
-2.  **47.5**12–14 min
-3.  **48.8**14–16 min
-4.  **50.5**16–18 min
-5.  **51.3**18–20 min
-6.  **52.1**20+ min
+1.  **46.9**10–12 min
+2.  **49.0**12–14 min
+3.  **50.0**14–16 min
+4.  **51.6**16–18 min
+5.  **52.0**18–20 min
+6.  **52.5**20+ min
 
 ### Level-up priority
 
@@ -346,11 +346,11 @@ Over the last 30 days the toughest opponents are Yin, Ixia, Atlas, Alpha and Han
 
 How do you play Wanwan?
 
-Level "Swallow’s Path" first and take the ultimate whenever it is available. Stronger late: 52.1% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Basic Attacks to dash with her Passive and adjust position for damage, and then land as many hits as possible with her 1st Skill. After hitting all Weaknesses, reap kills with her Ultimate.
+Level "Swallow’s Path" first and take the ultimate whenever it is available. Stronger late: 52.5% after minute 20. Do not take risks early, farm and fight together with your team. Teamfight combo: In teamfights, use Basic Attacks to dash with her Passive and adjust position for damage, and then land as many hits as possible with her 1st Skill. After hitting all Weaknesses, reap kills with her Ultimate.
 
 What is Wanwan’s win rate right now?
 
-43.92% at Mythical Glory over the last 7 days and 48.95% across all ranks over 30 days, as of 26 December 2026.
+43.71% at Mythical Glory over the last 7 days and 49.04% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Wanwan play?
 
@@ -358,7 +358,7 @@ Marksman, played in the Gold Lane.
 
 Is Wanwan strong in the current meta?
 
-Tier D, #113 of 134 heroes and #18 among marksmen. In weighted tournament drafts Wanwan is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 43.9%.
+Tier D, #122 of 134 heroes and #22 among marksmen. In weighted tournament drafts Wanwan is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.1%) and wins 43.7%.
 
 What is the best build for Wanwan?
 

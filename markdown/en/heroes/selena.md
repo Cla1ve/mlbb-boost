@@ -1,6 +1,6 @@
 ---
 title: "Selena MLBB guide: build, combos and counters | MLBB Boost"
-description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 53.70% win rate, tier A."
+description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 53.29% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/selena.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-53.7%
+53.3%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.7%
+2.5%
 
 Mythical Glory, 7 days
 
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Selena build
 
-Build 1burst, pick-offBuild 2durability, controlBuild 3Encourage, pick-off
+Build 1burst, pick-offBuild 2durability, controlBuild 3Encourage, pick-offBuild 4damage
 
 ### Mid · burst, pick-off
 
-12,240 gold · patch 2.2.38
+12,240 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
@@ -125,7 +125,7 @@ Flicker
 
 ### Mid · durability, control
 
-10,970 gold · patch 2.2.38
+10,970 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -161,7 +161,7 @@ Flicker
 
 ### Roam · Encourage, pick-off
 
-12,160 gold · patch 2.2.38
+12,160 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
@@ -183,6 +183,42 @@ Mage
 -   ![](/images/mlbb/talents/121.webp)
 
     Wilderness Blessing
+
+-   ![](/images/mlbb/talents/631.webp)
+
+    Lethal Ignition
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
+### Mid · damage
+
+11,410 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20006.webp)
+
+Mage
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/1221.webp)
+
+    Weapons Master
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -219,14 +255,14 @@ Elven Form Selena can use her 2nd Skill to stun the enemy, then use her 1st Skil
 
 ### When strongest
 
-Even through the game, from 47.1% to 49.7%. Pick fights by your items rather than the clock.
+Even through the game, from 48.6% to 50.5%. Pick fights by your items rather than the clock.
 
-1.  **47.1**10–12 min
-2.  **49.3**12–14 min
-3.  **49.7**14–16 min
-4.  **49.6**16–18 min
-5.  **48.8**18–20 min
-6.  **49.4**20+ min
+1.  **48.6**10–12 min
+2.  **50.5**12–14 min
+3.  **50.5**14–16 min
+4.  **50.2**16–18 min
+5.  **49.4**18–20 min
+6.  **49.8**20+ min
 
 ### Level-up priority
 
@@ -345,11 +381,11 @@ Over the last 30 days the toughest opponents are Benedetta, X.Borg, Yin, Ixia an
 
 How do you play Selena?
 
-Level "Abyssal Trap" first and take the ultimate whenever it is available. Even through the game, from 47.1% to 49.7%. Pick fights by your items rather than the clock. Teamfight combo: Stay in Elven Form to cast her 1st and 2nd skill combo to catch the enemy hero in distance. Then cast her Ultimate to enter her Abyssal Form. Follow with her 2nd and 1st skill combo to close in and finish off the target, then cast her 2nd Skill to dash away.
+Level "Abyssal Trap" first and take the ultimate whenever it is available. Even through the game, from 48.6% to 50.5%. Pick fights by your items rather than the clock. Teamfight combo: Stay in Elven Form to cast her 1st and 2nd skill combo to catch the enemy hero in distance. Then cast her Ultimate to enter her Abyssal Form. Follow with her 2nd and 1st skill combo to close in and finish off the target, then cast her 2nd Skill to dash away.
 
 What is Selena’s win rate right now?
 
-53.70% at Mythical Glory over the last 7 days and 49.19% across all ranks over 30 days, as of 26 December 2026.
+53.29% at Mythical Glory over the last 7 days and 49.24% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Selena play?
 
@@ -357,7 +393,7 @@ Assassin and mage, played in the Mid Lane.
 
 Is Selena strong in the current meta?
 
-Tier A, #18 of 134 heroes and #3 among assassins. In weighted tournament drafts Selena is picked or banned in 44.9% of them; at Mythical Glory over 7 days the hero is in the draft of 18.0% of matches (banned in 2.7%) and wins 53.7%.
+Tier A, #18 of 134 heroes and #3 among assassins. In weighted tournament drafts Selena is picked or banned in 43.8% of them; at Mythical Glory over 7 days the hero is in the draft of 17.3% of matches (banned in 2.5%) and wins 53.3%.
 
 What is the best build for Selena?
 

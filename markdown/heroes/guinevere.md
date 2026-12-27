@@ -1,6 +1,6 @@
 ---
 title: "Гвиневра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 50,40% побед, тир C."
+description: "Гвиневра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гвиневру. Боец, 50,69% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/guinevere.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,4%
+50,7%
 
 Выбор
 
@@ -25,11 +25,11 @@ C
 
 Баны
 
-8,4%
+9,4%
 
 Мифическая слава, 7 дней
 
--   [**№58**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№57**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№17**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,17 +61,17 @@ C
 
 1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **51,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Гвиневру[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
--   [![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
+-   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+-   [![](/images/heroes/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -83,11 +83,11 @@ C
 
 ## Сборка на Гвиневру
 
-Сборка 1взрывной урон, живучестьСборка 2ловляСборка 3живучесть, ловля
+Сборка 1взрывной урон, живучестьСборка 2ловляСборка 3живучесть, ловляСборка 4стандарт
 
 ### Опыт · взрывной урон, живучесть
 
-10 940 золота · патч 2.2.38
+10 940 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
@@ -123,7 +123,7 @@ C
 
 ### Лес · ловля
 
-10 940 золота · патч 2.2.38
+10 940 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
@@ -159,7 +159,7 @@ C
 
 ### Роум · живучесть, ловля
 
-11 240 золота · патч 2.2.38
+11 240 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -193,6 +193,42 @@ C
 
 Вспышка
 
+### Опыт · стандарт
+
+11 040 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
+6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20006.webp)
+
+Эмблема мага
+
+-   ![](/images/mlbb/talents/611.webp)
+
+    Вдохновение
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Кровавое пиршество
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Гвиневру
 
 ### Комбо Гвиневры
@@ -216,14 +252,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 55,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 57,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **55,6**10–12 мин
-2.  **53,4**12–14 мин
-3.  **51,7**14–16 мин
-4.  **50,7**16–18 мин
-5.  **50,1**18–20 мин
-6.  **50,1**20+ мин
+1.  **57,3**10–12 мин
+2.  **54,8**12–14 мин
+3.  **52,7**14–16 мин
+4.  **51,5**16–18 мин
+5.  **50,7**18–20 мин
+6.  **50,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -295,7 +331,7 @@ C
 
 ### Кто контрит Гвиневру
 
-[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)
 
 ### Кого контрит Гвиневра
 
@@ -336,15 +372,15 @@ C
 
 Кто контрит Гвиневру в MLBB?
 
-За последние 30 дней Гвиневру чаще всего обыгрывают Хильда, Люнокс, Эсмеральда, Джулиан и Кэрри.
+За последние 30 дней Гвиневру чаще всего обыгрывают Хильда, Эсмеральда, Люнокс, Кэрри и Джулиан.
 
 Как играть за Гвиневру?
 
-В первую очередь качайте «Волна энергии», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 55,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подбросьте команду врага вторым навыком и держите в воздухе ультом. Рывком второго навыка уйдите от урона или добавьте первый для полной комбинации.
+В первую очередь качайте «Волна энергии», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 57,3%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подбросьте команду врага вторым навыком и держите в воздухе ультом. Рывком второго навыка уйдите от урона или добавьте первый для полной комбинации.
 
 Какой процент побед у Гвиневры сейчас?
 
-50,40% в Мифической славе за последние 7 дней и 52,30% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+50,69% в Мифической славе за последние 7 дней и 52,37% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Гвиневры?
 
@@ -352,7 +388,7 @@ C
 
 Стоит ли брать Гвиневру в текущей мете?
 
-Тир C, 58-е место из 134 героев и 17-е среди бойцов. По взвешенной статистике турниров Гвиневру берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 29,4% матчей (бан 8,4%) и выигрывает 50,4%.
+Тир C, 57-е место из 134 героев и 17-е среди бойцов. По взвешенной статистике турниров Гвиневру берут или банят в 1,0% игр; в Мифической славе за 7 дней герой попадает в драфт 30,7% матчей (бан 9,4%) и выигрывает 50,7%.
 
 Какая сборка на Гвиневру лучшая?
 

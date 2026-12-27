@@ -1,6 +1,6 @@
 ---
 title: "Новария MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 47,37% побед, тир C."
+description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 47,36% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/novaria.html
 language: ru
 ---
@@ -21,15 +21,15 @@ C
 
 Выбор
 
-0,7%
+0,8%
 
 Баны
 
-0,2%
+0,3%
 
 Мифическая слава, 7 дней
 
--   [**№53**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№51**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№16**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№14**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -80,15 +80,15 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Новарию
 
-Сборка 1стандартСборка 2живучесть, контрольСборка 3стандарт
+Сборка 1стандартСборка 2живучесть, контрольСборка 3стандартСборка 4против лечения, помощь команде
 
 ### Мид · стандарт
 
-12 240 золота · патч 2.2.38
+12 240 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -124,7 +124,7 @@ C
 
 ### Мид · живучесть, контроль
 
-11 990 золота · патч 2.2.38
+11 990 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -160,7 +160,7 @@ C
 
 ### Роум · стандарт
 
-11 440 золота · патч 2.2.38
+11 440 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
@@ -182,6 +182,42 @@ C
 -   ![](/images/mlbb/talents/1221.webp)
 
     Мастер оружий
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20140.webp)
+
+Огненный выстрел
+
+### Мид · против лечения, помощь команде
+
+12 240 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Разрыв
+
+-   ![](/images/mlbb/talents/621.webp)
+
+    Охотник за скидками
 
 -   ![](/images/mlbb/talents/131.webp)
 
@@ -217,14 +253,14 @@ C
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 51,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 51,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **47,0**10–12 мин
-2.  **47,8**12–14 мин
-3.  **48,1**14–16 мин
-4.  **49,4**16–18 мин
-5.  **50,6**18–20 мин
-6.  **51,2**20+ мин
+1.  **47,8**10–12 мин
+2.  **48,6**12–14 мин
+3.  **48,7**14–16 мин
+4.  **49,9**16–18 мин
+5.  **50,8**18–20 мин
+6.  **51,4**20+ мин
 
 ### Приоритет прокачки
 
@@ -399,11 +435,11 @@ C
 
 Как играть за Новарию?
 
-В первую очередь качайте «Астральное возвращение», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 51,2%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом откройте обзор, вторым создайте звёздную сферу, поймайте и запустите во врага. Первым не подпускайте близко.
+В первую очередь качайте «Астральное возвращение», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 51,4%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: В драке ультом откройте обзор, вторым создайте звёздную сферу, поймайте и запустите во врага. Первым не подпускайте близко.
 
 Какой процент побед у Новарии сейчас?
 
-47,37% в Мифической славе за последние 7 дней и 48,92% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+47,36% в Мифической славе за последние 7 дней и 48,95% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Новарии?
 
@@ -411,7 +447,7 @@ C
 
 Стоит ли брать Новарию в текущей мете?
 
-Тир C, 53-е место из 134 героев и 16-е среди магов. По взвешенной статистике турниров Новарию берут или банят в 10,3% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 0,2%) и выигрывает 47,4%.
+Тир C, 51-е место из 134 героев и 16-е среди магов. По взвешенной статистике турниров Новарию берут или банят в 10,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 0,3%) и выигрывает 47,4%.
 
 Какая сборка на Новарию лучшая?
 

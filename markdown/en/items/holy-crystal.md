@@ -53,10 +53,10 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/gusion.webp)Gusion55.1%](https://boostmlbb.ru/en/heroes/gusion.html#build)
 -   [![](/images/heroes/joy.webp)Joy58.1%](https://boostmlbb.ru/en/heroes/joy.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon53.5%](https://boostmlbb.ru/en/heroes/aamon.html#build)
+-   [![](/images/heroes/karina.webp)Karina55.9%](https://boostmlbb.ru/en/heroes/karina.html#build)
 -   [![](/images/heroes/faramis.webp)Faramis56.6%](https://boostmlbb.ru/en/heroes/faramis.html#build)
 -   [![](/images/heroes/zhask.webp)Zhask56.8%](https://boostmlbb.ru/en/heroes/zhask.html#build)
 -   [![](/images/heroes/change.webp)Chang'e55.8%](https://boostmlbb.ru/en/heroes/change.html#build)
--   [![](/images/heroes/karina.webp)Karina55.9%](https://boostmlbb.ru/en/heroes/karina.html#build)
 
 ## Patch changes
 

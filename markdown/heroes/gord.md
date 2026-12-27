@@ -1,6 +1,6 @@
 ---
 title: "Горд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 49,48% побед, тир D."
+description: "Горд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Горда. Маг, 49,77% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gord.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,5%
+49,8%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№100**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№102**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№25**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№23**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,1%**![](/images/ranks/Legend.webp)Легенда
+2.  **52,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,9%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,15 +80,15 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Горда
 
-Сборка 1живучестьСборка 2контрольСборка 3против взрывного урона
+Сборка 1живучестьСборка 2контрольСборка 3против взрывного уронаСборка 4контроль
 
 ### Мид · живучесть
 
-10 490 золота · патч 2.2.38
+10 490 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -124,7 +124,7 @@ D
 
 ### Мид · контроль
 
-10 530 золота · патч 2.2.38
+10 530 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -160,7 +160,7 @@ D
 
 ### Мид · против взрывного урона
 
-10 320 золота · патч 2.2.38
+10 320 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
@@ -194,6 +194,42 @@ D
 
 Очищение
 
+### Мид · контроль
+
+11 100 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
+4.  [_4_![](/images/mlbb/items/3104.webp)Жезл снежной королевы](https://boostmlbb.ru/items/ice-queen-wand.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+-   ![](/images/mlbb/talents/811.webp)
+
+    Ловкость
+
+-   ![](/images/mlbb/talents/121.webp)
+
+    Благословение природы
+
+-   ![](/images/mlbb/talents/131.webp)
+
+    Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Как играть за Горда
 
 ### Комбо Горда
@@ -216,14 +252,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 53,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 53,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,9**10–12 мин
-2.  **53,3**12–14 мин
+1.  **53,8**10–12 мин
+2.  **53,2**12–14 мин
 3.  **52,6**14–16 мин
-4.  **52,4**16–18 мин
-5.  **51,7**18–20 мин
-6.  **50,4**20+ мин
+4.  **52,2**16–18 мин
+5.  **51,5**18–20 мин
+6.  **50,3**20+ мин
 
 ### Приоритет прокачки
 
@@ -355,11 +391,11 @@ D
 
 Как играть за Горда?
 
-В первую очередь качайте «Мистический запрет», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,9%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Оглушите вражеских героев первым навыком, затем добавьте второй и ульт, чтобы быстро убить.
+В первую очередь качайте «Мистический запрет», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,8%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: Оглушите вражеских героев первым навыком, затем добавьте второй и ульт, чтобы быстро убить.
 
 Какой процент побед у Горда сейчас?
 
-49,48% в Мифической славе за последние 7 дней и 52,06% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+49,77% в Мифической славе за последние 7 дней и 52,05% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Горда?
 
@@ -367,7 +403,7 @@ D
 
 Стоит ли брать Горда в текущей мете?
 
-Тир D, 100-е место из 134 героев и 25-е среди магов. По взвешенной статистике турниров Горда берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,0%) и выигрывает 49,5%.
+Тир D, 102-е место из 134 героев и 25-е среди магов. По взвешенной статистике турниров Горда берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,0%) и выигрывает 49,8%.
 
 Какая сборка на Горда лучшая?
 

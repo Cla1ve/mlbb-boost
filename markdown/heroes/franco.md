@@ -1,6 +1,6 @@
 ---
 title: "Франко MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 39,75% побед, тир D."
+description: "Франко, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Франко. Танк, 39,44% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/franco.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-39,8%
+39,4%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-0,6%
+0,7%
 
 Мифическая слава, 7 дней
 
@@ -61,10 +61,10 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **43,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **43,3%**![](/images/ranks/Legend.webp)Легенда
+2.  **43,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **43,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **43,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **42,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **42,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Франко[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Сборка на Франко
 
@@ -88,7 +88,7 @@ D
 
 ### Роум · Поощрение
 
-10 960 золота · патч 2.2.38
+10 960 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
@@ -124,7 +124,7 @@ D
 
 ### Роум · живучесть
 
-11 220 золота · патч 2.2.38
+11 220 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
@@ -160,7 +160,7 @@ D
 
 ### Роум · против физического урона
 
-11 430 золота · патч 2.2.38
+11 430 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
@@ -217,14 +217,14 @@ D
 
 ### Когда сильнее всего
 
-Сильнее в долгой игре: после 20-й минуты выигрывает 46,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
+Сильнее в долгой игре: после 20-й минуты выигрывает 46,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой.
 
-1.  **41,3**10–12 мин
+1.  **41,1**10–12 мин
 2.  **42,8**12–14 мин
 3.  **42,7**14–16 мин
 4.  **43,9**16–18 мин
-5.  **44,6**18–20 мин
-6.  **46,0**20+ мин
+5.  **44,8**18–20 мин
+6.  **46,1**20+ мин
 
 ### Приоритет прокачки
 
@@ -369,11 +369,11 @@ D
 
 Как играть за Франко?
 
-В первую очередь качайте «Железный крюк», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 46,0%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Вспышкой подойдите к ключевой цели и ультуйте. Первым продлите контроль, вторым ударьте и замедлите.
+В первую очередь качайте «Железный крюк», ульт берите, как только доступен. Сильнее в долгой игре: после 20-й минуты выигрывает 46,1%. Не рискуйте в начале, фармите и ввязывайтесь в драки вместе с командой. Комбо для драки: Вспышкой подойдите к ключевой цели и ультуйте. Первым продлите контроль, вторым ударьте и замедлите.
 
 Какой процент побед у Франко сейчас?
 
-39,75% в Мифической славе за последние 7 дней и 43,07% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+39,44% в Мифической славе за последние 7 дней и 43,14% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Франко?
 
@@ -381,7 +381,7 @@ D
 
 Стоит ли брать Франко в текущей мете?
 
-Тир D, 119-е место из 134 героев и 25-е среди танков. По взвешенной статистике турниров Франко берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,6%) и выигрывает 39,8%.
+Тир D, 119-е место из 134 героев и 25-е среди танков. По взвешенной статистике турниров Франко берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,7%) и выигрывает 39,4%.
 
 Какая сборка на Франко лучшая?
 

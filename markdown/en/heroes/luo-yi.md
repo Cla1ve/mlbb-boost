@@ -1,6 +1,6 @@
 ---
 title: "Luo Yi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 46.64% win rate, tier D."
+description: "Luo Yi in Mobile Legends: ranked build, skill combos, how to play and who counters Luo Yi. Mage, 46.92% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/luo-yi.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.6%
+46.9%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#99**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#101**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#22**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Luo Yi build
 
@@ -88,7 +88,7 @@ Build 1burst, penetrationBuild 2control, cooldownBuild 3anti burst
 
 ### Mid · burst, penetration
 
-11,260 gold · patch 2.2.38
+11,260 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -124,7 +124,7 @@ Flicker
 
 ### Mid · control, cooldown
 
-12,060 gold · patch 2.2.38
+12,060 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -160,7 +160,7 @@ Flicker
 
 ### Mid · anti burst
 
-10,840 gold · patch 2.2.38
+10,840 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
@@ -215,14 +215,14 @@ In the laning phase, use Luo Yi's 1st Skill to mark the enemy with a Yin/Yang Si
 
 ### When strongest
 
-Even through the game, from 46.5% to 47.9%. Pick fights by your items rather than the clock.
+Even through the game, from 46.8% to 48.0%. Pick fights by your items rather than the clock.
 
-1.  **46.7**10–12 min
-2.  **46.5**12–14 min
-3.  **46.7**14–16 min
-4.  **46.8**16–18 min
-5.  **47.4**18–20 min
-6.  **47.9**20+ min
+1.  **47.3**10–12 min
+2.  **46.8**12–14 min
+3.  **47.0**14–16 min
+4.  **46.9**16–18 min
+5.  **47.6**18–20 min
+6.  **48.0**20+ min
 
 ### Level-up priority
 
@@ -382,11 +382,11 @@ Over the last 30 days the toughest opponents are Estes, Popol and Kupa, Baxia, C
 
 How do you play Luo Yi?
 
-Level "Dispersion" first and take the ultimate whenever it is available. Even through the game, from 46.5% to 47.9%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Luo Yi's 1st Skill to mark the enemy with a Yin/Yang Sigil and use it again on another nearby enemy to apply the opposite Sigil and trigger a Yin-Yang Reaction. Then repeat the process. If there is only one enemy, use Luo Yi's 2nd Skill to trigger Yin-Yang Reactions.
+Level "Dispersion" first and take the ultimate whenever it is available. Even through the game, from 46.8% to 48.0%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, use Luo Yi's 1st Skill to mark the enemy with a Yin/Yang Sigil and use it again on another nearby enemy to apply the opposite Sigil and trigger a Yin-Yang Reaction. Then repeat the process. If there is only one enemy, use Luo Yi's 2nd Skill to trigger Yin-Yang Reactions.
 
 What is Luo Yi’s win rate right now?
 
-46.64% at Mythical Glory over the last 7 days and 46.86% across all ranks over 30 days, as of 26 December 2026.
+46.92% at Mythical Glory over the last 7 days and 46.89% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Luo Yi play?
 
@@ -394,7 +394,7 @@ Mage, played in the Mid Lane.
 
 Is Luo Yi strong in the current meta?
 
-Tier D, #99 of 134 heroes and #24 among mages. In weighted tournament drafts Luo Yi is picked or banned in 0.7% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.0%) and wins 46.6%.
+Tier D, #101 of 134 heroes and #24 among mages. In weighted tournament drafts Luo Yi is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.0%) and wins 46.9%.
 
 What is the best build for Luo Yi?
 

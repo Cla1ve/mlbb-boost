@@ -1,6 +1,6 @@
 ---
 title: "Нолан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 47,37% побед, тир B."
+description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 47,20% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/nolan.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-47,4%
+47,2%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-12,0%
+12,2%
 
 Мифическая слава, 7 дней
 
@@ -62,8 +62,8 @@ B
 
 1.  **47,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **48,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Нолана[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ B
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -84,11 +84,11 @@ B
 
 ## Сборка на Нолана
 
-Сборка 1взрывной уронСборка 2ранний темпСборка 3против лечения, живучесть
+Сборка 1взрывной уронСборка 2ранний темпСборка 3против лечения, живучестьСборка 4стандарт
 
 ### Лес · взрывной урон
 
-12 080 золота · патч 2.2.38
+12 080 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
@@ -124,7 +124,7 @@ B
 
 ### Лес · ранний темп
 
-11 630 золота · патч 2.2.38
+11 630 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -160,7 +160,7 @@ B
 
 ### Лес · против лечения, живучесть
 
-11 200 золота · патч 2.2.38
+11 200 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
@@ -186,6 +186,42 @@ B
 -   ![](/images/mlbb/talents/131.webp)
 
     Нечестивая ярость
+
+
+#### Заклинание
+
+![](/images/mlbb/spells/20020.webp)
+
+Возмездие
+
+### Лес · стандарт
+
+11 890 золота · из прошлого патча
+
+1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
+2.  [_2_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
+3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/3014.webp)Копье Великого дракона](https://boostmlbb.ru/items/great-dragon-spear.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
+
+#### Эмблема и таланты
+
+![](/images/mlbb/emblems/20005.webp)
+
+Эмблема убийцы
+
+-   ![](/images/mlbb/talents/111.webp)
+
+    Трепет
+
+-   ![](/images/mlbb/talents/122.webp)
+
+    Опытный охотник
+
+-   ![](/images/mlbb/talents/134.webp)
+
+    Временное правление
 
 
 #### Заклинание
@@ -220,14 +256,14 @@ B
 
 ### Когда сильнее всего
 
-Сильнее в начале: на 10–12 минутах выигрывает 53,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
+Сильнее в начале: на 10–12 минутах выигрывает 50,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло.
 
-1.  **53,6**10–12 мин
-2.  **50,3**12–14 мин
-3.  **48,4**14–16 мин
-4.  **47,8**16–18 мин
-5.  **47,4**18–20 мин
-6.  **48,8**20+ мин
+1.  **50,4**10–12 мин
+2.  **48,1**12–14 мин
+3.  **46,9**14–16 мин
+4.  **46,8**16–18 мин
+5.  **46,8**18–20 мин
+6.  **48,5**20+ мин
 
 ### Приоритет прокачки
 
@@ -299,7 +335,7 @@ B
 
 ### Кто контрит Нолана
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### Кого контрит Нолан
 
@@ -416,15 +452,15 @@ B
 
 Кто контрит Нолана в MLBB?
 
-За последние 30 дней Нолана чаще всего обыгрывают Эстес, Икс.Борг, Флорин, Бэйн и Ив.
+За последние 30 дней Нолана чаще всего обыгрывают Эстес, Икс.Борг, Флорин, Бэйн и Чжусинь.
 
 Как играть за Нолана?
 
-В первую очередь качайте «Расширение», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 53,6%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите вторым навыком и усиленной атакой, первым активируйте разлом. Вторым пролетите сквозь врага и ультом взорвите все разломы, уходя в безопасность.
+В первую очередь качайте «Расширение», ульт берите, как только доступен. Сильнее в начале: на 10–12 минутах выигрывает 50,4%. Давите на линии, забирайте объекты и заканчивайте, пока преимущество не растаяло. Комбо для драки: В драке подойдите вторым навыком и усиленной атакой, первым активируйте разлом. Вторым пролетите сквозь врага и ультом взорвите все разломы, уходя в безопасность.
 
 Какой процент побед у Нолана сейчас?
 
-47,37% в Мифической славе за последние 7 дней и 49,14% на всех рангах за 30 дней, данные на 26 декабря 2026 года.
+47,20% в Мифической славе за последние 7 дней и 49,04% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -432,7 +468,7 @@ B
 
 Стоит ли брать Нолана в текущей мете?
 
-Тир B, 41-е место из 134 героев и 9-е среди убийц. По взвешенной статистике турниров Нолана берут или банят в 10,4% игр; в Мифической славе за 7 дней герой попадает в драфт 24,4% матчей (бан 12,0%) и выигрывает 47,4%.
+Тир B, 41-е место из 134 героев и 9-е среди убийц. По взвешенной статистике турниров Нолана берут или банят в 10,4% игр; в Мифической славе за 7 дней герой попадает в драфт 24,6% матчей (бан 12,2%) и выигрывает 47,2%.
 
 Какая сборка на Нолана лучшая?
 

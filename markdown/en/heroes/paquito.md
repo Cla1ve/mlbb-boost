@@ -1,6 +1,6 @@
 ---
 title: "Paquito MLBB guide: build, combos and counters | MLBB Boost"
-description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 48.86% win rate, tier B."
+description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 49.07% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/paquito.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.9%
+49.1%
 
 Pick rate
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.1%**![](/images/ranks/Epic.webp)Epic
-2.  **50.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+1.  **50.0%**![](/images/ranks/Epic.webp)Epic
+2.  **50.6%**![](/images/ranks/Legend.webp)Legend
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -85,11 +85,11 @@ Mythical Glory, 7 days
 
 ## Paquito build
 
-Build 1standardBuild 2sustainBuild 3burst, pick-off
+Build 1standardBuild 2sustainBuild 3burst, pick-offBuild 4sustain
 
 ### Jungle · standard
 
-10,570 gold · patch 2.2.38
+10,570 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -125,7 +125,7 @@ Retribution
 
 ### EXP · sustain
 
-11,210 gold · patch 2.2.38
+11,210 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -161,7 +161,7 @@ Flicker
 
 ### EXP · burst, pick-off
 
-11,250 gold · patch 2.2.38
+11,250 gold · from a previous patch
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
 2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
@@ -195,6 +195,42 @@ Assassin
 
 Flicker
 
+### EXP · sustain
+
+11,910 gold · from a previous patch
+
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
+4.  [_4_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+
+#### Emblem and talents
+
+![](/images/mlbb/emblems/20005.webp)
+
+Assassin
+
+-   ![](/images/mlbb/talents/511.webp)
+
+    Rupture
+
+-   ![](/images/mlbb/talents/721.webp)
+
+    Festival of Blood
+
+-   ![](/images/mlbb/talents/531.webp)
+
+    Killing Spree
+
+
+#### Battle spell
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
+
 ## How to play Paquito
 
 ### Paquito combos
@@ -219,14 +255,14 @@ In the laning phase, Paquito can use his 1st Skill to gain a stack for the Champ
 
 ### When strongest
 
-Even through the game, from 49.2% to 50.5%. Pick fights by your items rather than the clock.
+Even through the game, from 49.7% to 50.6%. Pick fights by your items rather than the clock.
 
-1.  **50.5**10–12 min
-2.  **50.0**12–14 min
-3.  **49.4**14–16 min
-4.  **49.4**16–18 min
-5.  **49.2**18–20 min
-6.  **49.5**20+ min
+1.  **50.6**10–12 min
+2.  **50.2**12–14 min
+3.  **49.8**14–16 min
+4.  **49.9**16–18 min
+5.  **49.7**18–20 min
+6.  **50.0**20+ min
 
 ### Level-up priority
 
@@ -417,11 +453,11 @@ Over the last 30 days the toughest opponents are Natalia, X.Borg, Karina, Benede
 
 How do you play Paquito?
 
-Level "Jab" first and take the ultimate whenever it is available. Even through the game, from 49.2% to 50.5%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Paquito can use his 2nd Skill to approach the enemy team, then his 1st Skill to deal damage. He should follow up with his Ultimate to knock the enemy back and enter the Champ Stance. He can finish with his enhanced 2nd Skill to deal heavy damage to the enemies.
+Level "Jab" first and take the ultimate whenever it is available. Even through the game, from 49.7% to 50.6%. Pick fights by your items rather than the clock. Teamfight combo: In teamfights, Paquito can use his 2nd Skill to approach the enemy team, then his 1st Skill to deal damage. He should follow up with his Ultimate to knock the enemy back and enter the Champ Stance. He can finish with his enhanced 2nd Skill to deal heavy damage to the enemies.
 
 What is Paquito’s win rate right now?
 
-48.86% at Mythical Glory over the last 7 days and 50.13% across all ranks over 30 days, as of 26 December 2026.
+49.07% at Mythical Glory over the last 7 days and 50.15% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Paquito play?
 
@@ -429,7 +465,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle. In professional g
 
 Is Paquito strong in the current meta?
 
-Tier B, #29 of 134 heroes and #9 among fighters. In weighted tournament drafts Paquito is picked or banned in 24.9% of them; at Mythical Glory over 7 days the hero is in the draft of 14.6% of matches (banned in 2.0%) and wins 48.9%.
+Tier B, #29 of 134 heroes and #9 among fighters. In weighted tournament drafts Paquito is picked or banned in 24.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.9% of matches (banned in 2.0%) and wins 49.1%.
 
 What is the best build for Paquito?
 
