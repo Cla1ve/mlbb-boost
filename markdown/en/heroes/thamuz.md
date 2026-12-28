@@ -1,6 +1,6 @@
 ---
 title: "Thamuz MLBB guide: build, combos and counters | MLBB Boost"
-description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 45.29% win rate, tier D."
+description: "Thamuz in Mobile Legends: ranked build, skill combos, how to play and who counters Thamuz. Fighter, 45.72% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/thamuz.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.3%
+45.7%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#121**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#31**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#38**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#111**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#29**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#36**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.3%**![](/images/ranks/Epic.webp)Epic
-2.  **48.2%**![](/images/ranks/Legend.webp)Legend
-3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
+2.  **48.1%**![](/images/ranks/Legend.webp)Legend
+3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Thamuz build
 
@@ -360,9 +360,9 @@ Thamuz currently takes too long to scale, making him unable to fulfill the Fight
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/benedetta.webp)Benedetta+2.3%](https://boostmlbb.ru/en/heroes/benedetta.html)
--   [![](/images/heroes/yu-zhong.webp)Yu Zhong+1.5%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
--   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+1.5%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
--   [![](/images/heroes/atlas.webp)Atlas+1.5%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/atlas.webp)Atlas+1.4%](https://boostmlbb.ru/en/heroes/atlas.html)
+-   [![](/images/heroes/yu-zhong.webp)Yu Zhong+1.4%](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu+1.3%](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ## Thamuz skins
 
@@ -418,7 +418,7 @@ Level "Molten Scythes" first and take the ultimate whenever it is available. Str
 
 What is Thamuz’s win rate right now?
 
-45.29% at Mythical Glory over the last 7 days and 48.46% across all ranks over 30 days, as of 27 December 2026.
+45.72% at Mythical Glory over the last 7 days and 48.42% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Thamuz play?
 
@@ -426,11 +426,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Thamuz strong in the current meta?
 
-Tier D, #121 of 134 heroes and #38 among fighters. In weighted tournament drafts Thamuz is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 0.3%) and wins 45.3%.
+Tier D, #111 of 134 heroes and #36 among fighters. In weighted tournament drafts Thamuz is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.3%) and wins 45.7%.
 
 What is the best build for Thamuz?
 
-A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.37% of matches.
+A full build: Tough Boots, War Axe, Corrosion Scythe, Oracle, Queen's Wings and Guardian Helmet, the Fighter emblem with Thrill, Festival of Blood and Temporal Reign and Retribution. Ranked players who build Corrosion Scythe, War Axe and Oracle first win 55.30% of matches.
 
 When was Thamuz last changed?
 

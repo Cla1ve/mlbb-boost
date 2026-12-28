@@ -48,7 +48,7 @@ Cosmic Dragon
 
 ## Серия «PRIME»
 
-[![](/images/skins/cards/claude/cosmic-blaze.webp)Косми­ческое пламяКлауд · 2024](https://boostmlbb.ru/skins/claude/cosmic-blaze.html)[![](/images/skins/cards/beatrix/stellar-briliance.webp)Звёздный блескБеатрис · 2022](https://boostmlbb.ru/skins/beatrix/stellar-briliance.html)[![](/images/skins/cards/roger/fiend-hunter.webp)Охотник на нечистьРоджер · 2021](https://boostmlbb.ru/skins/roger/fiend-hunter.html)[![](/images/skins/cards/granger/cosmic-finality.webp)Косми­ческий финалГрейнджер](https://boostmlbb.ru/skins/granger/cosmic-finality.html)
+[![](/images/skins/cards/claude/cosmic-blaze.webp)Косми­ческое пламяКлауд · 2024](https://boostmlbb.ru/skins/claude/cosmic-blaze.html)[![](/images/skins/cards/beatrix/stellar-briliance.webp)Звёздный блескБеатрис · 2022](https://boostmlbb.ru/skins/beatrix/stellar-briliance.html)[![](/images/skins/cards/roger/fiend-hunter.webp)Охотник на нечистьРоджер · 2021](https://boostmlbb.ru/skins/roger/fiend-hunter.html)
 
 ## Частые вопросы
 

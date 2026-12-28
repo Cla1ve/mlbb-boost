@@ -1,5 +1,5 @@
 ---
-title: "Kadita skins MLBB: all 6 skins, prices and how to get | MLBB Boost"
+title: "Kadita skins MLBB: all 5 skins, prices and how to get | MLBB Boost"
 description: "Every Kadita skin in Mobile Legends: Maiden of the Tide, Heart of the Sea, Hydromancer and more. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/kadita.html
 language: en
@@ -15,7 +15,7 @@ language: en
 
 Skins
 
-6
+5
 
 In the shop
 
@@ -29,13 +29,13 @@ Latest
 
 ## All skins
 
-[![](/images/skins/cards/kadita/maiden-of-the-tide.webp)Maiden of the TideExceptional · 2025](https://boostmlbb.ru/en/skins/kadita/maiden-of-the-tide.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Heart of the SeaDeluxe · 2024](https://boostmlbb.ru/en/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/kadita/hydromancer.webp)Hydro­mancerExceptional · 2023](https://boostmlbb.ru/en/skins/kadita/hydromancer.html)[![](/images/skins/cards/kadita/white-robin.webp)White RobinExceptional · 2019](https://boostmlbb.ru/en/skins/kadita/white-robin.html)[![](/images/skins/cards/kadita/atlantean-princess.webp)Atlantean PrincessCommon · 2018](https://boostmlbb.ru/en/skins/kadita/atlantean-princess.html)[![](/images/skins/cards/kadita/anthem-of-tides.webp)Anthem of Tides](https://boostmlbb.ru/en/skins/kadita/anthem-of-tides.html)
+[![](/images/skins/cards/kadita/maiden-of-the-tide.webp)Maiden of the TideExceptional · 2025](https://boostmlbb.ru/en/skins/kadita/maiden-of-the-tide.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Heart of the SeaDeluxe · 2024](https://boostmlbb.ru/en/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/kadita/hydromancer.webp)Hydro­mancerExceptional · 2023](https://boostmlbb.ru/en/skins/kadita/hydromancer.html)[![](/images/skins/cards/kadita/white-robin.webp)White RobinExceptional · 2019](https://boostmlbb.ru/en/skins/kadita/white-robin.html)[![](/images/skins/cards/kadita/atlantean-princess.webp)Atlantean PrincessCommon · 2018](https://boostmlbb.ru/en/skins/kadita/atlantean-princess.html)
 
 ## Frequently asked questions
 
 How many skins does Kadita have?
 
-6 skins, the default look not counted. The newest is Maiden of the Tide (1 August 2025).
+5 skins, the default look not counted. The newest is Maiden of the Tide (1 August 2025).
 
 Which Kadita skins can you buy now?
 

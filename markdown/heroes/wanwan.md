@@ -1,6 +1,6 @@
 ---
 title: "Ванван MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 43,71% побед, тир D."
+description: "Ванван, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ванван. Стрелок, 44,10% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/wanwan.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-43,7%
+44,1%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№122**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№22**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№118**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№21**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,6%**![](/images/ranks/Mythic.webp)Мифик
+2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -305,16 +305,16 @@ D
 
 ### Кого контрит Ванван
 
-[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### С кем Ванван выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+2,9%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,3%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/angela.webp)Ангела+1,6%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,6%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/harith.webp)Харит+2,4%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/angela.webp)Ангела+1,5%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,4%](https://boostmlbb.ru/heroes/floryn.html)
 
 ## Скины Ванван
 
@@ -350,7 +350,7 @@ D
 
 Какой процент побед у Ванван сейчас?
 
-43,71% в Мифической славе за последние 7 дней и 49,04% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+44,10% в Мифической славе за последние 7 дней и 49,12% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Ванван?
 
@@ -358,11 +358,11 @@ D
 
 Стоит ли брать Ванван в текущей мете?
 
-Тир D, 122-е место из 134 героев и 22-е среди стрелков. По взвешенной статистике турниров Ванван берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,1%) и выигрывает 43,7%.
+Тир D, 118-е место из 134 героев и 21-е среди стрелков. По взвешенной статистике турниров Ванван берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,9% матчей (бан 0,1%) и выигрывает 44,1%.
 
 Какая сборка на Ванван лучшая?
 
-Полная сборка: «Коса коррозии», «Говорящий с ветром», «Губительный пулемет», «Когти Хааса», «Золотой метеор» и «Ярость берсерка»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 54,01% матчей.
+Полная сборка: «Коса коррозии», «Говорящий с ветром», «Губительный пулемет», «Когти Хааса», «Золотой метеор» и «Ярость берсерка»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Пронзающий небеса» и «Меч охотника на демонов» выигрывают 54,46% матчей.
 
 Когда последний раз меняли Ванван?
 

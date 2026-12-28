@@ -1,6 +1,6 @@
 ---
 title: "Baxia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Baxia in Mobile Legends: ranked build, skill combos, how to play and who counters Baxia. Tank, 49.94% win rate, tier D."
+description: "Baxia in Mobile Legends: ranked build, skill combos, how to play and who counters Baxia. Tank, 50.80% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/baxia.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.9%
+50.8%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#69**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#70**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#15**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#15**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#16**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#21**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,11 +61,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.3%**![](/images/ranks/Epic.webp)Epic
+1.  **46.4%**![](/images/ranks/Epic.webp)Epic
 2.  **46.5%**![](/images/ranks/Legend.webp)Legend
-3.  **46.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **45.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **46.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **45.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Baxia[All counters](https://boostmlbb.ru/#draft)
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## Baxia build
 
@@ -332,22 +332,22 @@ Reduced Baxia's damage output and jungling speed.
 
 ### Who Baxia counters
 
-[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Baxia
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+10.5%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/granger.webp)Granger+7.4%](https://boostmlbb.ru/en/heroes/granger.html)
--   [![](/images/heroes/floryn.webp)Floryn+5.9%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/ixia.webp)Ixia+5.1%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/diggie.webp)Diggie+9.7%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/granger.webp)Granger+6.4%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/floryn.webp)Floryn+5.1%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/ixia.webp)Ixia+4.8%](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## Baxia skins
 
-[![](/images/skins/cards/baxia/dauntless-shield.webp)Dauntless ShieldExceptional · 2024](https://boostmlbb.ru/en/skins/baxia/dauntless-shield.html)[![](/images/skins/cards/baxia/black-tortoise.webp)Black TortoiseCommon · 2023](https://boostmlbb.ru/en/skins/baxia/black-tortoise.html)[![](/images/skins/cards/baxia/ba-tender.webp)Ba-tenderExceptional · 2021](https://boostmlbb.ru/en/skins/baxia/ba-tender.html)[![](/images/skins/cards/baxia/badass-roller.webp)Badass RollerCommon · 2020](https://boostmlbb.ru/en/skins/baxia/badass-roller.html)[![](/images/skins/cards/baxia/wild-totem.webp)Wild TotemCommon · 2019](https://boostmlbb.ru/en/skins/baxia/wild-totem.html)[![](/images/skins/cards/baxia/aegis-of-honor.webp)Aegis of Honor](https://boostmlbb.ru/en/skins/baxia/aegis-of-honor.html)
+[![](/images/skins/cards/baxia/dauntless-shield.webp)Dauntless ShieldExceptional · 2024](https://boostmlbb.ru/en/skins/baxia/dauntless-shield.html)[![](/images/skins/cards/baxia/black-tortoise.webp)Black TortoiseCommon · 2023](https://boostmlbb.ru/en/skins/baxia/black-tortoise.html)[![](/images/skins/cards/baxia/ba-tender.webp)Ba-tenderExceptional · 2021](https://boostmlbb.ru/en/skins/baxia/ba-tender.html)[![](/images/skins/cards/baxia/badass-roller.webp)Badass RollerCommon · 2020](https://boostmlbb.ru/en/skins/baxia/badass-roller.html)[![](/images/skins/cards/baxia/wild-totem.webp)Wild TotemCommon · 2019](https://boostmlbb.ru/en/skins/baxia/wild-totem.html)
 
-[All 6 Baxia skins: prices and how to get them](https://boostmlbb.ru/en/skins/baxia.html)
+[All 5 Baxia skins: prices and how to get them](https://boostmlbb.ru/en/skins/baxia.html)
 
 ## Baxia story
 
@@ -377,7 +377,7 @@ Level "Shield of Spirit" first and take the ultimate whenever it is available. E
 
 What is Baxia’s win rate right now?
 
-49.94% at Mythical Glory over the last 7 days and 46.13% across all ranks over 30 days, as of 27 December 2026.
+50.80% at Mythical Glory over the last 7 days and 46.17% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Baxia play?
 
@@ -385,11 +385,11 @@ Tank, played in the jungle or on roam.
 
 Is Baxia strong in the current meta?
 
-Tier D, #69 of 134 heroes and #15 among tanks. In weighted tournament drafts Baxia is picked or banned in 5.6% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.1%) and wins 49.9%.
+Tier D, #70 of 134 heroes and #16 among tanks. In weighted tournament drafts Baxia is picked or banned in 5.2% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.1%) and wins 50.8%.
 
 What is the best build for Baxia?
 
-A full build: Tough Boots, Dominance Ice, Athena's Shield, Antique Cuirass, Immortality and Guardian Helmet, the Tank emblem with Vitality, Tenacity and Concussive Blast and Flicker. Ranked players who build Cursed Helmet, Chastise Pauldron and Radiant Armor first win 54.49% of matches.
+A full build: Tough Boots, Dominance Ice, Athena's Shield, Antique Cuirass, Immortality and Guardian Helmet, the Tank emblem with Vitality, Tenacity and Concussive Blast and Flicker. Ranked players who build Cursed Helmet, Chastise Pauldron and Radiant Armor first win 54.43% of matches.
 
 When was Baxia last changed?
 

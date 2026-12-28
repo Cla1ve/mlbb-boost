@@ -1,6 +1,6 @@
 ---
 title: "Грейнджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 51,39% побед, тир C."
+description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 51,12% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/granger.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-51,4%
+51,1%
 
 Выбор
 
@@ -25,12 +25,12 @@ C
 
 Баны
 
-15,2%
+13,7%
 
 Мифическая слава, 7 дней
 
--   [**№49**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№7**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№52**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№8**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **42,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **43,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **42,4%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **42,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **43,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **42,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **42,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Грейнджера[Все контрпики](https://boostmlbb.ru/#draft)
@@ -335,22 +335,22 @@ C
 
 ### Кого контрит Грейнджер
 
-[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### С кем Грейнджер выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/baxia.webp)Баксий+7,4%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/floryn.webp)Флорин+5,7%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/harith.webp)Харит+4,7%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/fredrinn.webp)Фредрин+3,0%](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/baxia.webp)Баксий+6,4%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/floryn.webp)Флорин+5,5%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/harith.webp)Харит+5,0%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+3,6%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 ## Скины Грейнджера
 
-[![](/images/skins/cards/granger/lightborn-overrider.webp)Рождённый светом: ПодавительДелюкс · 2024](https://boostmlbb.ru/skins/granger/lightborn-overrider.html)[![](/images/skins/cards/granger/alluring-enigma.webp)Манящая загадкаДелюкс · 2024](https://boostmlbb.ru/skins/granger/alluring-enigma.html)[![](/images/skins/cards/granger/exorcist-granger.webp)Экзорцист ГрейнджерГрандиозный · 2023](https://boostmlbb.ru/skins/granger/exorcist-granger.html)[![](/images/skins/cards/granger/hellbringer.webp)Вестник адаИсключительный · 2023](https://boostmlbb.ru/skins/granger/hellbringer.html)[![](/images/skins/cards/granger/megatron.webp)МегатронГрандиозный · 2023](https://boostmlbb.ru/skins/granger/megatron.html)[![](/images/skins/cards/granger/starfall-knight.webp)Рыцарь звездопадаВысший · 2021](https://boostmlbb.ru/skins/granger/starfall-knight.html)[![](/images/skins/cards/granger/agent-z.webp)Агент ZИзысканный · 2020](https://boostmlbb.ru/skins/granger/agent-z.html)[![](/images/skins/cards/granger/biosoldier.webp)БиосолдатИсключительный · 2020](https://boostmlbb.ru/skins/granger/biosoldier.html)[![](/images/skins/cards/granger/doomsday-terminator.webp)Терминатор судного дняОбычный · 2019](https://boostmlbb.ru/skins/granger/doomsday-terminator.html)[![](/images/skins/cards/granger/bardic-whisper.webp)Шёпот бардаОбычный · 2019](https://boostmlbb.ru/skins/granger/bardic-whisper.html)[![](/images/skins/cards/granger/cosmic-finality.webp)Косми­ческий финал](https://boostmlbb.ru/skins/granger/cosmic-finality.html)[![](/images/skins/cards/granger/thunder-ascendant.webp)Восходящий гром](https://boostmlbb.ru/skins/granger/thunder-ascendant.html)
+[![](/images/skins/cards/granger/lightborn-overrider.webp)Рождённый светом: ПодавительДелюкс · 2024](https://boostmlbb.ru/skins/granger/lightborn-overrider.html)[![](/images/skins/cards/granger/alluring-enigma.webp)Манящая загадкаДелюкс · 2024](https://boostmlbb.ru/skins/granger/alluring-enigma.html)[![](/images/skins/cards/granger/exorcist-granger.webp)Экзорцист ГрейнджерГрандиозный · 2023](https://boostmlbb.ru/skins/granger/exorcist-granger.html)[![](/images/skins/cards/granger/hellbringer.webp)Вестник адаИсключительный · 2023](https://boostmlbb.ru/skins/granger/hellbringer.html)[![](/images/skins/cards/granger/megatron.webp)МегатронГрандиозный · 2023](https://boostmlbb.ru/skins/granger/megatron.html)[![](/images/skins/cards/granger/starfall-knight.webp)Рыцарь звездопадаВысший · 2021](https://boostmlbb.ru/skins/granger/starfall-knight.html)[![](/images/skins/cards/granger/agent-z.webp)Агент ZИзысканный · 2020](https://boostmlbb.ru/skins/granger/agent-z.html)[![](/images/skins/cards/granger/biosoldier.webp)БиосолдатИсключительный · 2020](https://boostmlbb.ru/skins/granger/biosoldier.html)[![](/images/skins/cards/granger/doomsday-terminator.webp)Терминатор судного дняОбычный · 2019](https://boostmlbb.ru/skins/granger/doomsday-terminator.html)[![](/images/skins/cards/granger/bardic-whisper.webp)Шёпот бардаОбычный · 2019](https://boostmlbb.ru/skins/granger/bardic-whisper.html)
 
-[Все 12 скинов Грейнджера: цены и как получить](https://boostmlbb.ru/skins/granger.html)
+[Все 10 скинов Грейнджера: цены и как получить](https://boostmlbb.ru/skins/granger.html)
 
 ## История Грейнджера
 
@@ -424,7 +424,7 @@ C
 
 Какой процент побед у Грейнджера сейчас?
 
-51,39% в Мифической славе за последние 7 дней и 43,39% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+51,12% в Мифической славе за последние 7 дней и 43,40% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 
@@ -432,11 +432,11 @@ C
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир C, 49-е место из 134 героев и 7-е среди стрелков. По взвешенной статистике турниров Грейнджера берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 40,3% матчей (бан 15,2%) и выигрывает 51,4%.
+Тир C, 52-е место из 134 героев и 8-е среди стрелков. По взвешенной статистике турниров Грейнджера берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 38,2% матчей (бан 13,7%) и выигрывает 51,1%.
 
 Какая сборка на Грейнджера лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Злобный рык», «Клинок отчаяния» и «Клинок семи морей»; эмблема убийцы с талантами «Трепет», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 47,58% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Злобный рык», «Клинок отчаяния» и «Клинок семи морей»; эмблема убийцы с талантами «Трепет», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 47,17% матчей.
 
 Когда последний раз меняли Грейнджера?
 

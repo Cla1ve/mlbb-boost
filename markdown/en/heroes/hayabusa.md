@@ -1,6 +1,6 @@
 ---
 title: "Hayabusa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 43.84% win rate, tier D."
+description: "Hayabusa in Mobile Legends: ranked build, skill combos, how to play and who counters Hayabusa. Assassin, 44.58% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hayabusa.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-43.8%
+44.6%
 
 Pick rate
 
-0.3%
+0.4%
 
 Ban rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#117**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#30**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#119**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#31**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#26**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **48.2%**![](/images/ranks/Epic.webp)Epic
 2.  **48.3%**![](/images/ranks/Legend.webp)Legend
-3.  **47.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hayabusa[All counters](https://boostmlbb.ru/#draft)
 
@@ -382,10 +382,10 @@ Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+1.8%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/khufra.webp)Khufra+1.0%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+0.8%](https://boostmlbb.ru/en/heroes/khaleed.html)
--   [![](/images/heroes/edith.webp)Edith+0.8%](https://boostmlbb.ru/en/heroes/edith.html)
+-   [![](/images/heroes/joy.webp)Joy+1.5%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/khufra.webp)Khufra+1.1%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/belerick.webp)Belerick+0.9%](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/esmeralda.webp)Esmeralda+0.8%](https://boostmlbb.ru/en/heroes/esmeralda.html)
 
 ## Hayabusa skins
 
@@ -455,7 +455,7 @@ Level "Ninjutsu: Phantom Shuriken" first and take the ultimate whenever it is av
 
 What is Hayabusa’s win rate right now?
 
-43.84% at Mythical Glory over the last 7 days and 48.12% across all ranks over 30 days, as of 27 December 2026.
+44.58% at Mythical Glory over the last 7 days and 48.13% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Hayabusa play?
 
@@ -463,11 +463,11 @@ Assassin, played in the jungle.
 
 Is Hayabusa strong in the current meta?
 
-Tier D, #117 of 134 heroes and #26 among assassins. In weighted tournament drafts Hayabusa is picked or banned in 1.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.1%) and wins 43.8%.
+Tier D, #119 of 134 heroes and #26 among assassins. In weighted tournament drafts Hayabusa is picked or banned in 1.4% of them; at Mythical Glory over 7 days the hero is in the draft of 4.0% of matches (banned in 0.1%) and wins 44.6%.
 
 What is the best build for Hayabusa?
 
-A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Blade of Despair and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, War Axe and Malefic Roar first win 51.64% of matches.
+A full build: Magic Boots, Hunter Strike, War Axe, Malefic Roar, Blade of Despair and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build Hunter Strike, Sky Piercer and War Axe first win 56.22% of matches.
 
 When was Hayabusa last changed?
 

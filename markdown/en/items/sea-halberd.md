@@ -51,21 +51,21 @@ Parts cost 1,510, assembly adds 540 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/freya.webp)Freya55.5%](https://boostmlbb.ru/en/heroes/freya.html#build)
--   [![](/images/heroes/paquito.webp)Paquito53.8%](https://boostmlbb.ru/en/heroes/paquito.html#build)
--   [![](/images/heroes/masha.webp)Masha60.3%](https://boostmlbb.ru/en/heroes/masha.html#build)
--   [![](/images/heroes/granger.webp)Granger41.1%](https://boostmlbb.ru/en/heroes/granger.html#build)
--   [![](/images/heroes/lesley.webp)Lesley52.6%](https://boostmlbb.ru/en/heroes/lesley.html#build)
--   [![](/images/heroes/arlott.webp)Arlott53.4%](https://boostmlbb.ru/en/heroes/arlott.html#build)
--   [![](/images/heroes/argus.webp)Argus63.4%](https://boostmlbb.ru/en/heroes/argus.html#build)
--   [![](/images/heroes/beatrix.webp)Beatrix51.7%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
--   [![](/images/heroes/benedetta.webp)Benedetta52.2%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
+-   [![](/images/heroes/freya.webp)Freya54.7%](https://boostmlbb.ru/en/heroes/freya.html#build)
+-   [![](/images/heroes/paquito.webp)Paquito54.1%](https://boostmlbb.ru/en/heroes/paquito.html#build)
+-   [![](/images/heroes/masha.webp)Masha60.4%](https://boostmlbb.ru/en/heroes/masha.html#build)
+-   [![](/images/heroes/lesley.webp)Lesley52.5%](https://boostmlbb.ru/en/heroes/lesley.html#build)
+-   [![](/images/heroes/granger.webp)Granger40.9%](https://boostmlbb.ru/en/heroes/granger.html#build)
+-   [![](/images/heroes/argus.webp)Argus63.7%](https://boostmlbb.ru/en/heroes/argus.html#build)
+-   [![](/images/heroes/arlott.webp)Arlott53.5%](https://boostmlbb.ru/en/heroes/arlott.html#build)
+-   [![](/images/heroes/beatrix.webp)Beatrix53.0%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
+-   [![](/images/heroes/benedetta.webp)Benedetta52.3%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
 -   [![](/images/heroes/ixia.webp)Ixia53.0%](https://boostmlbb.ru/en/heroes/ixia.html#build)
--   [![](/images/heroes/dyrroth.webp)Dyrroth57.4%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
--   [![](/images/heroes/yin.webp)Yin51.9%](https://boostmlbb.ru/en/heroes/yin.html#build)
--   [![](/images/heroes/natalia.webp)Natalia56.3%](https://boostmlbb.ru/en/heroes/natalia.html#build)
--   [![](/images/heroes/jawhead.webp)Jawhead51.3%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
--   [![](/images/heroes/martis.webp)Martis50.0%](https://boostmlbb.ru/en/heroes/martis.html#build)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth57.3%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
+-   [![](/images/heroes/yin.webp)Yin51.7%](https://boostmlbb.ru/en/heroes/yin.html#build)
+-   [![](/images/heroes/natalia.webp)Natalia56.6%](https://boostmlbb.ru/en/heroes/natalia.html#build)
+-   [![](/images/heroes/jawhead.webp)Jawhead51.5%](https://boostmlbb.ru/en/heroes/jawhead.html#build)
+-   [![](/images/heroes/martis.webp)Martis49.7%](https://boostmlbb.ru/en/heroes/martis.html#build)
 
 ## Story
 
@@ -91,4 +91,4 @@ What does Sea Halberd give?
 
 Which heroes build Sea Halberd?
 
-It is in the popular ranked builds of 15 heroes, among them Freya, Paquito, Masha, Granger, Lesley and Arlott.
+It is in the popular ranked builds of 15 heroes, among them Freya, Paquito, Masha, Lesley, Granger and Argus.

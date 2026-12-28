@@ -1,6 +1,6 @@
 ---
 title: "Хуфра MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 54,21% побед, тир C."
+description: "Хуфра, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хуфру. Танк, 54,25% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/khufra.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-54,2%
+54,3%
 
 Выбор
 
@@ -25,13 +25,13 @@ C
 
 Баны
 
-18,1%
+18,2%
 
 Мифическая слава, 7 дней
 
--   [**№42**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№10**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№13**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№44**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№11**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№14**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ C
 
 1.  **55,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **56,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **55,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **56,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **55,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **55,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хуфру[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ## Сборка на Хуфру
 
@@ -343,10 +343,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/natalia.webp)Наталья+4,0%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/kalea.webp)Калеа+2,8%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Сабер+2,7%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/natalia.webp)Наталья+4,1%](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт+2,5%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,5%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,4%](https://boostmlbb.ru/heroes/kalea.html)
 
 ## Скины Хуфры
 
@@ -386,7 +386,7 @@ C
 
 Какой процент побед у Хуфры сейчас?
 
-54,21% в Мифической славе за последние 7 дней и 55,90% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+54,25% в Мифической славе за последние 7 дней и 55,95% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Хуфры?
 
@@ -394,11 +394,11 @@ C
 
 Стоит ли брать Хуфру в текущей мете?
 
-Тир C, 42-е место из 134 героев и 10-е среди танков. По взвешенной статистике турниров Хуфру берут или банят в 4,7% игр; в Мифической славе за 7 дней герой попадает в драфт 31,9% матчей (бан 18,1%) и выигрывает 54,2%.
+Тир C, 44-е место из 134 героев и 11-е среди танков. По взвешенной статистике турниров Хуфру берут или банят в 4,3% игр; в Мифической славе за 7 дней герой попадает в драфт 31,9% матчей (бан 18,2%) и выигрывает 54,3%.
 
 Какая сборка на Хуфру лучшая?
 
-Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Проклятый шлем», «Наплечник наказания» и «Бессмертие»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Проклятый шлем» выигрывают 61,39% матчей.
+Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Проклятый шлем», «Наплечник наказания» и «Бессмертие»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Проклятый шлем» выигрывают 61,27% матчей.
 
 Когда последний раз меняли Хуфру?
 

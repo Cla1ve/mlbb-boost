@@ -1,6 +1,6 @@
 ---
 title: "Фовиус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 49,53% побед, тир B."
+description: "Фовиус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фовиуса. Боец, 49,56% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/phoveus.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-49,5%
+49,6%
 
 Выбор
 
@@ -25,12 +25,12 @@ B
 
 Баны
 
-1,0%
+0,9%
 
 Мифическая слава, 7 дней
 
--   [**№28**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№29**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ B
 
 1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фовиуса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ## Сборка на Фовиуса
 
@@ -359,16 +359,16 @@ B
 
 ### Кого контрит Фовиус
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### С кем Фовиус выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bane.webp)Бэйн+1,6%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,4%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/dori.webp)Дори+1,4%](https://boostmlbb.ru/heroes/dori.html)
--   [![](/images/heroes/lukas.webp)Лукас+1,3%](https://boostmlbb.ru/heroes/lukas.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,5%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,3%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/sun.webp)Сан+1,2%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,1%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Фовиуса
 
@@ -450,7 +450,7 @@ B
 
 Какой процент побед у Фовиуса сейчас?
 
-49,53% в Мифической славе за последние 7 дней и 49,51% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+49,56% в Мифической славе за последние 7 дней и 49,56% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Фовиуса?
 
@@ -458,11 +458,11 @@ B
 
 Стоит ли брать Фовиуса в текущей мете?
 
-Тир B, 28-е место из 134 героев и 8-е среди бойцов. По взвешенной статистике турниров Фовиуса берут или банят в 30,5% игр; в Мифической славе за 7 дней герой попадает в драфт 5,4% матчей (бан 1,0%) и выигрывает 49,5%.
+Тир B, 29-е место из 134 героев и 9-е среди бойцов. По взвешенной статистике турниров Фовиуса берут или банят в 28,3% игр; в Мифической славе за 7 дней герой попадает в драфт 5,2% матчей (бан 0,9%) и выигрывает 49,6%.
 
 Какая сборка на Фовиуса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Древняя кираса» и «Щит валькирии»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Древняя кираса» выигрывают 56,23% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Оракул», «Древняя кираса» и «Щит валькирии»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Древняя кираса» выигрывают 56,25% матчей.
 
 Когда последний раз меняли Фовиуса?
 

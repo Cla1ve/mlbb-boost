@@ -1,6 +1,6 @@
 ---
 title: "Фонарь желаний в MLBB: цена 2250, сборка и эффект | MLBB Boost"
-description: "Фонарь желаний (Wishing Lantern) в Mobile Legends: 2 250 золота, +75 магическая сила, +400 мана, +10% сокращение перезарядки. Собирают Ксавьер, Валир и Селена."
+description: "Фонарь желаний (Wishing Lantern) в Mobile Legends: 2 250 золота, +75 магическая сила, +400 мана, +10% сокращение перезарядки. Собирают Ксавьер, Валир и Лилия."
 canonical: https://boostmlbb.ru/items/wishing-lantern.html
 language: ru
 ---
@@ -47,16 +47,14 @@ Wishing Lantern
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/xavier.webp)Ксавьер55,1%](https://boostmlbb.ru/heroes/xavier.html#build)
--   [![](/images/heroes/valir.webp)Валир58,8%](https://boostmlbb.ru/heroes/valir.html#build)
--   [![](/images/heroes/selena.webp)Селена53,9%](https://boostmlbb.ru/heroes/selena.html#build)
--   [![](/images/heroes/lylia.webp)Лилия52,0%](https://boostmlbb.ru/heroes/lylia.html#build)
--   [![](/images/heroes/yve.webp)Ив53,7%](https://boostmlbb.ru/heroes/yve.html#build)
--   [![](/images/heroes/zetian.webp)Цзэтянь56,3%](https://boostmlbb.ru/heroes/zetian.html#build)
--   [![](/images/heroes/odette.webp)Одетта53,4%](https://boostmlbb.ru/heroes/odette.html#build)
--   [![](/images/heroes/cecilion.webp)Сесилион53,7%](https://boostmlbb.ru/heroes/cecilion.html#build)
+-   [![](/images/heroes/valir.webp)Валир58,7%](https://boostmlbb.ru/heroes/valir.html#build)
+-   [![](/images/heroes/lylia.webp)Лилия51,8%](https://boostmlbb.ru/heroes/lylia.html#build)
+-   [![](/images/heroes/selena.webp)Селена54,3%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/yve.webp)Ив53,9%](https://boostmlbb.ru/heroes/yve.html#build)
+-   [![](/images/heroes/zetian.webp)Цзэтянь56,2%](https://boostmlbb.ru/heroes/zetian.html#build)
+-   [![](/images/heroes/cecilion.webp)Сесилион53,5%](https://boostmlbb.ru/heroes/cecilion.html#build)
 -   [![](/images/heroes/cyclops.webp)Циклоп56,8%](https://boostmlbb.ru/heroes/cyclops.html#build)
--   [![](/images/heroes/aurora.webp)Аврора53,4%](https://boostmlbb.ru/heroes/aurora.html#build)
--   [![](/images/heroes/nana.webp)Нана50,5%](https://boostmlbb.ru/heroes/nana.html#build)
+-   [![](/images/heroes/nana.webp)Нана50,3%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История
 
@@ -82,4 +80,4 @@ Wishing Lantern
 
 Каким героям собирать предмет «Фонарь желаний»?
 
-Предмет есть в популярных сборках 11 героев в рейтинге, среди них Ксавьер, Валир, Селена, Лилия, Ив и Цзэтянь.
+Предмет есть в популярных сборках 9 героев в рейтинге, среди них Ксавьер, Валир, Лилия, Селена, Ив и Цзэтянь.

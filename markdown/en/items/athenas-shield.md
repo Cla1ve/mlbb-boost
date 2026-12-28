@@ -46,11 +46,11 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/carmilla.webp)Carmilla58.4%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/minotaur.webp)Minotaur60.1%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
--   [![](/images/heroes/khufra.webp)Khufra59.1%](https://boostmlbb.ru/en/heroes/khufra.html#build)
--   [![](/images/heroes/johnson.webp)Johnson51.0%](https://boostmlbb.ru/en/heroes/johnson.html#build)
--   [![](/images/heroes/hylos.webp)Hylos54.9%](https://boostmlbb.ru/en/heroes/hylos.html#build)
--   [![](/images/heroes/tigreal.webp)Tigreal47.5%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
--   [![](/images/heroes/franco.webp)Franco46.0%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/khufra.webp)Khufra59.4%](https://boostmlbb.ru/en/heroes/khufra.html#build)
+-   [![](/images/heroes/johnson.webp)Johnson50.5%](https://boostmlbb.ru/en/heroes/johnson.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos54.5%](https://boostmlbb.ru/en/heroes/hylos.html#build)
+-   [![](/images/heroes/tigreal.webp)Tigreal47.2%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
+-   [![](/images/heroes/franco.webp)Franco45.6%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
 ## Story
 

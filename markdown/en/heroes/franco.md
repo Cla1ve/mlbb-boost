@@ -1,6 +1,6 @@
 ---
 title: "Franco MLBB guide: build, combos and counters | MLBB Boost"
-description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 39.44% win rate, tier D."
+description: "Franco in Mobile Legends: ranked build, skill combos, how to play and who counters Franco. Tank, 39.36% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/franco.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#119**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#121**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#35**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **43.8%**![](/images/ranks/Epic.webp)Epic
 2.  **43.4%**![](/images/ranks/Legend.webp)Legend
-3.  **43.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **43.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **43.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **43.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Franco[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## Franco build
 
@@ -314,10 +314,10 @@ Franco suppresses the target enemy hero for 1.8s and strikes them 6 times over t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hanabi.webp)Hanabi+1.9%](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.8%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/silvanna.webp)Silvanna+1.6%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.1%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi+1.8%](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+1.4%](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ## Franco skins
 
@@ -373,7 +373,7 @@ Level "Iron Hook" first and take the ultimate whenever it is available. Stronger
 
 What is Franco’s win rate right now?
 
-39.44% at Mythical Glory over the last 7 days and 43.14% across all ranks over 30 days, as of 27 December 2026.
+39.36% at Mythical Glory over the last 7 days and 43.20% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Franco play?
 
@@ -381,11 +381,11 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier D, #119 of 134 heroes and #25 among tanks. In weighted tournament drafts Franco is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.7%) and wins 39.4%.
+Tier D, #121 of 134 heroes and #25 among tanks. In weighted tournament drafts Franco is picked or banned in 1.2% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.7%) and wins 39.4%.
 
 What is the best build for Franco?
 
-A full build: Rapid Boots, Winter Crown, Fleeting Time, Dominance Ice, Athena's Shield and Immortality, the Support emblem with Agility, Wilderness Blessing and Focusing Mark and Flicker. Ranked players who build Winter Crown, Fleeting Time and Dominance Ice first win 47.47% of matches.
+A full build: Rapid Boots, Winter Crown, Fleeting Time, Dominance Ice, Athena's Shield and Immortality, the Support emblem with Agility, Wilderness Blessing and Focusing Mark and Flicker. Ranked players who build Winter Crown, Fleeting Time and Dominance Ice first win 47.42% of matches.
 
 When was Franco last changed?
 

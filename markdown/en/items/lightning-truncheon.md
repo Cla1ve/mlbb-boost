@@ -44,23 +44,25 @@ Parts cost 1,490, assembly adds 760 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/xavier.webp)Xavier61.6%](https://boostmlbb.ru/en/heroes/xavier.html#build)
--   [![](/images/heroes/selena.webp)Selena57.1%](https://boostmlbb.ru/en/heroes/selena.html#build)
--   [![](/images/heroes/valentina.webp)Valentina50.5%](https://boostmlbb.ru/en/heroes/valentina.html#build)
--   [![](/images/heroes/harley.webp)Harley48.1%](https://boostmlbb.ru/en/heroes/harley.html#build)
--   [![](/images/heroes/eudora.webp)Eudora55.4%](https://boostmlbb.ru/en/heroes/eudora.html#build)
--   [![](/images/heroes/dori.webp)Dori51.1%](https://boostmlbb.ru/en/heroes/dori.html#build)
--   [![](/images/heroes/novaria.webp)Novaria52.7%](https://boostmlbb.ru/en/heroes/novaria.html#build)
--   [![](/images/heroes/zetian.webp)Zetian57.6%](https://boostmlbb.ru/en/heroes/zetian.html#build)
--   [![](/images/heroes/pharsa.webp)Pharsa51.6%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
--   [![](/images/heroes/kagura.webp)Kagura55.4%](https://boostmlbb.ru/en/heroes/kagura.html#build)
+-   [![](/images/heroes/xavier.webp)Xavier61.8%](https://boostmlbb.ru/en/heroes/xavier.html#build)
+-   [![](/images/heroes/selena.webp)Selena56.6%](https://boostmlbb.ru/en/heroes/selena.html#build)
+-   [![](/images/heroes/valentina.webp)Valentina49.9%](https://boostmlbb.ru/en/heroes/valentina.html#build)
+-   [![](/images/heroes/harley.webp)Harley48.0%](https://boostmlbb.ru/en/heroes/harley.html#build)
+-   [![](/images/heroes/eudora.webp)Eudora55.2%](https://boostmlbb.ru/en/heroes/eudora.html#build)
+-   [![](/images/heroes/dori.webp)Dori51.3%](https://boostmlbb.ru/en/heroes/dori.html#build)
+-   [![](/images/heroes/novaria.webp)Novaria52.8%](https://boostmlbb.ru/en/heroes/novaria.html#build)
+-   [![](/images/heroes/yve.webp)Yve52.5%](https://boostmlbb.ru/en/heroes/yve.html#build)
+-   [![](/images/heroes/zetian.webp)Zetian57.5%](https://boostmlbb.ru/en/heroes/zetian.html#build)
+-   [![](/images/heroes/pharsa.webp)Pharsa49.9%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
+-   [![](/images/heroes/kagura.webp)Kagura55.6%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita57.3%](https://boostmlbb.ru/en/heroes/kadita.html#build)
--   [![](/images/heroes/gusion.webp)Gusion55.3%](https://boostmlbb.ru/en/heroes/gusion.html#build)
--   [![](/images/heroes/faramis.webp)Faramis58.1%](https://boostmlbb.ru/en/heroes/faramis.html#build)
--   [![](/images/heroes/vexana.webp)Vexana54.2%](https://boostmlbb.ru/en/heroes/vexana.html#build)
--   [![](/images/heroes/aurora.webp)Aurora53.4%](https://boostmlbb.ru/en/heroes/aurora.html#build)
--   [![](/images/heroes/change.webp)Chang'e55.8%](https://boostmlbb.ru/en/heroes/change.html#build)
--   [![](/images/heroes/nana.webp)Nana51.3%](https://boostmlbb.ru/en/heroes/nana.html#build)
+-   [![](/images/heroes/gusion.webp)Gusion55.6%](https://boostmlbb.ru/en/heroes/gusion.html#build)
+-   [![](/images/heroes/faramis.webp)Faramis58.2%](https://boostmlbb.ru/en/heroes/faramis.html#build)
+-   [![](/images/heroes/vale.webp)Vale54.4%](https://boostmlbb.ru/en/heroes/vale.html#build)
+-   [![](/images/heroes/vexana.webp)Vexana54.0%](https://boostmlbb.ru/en/heroes/vexana.html#build)
+-   [![](/images/heroes/aurora.webp)Aurora54.3%](https://boostmlbb.ru/en/heroes/aurora.html#build)
+-   [![](/images/heroes/change.webp)Chang'e55.7%](https://boostmlbb.ru/en/heroes/change.html#build)
+-   [![](/images/heroes/nana.webp)Nana51.0%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
 ## Story
 
@@ -86,4 +88,4 @@ What does Lightning Truncheon give?
 
 Which heroes build Lightning Truncheon?
 
-It is in the popular ranked builds of 17 heroes, among them Xavier, Selena, Valentina, Harley, Eudora and Dori.
+It is in the popular ranked builds of 19 heroes, among them Xavier, Selena, Valentina, Harley, Eudora and Dori.

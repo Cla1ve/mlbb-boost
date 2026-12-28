@@ -1,6 +1,6 @@
 ---
 title: "Аврора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 44,03% побед, тир D."
+description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 44,69% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aurora.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,0%
+44,7%
 
 Выбор
 
@@ -62,7 +62,7 @@ D
 
 1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -362,16 +362,16 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kaja.webp)Кайя+2,8%](https://boostmlbb.ru/heroes/kaja.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+1,7%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Харли+1,5%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/sun.webp)Сан+0,9%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/kaja.webp)Кайя+2,9%](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,6%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Харли+1,4%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/sun.webp)Сан+1,0%](https://boostmlbb.ru/heroes/sun.html)
 
 ## Скины Авроры
 
-[![](/images/skins/cards/aurora/veil-of-the-celestials.webp)Вуаль небожи­телейИзысканный · 2025](https://boostmlbb.ru/skins/aurora/veil-of-the-celestials.html)[![](/images/skins/cards/aurora/kula-diamond.webp)Кула ДаймондГрандиозный · 2019](https://boostmlbb.ru/skins/aurora/kula-diamond.html)[![](/images/skins/cards/aurora/aquarius.webp)ВодолейДелюкс · 2019](https://boostmlbb.ru/skins/aurora/aquarius.html)[![](/images/skins/cards/aurora/foxy-lady.webp)Лисья ледиИсключительный · 2018](https://boostmlbb.ru/skins/aurora/foxy-lady.html)[![](/images/skins/cards/aurora/heartbreak-empress.webp)Импе­ратрица разбитых сердецИсключительный · 2017](https://boostmlbb.ru/skins/aurora/heartbreak-empress.html)[![](/images/skins/cards/aurora/nature-s-throne.webp)Трон природыОбычный · 2017](https://boostmlbb.ru/skins/aurora/nature-s-throne.html)[![](/images/skins/cards/aurora/candle-s-vigil.webp)Бдение свечи](https://boostmlbb.ru/skins/aurora/candle-s-vigil.html)
+[![](/images/skins/cards/aurora/veil-of-the-celestials.webp)Вуаль небожи­телейИзысканный · 2025](https://boostmlbb.ru/skins/aurora/veil-of-the-celestials.html)[![](/images/skins/cards/aurora/kula-diamond.webp)Кула ДаймондГрандиозный · 2019](https://boostmlbb.ru/skins/aurora/kula-diamond.html)[![](/images/skins/cards/aurora/aquarius.webp)ВодолейДелюкс · 2019](https://boostmlbb.ru/skins/aurora/aquarius.html)[![](/images/skins/cards/aurora/foxy-lady.webp)Лисья ледиИсключительный · 2018](https://boostmlbb.ru/skins/aurora/foxy-lady.html)[![](/images/skins/cards/aurora/heartbreak-empress.webp)Импе­ратрица разбитых сердецИсключительный · 2017](https://boostmlbb.ru/skins/aurora/heartbreak-empress.html)[![](/images/skins/cards/aurora/nature-s-throne.webp)Трон природыОбычный · 2017](https://boostmlbb.ru/skins/aurora/nature-s-throne.html)
 
-[Все 7 скинов Авроры: цены и как получить](https://boostmlbb.ru/skins/aurora.html)
+[Все 6 скинов Авроры: цены и как получить](https://boostmlbb.ru/skins/aurora.html)
 
 ## История Авроры
 
@@ -519,7 +519,7 @@ D
 
 Какой процент побед у Авроры сейчас?
 
-44,03% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+44,69% в Мифической славе за последние 7 дней и 48,54% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Авроры?
 
@@ -527,11 +527,11 @@ D
 
 Стоит ли брать Аврору в текущей мете?
 
-Тир D, 128-е место из 134 героев и 31-е среди магов. По взвешенной статистике турниров Аврору берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,0%) и выигрывает 44,0%.
+Тир D, 128-е место из 134 героев и 31-е среди магов. По взвешенной статистике турниров Аврору берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,0%) и выигрывает 44,7%.
 
 Какая сборка на Аврору лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл молний», «Кровавые крылья», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Кровавые крылья» и «Божественный меч» выигрывают 54,43% матчей.
+Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл молний», «Кровавые крылья», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Кровавые крылья» и «Божественный меч» выигрывают 54,34% матчей.
 
 Когда последний раз меняли Аврору?
 

@@ -1,6 +1,6 @@
 ---
 title: "Kimmy MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 48.27% win rate, tier C."
+description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 48.32% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kimmy.html
 language: en
 ---
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#43**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#6**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#13**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#12**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#48**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#7**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#14**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#13**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -306,10 +306,10 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/estes.webp)Estes+2.9%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/estes.webp)Estes+2.8%](https://boostmlbb.ru/en/heroes/estes.html)
 -   [![](/images/heroes/ixia.webp)Ixia+1.5%](https://boostmlbb.ru/en/heroes/ixia.html)
--   [![](/images/heroes/baxia.webp)Baxia+1.4%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/fredrinn.webp)Fredrinn+1.2%](https://boostmlbb.ru/en/heroes/fredrinn.html)
+-   [![](/images/heroes/baxia.webp)Baxia+1.3%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/fredrinn.webp)Fredrinn+1.3%](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## Kimmy skins
 
@@ -367,7 +367,7 @@ Level "Starlium Beam" first and take the ultimate whenever it is available. Stro
 
 What is Kimmy’s win rate right now?
 
-48.27% at Mythical Glory over the last 7 days and 47.84% across all ranks over 30 days, as of 27 December 2026.
+48.32% at Mythical Glory over the last 7 days and 47.83% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Kimmy play?
 
@@ -375,11 +375,11 @@ Mage and marksman, played in the Gold Lane or in the Mid Lane.
 
 Is Kimmy strong in the current meta?
 
-Tier C, #43 of 134 heroes and #13 among mages. In weighted tournament drafts Kimmy is picked or banned in 14.5% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.3%) and wins 48.3%.
+Tier C, #48 of 134 heroes and #14 among mages. In weighted tournament drafts Kimmy is picked or banned in 13.4% of them; at Mythical Glory over 7 days the hero is in the draft of 6.5% of matches (banned in 0.3%) and wins 48.3%.
 
 What is the best build for Kimmy?
 
-A full build: Rapid Boots, Feather of Heaven, Sky Piercer, Divine Glaive, Concentrated Energy and Golden Staff, the Mage emblem with Thrill, Bargain Hunter and Weakness Finder and Purify. Ranked players who build Feather of Heaven, Sky Piercer and Concentrated Energy first win 54.78% of matches.
+A full build: Rapid Boots, Feather of Heaven, Sky Piercer, Divine Glaive, Concentrated Energy and Golden Staff, the Mage emblem with Thrill, Bargain Hunter and Weakness Finder and Purify. Ranked players who build Feather of Heaven, Sky Piercer and Concentrated Energy first win 54.83% of matches.
 
 When was Kimmy last changed?
 

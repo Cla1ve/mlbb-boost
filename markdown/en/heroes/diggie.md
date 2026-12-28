@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 57.78% win rate, tier B."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 59.42% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-57.8%
+59.4%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-57.8%
+57.2%
 
 Mythical Glory, 7 days
 
--   [**#34**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#10**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#31**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#8**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.4%**![](/images/ranks/Epic.webp)Epic
-2.  **56.5%**![](/images/ranks/Legend.webp)Legend
-3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **55.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **53.3%**![](/images/ranks/Epic.webp)Epic
+2.  **56.4%**![](/images/ranks/Legend.webp)Legend
+3.  **54.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **55.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Diggie[All counters](https://boostmlbb.ru/#draft)
@@ -306,10 +306,10 @@ Adjusted the hero to align with Roaming hero attribute changes, and adjusted ski
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/baxia.webp)Baxia+10.5%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/kalea.webp)Kalea+9.7%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+8.5%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/ixia.webp)Ixia+7.5%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+9.9%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/baxia.webp)Baxia+9.7%](https://boostmlbb.ru/en/heroes/baxia.html)
+-   [![](/images/heroes/saber.webp)Saber+7.8%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/ixia.webp)Ixia+7.4%](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## Diggie skins
 
@@ -341,7 +341,7 @@ Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. St
 
 What is Diggie’s win rate right now?
 
-57.78% at Mythical Glory over the last 7 days and 55.53% across all ranks over 30 days, as of 27 December 2026.
+59.42% at Mythical Glory over the last 7 days and 55.56% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Diggie play?
 
@@ -349,11 +349,11 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier B, #34 of 134 heroes and #8 among supports. In weighted tournament drafts Diggie is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 62.3% of matches (banned in 57.8%) and wins 57.8%.
+Tier B, #31 of 134 heroes and #6 among supports. In weighted tournament drafts Diggie is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 61.8% of matches (banned in 57.2%) and wins 59.4%.
 
 What is the best build for Diggie?
 
-A full build: Demon Boots, Flask of the Oasis, Fleeting Time, Guardian Helmet, Athena's Shield and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 62.95% of matches.
+A full build: Demon Boots, Flask of the Oasis, Fleeting Time, Guardian Helmet, Athena's Shield and Immortality, the Support emblem with Inspire, Pull Yourself Together and Focusing Mark and Revitalize. Ranked players who build Flask of the Oasis, Fleeting Time and Guardian Helmet first win 62.88% of matches.
 
 When was Diggie last changed?
 

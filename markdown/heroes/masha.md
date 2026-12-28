@@ -1,6 +1,6 @@
 ---
 title: "Маша MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 49,44% побед, тир B."
+description: "Маша, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Машу. Танк и боец, 49,50% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/masha.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-49,4%
+49,5%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-10,8%
+10,2%
 
 Мифическая слава, 7 дней
 
@@ -62,16 +62,16 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **54,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **54,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **55,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **58,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **54,9%**![](/images/ranks/Legend.webp)Легенда
+3.  **55,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **57,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **59,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Машу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
--   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 -   [![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
@@ -375,7 +375,7 @@ B
 
 ### Кто контрит Машу
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Кого контрит Маша
 
@@ -386,9 +386,9 @@ B
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/freya.webp)Фрейя+2,2%](https://boostmlbb.ru/heroes/freya.html)
--   [![](/images/heroes/saber.webp)Сабер+2,1%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/dyrroth.webp)Дариус+1,9%](https://boostmlbb.ru/heroes/dyrroth.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,7%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,9%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/alice.webp)Алиса+1,7%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+1,7%](https://boostmlbb.ru/heroes/x-borg.html)
 
 ## Скины Маши
 
@@ -416,7 +416,7 @@ B
 
 Кто контрит Машу в MLBB?
 
-За последние 30 дней Машу чаще всего обыгрывают Лесли, Эймон, Чичи, Эйдора и Джонсон.
+За последние 30 дней Машу чаще всего обыгрывают Лесли, Чичи, Эймон, Эйдора и Джонсон.
 
 Как играть за Машу?
 
@@ -424,19 +424,19 @@ B
 
 Какой процент побед у Маши сейчас?
 
-49,44% в Мифической славе за последние 7 дней и 57,68% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+49,50% в Мифической славе за последние 7 дней и 57,57% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Маши?
 
-Танк и боец, играет на линии опыта. В турнирах героя ставят ещё и в роуме (83%) — доля от всех выходов героя за 60 дней.
+Танк и боец, играет на линии опыта. В турнирах героя ставят ещё и в роуме (82%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Машу в текущей мете?
 
-Тир B, 37-е место из 134 героев и 9-е среди танков. По взвешенной статистике турниров Машу берут или банят в 16,7% игр; в Мифической славе за 7 дней герой попадает в драфт 15,1% матчей (бан 10,8%) и выигрывает 49,4%.
+Тир B, 37-е место из 134 героев и 9-е среди танков. По взвешенной статистике турниров Машу берут или банят в 15,4% игр; в Мифической славе за 7 дней герой попадает в драфт 14,4% матчей (бан 10,2%) и выигрывает 49,5%.
 
 Какая сборка на Машу лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Штормовой пояс», «Защитный шлем», «Трезубец» и «Меч охотника на демонов»; эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Штормовой пояс», «Коса коррозии» и «Защитный шлем» выигрывают 59,60% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Штормовой пояс», «Защитный шлем», «Трезубец» и «Меч охотника на демонов»; эмблема танка с талантами «Проворность», «Благословение природы» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Штормовой пояс», «Коса коррозии» и «Защитный шлем» выигрывают 58,84% матчей.
 
 Когда последний раз меняли Машу?
 

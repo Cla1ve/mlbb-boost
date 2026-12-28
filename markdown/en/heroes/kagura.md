@@ -1,6 +1,6 @@
 ---
 title: "Kagura MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 52.92% win rate, tier C."
+description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 52.46% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kagura.html
 language: en
 ---
@@ -17,15 +17,15 @@ C
 
 Win rate
 
-52.9%
+52.5%
 
 Pick rate
 
-1.6%
+1.5%
 
 Ban rate
 
-2.0%
+1.8%
 
 Mythical Glory, 7 days
 
@@ -365,16 +365,16 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+10.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+2.1%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+9.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/odette.webp)Odette+1.9%](https://boostmlbb.ru/en/heroes/odette.html)
--   [![](/images/heroes/granger.webp)Granger+1.7%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/granger.webp)Granger+1.5%](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## Kagura skins
 
-[![](/images/skins/cards/kagura/lady-parasol.webp)Lady ParasolExceptional · 2025](https://boostmlbb.ru/en/skins/kagura/lady-parasol.html)[![](/images/skins/cards/kagura/jade-blossom.webp)Jade BlossomDeluxe · 2024](https://boostmlbb.ru/en/skins/kagura/jade-blossom.html)[![](/images/skins/cards/kagura/beyond-the-clouds-kagura.webp)Beyond the Clouds KaguraExquisite · 2023](https://boostmlbb.ru/en/skins/kagura/beyond-the-clouds-kagura.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Exorcist KaguraGrand · 2022](https://boostmlbb.ru/en/skins/kagura/exorcist-kagura.html)[![](/images/skins/cards/kagura/water-lily.webp)Water LilyExquisite · 2021](https://boostmlbb.ru/en/skins/kagura/water-lily.html)[![](/images/skins/cards/kagura/rainy-walk.webp)Rainy WalkExceptional · 2021](https://boostmlbb.ru/en/skins/kagura/rainy-walk.html)[![](/images/skins/cards/kagura/summer-festival.webp)Summer FestivalExceptional · 2019](https://boostmlbb.ru/en/skins/kagura/summer-festival.html)[![](/images/skins/cards/kagura/dragon-maiden.webp)Dragon MaidenExquisite · 2018](https://boostmlbb.ru/en/skins/kagura/dragon-maiden.html)[![](/images/skins/cards/kagura/cherry-witch.webp)Cherry WitchExceptional · 2017](https://boostmlbb.ru/en/skins/kagura/cherry-witch.html)[![](/images/skins/cards/kagura/flower-season.webp)Flower SeasonCommon · 2016](https://boostmlbb.ru/en/skins/kagura/flower-season.html)[![](/images/skins/cards/kagura/feast-of-eternity.webp)Feast of Eternity](https://boostmlbb.ru/en/skins/kagura/feast-of-eternity.html)
+[![](/images/skins/cards/kagura/lady-parasol.webp)Lady ParasolExceptional · 2025](https://boostmlbb.ru/en/skins/kagura/lady-parasol.html)[![](/images/skins/cards/kagura/jade-blossom.webp)Jade BlossomDeluxe · 2024](https://boostmlbb.ru/en/skins/kagura/jade-blossom.html)[![](/images/skins/cards/kagura/beyond-the-clouds-kagura.webp)Beyond the Clouds KaguraExquisite · 2023](https://boostmlbb.ru/en/skins/kagura/beyond-the-clouds-kagura.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Exorcist KaguraGrand · 2022](https://boostmlbb.ru/en/skins/kagura/exorcist-kagura.html)[![](/images/skins/cards/kagura/water-lily.webp)Water LilyExquisite · 2021](https://boostmlbb.ru/en/skins/kagura/water-lily.html)[![](/images/skins/cards/kagura/rainy-walk.webp)Rainy WalkExceptional · 2021](https://boostmlbb.ru/en/skins/kagura/rainy-walk.html)[![](/images/skins/cards/kagura/summer-festival.webp)Summer FestivalExceptional · 2019](https://boostmlbb.ru/en/skins/kagura/summer-festival.html)[![](/images/skins/cards/kagura/dragon-maiden.webp)Dragon MaidenExquisite · 2018](https://boostmlbb.ru/en/skins/kagura/dragon-maiden.html)[![](/images/skins/cards/kagura/cherry-witch.webp)Cherry WitchExceptional · 2017](https://boostmlbb.ru/en/skins/kagura/cherry-witch.html)[![](/images/skins/cards/kagura/flower-season.webp)Flower SeasonCommon · 2016](https://boostmlbb.ru/en/skins/kagura/flower-season.html)
 
-[All 11 Kagura skins: prices and how to get them](https://boostmlbb.ru/en/skins/kagura.html)
+[All 10 Kagura skins: prices and how to get them](https://boostmlbb.ru/en/skins/kagura.html)
 
 ## Kagura story
 
@@ -434,7 +434,7 @@ Level "Seimei Umbrella Open " first and take the ultimate whenever it is availab
 
 What is Kagura’s win rate right now?
 
-52.92% at Mythical Glory over the last 7 days and 51.24% across all ranks over 30 days, as of 27 December 2026.
+52.46% at Mythical Glory over the last 7 days and 51.27% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Kagura play?
 
@@ -442,11 +442,11 @@ Mage, played in the Mid Lane.
 
 Is Kagura strong in the current meta?
 
-Tier C, #66 of 134 heroes and #19 among mages. In weighted tournament drafts Kagura is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 17.8% of matches (banned in 2.0%) and wins 52.9%.
+Tier C, #66 of 134 heroes and #19 among mages. In weighted tournament drafts Kagura is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 16.9% of matches (banned in 1.8%) and wins 52.5%.
 
 What is the best build for Kagura?
 
-A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Genius Wand, Divine Glaive and Lightning Truncheon first win 55.41% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Wishing Lantern, Divine Glaive and Holy Crystal, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flameshot. Ranked players who build Genius Wand, Divine Glaive and Lightning Truncheon first win 55.60% of matches.
 
 When was Kagura last changed?
 

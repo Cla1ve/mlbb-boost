@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 53.04% win rate, tier S."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 52.56% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-53.0%
+52.6%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-0.8%
+0.7%
 
 Mythical Glory, 7 days
 
--   [**#9**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#3**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#8**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#2**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -68,8 +68,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
--   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -296,20 +296,20 @@ Changed Basic Attack's Splash Damage to Magic Damage.
 
 ### Who counters Uranus
 
-[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 
 ### Who Uranus counters
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ### Best teammates for Uranus
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/angela.webp)Angela+3.6%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.3%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/diggie.webp)Diggie+1.2%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/diggie.webp)Diggie+1.4%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ## Uranus skins
 
@@ -331,7 +331,7 @@ When scholars from the Land of Dawn found and opened the gates to the Celestial 
 
 Who counters Uranus in MLBB?
 
-Over the last 30 days the toughest opponents are Gatotkaca, Yin, Argus, Zhask and Granger.
+Over the last 30 days the toughest opponents are Gatotkaca, Yin, Zhask, Argus and Granger.
 
 How do you play Uranus?
 
@@ -339,7 +339,7 @@ Level "Ionic Edge" first and take the ultimate whenever it is available. Stronge
 
 What is Uranus’s win rate right now?
 
-53.04% at Mythical Glory over the last 7 days and 50.59% across all ranks over 30 days, as of 27 December 2026.
+52.56% at Mythical Glory over the last 7 days and 50.64% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Uranus play?
 
@@ -347,11 +347,11 @@ Tank, played in the EXP Lane.
 
 Is Uranus strong in the current meta?
 
-Tier S, #9 of 134 heroes and #3 among tanks. In weighted tournament drafts Uranus is picked or banned in 78.8% of them; at Mythical Glory over 7 days the hero is in the draft of 7.2% of matches (banned in 0.8%) and wins 53.0%.
+Tier S, #8 of 134 heroes and #2 among tanks. In weighted tournament drafts Uranus is picked or banned in 78.2% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 0.7%) and wins 52.6%.
 
 What is the best build for Uranus?
 
-A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cuirass and Guardian Helmet, the Common emblem with Agility, Tenacity and Concussive Blast and Revitalize. Ranked players who build Oracle, Dominance Ice and Chastise Pauldron first win 57.70% of matches.
+A full build: Tough Boots, Enchanted Talisman, Oracle, Thunder Belt, Antique Cuirass and Guardian Helmet, the Common emblem with Agility, Tenacity and Concussive Blast and Revitalize. Ranked players who build Oracle, Dominance Ice and Chastise Pauldron first win 57.74% of matches.
 
 When was Uranus last changed?
 

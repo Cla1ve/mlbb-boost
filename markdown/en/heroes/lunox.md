@@ -1,6 +1,6 @@
 ---
 title: "Lunox MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 52.29% win rate, tier A."
+description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 52.24% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lunox.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-52.3%
+52.2%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.5%
+3.4%
 
 Mythical Glory, 7 days
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **52.2%**![](/images/ranks/Epic.webp)Epic
 2.  **52.4%**![](/images/ranks/Legend.webp)Legend
-3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **51.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
 
 ## Lunox build
 
@@ -374,10 +374,10 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+5.3%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+3.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.1%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/granger.webp)Granger+1.9%](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/chip.webp)Chip+4.8%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.4%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.0%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/odette.webp)Odette+1.8%](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Lunox skins
 
@@ -413,19 +413,19 @@ Level "Starlight Pulse" first and take the ultimate whenever it is available. St
 
 What is Lunox’s win rate right now?
 
-52.29% at Mythical Glory over the last 7 days and 52.11% across all ranks over 30 days, as of 27 December 2026.
+52.24% at Mythical Glory over the last 7 days and 52.13% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Lunox play?
 
-Mage, played in the Mid Lane. In professional games the hero also goes in the jungle (44%) of the hero's picks over 60 days.
+Mage, played in the Mid Lane. In professional games the hero also goes in the jungle (45%) of the hero's picks over 60 days.
 
 Is Lunox strong in the current meta?
 
-Tier A, #22 of 134 heroes and #6 among mages. In weighted tournament drafts Lunox is picked or banned in 30.5% of them; at Mythical Glory over 7 days the hero is in the draft of 21.0% of matches (banned in 3.5%) and wins 52.3%.
+Tier A, #22 of 134 heroes and #6 among mages. In weighted tournament drafts Lunox is picked or banned in 32.5% of them; at Mythical Glory over 7 days the hero is in the draft of 20.3% of matches (banned in 3.4%) and wins 52.2%.
 
 What is the best build for Lunox?
 
-A full build: Arcane Boots, Sky Piercer, Genius Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Divine Glaive first win 56.05% of matches.
+A full build: Arcane Boots, Sky Piercer, Genius Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Divine Glaive first win 55.53% of matches.
 
 When was Lunox last changed?
 

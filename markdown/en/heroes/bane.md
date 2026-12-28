@@ -1,6 +1,6 @@
 ---
 title: "Bane MLBB guide: build, combos and counters | MLBB Boost"
-description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 48.23% win rate, tier D."
+description: "Bane in Mobile Legends: ranked build, skill combos, how to play and who counters Bane. Fighter and mage, 48.81% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/bane.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.2%
+48.8%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#93**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#95**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#23**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#23**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#24**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#29**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,18 +62,18 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.7%**![](/images/ranks/Epic.webp)Epic
-2.  **52.8%**![](/images/ranks/Legend.webp)Legend
-3.  **52.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **52.9%**![](/images/ranks/Legend.webp)Legend
+3.  **52.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Bane[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Bane build
 
@@ -337,20 +337,20 @@ We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in 
 
 ### Who counters Bane
 
-[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
 ### Who Bane counters
 
-[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### Best teammates for Bane
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/arlott.webp)Arlott+2.6%](https://boostmlbb.ru/en/heroes/arlott.html)
--   [![](/images/heroes/sora.webp)Sora+2.4%](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/sora.webp)Sora+2.3%](https://boostmlbb.ru/en/heroes/sora.html)
 -   [![](/images/heroes/kaja.webp)Kaja+2.3%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/esmeralda.webp)Esmeralda+2.0%](https://boostmlbb.ru/en/heroes/esmeralda.html)
+-   [![](/images/heroes/chou.webp)Chou+1.9%](https://boostmlbb.ru/en/heroes/chou.html)
 
 ## Bane skins
 
@@ -398,7 +398,7 @@ The game was only just beginning.
 
 Who counters Bane in MLBB?
 
-Over the last 30 days the toughest opponents are Phoveus, Khufra, Odette, Baxia and Belerick.
+Over the last 30 days the toughest opponents are Phoveus, Khufra, Baxia, Odette and Faramis.
 
 How do you play Bane?
 
@@ -406,7 +406,7 @@ Level "Crab Claw Cannon" first and take the ultimate whenever it is available. E
 
 What is Bane’s win rate right now?
 
-48.23% at Mythical Glory over the last 7 days and 52.18% across all ranks over 30 days, as of 27 December 2026.
+48.81% at Mythical Glory over the last 7 days and 52.24% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Bane play?
 
@@ -414,11 +414,11 @@ Fighter and mage, played in the EXP Lane or in the jungle.
 
 Is Bane strong in the current meta?
 
-Tier D, #93 of 134 heroes and #29 among fighters. In weighted tournament drafts Bane is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.1%) and wins 48.2%.
+Tier D, #95 of 134 heroes and #29 among fighters. In weighted tournament drafts Bane is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 48.8%.
 
 What is the best build for Bane?
 
-A full build: Tough Boots, Endless Battle, War Axe, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build War Axe, Sky Piercer and Blade of Despair first win 54.68% of matches.
+A full build: Tough Boots, Endless Battle, War Axe, Blade of Despair, Malefic Roar and Sea Halberd, the Assassin emblem with Thrill, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build War Axe, Sky Piercer and Blade of Despair first win 54.44% of matches.
 
 When was Bane last changed?
 

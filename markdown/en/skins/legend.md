@@ -1,5 +1,5 @@
 ---
-title: "MLBB Legend skins: all 16 by month, price and how to get | MLBB Boost"
+title: "MLBB Legend skins: all 14 by month, price and how to get | MLBB Boost"
 description: "Every Mobile Legends Legend skin with art and release month, how to get one and what it costs. Latest: Revenant of Roses for Alpha."
 canonical: https://boostmlbb.ru/en/skins/legend.html
 language: en
@@ -9,11 +9,11 @@ language: en
 
 # Legend skins MLBB
 
-16 Legend skins, the top class of the game (Supreme). 10 of them are exchanged in the Magic Wheel.
+14 Legend skins, the top class of the game (Supreme). 10 of them are exchanged in the Magic Wheel.
 
 Skins
 
-16
+14
 
 Latest
 
@@ -53,10 +53,6 @@ Latest
 
 [![](/images/skins/cards/miya/modena-butterfly.webp)Modena ButterflyMiya · September 2017](https://boostmlbb.ru/en/skins/miya/modena-butterfly.html)[![](/images/skins/cards/saber/codename-storm.webp)Codename - StormSaber · 2017](https://boostmlbb.ru/en/skins/saber/codename-storm.html)
 
-### Date unknown 2
-
-[![](/images/skins/cards/kagura/feast-of-eternity.webp)Feast of EternityKagura · date unknown](https://boostmlbb.ru/en/skins/kagura/feast-of-eternity.html)[![](/images/skins/cards/fanny/galactic-starhawk.webp)Galactic StarhawkFanny · date unknown](https://boostmlbb.ru/en/skins/fanny/galactic-starhawk.html)
-
 ## How to get
 
 Where to get
@@ -69,7 +65,7 @@ Johnson (Sovereign of Realms), Freya (Galactic Vanquisher), Lunox (Divine Goddes
 
 Event only
 
-Alpha (Revenant of Roses), Guinevere (Psion of Tomorrow), Granger (Starfall Knight), Lesley (Angelic Agent), Kagura (Feast of Eternity), Fanny (Galactic Starhawk) came out in events and are not in the wheel.
+Alpha (Revenant of Roses), Guinevere (Psion of Tomorrow), Granger (Starfall Knight), Lesley (Angelic Agent) came out in events and are not in the wheel.
 
 Other series[Collector](https://boostmlbb.ru/en/skins/collector.html)[The Aspirants](https://boostmlbb.ru/en/skins/aspirants.html)[Zodiac](https://boostmlbb.ru/en/skins/zodiac.html)[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)[How to get skins](https://boostmlbb.ru/en/skins/how-to-get.html)
 
@@ -81,7 +77,7 @@ Exchange 200 Magic Crystals in the Magic Wheel. Crystals drop from the wheel's d
 
 How many Legend skins are there?
 
-16: Alpha, Johnson, Freya, Lunox, Franco, Guinevere, Valir, Gusion, Granger, Lesley, Alucard, Gord, Miya, Saber, Kagura, Fanny.
+14: Alpha, Johnson, Freya, Lunox, Franco, Guinevere, Valir, Gusion, Granger, Lesley, Alucard, Gord, Miya, Saber.
 
 What is the newest Legend skin?
 

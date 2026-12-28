@@ -1,6 +1,6 @@
 ---
 title: "Gatotkaca MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 48.41% win rate, tier C."
+description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 46.98% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/gatotkaca.html
 language: en
 ---
@@ -11,13 +11,13 @@ language: en
 
 # Gatotkaca
 
-C
+B
 
 ![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/fighter.webp)Fighter![](/images/mlbb/filters/exp.webp)EXP Lane![](/images/mlbb/filters/roam.webp)Roam
 
 Win rate
 
-48.4%
+47.0%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#44**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#11**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#11**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#14**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#10**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#13**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,10 +62,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **45.6%**![](/images/ranks/Epic.webp)Epic
-2.  **44.8%**![](/images/ranks/Legend.webp)Legend
-3.  **45.3%**![](/images/ranks/Mythic.webp)Mythic
+2.  **44.6%**![](/images/ranks/Legend.webp)Legend
+3.  **45.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.5%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gatotkaca[All counters](https://boostmlbb.ru/#draft)
 
@@ -73,7 +73,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
--   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## Gatotkaca build
 
@@ -303,26 +303,26 @@ Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was t
 
 ### Who counters Gatotkaca
 
-[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 
 ### Who Gatotkaca counters
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ### Best teammates for Gatotkaca
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+4.0%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/floryn.webp)Floryn+2.9%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Angela+3.9%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Floryn+3.1%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/natalia.webp)Natalia+2.4%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/alpha.webp)Alpha+2.2%](https://boostmlbb.ru/en/heroes/alpha.html)
+-   [![](/images/heroes/alpha.webp)Alpha+2.3%](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ## Gatotkaca skins
 
-[![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Nutcracker MonarchExceptional · 2024](https://boostmlbb.ru/en/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Tide PreserverDeluxe · 2024](https://boostmlbb.ru/en/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)SparkCommon · 2019](https://boostmlbb.ru/en/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)SentinelExquisite · 2018](https://boostmlbb.ru/en/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Arhat KingCommon · 2018](https://boostmlbb.ru/en/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Mighty GuardianCommon · 2017](https://boostmlbb.ru/en/skins/gatotkaca/mighty-guardian.html)[![](/images/skins/cards/gatotkaca/solar-spark.webp)Solar Spark](https://boostmlbb.ru/en/skins/gatotkaca/solar-spark.html)
+[![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Nutcracker MonarchExceptional · 2024](https://boostmlbb.ru/en/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Tide PreserverDeluxe · 2024](https://boostmlbb.ru/en/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)SparkCommon · 2019](https://boostmlbb.ru/en/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)SentinelExquisite · 2018](https://boostmlbb.ru/en/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Arhat KingCommon · 2018](https://boostmlbb.ru/en/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Mighty GuardianCommon · 2017](https://boostmlbb.ru/en/skins/gatotkaca/mighty-guardian.html)
 
-[All 7 Gatotkaca skins: prices and how to get them](https://boostmlbb.ru/en/skins/gatotkaca.html)
+[All 6 Gatotkaca skins: prices and how to get them](https://boostmlbb.ru/en/skins/gatotkaca.html)
 
 ## Gatotkaca story
 
@@ -340,7 +340,7 @@ Gatotkaca, the Knight of Pringgadani, is a symbol of bravery and devotion. Based
 
 Who counters Gatotkaca in MLBB?
 
-Over the last 30 days the toughest opponents are Odette, Miya, Saber, Alucard and Argus.
+Over the last 30 days the toughest opponents are Odette, Miya, Saber, Alucard and Freya.
 
 How do you play Gatotkaca?
 
@@ -348,7 +348,7 @@ Level "Blast Iron Fist" first and take the ultimate whenever it is available. St
 
 What is Gatotkaca’s win rate right now?
 
-48.41% at Mythical Glory over the last 7 days and 44.93% across all ranks over 30 days, as of 27 December 2026.
+46.98% at Mythical Glory over the last 7 days and 44.87% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Gatotkaca play?
 
@@ -356,11 +356,11 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Gatotkaca strong in the current meta?
 
-Tier C, #44 of 134 heroes and #11 among tanks. In weighted tournament drafts Gatotkaca is picked or banned in 15.2% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.1%) and wins 48.4%.
+Tier B, #42 of 134 heroes and #10 among tanks. In weighted tournament drafts Gatotkaca is picked or banned in 15.5% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.1%) and wins 47.0%.
 
 What is the best build for Gatotkaca?
 
-A full build: Tough Boots, Thunder Belt, Dominance Ice, Oracle, Antique Cuirass and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Queen's Wings first win 56.83% of matches.
+A full build: Tough Boots, Thunder Belt, Dominance Ice, Oracle, Antique Cuirass and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Thunder Belt, Dominance Ice and Queen's Wings first win 56.38% of matches.
 
 When was Gatotkaca last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Benedetta MLBB guide: build, combos and counters | MLBB Boost"
-description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 52.65% win rate, tier D."
+description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 52.01% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/benedetta.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-52.6%
+52.0%
 
 Pick rate
 
-0.8%
+0.7%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#70**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#71**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#20**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#15**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **53.5%**![](/images/ranks/Epic.webp)Epic
 2.  **52.2%**![](/images/ranks/Legend.webp)Legend
-3.  **51.8%**![](/images/ranks/Mythic.webp)Mythic
+3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Benedetta[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## Benedetta build
 
@@ -351,10 +351,10 @@ When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.5%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Alice+2.6%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/thamuz.webp)Thamuz+2.3%](https://boostmlbb.ru/en/heroes/thamuz.html)
 -   [![](/images/heroes/julian.webp)Julian+1.7%](https://boostmlbb.ru/en/heroes/julian.html)
--   [![](/images/heroes/sun.webp)Sun+1.5%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/sun.webp)Sun+1.6%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Benedetta skins
 
@@ -416,7 +416,7 @@ Level "Phantom Slash" first and take the ultimate whenever it is available. Stro
 
 What is Benedetta’s win rate right now?
 
-52.65% at Mythical Glory over the last 7 days and 52.08% across all ranks over 30 days, as of 27 December 2026.
+52.01% at Mythical Glory over the last 7 days and 52.09% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Benedetta play?
 
@@ -424,11 +424,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Benedetta strong in the current meta?
 
-Tier D, #70 of 134 heroes and #20 among fighters. In weighted tournament drafts Benedetta is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 0.7%) and wins 52.6%.
+Tier D, #71 of 134 heroes and #20 among fighters. In weighted tournament drafts Benedetta is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 0.7%) and wins 52.0%.
 
 What is the best build for Benedetta?
 
-A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Malefic Roar, Blade of Despair and Sea Halberd, the Fighter emblem with Thrill, Festival of Blood and Lethal Ignition and Petrify. Ranked players who build Blade of the Heptaseas, Hunter Strike, Malefic Roar and Sea Halberd first win 52.19% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Hunter Strike, Malefic Roar, Blade of Despair and Sea Halberd, the Fighter emblem with Thrill, Festival of Blood and Lethal Ignition and Petrify. Ranked players who build Blade of the Heptaseas, Hunter Strike, Malefic Roar and Sea Halberd first win 52.25% of matches.
 
 When was Benedetta last changed?
 

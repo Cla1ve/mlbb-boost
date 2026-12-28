@@ -1,6 +1,6 @@
 ---
 title: "Edith MLBB guide: build, combos and counters | MLBB Boost"
-description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 49.14% win rate, tier D."
+description: "Edith in Mobile Legends: ranked build, skill combos, how to play and who counters Edith. Tank and marksman, 49.70% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/edith.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.1%
+49.7%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#71**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#69**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#16**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#15**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **54.5%**![](/images/ranks/Epic.webp)Epic
 2.  **53.5%**![](/images/ranks/Legend.webp)Legend
-3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **53.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -366,9 +366,9 @@ Slightly increased the hero's mid-to-late game mobility.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+1.7%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/estes.webp)Estes+1.6%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.9%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/estes.webp)Estes+1.7%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/saber.webp)Saber+1.4%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Edith skins
@@ -469,7 +469,7 @@ Level "Earth Shatter" first and take the ultimate whenever it is available. Stro
 
 What is Edith’s win rate right now?
 
-49.14% at Mythical Glory over the last 7 days and 53.25% across all ranks over 30 days, as of 27 December 2026.
+49.70% at Mythical Glory over the last 7 days and 53.25% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Edith play?
 
@@ -477,11 +477,11 @@ Tank and marksman, played in the EXP Lane.
 
 Is Edith strong in the current meta?
 
-Tier D, #71 of 134 heroes and #16 among tanks. In weighted tournament drafts Edith is picked or banned in 5.4% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 49.1%.
+Tier D, #69 of 134 heroes and #15 among tanks. In weighted tournament drafts Edith is picked or banned in 5.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 49.7%.
 
 What is the best build for Edith?
 
-A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Queen's Wings, the Fighter emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Feather of Heaven and Radiant Armor first win 59.64% of matches.
+A full build: Tough Boots, Dominance Ice, Radiant Armor, Feather of Heaven, Concentrated Energy and Queen's Wings, the Fighter emblem with Swift, Festival of Blood and Killing Spree and Inspire. Ranked players who build Dominance Ice, Feather of Heaven and Radiant Armor first win 59.39% of matches.
 
 When was Edith last changed?
 

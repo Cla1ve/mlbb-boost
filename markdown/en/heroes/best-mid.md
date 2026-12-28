@@ -1,6 +1,6 @@
 ---
 title: "Best MLBB mid laners: ranking for December 2026 | MLBB Boost"
-description: "Ranking of mid laners in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Xavier, Valir and Selena lead."
+description: "Ranking of mid laners in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Xavier, Valir and Lylia lead."
 canonical: https://boostmlbb.ru/en/heroes/best-mid.html
 language: en
 ---
@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Xavier, Valir and Selena lead the mid laners right now. Xavier wins 51.6% of Mythical Glory games over 7 days and is banned in 10.4% of them. The list has 31 heroes, 7 of them in tier S or A.
+Xavier, Valir and Lylia lead the mid laners right now. Xavier wins 51.5% of Mythical Glory games over 7 days and is banned in 10.1% of them. The list has 31 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-51.6%
+51.5%
 
 Pick rate
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-10.4%
+10.1%
 
 [
 
@@ -81,7 +81,7 @@ A
 
 Win rate
 
-49.6%
+50.0%
 
 Pick rate
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-4.6%
+4.5%
 
 [
 
@@ -125,59 +125,59 @@ Common
 
 Flicker
 
-[![](/images/heroes/art/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html)
+[![](/images/heroes/art/lylia.webp)](https://boostmlbb.ru/en/heroes/lylia.html)
 
 3
 
-### [Selena](https://boostmlbb.ru/en/heroes/selena.html)
+### [Lylia](https://boostmlbb.ru/en/heroes/lylia.html)
 
 A
 
 Win rate
 
-53.3%
+45.7%
 
 Pick rate
 
-1.5%
+0.4%
 
 Ban rate
 
-2.5%
+0.1%
 
 [
 
-![](/images/mlbb/items/3106.webp)
+![](/images/mlbb/items/2106.webp)
 
-Starlium Scythe
-
-
-
-](https://boostmlbb.ru/en/items/starlium-scythe.html)[
-
-![](/images/mlbb/items/3110.webp)
-
-Lightning Truncheon
+Enchanted Talisman
 
 
 
-](https://boostmlbb.ru/en/items/lightning-truncheon.html)[
+](https://boostmlbb.ru/en/items/enchanted-talisman.html)[
 
-![](/images/mlbb/items/3101.webp)
+![](/images/mlbb/items/3105.webp)
 
-Divine Glaive
+Glowing Wand
 
 
 
-](https://boostmlbb.ru/en/items/divine-glaive.html)
+](https://boostmlbb.ru/en/items/glowing-wand.html)[
+
+![](/images/mlbb/items/2112.webp)
+
+Wishing Lantern
+
+
+
+](https://boostmlbb.ru/en/items/wishing-lantern.html)
 
 ![](/images/mlbb/emblems/20006.webp)
 
 Mage
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20140.webp)
 
-Flicker
+Flameshot
 
 ## All mid laners ranked
 
@@ -203,11 +203,11 @@ Pro
 
 S
 
-51.6%
+51.5%
 
 3.8%
 
-10.4%
+10.1%
 
 61.4%
 
@@ -217,41 +217,41 @@ S
 
 A
 
-49.6%
+50.0%
 
 0.9%
 
-4.6%
+4.5%
 
-54.8%
+56.5%
 
 3
-
-[![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
-
-A
-
-53.3%
-
-1.5%
-
-2.5%
-
-43.8%
-
-4
 
 [![](/images/heroes/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)
 
 A
 
-45.6%
+45.7%
 
 0.4%
 
 0.1%
 
-46.0%
+46.3%
+
+4
+
+[![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
+
+A
+
+52.7%
+
+1.4%
+
+2.2%
+
+42.2%
 
 5
 
@@ -259,13 +259,13 @@ A
 
 A
 
-52.3%
+52.2%
 
 1.7%
 
-3.5%
+3.4%
 
-30.5%
+32.5%
 
 6
 
@@ -277,9 +277,9 @@ A
 
 0.8%
 
-1.6%
+1.4%
 
-34.1%
+34.5%
 
 7
 
@@ -287,13 +287,13 @@ A
 
 A
 
-49.4%
+48.8%
 
 0.5%
 
 0.2%
 
-35.1%
+34.1%
 
 8
 
@@ -303,11 +303,11 @@ B
 
 53.7%
 
-1.5%
+1.4%
 
-9.3%
+9.1%
 
-17.0%
+17.2%
 
 9
 
@@ -315,13 +315,13 @@ B
 
 B
 
-48.7%
+49.1%
 
 0.8%
 
-3.8%
+4.2%
 
-17.2%
+16.0%
 
 10
 
@@ -329,13 +329,13 @@ B
 
 B
 
-51.9%
+52.6%
 
 0.7%
 
-43.1%
+42.5%
 
-3.2%
+2.9%
 
 11
 
@@ -343,15 +343,29 @@ B
 
 B
 
-50.9%
+50.8%
 
 1.5%
 
-37.7%
+37.2%
 
 —
 
 12
+
+[![](/images/heroes/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
+
+C
+
+47.5%
+
+0.8%
+
+0.3%
+
+11.7%
+
+13
 
 [![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
@@ -363,35 +377,21 @@ C
 
 0.3%
 
-14.5%
+13.4%
 
-13
+14
 
 [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 C
 
-52.4%
+52.8%
 
 0.2%
 
 0.0%
 
-13.0%
-
-14
-
-[![](/images/heroes/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
-
-C
-
-47.4%
-
-0.8%
-
-0.3%
-
-10.4%
+12.8%
 
 15
 
@@ -399,9 +399,9 @@ C
 
 C
 
-43.2%
+44.1%
 
-0.9%
+1.0%
 
 0.3%
 
@@ -413,13 +413,13 @@ C
 
 C
 
-49.7%
+49.8%
 
 0.2%
 
 0.0%
 
-9.1%
+8.5%
 
 17
 
@@ -427,11 +427,11 @@ C
 
 C
 
-52.9%
+52.5%
 
-1.6%
+1.5%
 
-2.0%
+1.8%
 
 —
 
@@ -443,7 +443,7 @@ D
 
 52.2%
 
-1.3%
+1.4%
 
 1.9%
 
@@ -455,7 +455,7 @@ D
 
 D
 
-55.2%
+54.9%
 
 0.6%
 
@@ -469,13 +469,13 @@ D
 
 D
 
-48.2%
+48.5%
 
 0.6%
 
 0.1%
 
-1.4%
+1.3%
 
 21
 
@@ -483,7 +483,7 @@ D
 
 D
 
-49.8%
+49.4%
 
 0.9%
 
@@ -497,13 +497,13 @@ D
 
 D
 
-46.9%
+46.7%
 
 0.1%
 
 0.0%
 
-0.6%
+1.3%
 
 23
 
@@ -511,7 +511,7 @@ D
 
 D
 
-49.8%
+50.1%
 
 0.3%
 
@@ -539,7 +539,7 @@ D
 
 D
 
-45.9%
+46.8%
 
 0.1%
 
@@ -553,7 +553,7 @@ D
 
 D
 
-48.6%
+48.3%
 
 0.1%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-45.8%
+46.6%
 
 0.1%
 
@@ -581,9 +581,9 @@ D
 
 D
 
-39.1%
+40.4%
 
-0.2%
+0.3%
 
 0.0%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-44.0%
+44.7%
 
 0.3%
 
@@ -609,7 +609,7 @@ D
 
 D
 
-43.0%
+42.9%
 
 0.1%
 
@@ -623,7 +623,7 @@ D
 
 D
 
-38.4%
+38.7%
 
 0.2%
 
@@ -634,33 +634,33 @@ D
 ## What they build most
 
 -   [![](/images/mlbb/items/3105.webp)Glowing Wand23 of 31](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [![](/images/mlbb/items/3101.webp)Divine Glaive16 of 31](https://boostmlbb.ru/en/items/divine-glaive.html)
+-   [![](/images/mlbb/items/3101.webp)Divine Glaive15 of 31](https://boostmlbb.ru/en/items/divine-glaive.html)
 -   [![](/images/mlbb/items/2106.webp)Enchanted Talisman8 of 31](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 -   [![](/images/mlbb/items/3110.webp)Lightning Truncheon8 of 31](https://boostmlbb.ru/en/items/lightning-truncheon.html)
 -   [![](/images/mlbb/items/2014.webp)Sky Piercer7 of 31](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [![](/images/mlbb/items/2112.webp)Wishing Lantern6 of 31](https://boostmlbb.ru/en/items/wishing-lantern.html)
+-   [![](/images/mlbb/items/3111.webp)Genius Wand7 of 31](https://boostmlbb.ru/en/items/genius-wand.html)
 
-The three core items of every hero’s most common build. Spell: Flicker on 21 and Flameshot on 5. Mage on 17, Assassin on 8.
+The three core items of every hero’s most common build. Spell: Flicker on 21 and Flameshot on 5. Mage on 18, Assassin on 7.
 
 ## Who to pick solo
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/rafaela.webp)Rafaela54.7%](https://boostmlbb.ru/en/heroes/rafaela.html)
+1.  [![](/images/heroes/rafaela.webp)Rafaela54.8%](https://boostmlbb.ru/en/heroes/rafaela.html)
 2.  [![](/images/heroes/valir.webp)Valir53.6%](https://boostmlbb.ru/en/heroes/valir.html)
-3.  [![](/images/heroes/zhask.webp)Zhask52.8%](https://boostmlbb.ru/en/heroes/zhask.html)
+3.  [![](/images/heroes/zhask.webp)Zhask52.7%](https://boostmlbb.ru/en/heroes/zhask.html)
 4.  [![](/images/heroes/xavier.webp)Xavier52.6%](https://boostmlbb.ru/en/heroes/xavier.html)
 5.  [![](/images/heroes/gord.webp)Gord52.3%](https://boostmlbb.ru/en/heroes/gord.html)
-6.  [![](/images/heroes/lunox.webp)Lunox52.0%](https://boostmlbb.ru/en/heroes/lunox.html)
+6.  [![](/images/heroes/lunox.webp)Lunox52.1%](https://boostmlbb.ru/en/heroes/lunox.html)
 
 ## Who beats mid laners
 
 How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/lolita.webp)Lolita12 of 31](https://boostmlbb.ru/en/heroes/lolita.html)
-2.  [![](/images/heroes/alice.webp)Alice6 of 31](https://boostmlbb.ru/en/heroes/alice.html)
-3.  [![](/images/heroes/natalia.webp)Natalia6 of 31](https://boostmlbb.ru/en/heroes/natalia.html)
-4.  [![](/images/heroes/x-borg.webp)X.Borg6 of 31](https://boostmlbb.ru/en/heroes/x-borg.html)
+2.  [![](/images/heroes/x-borg.webp)X.Borg7 of 31](https://boostmlbb.ru/en/heroes/x-borg.html)
+3.  [![](/images/heroes/alice.webp)Alice6 of 31](https://boostmlbb.ru/en/heroes/alice.html)
+4.  [![](/images/heroes/natalia.webp)Natalia6 of 31](https://boostmlbb.ru/en/heroes/natalia.html)
 5.  [![](/images/heroes/chip.webp)Chip5 of 31](https://boostmlbb.ru/en/heroes/chip.html)
 6.  [![](/images/heroes/odette.webp)Odette5 of 31](https://boostmlbb.ru/en/heroes/odette.html)
 
@@ -668,7 +668,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mid laner in MLBB right now?
 
-Xavier: tier S, 51.6% win rate, banned in 10.4% of Mythical Glory games over 7 days. Valir and Selena follow. Data as of 27 December 2026.
+Xavier: tier S, 51.5% win rate, banned in 10.1% of Mythical Glory games over 7 days. Valir and Lylia follow. Data as of 27 December 2026.
 
 Which of the mid laners should a beginner pick?
 
@@ -676,7 +676,7 @@ Dori, Zetian and Vale are the easiest to play: their difficulty on the in-game h
 
 Which mid laners get banned most?
 
-Estes (43.1%), Dori (37.7%) and Xavier (10.4%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Estes (42.5%), Dori (37.2%) and Xavier (10.1%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mid laners are there in Mobile Legends?
 
@@ -684,4 +684,4 @@ How many mid laners are there in Mobile Legends?
 
 Which items do mid laners build most often?
 
-The most common builds most often include Glowing Wand (23 of 31), Divine Glaive (16 of 31) and Enchanted Talisman (8 of 31). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Glowing Wand (23 of 31), Divine Glaive (15 of 31) and Enchanted Talisman (8 of 31). Every hero’s full build is on its page, in the Build tab.

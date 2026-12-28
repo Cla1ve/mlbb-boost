@@ -1,6 +1,6 @@
 ---
 title: "Алдос MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 54,18% побед, тир D."
+description: "Алдос, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алдоса. Боец, 54,20% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aldous.html
 language: ru
 ---
@@ -21,7 +21,7 @@ D
 
 Выбор
 
-0,4%
+0,5%
 
 Баны
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№85**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№24**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№25**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ D
 
 1.  **53,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **53,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 ## Сборка на Алдоса
 
@@ -379,10 +379,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/alice.webp)Алиса+2,5%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,6%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+2,0%](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил+2,0%](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг+1,9%](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/gloo.webp)Глу+1,7%](https://boostmlbb.ru/heroes/gloo.html)
+-   [![](/images/heroes/gloo.webp)Глу+1,6%](https://boostmlbb.ru/heroes/gloo.html)
 
 ## Скины Алдоса
 
@@ -418,7 +418,7 @@ D
 
 Какой процент побед у Алдоса сейчас?
 
-54,18% в Мифической славе за последние 7 дней и 52,98% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+54,20% в Мифической славе за последние 7 дней и 52,97% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Алдоса?
 
@@ -426,11 +426,11 @@ D
 
 Стоит ли брать Алдоса в текущей мете?
 
-Тир D, 85-е место из 134 героев и 24-е среди бойцов. По взвешенной статистике турниров Алдоса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,7% матчей (бан 0,3%) и выигрывает 54,2%.
+Тир D, 85-е место из 134 героев и 25-е среди бойцов. По взвешенной статистике турниров Алдоса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,9% матчей (бан 0,3%) и выигрывает 54,2%.
 
 Какая сборка на Алдоса лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Бесконечная битва», «Золотой метеор», «Злобный рык» и «Бессмертие»; эмблема убийцы с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Бесконечная битва» и «Злобный рык» выигрывают 57,95% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Бесконечная битва», «Золотой метеор», «Злобный рык» и «Бессмертие»; эмблема убийцы с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Бесконечная битва» и «Злобный рык» выигрывают 57,99% матчей.
 
 Когда последний раз меняли Алдоса?
 

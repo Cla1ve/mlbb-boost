@@ -1,6 +1,6 @@
 ---
 title: "Eudora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 48.66% win rate, tier B."
+description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 49.06% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/eudora.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.7%
+49.1%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-3.8%
+4.2%
 
 Mythical Glory, 7 days
 
@@ -62,15 +62,15 @@ Mythical Glory, 7 days
 
 1.  **50.3%**![](/images/ranks/Epic.webp)Epic
 2.  **49.6%**![](/images/ranks/Legend.webp)Legend
-3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Eudora[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
 
 ## Eudora build
 
@@ -390,7 +390,7 @@ A mentor of the Magic Academy who excels at mastering thunder power. For the Eud
 
 ### Who counters Eudora
 
-[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
+[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 
 ### Who Eudora counters
 
@@ -400,10 +400,10 @@ A mentor of the Magic Academy who excels at mastering thunder power. For the Eud
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.8%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+1.8%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.6%](https://boostmlbb.ru/en/heroes/rafaela.html)
--   [![](/images/heroes/harley.webp)Harley+1.6%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.7%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.6%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
 
 ## Eudora skins
 
@@ -455,7 +455,7 @@ Eudora cut her long hair, which she had been growing for many years, and raised 
 
 Who counters Eudora in MLBB?
 
-Over the last 30 days the toughest opponents are Helcurt, Natalia, Floryn, Zilong and Irithel.
+Over the last 30 days the toughest opponents are Helcurt, Floryn, Natalia, Zilong and Irithel.
 
 How do you play Eudora?
 
@@ -463,7 +463,7 @@ Level "Forked Lightning" first and take the ultimate whenever it is available. E
 
 What is Eudora’s win rate right now?
 
-48.66% at Mythical Glory over the last 7 days and 50.22% across all ranks over 30 days, as of 27 December 2026.
+49.06% at Mythical Glory over the last 7 days and 50.20% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Eudora play?
 
@@ -471,11 +471,11 @@ Mage, played in the Mid Lane.
 
 Is Eudora strong in the current meta?
 
-Tier B, #38 of 134 heroes and #11 among mages. In weighted tournament drafts Eudora is picked or banned in 17.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.7% of matches (banned in 3.8%) and wins 48.7%.
+Tier B, #38 of 134 heroes and #11 among mages. In weighted tournament drafts Eudora is picked or banned in 16.0% of them; at Mythical Glory over 7 days the hero is in the draft of 12.3% of matches (banned in 4.2%) and wins 49.1%.
 
 What is the best build for Eudora?
 
-A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Divine Glaive, Blood Wings and Glowing Wand, the Assassin emblem with Rupture, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Glowing Wand and Blood Wings first win 55.94% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Divine Glaive, Blood Wings and Glowing Wand, the Assassin emblem with Rupture, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Glowing Wand and Blood Wings first win 55.76% of matches.
 
 When was Eudora last changed?
 

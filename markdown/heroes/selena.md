@@ -1,6 +1,6 @@
 ---
 title: "Селена MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Селена, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Селену. Убийца и маг, 53,29% побед, тир A."
+description: "Селена, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Селену. Убийца и маг, 52,67% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/selena.html
 language: ru
 ---
@@ -17,22 +17,22 @@ A
 
 Победы
 
-53,3%
+52,7%
 
 Выбор
 
-1,5%
+1,4%
 
 Баны
 
-2,5%
+2,2%
 
 Мифическая слава, 7 дней
 
--   [**№18**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№4**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№19**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№5**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№3**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№3**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№4**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,10 +61,10 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **50,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Селену[Все контрпики](https://boostmlbb.ru/#draft)
@@ -348,10 +348,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+1,6%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+1,6%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+1,3%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/harley.webp)Харли+1,3%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,5%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,4%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,2%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/harley.webp)Харли+1,2%](https://boostmlbb.ru/heroes/harley.html)
 
 ## Скины Селены
 
@@ -385,7 +385,7 @@ A
 
 Какой процент побед у Селены сейчас?
 
-53,29% в Мифической славе за последние 7 дней и 49,24% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+52,67% в Мифической славе за последние 7 дней и 49,31% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Селены?
 
@@ -393,11 +393,11 @@ A
 
 Стоит ли брать Селену в текущей мете?
 
-Тир A, 18-е место из 134 героев и 3-е среди убийц. По взвешенной статистике турниров Селену берут или банят в 43,8% игр; в Мифической славе за 7 дней герой попадает в драфт 17,3% матчей (бан 2,5%) и выигрывает 53,3%.
+Тир A, 19-е место из 134 героев и 3-е среди убийц. По взвешенной статистике турниров Селену берут или банят в 42,2% игр; в Мифической славе за 7 дней герой попадает в драфт 16,6% матчей (бан 2,2%) и выигрывает 52,7%.
 
 Какая сборка на Селену лучшая?
 
-Полная сборка: «Магические ботинки», «Жезл молний», «Фонарь желаний», «Пылающий жезл», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Старлиумовая коса», «Жезл молний» и «Божественный меч» выигрывают 57,06% матчей.
+Полная сборка: «Магические ботинки», «Жезл молний», «Фонарь желаний», «Пылающий жезл», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Старлиумовая коса», «Жезл молний» и «Божественный меч» выигрывают 56,60% матчей.
 
 Когда последний раз меняли Селену?
 

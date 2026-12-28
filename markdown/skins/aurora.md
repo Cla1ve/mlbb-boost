@@ -1,5 +1,5 @@
 ---
-title: "Скины Авроры MLBB: все 7 скинов, цены и как получить | MLBB Boost"
+title: "Скины Авроры MLBB: все 6 скинов, цены и как получить | MLBB Boost"
 description: "Все скины Авроры (Aurora) в Mobile Legends: Вуаль небожителей (Veil of the Celestials), Кула Даймонд (Kula Diamond), Водолей (Aquarius) и другие. Класс, цена в алмазах, дата выхода и как получить каждый облик."
 canonical: https://boostmlbb.ru/skins/aurora.html
 language: ru
@@ -15,7 +15,7 @@ language: ru
 
 Скинов
 
-7
+6
 
 Можно купить
 
@@ -29,15 +29,13 @@ language: ru
 
 ## Все скины
 
-ВсеГрандиозныйИзысканныйДелюксИсключительныйОбычный
-
-[![](/images/skins/cards/aurora/veil-of-the-celestials.webp)Вуаль небожи­телейИзысканный · 2025](https://boostmlbb.ru/skins/aurora/veil-of-the-celestials.html)[![](/images/skins/cards/aurora/kula-diamond.webp)Кула ДаймондГрандиозный · 2019](https://boostmlbb.ru/skins/aurora/kula-diamond.html)[![](/images/skins/cards/aurora/aquarius.webp)ВодолейДелюкс · 2019](https://boostmlbb.ru/skins/aurora/aquarius.html)[![](/images/skins/cards/aurora/foxy-lady.webp)Лисья ледиИсключительный · 2018](https://boostmlbb.ru/skins/aurora/foxy-lady.html)[![](/images/skins/cards/aurora/heartbreak-empress.webp)Импе­ратрица разбитых сердецИсключительный · 2017](https://boostmlbb.ru/skins/aurora/heartbreak-empress.html)[![](/images/skins/cards/aurora/nature-s-throne.webp)Трон природыОбычный · 2017](https://boostmlbb.ru/skins/aurora/nature-s-throne.html)[![](/images/skins/cards/aurora/candle-s-vigil.webp)Бдение свечи](https://boostmlbb.ru/skins/aurora/candle-s-vigil.html)
+[![](/images/skins/cards/aurora/veil-of-the-celestials.webp)Вуаль небожи­телейИзысканный · 2025](https://boostmlbb.ru/skins/aurora/veil-of-the-celestials.html)[![](/images/skins/cards/aurora/kula-diamond.webp)Кула ДаймондГрандиозный · 2019](https://boostmlbb.ru/skins/aurora/kula-diamond.html)[![](/images/skins/cards/aurora/aquarius.webp)ВодолейДелюкс · 2019](https://boostmlbb.ru/skins/aurora/aquarius.html)[![](/images/skins/cards/aurora/foxy-lady.webp)Лисья ледиИсключительный · 2018](https://boostmlbb.ru/skins/aurora/foxy-lady.html)[![](/images/skins/cards/aurora/heartbreak-empress.webp)Импе­ратрица разбитых сердецИсключительный · 2017](https://boostmlbb.ru/skins/aurora/heartbreak-empress.html)[![](/images/skins/cards/aurora/nature-s-throne.webp)Трон природыОбычный · 2017](https://boostmlbb.ru/skins/aurora/nature-s-throne.html)
 
 ## Частые вопросы
 
 Сколько скинов у Авроры?
 
-7 скинов без стандартного облика. Последний — «Вуаль небожителей» (Veil of the Celestials), 3 января 2025.
+6 скинов без стандартного облика. Последний — «Вуаль небожителей» (Veil of the Celestials), 3 января 2025.
 
 Какие скины Авроры можно купить сейчас?
 

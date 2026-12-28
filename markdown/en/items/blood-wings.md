@@ -42,15 +42,14 @@ Parts cost 1,640, assembly adds 460 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/selena.webp)Selena56.1%](https://boostmlbb.ru/en/heroes/selena.html#build)
--   [![](/images/heroes/valentina.webp)Valentina51.9%](https://boostmlbb.ru/en/heroes/valentina.html#build)
--   [![](/images/heroes/mathilda.webp)Mathilda54.4%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
--   [![](/images/heroes/eudora.webp)Eudora55.9%](https://boostmlbb.ru/en/heroes/eudora.html#build)
--   [![](/images/heroes/pharsa.webp)Pharsa52.5%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
--   [![](/images/heroes/faramis.webp)Faramis58.1%](https://boostmlbb.ru/en/heroes/faramis.html#build)
--   [![](/images/heroes/vale.webp)Vale53.4%](https://boostmlbb.ru/en/heroes/vale.html#build)
--   [![](/images/heroes/aurora.webp)Aurora54.4%](https://boostmlbb.ru/en/heroes/aurora.html#build)
--   [![](/images/heroes/nana.webp)Nana51.3%](https://boostmlbb.ru/en/heroes/nana.html#build)
+-   [![](/images/heroes/valentina.webp)Valentina51.7%](https://boostmlbb.ru/en/heroes/valentina.html#build)
+-   [![](/images/heroes/mathilda.webp)Mathilda54.8%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/eudora.webp)Eudora55.8%](https://boostmlbb.ru/en/heroes/eudora.html#build)
+-   [![](/images/heroes/pharsa.webp)Pharsa52.3%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
+-   [![](/images/heroes/faramis.webp)Faramis58.2%](https://boostmlbb.ru/en/heroes/faramis.html#build)
+-   [![](/images/heroes/vale.webp)Vale53.3%](https://boostmlbb.ru/en/heroes/vale.html#build)
+-   [![](/images/heroes/aurora.webp)Aurora54.3%](https://boostmlbb.ru/en/heroes/aurora.html#build)
+-   [![](/images/heroes/nana.webp)Nana51.0%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
 ## Story
 
@@ -76,4 +75,4 @@ What does Blood Wings give?
 
 Which heroes build Blood Wings?
 
-It is in the popular ranked builds of 9 heroes, among them Selena, Valentina, Mathilda, Eudora, Pharsa and Faramis.
+It is in the popular ranked builds of 8 heroes, among them Valentina, Mathilda, Eudora, Pharsa, Faramis and Vale.

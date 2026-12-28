@@ -1,6 +1,6 @@
 ---
 title: "Tigreal MLBB guide: build, combos and counters | MLBB Boost"
-description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 43.88% win rate, tier D."
+description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 43.87% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/tigreal.html
 language: en
 ---
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-0.7%
+0.8%
 
 Mythical Glory, 7 days
 
--   [**#116**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#24**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#34**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#112**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#32**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **46.0%**![](/images/ranks/Epic.webp)Epic
 2.  **44.1%**![](/images/ranks/Legend.webp)Legend
-3.  **45.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **44.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
--   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## Tigreal build
 
@@ -310,7 +310,7 @@ Slightly increased the hero's ability to secure kills and Ultimate damage.
 
 ### Who counters Tigreal
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ### Who Tigreal counters
 
@@ -320,9 +320,9 @@ Slightly increased the hero's ability to secure kills and Ultimate damage.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+5.4%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.5%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/floryn.webp)Floryn+5.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.7%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/alucard.webp)Alucard+2.1%](https://boostmlbb.ru/en/heroes/alucard.html)
 
 ## Tigreal skins
@@ -361,7 +361,7 @@ After that, Tigreal returned to Moniyan, returned to the Knights of Light, and b
 
 Who counters Tigreal in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Franco, Zilong, Alucard and Lesley.
+Over the last 30 days the toughest opponents are Estes, Franco, Zilong, Alucard and Kalea.
 
 How do you play Tigreal?
 
@@ -369,7 +369,7 @@ Level "Attack Wave" first and take the ultimate whenever it is available. Strong
 
 What is Tigreal’s win rate right now?
 
-43.88% at Mythical Glory over the last 7 days and 45.15% across all ranks over 30 days, as of 27 December 2026.
+43.87% at Mythical Glory over the last 7 days and 45.12% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Tigreal play?
 
@@ -377,11 +377,11 @@ Tank, played on roam.
 
 Is Tigreal strong in the current meta?
 
-Tier D, #116 of 134 heroes and #24 among tanks. In weighted tournament drafts Tigreal is picked or banned in 1.9% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.7%) and wins 43.9%.
+Tier D, #112 of 134 heroes and #23 among tanks. In weighted tournament drafts Tigreal is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.8%) and wins 43.9%.
 
 What is the best build for Tigreal?
 
-A full build: Tough Boots, Dominance Ice, Antique Cuirass, Athena's Shield, Chastise Pauldron and Immortality, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Athena's Shield first win 47.46% of matches.
+A full build: Tough Boots, Dominance Ice, Antique Cuirass, Athena's Shield, Chastise Pauldron and Immortality, the Tank emblem with Agility, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Fleeting Time, Dominance Ice and Athena's Shield first win 47.19% of matches.
 
 When was Tigreal last changed?
 

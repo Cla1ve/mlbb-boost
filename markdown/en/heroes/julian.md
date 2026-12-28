@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 44.30% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 43.87% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.3%
+43.9%
 
 Pick rate
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **49.4%**![](/images/ranks/Epic.webp)Epic
 2.  **49.1%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -77,14 +77,14 @@ Mythical Glory, 7 days
 
 ### Best teammates for Julian
 
--   [![](/images/heroes/johnson.webp)Johnson+1.8%](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.8%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.8%](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta+1.7%](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/atlas.webp)Atlas+1.7%](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Julian build
 
@@ -326,16 +326,16 @@ Julian has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/johnson.webp)Johnson+1.8%](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.8%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.8%](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta+1.7%](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/atlas.webp)Atlas+1.7%](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ## Julian skins
 
-[![](/images/skins/cards/julian/meowkin-tracker.webp)Meowkin TrackerDeluxe · 2025](https://boostmlbb.ru/en/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/julian/kurapika.webp)KurapikaGrand · 2025](https://boostmlbb.ru/en/skins/julian/kurapika.html)[![](/images/skins/cards/julian/megumi-fushiguro.webp)Megumi FushiguroGrand · 2023](https://boostmlbb.ru/en/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/julian/silent-edge.webp)Silent EdgeCommon · 2022](https://boostmlbb.ru/en/skins/julian/silent-edge.html)[![](/images/skins/cards/julian/itachi-uchiha.webp)Itachi Uchiha](https://boostmlbb.ru/en/skins/julian/itachi-uchiha.html)
+[![](/images/skins/cards/julian/meowkin-tracker.webp)Meowkin TrackerDeluxe · 2025](https://boostmlbb.ru/en/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/julian/kurapika.webp)KurapikaGrand · 2025](https://boostmlbb.ru/en/skins/julian/kurapika.html)[![](/images/skins/cards/julian/megumi-fushiguro.webp)Megumi FushiguroGrand · 2023](https://boostmlbb.ru/en/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/julian/silent-edge.webp)Silent EdgeCommon · 2022](https://boostmlbb.ru/en/skins/julian/silent-edge.html)
 
-[All 5 Julian skins: prices and how to get them](https://boostmlbb.ru/en/skins/julian.html)
+[All 4 Julian skins: prices and how to get them](https://boostmlbb.ru/en/skins/julian.html)
 
 ## Julian story
 
@@ -449,7 +449,7 @@ Level "Scythe" first and take the ultimate whenever it is available. Even throug
 
 What is Julian’s win rate right now?
 
-44.30% at Mythical Glory over the last 7 days and 49.33% across all ranks over 30 days, as of 27 December 2026.
+43.87% at Mythical Glory over the last 7 days and 49.29% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Julian play?
 
@@ -457,8 +457,8 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Julian strong in the current meta?
 
-Tier D, #125 of 134 heroes and #40 among fighters. In weighted tournament drafts Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.1%) and wins 44.3%.
+Tier D, #125 of 134 heroes and #40 among fighters. In weighted tournament drafts Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.1%) and wins 43.9%.
 
 What is the best build for Julian?
 
-A full build: Tough Boots, Genius Wand, Feather of Heaven, Starlium Scythe, Holy Crystal and Winter Crown, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 51.23% of matches.
+A full build: Tough Boots, Genius Wand, Feather of Heaven, Starlium Scythe, Holy Crystal and Winter Crown, the Mage emblem with Rupture, Bargain Hunter and Lethal Ignition. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 50.95% of matches.

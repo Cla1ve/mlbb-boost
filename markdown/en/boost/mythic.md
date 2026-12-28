@@ -33,7 +33,7 @@ Total**7,750 ₽**
 
 **about 6 h**median Mythic order
 
-**1,464**reviews on Telegram
+**1,469**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -61,7 +61,7 @@ Party
 
 215 ₽
 
-375 ₽
+370 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
@@ -81,7 +81,7 @@ Party
 
 160 ₽
 
-295 ₽
+290 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -140,11 +140,11 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-I
+E
 
 Booster
 
-Izy
+Entropy
 
 Verified booster
 
@@ -154,21 +154,21 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Mythic.webp)Мифик, 18⭐
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 67⭐
 
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 100⭐
 
-👍🏻отлично.советую 👍🏻🤩
+Благодарю за работу, все круто
 
-HeroКалеа
+HeroСан
 
-Time4ч 49м после оплаты
+Time1д 8ч 10м после оплаты
 
-[Calculate · Kalea](https://boostmlbb.ru/en/order.html?type=hero&hero=kalea&hn=Kalea)
+[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
 
-26 December 2026
+28 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2514)
+[Open review](https://t.me/Cla1ve_boost/2521)
 
 V
 
@@ -184,23 +184,23 @@ Client rating
 
 Standard
 
-Start![](/images/ranks/Epic.webp)Эпик I, 1⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 11⭐
 
-Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
 
-Лучший, обращусь ещё
+Беру уже 2 раз буст. Все быстро и качественно! Спасибо
 
-Time1д 34м после оплаты
+Time1д 3ч 38м после оплаты
 
-26 December 2026
+27 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2512)
+[Open review](https://t.me/Cla1ve_boost/2518)
 
-L
+V
 
 Booster
 
-Legit
+VenomSkie.
 
 Verified booster
 
@@ -208,19 +208,19 @@ Verified booster
 
 Client rating
 
-Standard
+In a party
 
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 30⭐
 
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 35⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
 
-Лучший, советую
+надёжный как швейцарские часы 100/100
 
-Time5ч 4м после оплаты
+Time4ч 10м после оплаты
 
-26 December 2026
+27 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2511)
+[Open review](https://t.me/Cla1ve_boost/2517)
 
 ## Price your route
 

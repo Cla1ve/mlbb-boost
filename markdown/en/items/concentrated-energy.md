@@ -46,16 +46,16 @@ Parts cost 1,620, assembly adds 400 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/alice.webp)Alice56.6%](https://boostmlbb.ru/en/heroes/alice.html#build)
--   [![](/images/heroes/harley.webp)Harley43.3%](https://boostmlbb.ru/en/heroes/harley.html#build)
+-   [![](/images/heroes/harley.webp)Harley43.1%](https://boostmlbb.ru/en/heroes/harley.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca52.9%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/kimmy.webp)Kimmy54.8%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca53.7%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
--   [![](/images/heroes/guinevere.webp)Guinevere58.1%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
--   [![](/images/heroes/joy.webp)Joy58.1%](https://boostmlbb.ru/en/heroes/joy.html#build)
+-   [![](/images/heroes/guinevere.webp)Guinevere58.3%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
+-   [![](/images/heroes/joy.webp)Joy57.6%](https://boostmlbb.ru/en/heroes/joy.html#build)
+-   [![](/images/heroes/natan.webp)Natan55.9%](https://boostmlbb.ru/en/heroes/natan.html#build)
+-   [![](/images/heroes/karina.webp)Karina62.8%](https://boostmlbb.ru/en/heroes/karina.html#build)
 -   [![](/images/heroes/cyclops.webp)Cyclops57.7%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
--   [![](/images/heroes/karina.webp)Karina62.6%](https://boostmlbb.ru/en/heroes/karina.html#build)
--   [![](/images/heroes/natan.webp)Natan55.8%](https://boostmlbb.ru/en/heroes/natan.html#build)
--   [![](/images/heroes/silvanna.webp)Silvanna56.7%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
--   [![](/images/heroes/julian.webp)Julian51.2%](https://boostmlbb.ru/en/heroes/julian.html#build)
+-   [![](/images/heroes/silvanna.webp)Silvanna56.5%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
+-   [![](/images/heroes/julian.webp)Julian51.0%](https://boostmlbb.ru/en/heroes/julian.html#build)
 
 ## Patch changes
 
@@ -91,4 +91,4 @@ What does Concentrated Energy give?
 
 Which heroes build Concentrated Energy?
 
-It is in the popular ranked builds of 11 heroes, among them Alice, Harley, Kimmy, Gatotkaca, Guinevere and Joy.
+It is in the popular ranked builds of 11 heroes, among them Alice, Harley, Gatotkaca, Kimmy, Guinevere and Joy.

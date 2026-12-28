@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Bruno, Melissa and Clint lead the marksmen right now. Bruno wins 56.2% of Mythical Glory games over 7 days and is banned in 20.6% of them. The list has 23 heroes, 3 of them in tier S or A.
+Bruno, Melissa and Clint lead the marksmen right now. Bruno wins 56.5% of Mythical Glory games over 7 days and is banned in 20.4% of them. The list has 23 heroes, 3 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,15 +27,15 @@ S
 
 Win rate
 
-56.2%
+56.5%
 
 Pick rate
 
-3.0%
+2.9%
 
 Ban rate
 
-20.6%
+20.4%
 
 [
 
@@ -81,7 +81,7 @@ A
 
 Win rate
 
-57.1%
+56.7%
 
 Pick rate
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-0.7%
+0.6%
 
 [
 
@@ -143,11 +143,11 @@ A
 
 Win rate
 
-49.1%
+49.3%
 
 Pick rate
 
-1.3%
+1.2%
 
 Ban rate
 
@@ -211,13 +211,13 @@ Pro
 
 S
 
-56.2%
+56.5%
 
-3.0%
+2.9%
 
-20.6%
+20.4%
 
-78.2%
+79.7%
 
 2
 
@@ -225,13 +225,13 @@ S
 
 A
 
-57.1%
+56.7%
 
 0.7%
 
-0.7%
+0.6%
 
-51.2%
+50.4%
 
 3
 
@@ -239,13 +239,13 @@ A
 
 A
 
-49.1%
+49.3%
 
-1.3%
+1.2%
 
 0.4%
 
-46.4%
+45.2%
 
 4
 
@@ -259,7 +259,7 @@ B
 
 0.0%
 
-24.5%
+23.5%
 
 5
 
@@ -267,15 +267,29 @@ B
 
 B
 
-48.1%
+47.8%
 
 0.8%
 
 0.3%
 
-19.8%
+19.2%
 
 6
+
+[![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
+
+C
+
+48.3%
+
+1.3%
+
+4.2%
+
+12.9%
+
+7
 
 [![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
@@ -287,63 +301,49 @@ C
 
 0.3%
 
-14.5%
+13.4%
 
-7
+8
 
 [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 
 C
 
-51.4%
+51.1%
 
 2.5%
 
-15.2%
+13.7%
 
-0.0%
-
-8
-
-[![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
-
-C
-
-48.7%
-
-1.3%
-
-4.1%
-
-8.0%
+0.7%
 
 9
-
-[![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
-
-C
-
-51.7%
-
-1.5%
-
-6.8%
-
-2.6%
-
-10
 
 [![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
 
 C
 
-51.3%
+50.9%
 
 1.7%
 
-2.4%
+2.2%
 
-2.6%
+3.1%
+
+10
+
+[![](/images/heroes/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)
+
+C
+
+51.9%
+
+1.4%
+
+6.1%
+
+2.5%
 
 11
 
@@ -351,13 +351,13 @@ C
 
 C
 
-48.8%
+49.0%
 
-1.0%
+1.1%
 
 0.1%
 
-3.8%
+3.5%
 
 12
 
@@ -365,13 +365,13 @@ C
 
 D
 
-49.1%
+49.7%
 
 0.2%
 
 0.1%
 
-5.4%
+5.7%
 
 13
 
@@ -379,41 +379,41 @@ D
 
 D
 
-52.4%
+53.1%
 
 0.9%
 
-1.9%
+1.7%
 
-0.7%
+0.6%
 
 14
-
-[![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
-
-D
-
-45.5%
-
-0.3%
-
-0.1%
-
-2.7%
-
-15
 
 [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
 
 D
 
-54.8%
+55.0%
 
 0.4%
 
-0.2%
+0.3%
 
 —
+
+15
+
+[![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
+
+D
+
+45.2%
+
+0.4%
+
+0.1%
+
+2.5%
 
 16
 
@@ -421,7 +421,7 @@ D
 
 D
 
-46.8%
+47.0%
 
 0.5%
 
@@ -431,41 +431,41 @@ D
 
 17
 
-[![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
-
-D
-
-42.3%
-
-1.4%
-
-12.7%
-
-2.3%
-
-18
-
 [![](/images/heroes/natan.webp)Natan](https://boostmlbb.ru/en/heroes/natan.html)
 
 D
 
-46.2%
+46.8%
 
 0.8%
 
-0.3%
+0.4%
 
 0.0%
 
-19
+18
 
-[![](/images/heroes/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
+[![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 D
 
-40.9%
+42.7%
 
-0.1%
+1.5%
+
+13.7%
+
+2.1%
+
+19
+
+[![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
+
+D
+
+46.1%
+
+0.3%
 
 0.0%
 
@@ -473,13 +473,13 @@ D
 
 20
 
-[![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
+[![](/images/heroes/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
 
 D
 
-45.4%
+40.5%
 
-0.3%
+0.1%
 
 0.0%
 
@@ -487,25 +487,11 @@ D
 
 21
 
-[![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
-
-D
-
-43.1%
-
-0.4%
-
-0.5%
-
-1.3%
-
-22
-
 [![](/images/heroes/wanwan.webp)Wanwan](https://boostmlbb.ru/en/heroes/wanwan.html)
 
 D
 
-43.7%
+44.1%
 
 0.2%
 
@@ -513,13 +499,27 @@ D
 
 0.0%
 
+22
+
+[![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+
+D
+
+43.6%
+
+0.5%
+
+0.6%
+
+1.2%
+
 23
 
 [![](/images/heroes/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)
 
 D
 
-42.2%
+42.1%
 
 0.2%
 
@@ -530,11 +530,11 @@ D
 ## What they build most
 
 -   [![](/images/mlbb/items/2008.webp)Corrosion Scythe8 of 23](https://boostmlbb.ru/en/items/corrosion-scythe.html)
--   [![](/images/mlbb/items/2014.webp)Sky Piercer8 of 23](https://boostmlbb.ru/en/items/sky-piercer.html)
 -   [![](/images/mlbb/items/3005.webp)Windtalker8 of 23](https://boostmlbb.ru/en/items/windtalker.html)
+-   [![](/images/mlbb/items/2014.webp)Sky Piercer7 of 23](https://boostmlbb.ru/en/items/sky-piercer.html)
 -   [![](/images/mlbb/items/3003.webp)Berserker's Fury7 of 23](https://boostmlbb.ru/en/items/berserkers-fury.html)
 -   [![](/images/mlbb/items/2006.webp)Demon Hunter Sword6 of 23](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
--   [![](/images/mlbb/items/3002.webp)Haas's Claws5 of 23](https://boostmlbb.ru/en/items/haas-claws.html)
+-   [![](/images/mlbb/items/2009.webp)Golden Staff5 of 23](https://boostmlbb.ru/en/items/golden-staff.html)
 
 The three core items of every hero’s most common build. Spell: Flicker on 11 and Inspire on 5. Marksman on 8, Fighter on 7.
 
@@ -542,11 +542,11 @@ The three core items of every hero’s most common build. Spell: Flicker on 11 a
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/bruno.webp)Bruno55.8%](https://boostmlbb.ru/en/heroes/bruno.html)
+1.  [![](/images/heroes/bruno.webp)Bruno55.9%](https://boostmlbb.ru/en/heroes/bruno.html)
 2.  [![](/images/heroes/edith.webp)Edith53.5%](https://boostmlbb.ru/en/heroes/edith.html)
-3.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa53.1%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
-4.  [![](/images/heroes/irithel.webp)Irithel52.9%](https://boostmlbb.ru/en/heroes/irithel.html)
-5.  [![](/images/heroes/hanabi.webp)Hanabi52.9%](https://boostmlbb.ru/en/heroes/hanabi.html)
+3.  [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa53.4%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+4.  [![](/images/heroes/irithel.webp)Irithel53.0%](https://boostmlbb.ru/en/heroes/irithel.html)
+5.  [![](/images/heroes/hanabi.webp)Hanabi52.8%](https://boostmlbb.ru/en/heroes/hanabi.html)
 6.  [![](/images/heroes/natan.webp)Natan52.2%](https://boostmlbb.ru/en/heroes/natan.html)
 
 ## Who beats marksmen
@@ -556,15 +556,15 @@ How many heroes of this list it beats, by official counters.
 1.  [![](/images/heroes/lolita.webp)Lolita5 of 23](https://boostmlbb.ru/en/heroes/lolita.html)
 2.  [![](/images/heroes/belerick.webp)Belerick4 of 23](https://boostmlbb.ru/en/heroes/belerick.html)
 3.  [![](/images/heroes/benedetta.webp)Benedetta4 of 23](https://boostmlbb.ru/en/heroes/benedetta.html)
-4.  [![](/images/heroes/joy.webp)Joy4 of 23](https://boostmlbb.ru/en/heroes/joy.html)
-5.  [![](/images/heroes/wanwan.webp)Wanwan4 of 23](https://boostmlbb.ru/en/heroes/wanwan.html)
-6.  [![](/images/heroes/yin.webp)Yin4 of 23](https://boostmlbb.ru/en/heroes/yin.html)
+4.  [![](/images/heroes/wanwan.webp)Wanwan4 of 23](https://boostmlbb.ru/en/heroes/wanwan.html)
+5.  [![](/images/heroes/yin.webp)Yin4 of 23](https://boostmlbb.ru/en/heroes/yin.html)
+6.  [![](/images/heroes/beatrix.webp)Beatrix3 of 23](https://boostmlbb.ru/en/heroes/beatrix.html)
 
 ## Frequently asked questions
 
 Who is the best marksman in MLBB right now?
 
-Bruno: tier S, 56.2% win rate, banned in 20.6% of Mythical Glory games over 7 days. Melissa and Clint follow. Data as of 27 December 2026.
+Bruno: tier S, 56.5% win rate, banned in 20.4% of Mythical Glory games over 7 days. Melissa and Clint follow. Data as of 27 December 2026.
 
 Which of the marksmen should a beginner pick?
 
@@ -572,7 +572,7 @@ Hanabi, Miya and Layla are the easiest to play: their difficulty on the in-game 
 
 Which marksmen get banned most?
 
-Bruno (20.6%), Granger (15.2%) and Obsidia (12.7%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Bruno (20.4%), Granger (13.7%) and Obsidia (13.7%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many marksmen are there in Mobile Legends?
 
@@ -580,4 +580,4 @@ How many marksmen are there in Mobile Legends?
 
 Which items do marksmen build most often?
 
-The most common builds most often include Corrosion Scythe (8 of 23), Sky Piercer (8 of 23) and Windtalker (8 of 23). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Corrosion Scythe (8 of 23), Windtalker (8 of 23) and Sky Piercer (7 of 23). Every hero’s full build is on its page, in the Build tab.

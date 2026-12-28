@@ -53,12 +53,12 @@ Clock of Destiny
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
+-   [![](/images/heroes/zhuxin.webp)Чжусинь57,2%](https://boostmlbb.ru/heroes/zhuxin.html#build)
 -   [![](/images/heroes/alice.webp)Алиса56,6%](https://boostmlbb.ru/heroes/alice.html#build)
--   [![](/images/heroes/zhuxin.webp)Чжусинь57,0%](https://boostmlbb.ru/heroes/zhuxin.html#build)
--   [![](/images/heroes/cecilion.webp)Сесилион53,7%](https://boostmlbb.ru/heroes/cecilion.html#build)
--   [![](/images/heroes/hylos.webp)Хилос54,5%](https://boostmlbb.ru/heroes/hylos.html#build)
--   [![](/images/heroes/cyclops.webp)Циклоп59,7%](https://boostmlbb.ru/heroes/cyclops.html#build)
--   [![](/images/heroes/karina.webp)Карина62,6%](https://boostmlbb.ru/heroes/karina.html#build)
+-   [![](/images/heroes/cecilion.webp)Сесилион53,5%](https://boostmlbb.ru/heroes/cecilion.html#build)
+-   [![](/images/heroes/karina.webp)Карина62,8%](https://boostmlbb.ru/heroes/karina.html#build)
+-   [![](/images/heroes/hylos.webp)Хилос54,2%](https://boostmlbb.ru/heroes/hylos.html#build)
+-   [![](/images/heroes/cyclops.webp)Циклоп59,5%](https://boostmlbb.ru/heroes/cyclops.html#build)
 
 ## История
 
@@ -84,4 +84,4 @@ Clock of Destiny
 
 Каким героям собирать предмет «Часы судьбы»?
 
-Предмет есть в популярных сборках 6 героев в рейтинге, среди них Алиса, Чжусинь, Сесилион, Хилос, Циклоп и Карина.
+Предмет есть в популярных сборках 6 героев в рейтинге, среди них Чжусинь, Алиса, Сесилион, Карина, Хилос и Циклоп.

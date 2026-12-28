@@ -1,6 +1,6 @@
 ---
 title: "Aulus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 53.92% win rate, tier S."
+description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 54.17% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/aulus.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-53.9%
+54.2%
 
 Pick rate
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.4%**![](/images/ranks/Epic.webp)Epic
+1.  **52.3%**![](/images/ranks/Epic.webp)Epic
 2.  **53.2%**![](/images/ranks/Legend.webp)Legend
-3.  **53.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **53.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## Aulus build
 
@@ -443,10 +443,10 @@ A sustained Fighter who weaves Basic Attacks between skills. In this revamp desi
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/arlott.webp)Arlott+1.9%](https://boostmlbb.ru/en/heroes/arlott.html)
--   [![](/images/heroes/freya.webp)Freya+1.8%](https://boostmlbb.ru/en/heroes/freya.html)
--   [![](/images/heroes/sora.webp)Sora+1.5%](https://boostmlbb.ru/en/heroes/sora.html)
--   [![](/images/heroes/chip.webp)Chip+1.3%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/arlott.webp)Arlott+1.8%](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/freya.webp)Freya+1.7%](https://boostmlbb.ru/en/heroes/freya.html)
+-   [![](/images/heroes/chip.webp)Chip+1.6%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/sora.webp)Sora+1.4%](https://boostmlbb.ru/en/heroes/sora.html)
 
 ## Aulus skins
 
@@ -508,7 +508,7 @@ Level "The Power of Axe" first and take the ultimate whenever it is available. S
 
 What is Aulus’s win rate right now?
 
-53.92% at Mythical Glory over the last 7 days and 53.25% across all ranks over 30 days, as of 27 December 2026.
+54.17% at Mythical Glory over the last 7 days and 53.26% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Aulus play?
 
@@ -516,11 +516,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Aulus strong in the current meta?
 
-Tier S, #6 of 134 heroes and #3 among fighters. In weighted tournament drafts Aulus is picked or banned in 84.4% of them; at Mythical Glory over 7 days the hero is in the draft of 13.7% of matches (banned in 4.5%) and wins 53.9%.
+Tier S, #6 of 134 heroes and #3 among fighters. In weighted tournament drafts Aulus is picked or banned in 84.1% of them; at Mythical Glory over 7 days the hero is in the draft of 13.4% of matches (banned in 4.5%) and wins 54.2%.
 
 What is the best build for Aulus?
 
-A full build: Magic Boots, War Axe, Hunter Strike, Rose Gold Meteor, Queen's Wings and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Malefic Roar first win 51.85% of matches.
+A full build: Magic Boots, War Axe, Hunter Strike, Rose Gold Meteor, Queen's Wings and Malefic Roar, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Malefic Roar first win 51.13% of matches.
 
 When was Aulus last changed?
 

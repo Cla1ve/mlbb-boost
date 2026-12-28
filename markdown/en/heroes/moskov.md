@@ -1,6 +1,6 @@
 ---
 title: "Moskov MLBB guide: build, combos and counters | MLBB Boost"
-description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 48.78% win rate, tier C."
+description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 49.03% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/moskov.html
 language: en
 ---
@@ -17,11 +17,11 @@ C
 
 Win rate
 
-48.8%
+49.0%
 
 Pick rate
 
-1.0%
+1.1%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#63**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#11**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+2.  **50.9%**![](/images/ranks/Legend.webp)Legend
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -345,10 +345,10 @@ To match the Mana Cost adjustments for Marksmen, we've enhanced his early-game d
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/faramis.webp)Faramis+1.8%](https://boostmlbb.ru/en/heroes/faramis.html)
--   [![](/images/heroes/masha.webp)Masha+1.3%](https://boostmlbb.ru/en/heroes/masha.html)
+-   [![](/images/heroes/faramis.webp)Faramis+2.0%](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/marcel.webp)Marcel+1.3%](https://boostmlbb.ru/en/heroes/marcel.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.2%](https://boostmlbb.ru/en/heroes/khufra.html)
--   [![](/images/heroes/marcel.webp)Marcel+1.2%](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ## Moskov skins
 
@@ -428,7 +428,7 @@ Level "Abyss Walker" first and take the ultimate whenever it is available. Stron
 
 What is Moskov’s win rate right now?
 
-48.78% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 27 December 2026.
+49.03% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Moskov play?
 
@@ -436,11 +436,11 @@ Marksman, played in the Gold Lane.
 
 Is Moskov strong in the current meta?
 
-Tier C, #63 of 134 heroes and #11 among marksmen. In weighted tournament drafts Moskov is picked or banned in 3.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.5% of matches (banned in 0.1%) and wins 48.8%.
+Tier C, #64 of 134 heroes and #11 among marksmen. In weighted tournament drafts Moskov is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 0.1%) and wins 49.0%.
 
 What is the best build for Moskov?
 
-A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.94% of matches.
+A full build: Tough Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Marksman emblem with Swift, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Corrosion Scythe, Golden Staff and Demon Hunter Sword first win 56.86% of matches.
 
 When was Moskov last changed?
 

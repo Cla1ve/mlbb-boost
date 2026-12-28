@@ -1,6 +1,6 @@
 ---
 title: "Hilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 39.62% win rate, tier D."
+description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 40.24% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-39.6%
+40.2%
 
 Pick rate
 
@@ -25,14 +25,14 @@ Pick rate
 
 Ban rate
 
-0.1%
+0.2%
 
 Mythical Glory, 7 days
 
--   [**#88**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#25**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#18**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#24**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#92**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#19**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#25**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.5%**![](/images/ranks/Epic.webp)Epic
-2.  **49.8%**![](/images/ranks/Legend.webp)Legend
-3.  **52.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **49.6%**![](/images/ranks/Legend.webp)Legend
+3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hilda[All counters](https://boostmlbb.ru/#draft)
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## Hilda build
 
@@ -366,10 +366,10 @@ Hilda's late-game minion clearing efficiency and durability are low, and she rel
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+2.4%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/silvanna.webp)Silvanna+2.4%](https://boostmlbb.ru/en/heroes/silvanna.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.1%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/saber.webp)Saber+1.9%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.5%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/silvanna.webp)Silvanna+2.3%](https://boostmlbb.ru/en/heroes/silvanna.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.2%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/saber.webp)Saber+2.0%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Hilda skins
 
@@ -429,7 +429,7 @@ Level "Art of Hunting" first and take the ultimate whenever it is available. Str
 
 What is Hilda’s win rate right now?
 
-39.62% at Mythical Glory over the last 7 days and 50.53% across all ranks over 30 days, as of 27 December 2026.
+40.24% at Mythical Glory over the last 7 days and 50.47% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Hilda play?
 
@@ -437,11 +437,11 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Hilda strong in the current meta?
 
-Tier D, #88 of 134 heroes and #18 among tanks. In weighted tournament drafts Hilda is picked or banned in 2.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.1%) and wins 39.6%.
+Tier D, #92 of 134 heroes and #19 among tanks. In weighted tournament drafts Hilda is picked or banned in 1.8% of them; at Mythical Glory over 7 days the hero is in the draft of 1.0% of matches (banned in 0.2%) and wins 40.2%.
 
 What is the best build for Hilda?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Oracle first win 57.28% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Thrill, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Oracle first win 56.77% of matches.
 
 When was Hilda last changed?
 

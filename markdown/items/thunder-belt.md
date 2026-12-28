@@ -47,21 +47,21 @@ Thunder Belt
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/marcel.webp)Марсель58,5%](https://boostmlbb.ru/heroes/marcel.html#build)
--   [![](/images/heroes/belerick.webp)Белерик57,0%](https://boostmlbb.ru/heroes/belerick.html#build)
--   [![](/images/heroes/uranus.webp)Уранус59,5%](https://boostmlbb.ru/heroes/uranus.html#build)
--   [![](/images/heroes/phoveus.webp)Фовиус56,2%](https://boostmlbb.ru/heroes/phoveus.html#build)
--   [![](/images/heroes/masha.webp)Маша59,6%](https://boostmlbb.ru/heroes/masha.html#build)
--   [![](/images/heroes/khufra.webp)Хуфра61,4%](https://boostmlbb.ru/heroes/khufra.html#build)
--   [![](/images/heroes/gatotkaca.webp)Гатоткача56,8%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
--   [![](/images/heroes/badang.webp)Баданг55,7%](https://boostmlbb.ru/heroes/badang.html#build)
--   [![](/images/heroes/kaja.webp)Кайя54,0%](https://boostmlbb.ru/heroes/kaja.html#build)
--   [![](/images/heroes/aldous.webp)Алдос57,5%](https://boostmlbb.ru/heroes/aldous.html#build)
--   [![](/images/heroes/hilda.webp)Хильда57,3%](https://boostmlbb.ru/heroes/hilda.html#build)
--   [![](/images/heroes/grock.webp)Грок50,7%](https://boostmlbb.ru/heroes/grock.html#build)
--   [![](/images/heroes/khaleed.webp)Халид55,5%](https://boostmlbb.ru/heroes/khaleed.html#build)
--   [![](/images/heroes/hylos.webp)Хилос54,5%](https://boostmlbb.ru/heroes/hylos.html#build)
--   [![](/images/heroes/hanzo.webp)Ханзо50,7%](https://boostmlbb.ru/heroes/hanzo.html#build)
+-   [![](/images/heroes/marcel.webp)Марсель62,8%](https://boostmlbb.ru/heroes/marcel.html#build)
+-   [![](/images/heroes/belerick.webp)Белерик56,8%](https://boostmlbb.ru/heroes/belerick.html#build)
+-   [![](/images/heroes/uranus.webp)Уранус59,7%](https://boostmlbb.ru/heroes/uranus.html#build)
+-   [![](/images/heroes/phoveus.webp)Фовиус56,3%](https://boostmlbb.ru/heroes/phoveus.html#build)
+-   [![](/images/heroes/masha.webp)Маша58,8%](https://boostmlbb.ru/heroes/masha.html#build)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача56,4%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
+-   [![](/images/heroes/khufra.webp)Хуфра61,3%](https://boostmlbb.ru/heroes/khufra.html#build)
+-   [![](/images/heroes/badang.webp)Баданг55,4%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/kaja.webp)Кайя54,2%](https://boostmlbb.ru/heroes/kaja.html#build)
+-   [![](/images/heroes/aldous.webp)Алдос57,2%](https://boostmlbb.ru/heroes/aldous.html#build)
+-   [![](/images/heroes/grock.webp)Грок50,5%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/hilda.webp)Хильда56,8%](https://boostmlbb.ru/heroes/hilda.html#build)
+-   [![](/images/heroes/hylos.webp)Хилос54,2%](https://boostmlbb.ru/heroes/hylos.html#build)
+-   [![](/images/heroes/khaleed.webp)Халид55,4%](https://boostmlbb.ru/heroes/khaleed.html#build)
+-   [![](/images/heroes/hanzo.webp)Ханзо51,0%](https://boostmlbb.ru/heroes/hanzo.html#build)
 
 ## История
 
@@ -87,4 +87,4 @@ Thunder Belt
 
 Каким героям собирать предмет «Штормовой пояс»?
 
-Предмет есть в популярных сборках 15 героев в рейтинге, среди них Марсель, Белерик, Уранус, Фовиус, Маша и Хуфра.
+Предмет есть в популярных сборках 15 героев в рейтинге, среди них Марсель, Белерик, Уранус, Фовиус, Маша и Гатоткача.

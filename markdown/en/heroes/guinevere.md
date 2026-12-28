@@ -1,6 +1,6 @@
 ---
 title: "Guinevere MLBB guide: build, combos and counters | MLBB Boost"
-description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 50.69% win rate, tier C."
+description: "Guinevere in Mobile Legends: ranked build, skill combos, how to play and who counters Guinevere. Fighter, 51.12% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/guinevere.html
 language: en
 ---
@@ -17,15 +17,15 @@ C
 
 Win rate
 
-50.7%
+51.1%
 
 Pick rate
 
-2.1%
+2.2%
 
 Ban rate
 
-9.4%
+10.2%
 
 Mythical Glory, 7 days
 
@@ -59,18 +59,18 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.8%**![](/images/ranks/Epic.webp)Epic
+1.  **53.7%**![](/images/ranks/Epic.webp)Epic
 2.  **53.4%**![](/images/ranks/Legend.webp)Legend
-3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **51.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Guinevere[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)
--   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 -   [![](/images/heroes/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)
+-   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 -   [![](/images/heroes/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## Guinevere build
 
@@ -331,7 +331,7 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Who counters Guinevere
 
-[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
+[![](/images/heroes/art/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)
 
 ### Who Guinevere counters
 
@@ -341,10 +341,10 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+1.8%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/marcel.webp)Marcel+1.3%](https://boostmlbb.ru/en/heroes/marcel.html)
--   [![](/images/heroes/thamuz.webp)Thamuz+1.2%](https://boostmlbb.ru/en/heroes/thamuz.html)
+-   [![](/images/heroes/alice.webp)Alice+1.7%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/bane.webp)Bane+1.6%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/marcel.webp)Marcel+1.2%](https://boostmlbb.ru/en/heroes/marcel.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+1.1%](https://boostmlbb.ru/en/heroes/thamuz.html)
 
 ## Guinevere skins
 
@@ -372,7 +372,7 @@ Recently, something has been plaguing Guinevere, making her uneasy. It is said t
 
 Who counters Guinevere in MLBB?
 
-Over the last 30 days the toughest opponents are Hilda, Esmeralda, Lunox, Karrie and Julian.
+Over the last 30 days the toughest opponents are Hilda, Esmeralda, Karrie, Lunox and Julian.
 
 How do you play Guinevere?
 
@@ -380,7 +380,7 @@ Level "Energy Wave" first and take the ultimate whenever it is available. Strong
 
 What is Guinevere’s win rate right now?
 
-50.69% at Mythical Glory over the last 7 days and 52.37% across all ranks over 30 days, as of 27 December 2026.
+51.12% at Mythical Glory over the last 7 days and 52.44% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Guinevere play?
 
@@ -388,11 +388,11 @@ Fighter, played in the EXP Lane.
 
 Is Guinevere strong in the current meta?
 
-Tier C, #57 of 134 heroes and #17 among fighters. In weighted tournament drafts Guinevere is picked or banned in 1.0% of them; at Mythical Glory over 7 days the hero is in the draft of 30.7% of matches (banned in 9.4%) and wins 50.7%.
+Tier C, #57 of 134 heroes and #17 among fighters. In weighted tournament drafts Guinevere is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 31.9% of matches (banned in 10.2%) and wins 51.1%.
 
 What is the best build for Guinevere?
 
-A full build: Magic Boots, Concentrated Energy, Winter Crown, Queen's Wings, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Pull Yourself Together and Impure Rage and Flicker. Ranked players who build Concentrated Energy, Brute Force Breastplate and Queen's Wings first win 58.09% of matches.
+A full build: Magic Boots, Concentrated Energy, Winter Crown, Queen's Wings, Brute Force Breastplate and Divine Glaive, the Mage emblem with Thrill, Pull Yourself Together and Impure Rage and Flicker. Ranked players who build Concentrated Energy, Brute Force Breastplate and Queen's Wings first win 58.25% of matches.
 
 When was Guinevere last changed?
 

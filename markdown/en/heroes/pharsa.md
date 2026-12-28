@@ -1,6 +1,6 @@
 ---
 title: "Pharsa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 49.68% win rate, tier C."
+description: "Pharsa in Mobile Legends: ranked build, skill combos, how to play and who counters Pharsa. Mage, 49.80% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/pharsa.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-49.7%
+49.8%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#61**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#62**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#18**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#16**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -317,10 +317,10 @@ To align with the adjustments to Mage attributes and Mana Cost, we have increase
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+2.4%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+3.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+1.9%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+1.2%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/hilda.webp)Hilda+0.9%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/marcel.webp)Marcel+1.1%](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ## Pharsa skins
 
@@ -356,7 +356,7 @@ Level "Feathered Air Strike" first and take the ultimate whenever it is availabl
 
 What is Pharsa’s win rate right now?
 
-49.68% at Mythical Glory over the last 7 days and 46.93% across all ranks over 30 days, as of 27 December 2026.
+49.80% at Mythical Glory over the last 7 days and 46.93% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Pharsa play?
 
@@ -364,11 +364,11 @@ Mage, played in the Mid Lane.
 
 Is Pharsa strong in the current meta?
 
-Tier C, #61 of 134 heroes and #18 among mages. In weighted tournament drafts Pharsa is picked or banned in 9.1% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.0%) and wins 49.7%.
+Tier C, #62 of 134 heroes and #18 among mages. In weighted tournament drafts Pharsa is picked or banned in 8.5% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.0%) and wins 49.8%.
 
 What is the best build for Pharsa?
 
-A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Divine Glaive, Lightning Truncheon and Glowing Wand first win 51.59% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Glowing Wand, Lightning Truncheon and Genius Wand first win 49.92% of matches.
 
 When was Pharsa last changed?
 

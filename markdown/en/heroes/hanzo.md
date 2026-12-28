@@ -1,6 +1,6 @@
 ---
 title: "Hanzo MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 44.11% win rate, tier D."
+description: "Hanzo in Mobile Legends: ranked build, skill combos, how to play and who counters Hanzo. Assassin, 44.80% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hanzo.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-44.1%
+44.8%
 
 Pick rate
 
-0.2%
+0.3%
 
 Ban rate
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **49.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hanzo[All counters](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -381,7 +381,7 @@ To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved 
 
 ### Who counters Hanzo
 
-[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)
+[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 
 ### Who Hanzo counters
 
@@ -391,10 +391,10 @@ To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.6%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/aldous.webp)Aldous+1.6%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/angela.webp)Angela+2.1%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.7%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/valir.webp)Valir+1.4%](https://boostmlbb.ru/en/heroes/valir.html)
+-   [![](/images/heroes/aldous.webp)Aldous+1.4%](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## Hanzo skins
 
@@ -456,7 +456,7 @@ After devouring Kurēn, Hanzo left the forbidden grounds. He knew his path as a 
 
 Who counters Hanzo in MLBB?
 
-Over the last 30 days the toughest opponents are Diggie, Ixia, Franco, Balmond and Bane.
+Over the last 30 days the toughest opponents are Diggie, Ixia, Franco, Balmond and Atlas.
 
 How do you play Hanzo?
 
@@ -464,7 +464,7 @@ Level "Ninjutsu: Demon Feast" first and take the ultimate whenever it is availab
 
 What is Hanzo’s win rate right now?
 
-44.11% at Mythical Glory over the last 7 days and 49.71% across all ranks over 30 days, as of 27 December 2026.
+44.80% at Mythical Glory over the last 7 days and 49.72% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Hanzo play?
 
@@ -472,11 +472,11 @@ Assassin, played in the jungle.
 
 Is Hanzo strong in the current meta?
 
-Tier D, #124 of 134 heroes and #27 among assassins. In weighted tournament drafts Hanzo is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.4%) and wins 44.1%.
+Tier D, #124 of 134 heroes and #27 among assassins. In weighted tournament drafts Hanzo is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.4%) and wins 44.8%.
 
 What is the best build for Hanzo?
 
-A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Roar and Sea Halberd, the Support emblem with Swift, Wilderness Blessing and War Cry and Retribution. Ranked players who build Sky Piercer, Thunder Belt and Brute Force Breastplate first win 50.67% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Roar and Sea Halberd, the Support emblem with Swift, Wilderness Blessing and War Cry and Retribution. Ranked players who build Sky Piercer, Thunder Belt and Brute Force Breastplate first win 50.99% of matches.
 
 When was Hanzo last changed?
 

@@ -1,5 +1,5 @@
 ---
-title: "Скины Гатоткачи MLBB: все 7 скинов, цены и как получить | MLBB Boost"
+title: "Скины Гатоткачи MLBB: все 6 скинов, цены и как получить | MLBB Boost"
 description: "Все скины Гатоткачи (Gatotkaca) в Mobile Legends: Щелкунчик-монарх (Nutcracker Monarch), Хранитель приливов (Tide Preserver), Искра (Spark) и другие. Класс, цена в алмазах, дата выхода и как получить каждый облик."
 canonical: https://boostmlbb.ru/skins/gatotkaca.html
 language: ru
@@ -15,7 +15,7 @@ language: ru
 
 Скинов
 
-7
+6
 
 Можно купить
 
@@ -29,15 +29,13 @@ language: ru
 
 ## Все скины
 
-ВсеИзысканныйДелюксИсключительныйОбычный
-
-[![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Щелкунчик-монархИсключительный · 2024](https://boostmlbb.ru/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Хранитель приливовДелюкс · 2024](https://boostmlbb.ru/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)ИскраОбычный · 2019](https://boostmlbb.ru/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)ЧасовойИзысканный · 2018](https://boostmlbb.ru/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Король архатовОбычный · 2018](https://boostmlbb.ru/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Могучий стражОбычный · 2017](https://boostmlbb.ru/skins/gatotkaca/mighty-guardian.html)[![](/images/skins/cards/gatotkaca/solar-spark.webp)Солнечная искра](https://boostmlbb.ru/skins/gatotkaca/solar-spark.html)
+[![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Щелкунчик-монархИсключительный · 2024](https://boostmlbb.ru/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Хранитель приливовДелюкс · 2024](https://boostmlbb.ru/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)ИскраОбычный · 2019](https://boostmlbb.ru/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)ЧасовойИзысканный · 2018](https://boostmlbb.ru/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Король архатовОбычный · 2018](https://boostmlbb.ru/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Могучий стражОбычный · 2017](https://boostmlbb.ru/skins/gatotkaca/mighty-guardian.html)
 
 ## Частые вопросы
 
 Сколько скинов у Гатоткачи?
 
-7 скинов без стандартного облика. Последний — «Щелкунчик-монарх» (Nutcracker Monarch), 1 августа 2024.
+6 скинов без стандартного облика. Последний — «Щелкунчик-монарх» (Nutcracker Monarch), 1 августа 2024.
 
 Какие скины Гатоткачи можно купить сейчас?
 

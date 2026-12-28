@@ -31,7 +31,7 @@ Win, Epic
 
 Win, Legend
 
-59.0%
+58.9%
 
 Difficulty
 
@@ -55,21 +55,21 @@ Dominance Ice
 
 ](https://boostmlbb.ru/en/items/dominance-ice.html)[
 
-![](/images/mlbb/items/3112.webp)
+![](/images/mlbb/items/3204.webp)
 
-Flask of the Oasis
+Oracle
 
 
 
-](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+](https://boostmlbb.ru/en/items/oracle.html)
 
 ![](/images/mlbb/emblems/20008.webp)
 
 Support
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20050.webp)
 
-Flicker
+Revitalize
 
 [![](/images/heroes/art/floryn.webp)](https://boostmlbb.ru/en/heroes/floryn.html)
 
@@ -214,11 +214,11 @@ Win rate in Epic and Legend over 30 days.
 1.  [![](/images/heroes/natan.webp)Natan54.0%](https://boostmlbb.ru/en/heroes/natan.html)
 2.  [![](/images/heroes/irithel.webp)Irithel52.6%](https://boostmlbb.ru/en/heroes/irithel.html)
 3.  [![](/images/heroes/hanabi.webp)Hanabi52.4%](https://boostmlbb.ru/en/heroes/hanabi.html)
-4.  [![](/images/heroes/obsidia.webp)Obsidia51.8%](https://boostmlbb.ru/en/heroes/obsidia.html)
+4.  [![](/images/heroes/obsidia.webp)Obsidia51.9%](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ### ![](/images/mlbb/filters/support.webp)Easy supports
 
-1.  [![](/images/heroes/marcel.webp)Marcel58.8%](https://boostmlbb.ru/en/heroes/marcel.html)
+1.  [![](/images/heroes/marcel.webp)Marcel58.7%](https://boostmlbb.ru/en/heroes/marcel.html)
 2.  [![](/images/heroes/floryn.webp)Floryn56.4%](https://boostmlbb.ru/en/heroes/floryn.html)
 3.  [![](/images/heroes/minotaur.webp)Minotaur55.4%](https://boostmlbb.ru/en/heroes/minotaur.html)
 4.  [![](/images/heroes/diggie.webp)Diggie54.9%](https://boostmlbb.ru/en/heroes/diggie.html)
@@ -247,7 +247,7 @@ support
 
 58.6%
 
-59.0%
+58.9%
 
 0.3%
 
@@ -281,9 +281,9 @@ support
 
 30
 
-53.4%
+53.3%
 
-56.5%
+56.4%
 
 0.2%
 
@@ -295,7 +295,7 @@ tank, fighter
 
 54.8%
 
-54.8%
+54.9%
 
 0.3%
 
@@ -305,7 +305,7 @@ marksman
 
 30
 
-54.7%
+54.6%
 
 53.3%
 
@@ -319,7 +319,7 @@ tank, support
 
 54.7%
 
-53.0%
+53.1%
 
 1.3%
 
@@ -355,7 +355,7 @@ tank
 
 54.0%
 
-51.9%
+51.8%
 
 1.6%
 
@@ -365,7 +365,7 @@ fighter
 
 20
 
-52.4%
+52.3%
 
 53.2%
 
@@ -377,9 +377,9 @@ marksman
 
 30
 
-52.3%
+52.2%
 
-52.9%
+53.0%
 
 0.4%
 
@@ -403,7 +403,7 @@ marksman
 
 52.9%
 
-51.9%
+51.8%
 
 2.4%
 
@@ -413,7 +413,7 @@ fighter
 
 30
 
-52.7%
+52.8%
 
 51.7%
 
@@ -451,7 +451,7 @@ marksman
 
 52.8%
 
-50.8%
+50.9%
 
 1.9%
 
@@ -463,7 +463,7 @@ mage
 
 52.6%
 
-50.8%
+50.9%
 
 1.5%
 
@@ -485,7 +485,7 @@ tank, fighter
 
 20
 
-52.0%
+51.9%
 
 51.0%
 
@@ -511,7 +511,7 @@ tank, fighter
 
 51.5%
 
-49.8%
+49.6%
 
 0.6%
 
@@ -545,7 +545,7 @@ mage
 
 10
 
-50.3%
+50.4%
 
 49.8%
 
@@ -595,7 +595,7 @@ marksman
 
 48.9%
 
-49.4%
+49.3%
 
 0.8%
 

@@ -116,7 +116,7 @@ Party
 
 215 ₽
 
-375 ₽
+370 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
@@ -136,7 +136,7 @@ Party
 
 160 ₽
 
-295 ₽
+290 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -194,6 +194,36 @@ A hero leaderboard place for a server or country is not guaranteed: hero rating 
 ## Hero boost reviews
 
 Latest reviews from our Telegram channel, unedited and in Russian.
+
+E
+
+Booster
+
+Entropy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 67⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 100⭐
+
+Благодарю за работу, все круто
+
+HeroСан
+
+Time1д 8ч 10м после оплаты
+
+[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
+
+28 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2521)
 
 I
 
@@ -254,36 +284,6 @@ Time19ч 7м после оплаты
 26 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2510)
-
-S
-
-Booster
-
-Seizure
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 71⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 101⭐
-
-Этот человек, специалист и самозабвенный исполнитель, лучший в мире игрок на линии опыта, полностью предан делу, и готов помочь с разными нюансами и трудностями, в ущерб собственным делам, короче персоналки по экспе все будут его, когда будут брать бусты вам его не рекомендую, забирать себе буду, вообщем большое и человеческое спасибо🤝🔥
-
-HeroБенечка писечка
-
-Time2д 17ч 6м после оплаты
-
-[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
-
-26 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2509)
 
 ## What your hero costs
 

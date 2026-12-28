@@ -1,6 +1,6 @@
 ---
 title: "Лапу-Лапу MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 46,29% побед, тир D."
+description: "Лапу-Лапу, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лапу-Лапу. Боец, 46,52% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/lapu-lapu.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,3%
+46,5%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№77**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№76**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№22**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ D
 
 1.  **52,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 ## Сборка на Лапу-Лапу
 
@@ -344,16 +344,16 @@ D
 
 ### Кого контрит Лапу-Лапу
 
-[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### С кем Лапу-Лапу выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/thamuz.webp)Тамуз+1,5%](https://boostmlbb.ru/heroes/thamuz.html)
--   [![](/images/heroes/dori.webp)Дори+1,5%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+1,3%](https://boostmlbb.ru/heroes/thamuz.html)
 -   [![](/images/heroes/sun.webp)Сан+1,2%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/melissa.webp)Мелисса+1,2%](https://boostmlbb.ru/heroes/melissa.html)
+-   [![](/images/heroes/moskov.webp)Москов+1,1%](https://boostmlbb.ru/heroes/moskov.html)
+-   [![](/images/heroes/saber.webp)Сабер+1,0%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Лапу-Лапу
 
@@ -415,7 +415,7 @@ D
 
 Какой процент побед у Лапу-Лапу сейчас?
 
-46,29% в Мифической славе за последние 7 дней и 49,30% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+46,52% в Мифической славе за последние 7 дней и 49,38% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Лапу-Лапу?
 
@@ -423,11 +423,11 @@ D
 
 Стоит ли брать Лапу-Лапу в текущей мете?
 
-Тир D, 77-е место из 134 героев и 22-е среди бойцов. По взвешенной статистике турниров Лапу-Лапу берут или банят в 2,8% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 0,2%) и выигрывает 46,3%.
+Тир D, 76-е место из 134 героев и 22-е среди бойцов. По взвешенной статистике турниров Лапу-Лапу берут или банят в 3,4% игр; в Мифической славе за 7 дней герой попадает в драфт 8,3% матчей (бан 0,2%) и выигрывает 46,5%.
 
 Какая сборка на Лапу-Лапу лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Господство льда», «Оракул» и «Наплечник наказания»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Наплечник наказания» выигрывают 55,84% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Господство льда», «Оракул» и «Наплечник наказания»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Крылья королевы» и «Оракул» выигрывают 58,46% матчей.
 
 Когда последний раз меняли Лапу-Лапу?
 

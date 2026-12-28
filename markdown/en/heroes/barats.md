@@ -1,6 +1,6 @@
 ---
 title: "Barats MLBB guide: build, combos and counters | MLBB Boost"
-description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 49.43% win rate, tier A."
+description: "Barats in Mobile Legends: ranked build, skill combos, how to play and who counters Barats. Tank and fighter, 49.79% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/barats.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.4%
+49.8%
 
 Pick rate
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **50.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
-3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **51.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Barats[All counters](https://boostmlbb.ru/#draft)
@@ -353,9 +353,9 @@ The payoff for landing Barats' Ultimate was low, while missing it was too punish
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/estes.webp)Estes+2.3%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/floryn.webp)Floryn+2.2%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Angela+1.6%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/sun.webp)Sun+1.4%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Angela+1.7%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.4%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Barats skins
 
@@ -419,7 +419,7 @@ Level "So-Called Teamwork" first and take the ultimate whenever it is available.
 
 What is Barats’s win rate right now?
 
-49.43% at Mythical Glory over the last 7 days and 51.42% across all ranks over 30 days, as of 27 December 2026.
+49.79% at Mythical Glory over the last 7 days and 51.36% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Barats play?
 
@@ -427,11 +427,11 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #20 of 134 heroes and #6 among tanks. In weighted tournament drafts Barats is picked or banned in 41.7% of them; at Mythical Glory over 7 days the hero is in the draft of 5.5% of matches (banned in 0.5%) and wins 49.4%.
+Tier A, #20 of 134 heroes and #6 among tanks. In weighted tournament drafts Barats is picked or banned in 42.4% of them; at Mythical Glory over 7 days the hero is in the draft of 5.5% of matches (banned in 0.5%) and wins 49.8%.
 
 What is the best build for Barats?
 
-A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Queen's Wings first win 58.07% of matches.
+A full build: Tough Boots, War Axe, Thunder Belt, Brute Force Breastplate, Guardian Helmet and Immortality, the Common emblem with Thrill, Seasoned Hunter and War Cry and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Queen's Wings first win 57.54% of matches.
 
 When was Barats last changed?
 

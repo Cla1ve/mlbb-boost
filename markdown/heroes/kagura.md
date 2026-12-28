@@ -1,6 +1,6 @@
 ---
 title: "Кагура MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 52,92% побед, тир C."
+description: "Кагура, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кагуру. Маг, 52,46% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/kagura.html
 language: ru
 ---
@@ -17,15 +17,15 @@ C
 
 Победы
 
-52,9%
+52,5%
 
 Выбор
 
-1,6%
+1,5%
 
 Баны
 
-2,0%
+1,8%
 
 Мифическая слава, 7 дней
 
@@ -365,16 +365,16 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+10,0%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/cyclops.webp)Циклоп+2,1%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+9,5%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,3%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/odette.webp)Одетта+1,9%](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/granger.webp)Грейнджер+1,7%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+1,5%](https://boostmlbb.ru/heroes/granger.html)
 
 ## Скины Кагуры
 
-[![](/images/skins/cards/kagura/lady-parasol.webp)Леди с зонтикомИсключительный · 2025](https://boostmlbb.ru/skins/kagura/lady-parasol.html)[![](/images/skins/cards/kagura/jade-blossom.webp)Нефритовый цветокДелюкс · 2024](https://boostmlbb.ru/skins/kagura/jade-blossom.html)[![](/images/skins/cards/kagura/beyond-the-clouds-kagura.webp)Кагура «За облаками»Изысканный · 2023](https://boostmlbb.ru/skins/kagura/beyond-the-clouds-kagura.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Экзор­цистка КагураГрандиозный · 2022](https://boostmlbb.ru/skins/kagura/exorcist-kagura.html)[![](/images/skins/cards/kagura/water-lily.webp)КувшинкаИзысканный · 2021](https://boostmlbb.ru/skins/kagura/water-lily.html)[![](/images/skins/cards/kagura/rainy-walk.webp)Прогулка под дождёмИсключительный · 2021](https://boostmlbb.ru/skins/kagura/rainy-walk.html)[![](/images/skins/cards/kagura/summer-festival.webp)Летний фестивальИсключительный · 2019](https://boostmlbb.ru/skins/kagura/summer-festival.html)[![](/images/skins/cards/kagura/dragon-maiden.webp)Дева драконаИзысканный · 2018](https://boostmlbb.ru/skins/kagura/dragon-maiden.html)[![](/images/skins/cards/kagura/cherry-witch.webp)Вишнёвая ведьмаИсключительный · 2017](https://boostmlbb.ru/skins/kagura/cherry-witch.html)[![](/images/skins/cards/kagura/flower-season.webp)Сезон цветовОбычный · 2016](https://boostmlbb.ru/skins/kagura/flower-season.html)[![](/images/skins/cards/kagura/feast-of-eternity.webp)Пир вечности](https://boostmlbb.ru/skins/kagura/feast-of-eternity.html)
+[![](/images/skins/cards/kagura/lady-parasol.webp)Леди с зонтикомИсключительный · 2025](https://boostmlbb.ru/skins/kagura/lady-parasol.html)[![](/images/skins/cards/kagura/jade-blossom.webp)Нефритовый цветокДелюкс · 2024](https://boostmlbb.ru/skins/kagura/jade-blossom.html)[![](/images/skins/cards/kagura/beyond-the-clouds-kagura.webp)Кагура «За облаками»Изысканный · 2023](https://boostmlbb.ru/skins/kagura/beyond-the-clouds-kagura.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Экзор­цистка КагураГрандиозный · 2022](https://boostmlbb.ru/skins/kagura/exorcist-kagura.html)[![](/images/skins/cards/kagura/water-lily.webp)КувшинкаИзысканный · 2021](https://boostmlbb.ru/skins/kagura/water-lily.html)[![](/images/skins/cards/kagura/rainy-walk.webp)Прогулка под дождёмИсключительный · 2021](https://boostmlbb.ru/skins/kagura/rainy-walk.html)[![](/images/skins/cards/kagura/summer-festival.webp)Летний фестивальИсключительный · 2019](https://boostmlbb.ru/skins/kagura/summer-festival.html)[![](/images/skins/cards/kagura/dragon-maiden.webp)Дева драконаИзысканный · 2018](https://boostmlbb.ru/skins/kagura/dragon-maiden.html)[![](/images/skins/cards/kagura/cherry-witch.webp)Вишнёвая ведьмаИсключительный · 2017](https://boostmlbb.ru/skins/kagura/cherry-witch.html)[![](/images/skins/cards/kagura/flower-season.webp)Сезон цветовОбычный · 2016](https://boostmlbb.ru/skins/kagura/flower-season.html)
 
-[Все 11 скинов Кагуры: цены и как получить](https://boostmlbb.ru/skins/kagura.html)
+[Все 10 скинов Кагуры: цены и как получить](https://boostmlbb.ru/skins/kagura.html)
 
 ## История Кагуры
 
@@ -434,7 +434,7 @@ C
 
 Какой процент побед у Кагуры сейчас?
 
-52,92% в Мифической славе за последние 7 дней и 51,24% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+52,46% в Мифической славе за последние 7 дней и 51,27% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Кагуры?
 
@@ -442,11 +442,11 @@ C
 
 Стоит ли брать Кагуру в текущей мете?
 
-Тир C, 66-е место из 134 героев и 19-е среди магов. По взвешенной статистике турниров Кагуру берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 17,8% матчей (бан 2,0%) и выигрывает 52,9%.
+Тир C, 66-е место из 134 героев и 19-е среди магов. По взвешенной статистике турниров Кагуру берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 16,9% матчей (бан 1,8%) и выигрывает 52,5%.
 
 Какая сборка на Кагуру лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Жезл молний» выигрывают 55,41% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Фонарь желаний», «Божественный меч» и «Священный кристалл»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Жезл молний» выигрывают 55,60% матчей.
 
 Когда последний раз меняли Кагуру?
 

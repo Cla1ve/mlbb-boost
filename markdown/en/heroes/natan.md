@@ -1,6 +1,6 @@
 ---
 title: "Natan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 46.18% win rate, tier D."
+description: "Natan in Mobile Legends: ranked build, skill combos, how to play and who counters Natan. Marksman, 46.75% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/natan.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.2%
+46.8%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-0.3%
+0.4%
 
 Mythical Glory, 7 days
 
--   [**#105**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#18**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#93**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **54.7%**![](/images/ranks/Epic.webp)Epic
+1.  **54.6%**![](/images/ranks/Epic.webp)Epic
 2.  **53.3%**![](/images/ranks/Legend.webp)Legend
-3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **51.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Natan[All counters](https://boostmlbb.ru/#draft)
@@ -336,10 +336,10 @@ Decreased the hero's mid-to-late game damage potential.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/diggie.webp)Diggie+3.1%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/diggie.webp)Diggie+2.6%](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/fanny.webp)Fanny+1.8%](https://boostmlbb.ru/en/heroes/fanny.html)
--   [![](/images/heroes/baxia.webp)Baxia+1.3%](https://boostmlbb.ru/en/heroes/baxia.html)
--   [![](/images/heroes/arlott.webp)Arlott+1.2%](https://boostmlbb.ru/en/heroes/arlott.html)
+-   [![](/images/heroes/saber.webp)Saber+1.2%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/marcel.webp)Marcel+1.1%](https://boostmlbb.ru/en/heroes/marcel.html)
 
 ## Natan skins
 
@@ -425,7 +425,7 @@ Level "Superposition" first and take the ultimate whenever it is available. Stro
 
 What is Natan’s win rate right now?
 
-46.18% at Mythical Glory over the last 7 days and 52.70% across all ranks over 30 days, as of 27 December 2026.
+46.75% at Mythical Glory over the last 7 days and 52.74% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Natan play?
 
@@ -433,11 +433,11 @@ Marksman, played in the Gold Lane.
 
 Is Natan strong in the current meta?
 
-Tier D, #105 of 134 heroes and #18 among marksmen. In weighted tournament drafts Natan is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.2% of matches (banned in 0.3%) and wins 46.2%.
+Tier D, #93 of 134 heroes and #17 among marksmen. In weighted tournament drafts Natan is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 0.4%) and wins 46.8%.
 
 What is the best build for Natan?
 
-A full build: Arcane Boots, Feather of Heaven, Concentrated Energy, Windtalker, Divine Glaive and Holy Crystal, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 55.77% of matches.
+A full build: Arcane Boots, Feather of Heaven, Concentrated Energy, Windtalker, Divine Glaive and Holy Crystal, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Feather of Heaven, Concentrated Energy and Windtalker first win 55.91% of matches.
 
 When was Natan last changed?
 

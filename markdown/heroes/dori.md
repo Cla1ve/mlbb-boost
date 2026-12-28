@@ -1,6 +1,6 @@
 ---
 title: "Дори MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дори, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дори. Маг, 50,85% побед, тир B."
+description: "Дори, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дори. Маг, 50,76% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/dori.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-50,9%
+50,8%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-37,7%
+37,2%
 
 Мифическая слава, 7 дней
 
@@ -63,8 +63,8 @@ B
 1.  **44,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дори[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ B
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
 
 ## Сборка на Дори
 
@@ -339,9 +339,9 @@ B
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/zhuxin.webp)Чжусинь+3,0%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/floryn.webp)Флорин+2,6%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/harith.webp)Харит+2,1%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/rafaela.webp)Рафаэль+2,1%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/floryn.webp)Флорин+2,3%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль+1,9%](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/harith.webp)Харит+1,8%](https://boostmlbb.ru/heroes/harith.html)
 
 ## История Дори
 
@@ -361,7 +361,7 @@ B
 
 Какой процент побед у Дори сейчас?
 
-50,85% в Мифической славе за последние 7 дней и 47,05% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+50,76% в Мифической славе за последние 7 дней и 47,14% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Дори?
 
@@ -369,11 +369,11 @@ B
 
 Стоит ли брать Дори в текущей мете?
 
-Тир B, 40-е место из 134 героев и 12-е среди магов. По взвешенной статистике турниров Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 53,0% матчей (бан 37,7%) и выигрывает 50,9%.
+Тир B, 40-е место из 134 героев и 12-е среди магов. По взвешенной статистике турниров Дори берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 51,8% матчей (бан 37,2%) и выигрывает 50,8%.
 
 Какая сборка на Дори лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Жезл молний», «Божественный меч», «Священный кристалл» и «Кровавые крылья»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Божественный меч» выигрывают 50,57% матчей.
+Полная сборка: «Сапоги заклинателя», «Пылающий жезл», «Жезл молний», «Божественный меч», «Священный кристалл» и «Кровавые крылья»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Божественный меч» выигрывают 51,05% матчей.
 
 Когда последний раз меняли Дори?
 

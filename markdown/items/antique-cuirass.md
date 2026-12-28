@@ -48,14 +48,13 @@ Antique Cuirass
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/carmilla.webp)Кармилла56,6%](https://boostmlbb.ru/heroes/carmilla.html#build)
--   [![](/images/heroes/atlas.webp)Атлас55,4%](https://boostmlbb.ru/heroes/atlas.html#build)
--   [![](/images/heroes/phoveus.webp)Фовиус56,2%](https://boostmlbb.ru/heroes/phoveus.html#build)
--   [![](/images/heroes/diggie.webp)Дигги59,1%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/badang.webp)Баданг55,7%](https://boostmlbb.ru/heroes/badang.html#build)
--   [![](/images/heroes/chip.webp)Чип52,1%](https://boostmlbb.ru/heroes/chip.html#build)
--   [![](/images/heroes/baxia.webp)Баксий49,9%](https://boostmlbb.ru/heroes/baxia.html#build)
--   [![](/images/heroes/johnson.webp)Джонсон55,2%](https://boostmlbb.ru/heroes/johnson.html#build)
--   [![](/images/heroes/franco.webp)Франко49,6%](https://boostmlbb.ru/heroes/franco.html#build)
+-   [![](/images/heroes/atlas.webp)Атлас55,2%](https://boostmlbb.ru/heroes/atlas.html#build)
+-   [![](/images/heroes/phoveus.webp)Фовиус56,3%](https://boostmlbb.ru/heroes/phoveus.html#build)
+-   [![](/images/heroes/diggie.webp)Дигги59,4%](https://boostmlbb.ru/heroes/diggie.html#build)
+-   [![](/images/heroes/badang.webp)Баданг55,4%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/chip.webp)Чип51,8%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/baxia.webp)Баксий50,0%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон55,0%](https://boostmlbb.ru/heroes/johnson.html#build)
 
 ## Изменения в патчах
 
@@ -91,4 +90,4 @@ Antique Cuirass
 
 Каким героям собирать предмет «Древняя кираса»?
 
-Предмет есть в популярных сборках 9 героев в рейтинге, среди них Кармилла, Атлас, Фовиус, Дигги, Баданг и Чип.
+Предмет есть в популярных сборках 8 героев в рейтинге, среди них Кармилла, Атлас, Фовиус, Дигги, Баданг и Чип.

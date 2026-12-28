@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 48.51% win rate, tier B."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 48.42% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.5%
+48.4%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-2.6%
+2.4%
 
 Mythical Glory, 7 days
 
--   [**#31**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#33**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#7**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#9**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **47.9%**![](/images/ranks/Epic.webp)Epic
 2.  **47.5%**![](/images/ranks/Legend.webp)Legend
-3.  **46.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **46.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
--   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -338,7 +338,7 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 ### Who counters Mathilda
 
-[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
+[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/alpha.webp)Alpha](https://boostmlbb.ru/en/heroes/alpha.html)
 
 ### Who Mathilda counters
 
@@ -348,10 +348,10 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+4.8%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/odette.webp)Odette+2.5%](https://boostmlbb.ru/en/heroes/odette.html)
--   [![](/images/heroes/saber.webp)Saber+2.0%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/dori.webp)Dori+1.8%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/kalea.webp)Kalea+4.4%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/odette.webp)Odette+2.8%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/saber.webp)Saber+2.1%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/kadita.webp)Kadita+1.5%](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ## Mathilda skins
 
@@ -405,7 +405,7 @@ For Mathilda, a great adventure had only just begun. In the setting sun, she bid
 
 Who counters Mathilda in MLBB?
 
-Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Alpha and Benedetta.
+Over the last 30 days the toughest opponents are Natalia, X.Borg, Valir, Benedetta and Alpha.
 
 How do you play Mathilda?
 
@@ -413,7 +413,7 @@ Level "Soul Bloom" first and take the ultimate whenever it is available. Stronge
 
 What is Mathilda’s win rate right now?
 
-48.51% at Mythical Glory over the last 7 days and 46.18% across all ranks over 30 days, as of 27 December 2026.
+48.42% at Mythical Glory over the last 7 days and 46.27% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Mathilda play?
 
@@ -421,11 +421,11 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier B, #31 of 134 heroes and #7 among assassins. In weighted tournament drafts Mathilda is picked or banned in 25.0% of them; at Mythical Glory over 7 days the hero is in the draft of 8.4% of matches (banned in 2.6%) and wins 48.5%.
+Tier B, #33 of 134 heroes and #7 among assassins. In weighted tournament drafts Mathilda is picked or banned in 24.7% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 2.4%) and wins 48.4%.
 
 What is the best build for Mathilda?
 
-A full build: Magic Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Holy Crystal and Immortality, the Support emblem with Agility, Wilderness Blessing and Impure Rage and Revitalize. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 54.41% of matches.
+A full build: Magic Boots, Flask of the Oasis, Enchanted Talisman, Blood Wings, Holy Crystal and Immortality, the Support emblem with Agility, Wilderness Blessing and Impure Rage and Revitalize. Ranked players who build Flask of the Oasis, Enchanted Talisman and Blood Wings first win 54.83% of matches.
 
 When was Mathilda last changed?
 

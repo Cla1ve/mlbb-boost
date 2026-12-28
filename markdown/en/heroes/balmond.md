@@ -1,6 +1,6 @@
 ---
 title: "Balmond MLBB guide: build, combos and counters | MLBB Boost"
-description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 32.43% win rate, tier D."
+description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 34.15% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/balmond.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-32.4%
+34.1%
 
 Pick rate
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **45.0%**![](/images/ranks/Epic.webp)Epic
-2.  **45.0%**![](/images/ranks/Legend.webp)Legend
-3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **44.8%**![](/images/ranks/Legend.webp)Legend
+3.  **47.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Balmond[All counters](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
 -   [![](/images/heroes/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)
--   [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Balmond build
 
@@ -345,11 +345,11 @@ We aim to slightly raise Balmond's control ceiling in high-level matches.
 
 ### Who counters Balmond
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ### Who Balmond counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
 
 ### Best teammates for Balmond
 
@@ -357,14 +357,14 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/sun.webp)Sun+2.5%](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/angela.webp)Angela+2.2%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/hanabi.webp)Hanabi+2.0%](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.7%](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/hanabi.webp)Hanabi+2.1%](https://boostmlbb.ru/en/heroes/hanabi.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.8%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Balmond skins
 
-[![](/images/skins/cards/balmond/razor-edge.webp)Razor EdgeExceptional · 2025](https://boostmlbb.ru/en/skins/balmond/razor-edge.html)[![](/images/skins/cards/balmond/infernal-warlord.webp)Infernal WarlordDeluxe · 2023](https://boostmlbb.ru/en/skins/balmond/infernal-warlord.html)[![](/images/skins/cards/balmond/bioroid.webp)BioroidExceptional · 2022](https://boostmlbb.ru/en/skins/balmond/bioroid.html)[![](/images/skins/cards/balmond/god-of-mountains.webp)God of MountainsExquisite · 2021](https://boostmlbb.ru/en/skins/balmond/god-of-mountains.html)[![](/images/skins/cards/balmond/savage-pointguard.webp)Savage PointguardExceptional · 2018](https://boostmlbb.ru/en/skins/balmond/savage-pointguard.html)[![](/images/skins/cards/balmond/savage-hunter.webp)Savage HunterCommon · 2017](https://boostmlbb.ru/en/skins/balmond/savage-hunter.html)[![](/images/skins/cards/balmond/ghoul-s-fury.webp)Ghoul's FuryCommon · 2016](https://boostmlbb.ru/en/skins/balmond/ghoul-s-fury.html)[![](/images/skins/cards/balmond/power-source.webp)Power SourceCommon · 2016](https://boostmlbb.ru/en/skins/balmond/power-source.html)[![](/images/skins/cards/balmond/ironhide-berserker.webp)Ironhide BerserkerCommon](https://boostmlbb.ru/en/skins/balmond/ironhide-berserker.html)
+[![](/images/skins/cards/balmond/razor-edge.webp)Razor EdgeExceptional · 2025](https://boostmlbb.ru/en/skins/balmond/razor-edge.html)[![](/images/skins/cards/balmond/infernal-warlord.webp)Infernal WarlordDeluxe · 2023](https://boostmlbb.ru/en/skins/balmond/infernal-warlord.html)[![](/images/skins/cards/balmond/bioroid.webp)BioroidExceptional · 2022](https://boostmlbb.ru/en/skins/balmond/bioroid.html)[![](/images/skins/cards/balmond/god-of-mountains.webp)God of MountainsExquisite · 2021](https://boostmlbb.ru/en/skins/balmond/god-of-mountains.html)[![](/images/skins/cards/balmond/savage-pointguard.webp)Savage PointguardExceptional · 2018](https://boostmlbb.ru/en/skins/balmond/savage-pointguard.html)[![](/images/skins/cards/balmond/savage-hunter.webp)Savage HunterCommon · 2017](https://boostmlbb.ru/en/skins/balmond/savage-hunter.html)[![](/images/skins/cards/balmond/ghoul-s-fury.webp)Ghoul's FuryCommon · 2016](https://boostmlbb.ru/en/skins/balmond/ghoul-s-fury.html)[![](/images/skins/cards/balmond/power-source.webp)Power SourceCommon · 2016](https://boostmlbb.ru/en/skins/balmond/power-source.html)
 
-[All 9 Balmond skins: prices and how to get them](https://boostmlbb.ru/en/skins/balmond.html)
+[All 8 Balmond skins: prices and how to get them](https://boostmlbb.ru/en/skins/balmond.html)
 
 ## Balmond story
 
@@ -424,7 +424,7 @@ Only beasts can see through the masks people don, and crush their conspirators t
 
 Who counters Balmond in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Barats, Lukas, Kalea and Fredrinn.
+Over the last 30 days the toughest opponents are Saber, Barats, Lukas, Granger and Fredrinn.
 
 How do you play Balmond?
 
@@ -432,7 +432,7 @@ Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stro
 
 What is Balmond’s win rate right now?
 
-32.43% at Mythical Glory over the last 7 days and 45.46% across all ranks over 30 days, as of 27 December 2026.
+34.15% at Mythical Glory over the last 7 days and 45.37% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Balmond play?
 
@@ -440,11 +440,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Balmond strong in the current meta?
 
-Tier D, #134 of 134 heroes and #44 among fighters. In weighted tournament drafts Balmond is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.1%) and wins 32.4%.
+Tier D, #134 of 134 heroes and #44 among fighters. In weighted tournament drafts Balmond is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.1%) and wins 34.1%.
 
 What is the best build for Balmond?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Oracle and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Cursed Helmet, Chastise Pauldron and Oracle first win 50.72% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Oracle and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Cursed Helmet, Chastise Pauldron and Oracle first win 50.25% of matches.
 
 When was Balmond last changed?
 

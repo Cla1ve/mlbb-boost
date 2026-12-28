@@ -1,6 +1,6 @@
 ---
 title: "Алукард MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 48,27% побед, тир D."
+description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 48,79% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alucard.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,3%
+48,8%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№99**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№26**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№32**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№101**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№27**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№31**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -70,8 +70,8 @@ D
 ### Кто контрит Алукарда[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
@@ -333,20 +333,20 @@ D
 
 ### Кто контрит Алукарда
 
-[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Кого контрит Алукард
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 ### С кем Алукард выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/tigreal.webp)Тигрил+2,1%](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/joy.webp)Джой+1,5%](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,4%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/sora.webp)Сора+1,4%](https://boostmlbb.ru/heroes/sora.html)
+-   [![](/images/heroes/kaja.webp)Кайя+1,4%](https://boostmlbb.ru/heroes/kaja.html)
+-   [![](/images/heroes/joy.webp)Джой+1,4%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,3%](https://boostmlbb.ru/heroes/floryn.html)
 
 ## Скины Алукарда
 
@@ -388,7 +388,7 @@ D
 
 Кто контрит Алукарда в MLBB?
 
-За последние 30 дней Алукарда чаще всего обыгрывают Матильда, Сан, Наталья, Сабер и Харит.
+За последние 30 дней Алукарда чаще всего обыгрывают Матильда, Наталья, Сан, Сабер и Харит.
 
 Как играть за Алукарда?
 
@@ -396,7 +396,7 @@ D
 
 Какой процент побед у Алукарда сейчас?
 
-48,27% в Мифической славе за последние 7 дней и 49,47% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+48,79% в Мифической славе за последние 7 дней и 49,47% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Алукарда?
 
@@ -404,11 +404,11 @@ D
 
 Стоит ли брать Алукарда в текущей мете?
 
-Тир D, 99-е место из 134 героев и 32-е среди бойцов. По взвешенной статистике турниров Алукарда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,6% матчей (бан 0,1%) и выигрывает 48,3%.
+Тир D, 101-е место из 134 героев и 31-е среди бойцов. По взвешенной статистике турниров Алукарда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,1%) и выигрывает 48,8%.
 
 Какая сборка на Алукарда лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Бесконечная битва», «Клинок отчаяния» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Бесконечная битва» и «Клинок отчаяния» выигрывают 60,42% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Удар охотника», «Бесконечная битва», «Клинок отчаяния» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Бесконечная битва» и «Клинок отчаяния» выигрывают 60,30% матчей.
 
 Когда последний раз меняли Алукарда?
 

@@ -1,5 +1,5 @@
 ---
-title: "Gatotkaca skins MLBB: all 7 skins, prices and how to get | MLBB Boost"
+title: "Gatotkaca skins MLBB: all 6 skins, prices and how to get | MLBB Boost"
 description: "Every Gatotkaca skin in Mobile Legends: Nutcracker Monarch, Tide Preserver, Spark and more. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/gatotkaca.html
 language: en
@@ -15,7 +15,7 @@ language: en
 
 Skins
 
-7
+6
 
 In the shop
 
@@ -29,15 +29,13 @@ Latest
 
 ## All skins
 
-AllExquisiteDeluxeExceptionalCommon
-
-[![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Nutcracker MonarchExceptional · 2024](https://boostmlbb.ru/en/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Tide PreserverDeluxe · 2024](https://boostmlbb.ru/en/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)SparkCommon · 2019](https://boostmlbb.ru/en/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)SentinelExquisite · 2018](https://boostmlbb.ru/en/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Arhat KingCommon · 2018](https://boostmlbb.ru/en/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Mighty GuardianCommon · 2017](https://boostmlbb.ru/en/skins/gatotkaca/mighty-guardian.html)[![](/images/skins/cards/gatotkaca/solar-spark.webp)Solar Spark](https://boostmlbb.ru/en/skins/gatotkaca/solar-spark.html)
+[![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Nutcracker MonarchExceptional · 2024](https://boostmlbb.ru/en/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Tide PreserverDeluxe · 2024](https://boostmlbb.ru/en/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)SparkCommon · 2019](https://boostmlbb.ru/en/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)SentinelExquisite · 2018](https://boostmlbb.ru/en/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Arhat KingCommon · 2018](https://boostmlbb.ru/en/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Mighty GuardianCommon · 2017](https://boostmlbb.ru/en/skins/gatotkaca/mighty-guardian.html)
 
 ## Frequently asked questions
 
 How many skins does Gatotkaca have?
 
-7 skins, the default look not counted. The newest is Nutcracker Monarch (1 August 2024).
+6 skins, the default look not counted. The newest is Nutcracker Monarch (1 August 2024).
 
 Which Gatotkaca skins can you buy now?
 

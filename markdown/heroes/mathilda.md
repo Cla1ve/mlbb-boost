@@ -1,6 +1,6 @@
 ---
 title: "Матильда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 48,51% побед, тир B."
+description: "Матильда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Матильду. Убийца и поддержка, 48,42% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/mathilda.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,5%
+48,4%
 
 Выбор
 
@@ -25,13 +25,13 @@ B
 
 Баны
 
-2,6%
+2,4%
 
 Мифическая слава, 7 дней
 
--   [**№31**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№33**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№7**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№7**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№9**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ B
 
 1.  **47,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **46,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **46,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Матильду[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ B
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
--   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -338,7 +338,7 @@ B
 
 ### Кто контрит Матильду
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
 
 ### Кого контрит Матильда
 
@@ -348,10 +348,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+4,8%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/odette.webp)Одетта+2,5%](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/saber.webp)Сабер+2,0%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/dori.webp)Дори+1,8%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/kalea.webp)Калеа+4,4%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/odette.webp)Одетта+2,8%](https://boostmlbb.ru/heroes/odette.html)
+-   [![](/images/heroes/saber.webp)Сабер+2,1%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/kadita.webp)Кадита+1,5%](https://boostmlbb.ru/heroes/kadita.html)
 
 ## Скины Матильды
 
@@ -405,7 +405,7 @@ B
 
 Кто контрит Матильду в MLBB?
 
-За последние 30 дней Матильду чаще всего обыгрывают Наталья, Икс.Борг, Валир, Альфа и Бенедетта.
+За последние 30 дней Матильду чаще всего обыгрывают Наталья, Икс.Борг, Валир, Бенедетта и Альфа.
 
 Как играть за Матильду?
 
@@ -413,7 +413,7 @@ B
 
 Какой процент побед у Матильды сейчас?
 
-48,51% в Мифической славе за последние 7 дней и 46,18% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+48,42% в Мифической славе за последние 7 дней и 46,27% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Матильды?
 
@@ -421,11 +421,11 @@ B
 
 Стоит ли брать Матильду в текущей мете?
 
-Тир B, 31-е место из 134 героев и 7-е среди убийц. По взвешенной статистике турниров Матильду берут или банят в 25,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,4% матчей (бан 2,6%) и выигрывает 48,5%.
+Тир B, 33-е место из 134 героев и 7-е среди убийц. По взвешенной статистике турниров Матильду берут или банят в 24,7% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 2,4%) и выигрывает 48,4%.
 
 Какая сборка на Матильду лучшая?
 
-Полная сборка: «Магические ботинки», «Фляга Оазиса», «Зачарованный талисман», «Кровавые крылья», «Священный кристалл» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Нечестивая ярость»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья» выигрывают 54,41% матчей.
+Полная сборка: «Магические ботинки», «Фляга Оазиса», «Зачарованный талисман», «Кровавые крылья», «Священный кристалл» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Нечестивая ярость»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Кровавые крылья» выигрывают 54,83% матчей.
 
 Когда последний раз меняли Матильду?
 

@@ -1,6 +1,6 @@
 ---
 title: "Броуди MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 48,09% побед, тир B."
+description: "Броуди, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Броуди. Стрелок, 47,83% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/brody.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,1%
+47,8%
 
 Выбор
 
@@ -71,7 +71,7 @@ B
 -   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 -   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -348,7 +348,7 @@ B
 
 ### Кто контрит Броуди
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 ### Кого контрит Броуди
 
@@ -358,10 +358,10 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,8%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/harith.webp)Харит+2,8%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,1%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Эстес+1,1%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/harith.webp)Харит+3,4%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+3,1%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,2%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Эстес+1,0%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Броуди
 
@@ -445,7 +445,7 @@ B
 
 Кто контрит Броуди в MLBB?
 
-За последние 30 дней Броуди чаще всего обыгрывают Карина, Белерик, Иритель, Наталья и Джой.
+За последние 30 дней Броуди чаще всего обыгрывают Карина, Белерик, Иритель, Наталья и Хелкарт.
 
 Как играть за Броуди?
 
@@ -453,7 +453,7 @@ B
 
 Какой процент побед у Броуди сейчас?
 
-48,09% в Мифической славе за последние 7 дней и 50,36% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+47,83% в Мифической славе за последние 7 дней и 50,37% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Броуди?
 
@@ -461,11 +461,11 @@ B
 
 Стоит ли брать Броуди в текущей мете?
 
-Тир B, 36-е место из 134 героев и 5-е среди стрелков. По взвешенной статистике турниров Броуди берут или банят в 19,8% игр; в Мифической славе за 7 дней герой попадает в драфт 8,7% матчей (бан 0,3%) и выигрывает 48,1%.
+Тир B, 36-е место из 134 героев и 5-е среди стрелков. По взвешенной статистике турниров Броуди берут или банят в 19,2% игр; в Мифической славе за 7 дней герой попадает в драфт 8,7% матчей (бан 0,3%) и выигрывает 47,8%.
 
 Какая сборка на Броуди лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Пронзающий небеса», «Губительный пулемет», «Золотой метеор» и «Трезубец»; эмблема бойца с талантами «Разрыв», «Стойкость» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,70% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Пронзающий небеса», «Губительный пулемет», «Золотой метеор» и «Трезубец»; эмблема бойца с талантами «Разрыв», «Стойкость» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Губительный пулемет» выигрывают 55,85% матчей.
 
 Когда последний раз меняли Броуди?
 

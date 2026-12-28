@@ -1,6 +1,6 @@
 ---
 title: "Минотавр MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 53,71% побед, тир A."
+description: "Минотавр, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Минотавра. Танк и поддержка, 54,23% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/minotaur.html
 language: ru
 ---
@@ -17,15 +17,15 @@ A
 
 Победы
 
-53,7%
+54,2%
 
 Выбор
 
-1,7%
+1,6%
 
 Баны
 
-25,9%
+25,4%
 
 Мифическая слава, 7 дней
 
@@ -61,7 +61,7 @@ A
 
 1.  **55,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **55,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **54,9%**![](/images/ranks/Mythic.webp)Мифик
+3.  **54,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **54,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ## Сборка на Минотавра
 
@@ -359,9 +359,9 @@ A
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/saber.webp)Сабер+3,0%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/kalea.webp)Калеа+2,8%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/natalia.webp)Наталья+2,5%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/jawhead.webp)Кусака+1,8%](https://boostmlbb.ru/heroes/jawhead.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,9%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/kalea.webp)Калеа+2,6%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/jawhead.webp)Кусака+1,9%](https://boostmlbb.ru/heroes/jawhead.html)
 
 ## Скины Минотавра
 
@@ -427,7 +427,7 @@ A
 
 Какой процент побед у Минотавра сейчас?
 
-53,71% в Мифической славе за последние 7 дней и 54,62% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+54,23% в Мифической славе за последние 7 дней и 54,66% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Минотавра?
 
@@ -435,11 +435,11 @@ A
 
 Стоит ли брать Минотавра в текущей мете?
 
-Тир A, 27-е место из 134 героев и 8-е среди танков. По взвешенной статистике турниров Минотавра берут или банят в 22,4% игр; в Мифической славе за 7 дней герой попадает в драфт 42,7% матчей (бан 25,9%) и выигрывает 53,7%.
+Тир A, 27-е место из 134 героев и 8-е среди танков. По взвешенной статистике турниров Минотавра берут или банят в 21,6% игр; в Мифической славе за 7 дней герой попадает в драфт 41,8% матчей (бан 25,4%) и выигрывает 54,2%.
 
 Какая сборка на Минотавра лучшая?
 
-Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Наплечник наказания», «Оракул» и «Древняя кираса»; эмблема поддержки с талантами «Живучесть», «Второе дыхание» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Господство льда» и «Щит валькирии» выигрывают 60,12% матчей.
+Полная сборка: «Прочные сапоги», «Фляга Оазиса», «Господство льда», «Наплечник наказания», «Оракул» и «Древняя кираса»; эмблема поддержки с талантами «Живучесть», «Второе дыхание» и «Ударная волна»; заклинание «Исцеление». В рейтинге с ключевыми предметами «Фляга Оазиса», «Господство льда» и «Щит валькирии» выигрывают 60,10% матчей.
 
 Когда последний раз меняли Минотавра?
 

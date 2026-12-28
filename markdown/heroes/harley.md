@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,69% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,44% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,7%
+48,4%
 
 Выбор
 
@@ -72,8 +72,8 @@ B
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -316,7 +316,7 @@ B
 
 ### Кто контрит Харли
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)
 
 ### Кого контрит Харли
 
@@ -327,7 +327,7 @@ B
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/zhask.webp)Заск+2,6%](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/yve.webp)Ив+2,4%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/yve.webp)Ив+2,5%](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/lylia.webp)Лилия+2,4%](https://boostmlbb.ru/heroes/lylia.html)
 -   [![](/images/heroes/zetian.webp)Цзэтянь+2,0%](https://boostmlbb.ru/heroes/zetian.html)
 
@@ -419,7 +419,7 @@ B
 
 Кто контрит Харли в MLBB?
 
-За последние 30 дней Харли чаще всего обыгрывают Валир, Алиса, Ив, Мелисса и Джой.
+За последние 30 дней Харли чаще всего обыгрывают Валир, Алиса, Ив, Джой и Мелисса.
 
 Как играть за Харли?
 
@@ -427,7 +427,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,69% в Мифической славе за последние 7 дней и 47,76% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+48,44% в Мифической славе за последние 7 дней и 47,74% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Харли?
 
@@ -435,11 +435,11 @@ B
 
 Стоит ли брать Харли в текущей мете?
 
-Тир B, 35-е место из 134 героев и 8-е среди убийц. По взвешенной статистике турниров Харли берут или банят в 23,7% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,1%) и выигрывает 48,7%.
+Тир B, 35-е место из 134 героев и 8-е среди убийц. По взвешенной статистике турниров Харли берут или банят в 22,8% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,1%) и выигрывает 48,4%.
 
 Какая сборка на Харли лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Пронзающий небеса», «Концентрированная энергия» и «Кираса грубой силы» выигрывают 43,26% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Жезл молний», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Огненный выстрел». В рейтинге с ключевыми предметами «Палочка гения», «Жезл молний» и «Пылающий жезл» выигрывают 48,03% матчей.
 
 Когда последний раз меняли Харли?
 

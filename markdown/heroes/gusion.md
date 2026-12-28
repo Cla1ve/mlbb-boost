@@ -1,6 +1,6 @@
 ---
 title: "Госсен MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 49,78% побед, тир D."
+description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 49,36% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gusion.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,8%
+49,4%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№80**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№17**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№18**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№81**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№18**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№21**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -78,9 +78,9 @@ D
 ### С кем Госсен выигрывает чаще
 
 -   [![](/images/heroes/zhask.webp)Заск+1,4%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,3%](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/change.webp)Чан'Э+1,3%](https://boostmlbb.ru/heroes/change.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп+1,3%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,3%](https://boostmlbb.ru/heroes/johnson.html)
 
 ### Другие убийцы этой линии
 
@@ -342,15 +342,15 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/zhask.webp)Заск+1,4%](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,3%](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/change.webp)Чан'Э+1,3%](https://boostmlbb.ru/heroes/change.html)
 -   [![](/images/heroes/cyclops.webp)Циклоп+1,3%](https://boostmlbb.ru/heroes/cyclops.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,3%](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Скины Госсена
 
-[![](/images/skins/cards/gusion/desert-spider.webp)Пустынный паукИсключительный · 2024](https://boostmlbb.ru/skins/gusion/desert-spider.html)[![](/images/skins/cards/gusion/k.webp)К'Грандиозный · 2024](https://boostmlbb.ru/skins/gusion/k.html)[![](/images/skins/cards/gusion/dimension-walker.webp)Странник измеренийГрандиозный · 2023](https://boostmlbb.ru/skins/gusion/dimension-walker.html)[![](/images/skins/cards/gusion/soul-revelation.webp)Откровение душиДелюкс · 2023](https://boostmlbb.ru/skins/gusion/soul-revelation.html)[![](/images/skins/cards/gusion/cosmic-gleam.webp)Косми­ческий отблескВысший · 2022](https://boostmlbb.ru/skins/gusion/cosmic-gleam.html)[![](/images/skins/cards/gusion/night-owl.webp)Ночная соваИзысканный · 2021](https://boostmlbb.ru/skins/gusion/night-owl.html)[![](/images/skins/cards/gusion/v-e-n-o-m-emperor-scorpion.webp)Импера­торский скорпион V.E.N.O.M.Делюкс · 2019](https://boostmlbb.ru/skins/gusion/v-e-n-o-m-emperor-scorpion.html)[![](/images/skins/cards/gusion/dangerous-liaison.webp)Опасная связьИсключительный · 2019](https://boostmlbb.ru/skins/gusion/dangerous-liaison.html)[![](/images/skins/cards/gusion/cyber-ops.webp)КиберотрядИсключительный · 2018](https://boostmlbb.ru/skins/gusion/cyber-ops.html)[![](/images/skins/cards/gusion/hairstylist.webp)СтилистОбычный · 2018](https://boostmlbb.ru/skins/gusion/hairstylist.html)[![](/images/skins/cards/gusion/moonlight-sonata.webp)Лунная сонатаОбычный · 2018](https://boostmlbb.ru/skins/gusion/moonlight-sonata.html)[![](/images/skins/cards/gusion/minato-namikaze.webp)Минато Намикадзе](https://boostmlbb.ru/skins/gusion/minato-namikaze.html)
+[![](/images/skins/cards/gusion/desert-spider.webp)Пустынный паукИсключительный · 2024](https://boostmlbb.ru/skins/gusion/desert-spider.html)[![](/images/skins/cards/gusion/k.webp)К'Грандиозный · 2024](https://boostmlbb.ru/skins/gusion/k.html)[![](/images/skins/cards/gusion/dimension-walker.webp)Странник измеренийГрандиозный · 2023](https://boostmlbb.ru/skins/gusion/dimension-walker.html)[![](/images/skins/cards/gusion/soul-revelation.webp)Откровение душиДелюкс · 2023](https://boostmlbb.ru/skins/gusion/soul-revelation.html)[![](/images/skins/cards/gusion/cosmic-gleam.webp)Косми­ческий отблескВысший · 2022](https://boostmlbb.ru/skins/gusion/cosmic-gleam.html)[![](/images/skins/cards/gusion/night-owl.webp)Ночная соваИзысканный · 2021](https://boostmlbb.ru/skins/gusion/night-owl.html)[![](/images/skins/cards/gusion/v-e-n-o-m-emperor-scorpion.webp)Импера­торский скорпион V.E.N.O.M.Делюкс · 2019](https://boostmlbb.ru/skins/gusion/v-e-n-o-m-emperor-scorpion.html)[![](/images/skins/cards/gusion/dangerous-liaison.webp)Опасная связьИсключительный · 2019](https://boostmlbb.ru/skins/gusion/dangerous-liaison.html)[![](/images/skins/cards/gusion/cyber-ops.webp)КиберотрядИсключительный · 2018](https://boostmlbb.ru/skins/gusion/cyber-ops.html)[![](/images/skins/cards/gusion/hairstylist.webp)СтилистОбычный · 2018](https://boostmlbb.ru/skins/gusion/hairstylist.html)[![](/images/skins/cards/gusion/moonlight-sonata.webp)Лунная сонатаОбычный · 2018](https://boostmlbb.ru/skins/gusion/moonlight-sonata.html)
 
-[Все 12 скинов Госсена: цены и как получить](https://boostmlbb.ru/skins/gusion.html)
+[Все 11 скинов Госсена: цены и как получить](https://boostmlbb.ru/skins/gusion.html)
 
 ## История Госсена
 
@@ -418,7 +418,7 @@ D
 
 Какой процент побед у Госсена сейчас?
 
-49,78% в Мифической славе за последние 7 дней и 48,61% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+49,36% в Мифической славе за последние 7 дней и 48,61% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Госсена?
 
@@ -426,8 +426,8 @@ D
 
 Стоит ли брать Госсена в текущей мете?
 
-Тир D, 80-е место из 134 героев и 18-е среди убийц. По взвешенной статистике турниров Госсена берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,8% матчей (бан 0,8%) и выигрывает 49,8%.
+Тир D, 81-е место из 134 героев и 19-е среди убийц. По взвешенной статистике турниров Госсена берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,8% матчей (бан 0,8%) и выигрывает 49,4%.
 
 Какая сборка на Госсена лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Жезл молний» и «Зимняя корона»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Пронзающий небеса» и «Священный кристалл» выигрывают 55,06% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Жезл молний» и «Зимняя корона»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Пронзающий небеса» и «Священный кристалл» выигрывают 55,16% матчей.

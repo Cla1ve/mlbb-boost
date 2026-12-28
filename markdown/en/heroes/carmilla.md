@@ -1,6 +1,6 @@
 ---
 title: "Carmilla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 47.71% win rate, tier S."
+description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 47.99% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/carmilla.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-47.7%
+48.0%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-40.8%
+41.2%
 
 Mythical Glory, 7 days
 
--   [**#8**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#2**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#9**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#3**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#4**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.7%**![](/images/ranks/Epic.webp)Epic
-2.  **53.0%**![](/images/ranks/Legend.webp)Legend
-3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **53.1%**![](/images/ranks/Legend.webp)Legend
+3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Carmilla[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Carmilla build
 
@@ -336,10 +336,10 @@ Greatly increased Carmilla's threat when closing in on enemies in the early game
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+6.0%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/diggie.webp)Diggie+4.7%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/kalea.webp)Kalea+3.9%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/estes.webp)Estes+3.6%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/floryn.webp)Floryn+5.7%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/diggie.webp)Diggie+4.0%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/kalea.webp)Kalea+3.7%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/estes.webp)Estes+3.3%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Carmilla skins
 
@@ -389,7 +389,7 @@ Level "Crimson Flower" first and take the ultimate whenever it is available. Str
 
 What is Carmilla’s win rate right now?
 
-47.71% at Mythical Glory over the last 7 days and 52.98% across all ranks over 30 days, as of 27 December 2026.
+47.99% at Mythical Glory over the last 7 days and 52.98% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Carmilla play?
 
@@ -397,11 +397,11 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Carmilla strong in the current meta?
 
-Tier S, #8 of 134 heroes and #2 among tanks. In weighted tournament drafts Carmilla is picked or banned in 63.6% of them; at Mythical Glory over 7 days the hero is in the draft of 56.7% of matches (banned in 40.8%) and wins 47.7%.
+Tier S, #9 of 134 heroes and #3 among tanks. In weighted tournament drafts Carmilla is picked or banned in 61.3% of them; at Mythical Glory over 7 days the hero is in the draft of 56.8% of matches (banned in 41.2%) and wins 48.0%.
 
 What is the best build for Carmilla?
 
-A full build: Rapid Boots, Chastise Pauldron, Dominance Ice, Antique Cuirass, Radiant Armor and Cursed Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Petrify. Ranked players who build Cursed Helmet, Dominance Ice and Antique Cuirass first win 56.62% of matches.
+A full build: Rapid Boots, Chastise Pauldron, Dominance Ice, Antique Cuirass, Radiant Armor and Cursed Helmet, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Petrify. Ranked players who build Cursed Helmet, Dominance Ice and Antique Cuirass first win 56.60% of matches.
 
 When was Carmilla last changed?
 

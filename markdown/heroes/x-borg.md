@@ -1,6 +1,6 @@
 ---
 title: "Икс.Борг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 44,04% побед, тир D."
+description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 44,17% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/x-borg.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,0%
+44,2%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№120**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№122**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 ## Сборка на Икс.Борга
 
@@ -341,16 +341,16 @@ D
 
 ### Кого контрит Икс.Борг
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
 ### С кем Икс.Борг выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/cici.webp)Чичи+2,5%](https://boostmlbb.ru/heroes/cici.html)
+-   [![](/images/heroes/cici.webp)Чичи+2,9%](https://boostmlbb.ru/heroes/cici.html)
 -   [![](/images/heroes/sun.webp)Сан+2,5%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/aldous.webp)Алдос+1,9%](https://boostmlbb.ru/heroes/aldous.html)
--   [![](/images/heroes/hilda.webp)Хильда+1,7%](https://boostmlbb.ru/heroes/hilda.html)
+-   [![](/images/heroes/aldous.webp)Алдос+2,0%](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/masha.webp)Маша+1,7%](https://boostmlbb.ru/heroes/masha.html)
 
 ## Скины Икс.Борга
 
@@ -424,7 +424,7 @@ D
 
 Какой процент побед у Икс.Борга сейчас?
 
-44,04% в Мифической славе за последние 7 дней и 50,02% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+44,17% в Мифической славе за последние 7 дней и 50,03% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Икс.Борга?
 
@@ -432,11 +432,11 @@ D
 
 Стоит ли брать Икс.Борга в текущей мете?
 
-Тир D, 120-е место из 134 героев и 37-е среди бойцов. По взвешенной статистике турниров Икс.Борга берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,1%) и выигрывает 44,0%.
+Тир D, 122-е место из 134 героев и 38-е среди бойцов. По взвешенной статистике турниров Икс.Борга берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,4% матчей (бан 0,1%) и выигрывает 44,2%.
 
 Какая сборка на Икс.Борга лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Жезл снежной королевы», «Оракул» и «Господство льда»; эмблема танка с талантами «Ловкость», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Господство льда» и «Кираса грубой силы» выигрывают 54,65% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Кираса грубой силы», «Жезл снежной королевы», «Оракул» и «Господство льда»; эмблема танка с талантами «Ловкость», «Кровавое пиршество» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Топор войны», «Господство льда» и «Кираса грубой силы» выигрывают 54,77% матчей.
 
 Когда последний раз меняли Икс.Борга?
 

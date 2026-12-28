@@ -1,6 +1,6 @@
 ---
 title: "Грок MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грок, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грока. Танк и боец, 45,64% побед, тир D."
+description: "Грок, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грока. Танк и боец, 46,27% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/grock.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,6%
+46,3%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№89**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№88**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№19**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,9 +62,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **47,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **46,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **47,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **46,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Грока[Все контрпики](https://boostmlbb.ru/#draft)
@@ -73,7 +73,7 @@ D
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -81,7 +81,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 ## Сборка на Грока
 
@@ -336,19 +336,19 @@ D
 
 ### Кто контрит Грока
 
-[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Кого контрит Грок
 
-[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ### С кем Грок выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/natalia.webp)Наталья+2,4%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/natalia.webp)Наталья+2,8%](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/saber.webp)Сабер+2,3%](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/helcurt.webp)Хелкарт+1,5%](https://boostmlbb.ru/heroes/helcurt.html)
+-   [![](/images/heroes/helcurt.webp)Хелкарт+1,6%](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/chou.webp)Чу+1,3%](https://boostmlbb.ru/heroes/chou.html)
 
 ## Скины Грока
@@ -391,7 +391,7 @@ D
 
 Кто контрит Грока в MLBB?
 
-За последние 30 дней Грока чаще всего обыгрывают Джонсон, Лейла, Одетта, Дигги и Акай.
+За последние 30 дней Грока чаще всего обыгрывают Джонсон, Лейла, Одетта, Дигги и Инь.
 
 Как играть за Грока?
 
@@ -399,7 +399,7 @@ D
 
 Какой процент побед у Грока сейчас?
 
-45,64% в Мифической славе за последние 7 дней и 46,74% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+46,27% в Мифической славе за последние 7 дней и 46,74% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Грока?
 
@@ -407,11 +407,11 @@ D
 
 Стоит ли брать Грока в текущей мете?
 
-Тир D, 89-е место из 134 героев и 19-е среди танков. По взвешенной статистике турниров Грока берут или банят в 1,4% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,2%) и выигрывает 45,6%.
+Тир D, 88-е место из 134 героев и 18-е среди танков. По взвешенной статистике турниров Грока берут или банят в 1,3% игр; в Мифической славе за 7 дней герой попадает в драфт 2,4% матчей (бан 0,2%) и выигрывает 46,3%.
 
 Какая сборка на Грока лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Древняя кираса», «Сияющая броня» и «Защитный шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Сияющая броня» и «Наплечник наказания» выигрывают 50,73% матчей.
+Полная сборка: «Сапоги-скороходы», «Штормовой пояс», «Господство льда», «Древняя кираса», «Сияющая броня» и «Защитный шлем»; эмблема танка с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Сияющая броня» и «Наплечник наказания» выигрывают 50,47% матчей.
 
 Когда последний раз меняли Грока?
 

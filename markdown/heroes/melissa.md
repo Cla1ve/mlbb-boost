@@ -1,6 +1,6 @@
 ---
 title: "Мелисса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 57,10% побед, тир A."
+description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 56,70% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/melissa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-57,1%
+56,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ A
 
 Баны
 
-0,7%
+0,6%
 
 Мифическая слава, 7 дней
 
@@ -59,18 +59,18 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **52,7%**![](/images/ranks/Epic.webp)Эпик
-2.  **52,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **53,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мелиссу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
--   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+-   [![](/images/heroes/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)
 -   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -365,20 +365,20 @@ A
 
 ### Кто контрит Мелиссу
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/leomord.webp)Леоморд](https://boostmlbb.ru/heroes/leomord.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
 
 ### Кого контрит Мелисса
 
-[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/terizla.webp)Тэризла](https://boostmlbb.ru/heroes/terizla.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
+[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)[![](/images/heroes/art/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
 ### С кем Мелисса выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/harith.webp)Харит+2,2%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/harith.webp)Харит+1,9%](https://boostmlbb.ru/heroes/harith.html)
 -   [![](/images/heroes/fanny.webp)Фанни+1,5%](https://boostmlbb.ru/heroes/fanny.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+1,5%](https://boostmlbb.ru/heroes/zhuxin.html)
--   [![](/images/heroes/dori.webp)Дори+1,3%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,4%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/valentina.webp)Валентина+1,2%](https://boostmlbb.ru/heroes/valentina.html)
 
 ## Скины Мелиссы
 
@@ -454,7 +454,7 @@ A
 
 Кто контрит Мелиссу в MLBB?
 
-За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Леоморд, Алукард и Алдос.
+За последние 30 дней Мелиссу чаще всего обыгрывают Лолита, Джой, Алукард, Леоморд и Алдос.
 
 Как играть за Мелиссу?
 
@@ -462,7 +462,7 @@ A
 
 Какой процент побед у Мелиссы сейчас?
 
-57,10% в Мифической славе за последние 7 дней и 52,32% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+56,70% в Мифической славе за последние 7 дней и 52,40% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Мелиссы?
 
@@ -470,11 +470,11 @@ A
 
 Стоит ли брать Мелиссу в текущей мете?
 
-Тир A, 16-е место из 134 героев и 2-е среди стрелков. По взвешенной статистике турниров Мелиссу берут или банят в 51,2% игр; в Мифической славе за 7 дней герой попадает в драфт 8,1% матчей (бан 0,7%) и выигрывает 57,1%.
+Тир A, 16-е место из 134 героев и 2-е среди стрелков. По взвешенной статистике турниров Мелиссу берут или банят в 50,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,6% матчей (бан 0,6%) и выигрывает 56,7%.
 
 Какая сборка на Мелиссу лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Когти Хааса», «Ярость берсерка», «Губительный пулемет» и «Говорящий с ветром»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 62,95% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Когти Хааса», «Ярость берсерка», «Губительный пулемет» и «Говорящий с ветром»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 63,02% матчей.
 
 Когда последний раз меняли Мелиссу?
 

@@ -1,6 +1,6 @@
 ---
 title: "Роджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Роджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Роджера. Боец и стрелок, 40,89% побед, тир D."
+description: "Роджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Роджера. Боец и стрелок, 40,45% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/roger.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-40,9%
+40,5%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№114**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№29**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№19**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
--   [**№36**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№117**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№30**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№20**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,9 +62,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Роджера[Все контрпики](https://boostmlbb.ru/#draft)
@@ -77,10 +77,10 @@ D
 
 ### С кем Роджер выигрывает чаще
 
--   [![](/images/heroes/layla.webp)Лейла+1,8%](https://boostmlbb.ru/heroes/layla.html)
--   [![](/images/heroes/lesley.webp)Лесли+1,5%](https://boostmlbb.ru/heroes/lesley.html)
--   [![](/images/heroes/hanabi.webp)Ханаби+1,4%](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/ixia.webp)Иксия+1,4%](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/layla.webp)Лейла+1,6%](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Лесли+1,3%](https://boostmlbb.ru/heroes/lesley.html)
+-   [![](/images/heroes/ixia.webp)Иксия+1,3%](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача+1,2%](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 ### Другие бойцы этой линии
 
@@ -340,10 +340,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/layla.webp)Лейла+1,8%](https://boostmlbb.ru/heroes/layla.html)
--   [![](/images/heroes/lesley.webp)Лесли+1,5%](https://boostmlbb.ru/heroes/lesley.html)
--   [![](/images/heroes/hanabi.webp)Ханаби+1,4%](https://boostmlbb.ru/heroes/hanabi.html)
--   [![](/images/heroes/ixia.webp)Иксия+1,4%](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/layla.webp)Лейла+1,6%](https://boostmlbb.ru/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Лесли+1,3%](https://boostmlbb.ru/heroes/lesley.html)
+-   [![](/images/heroes/ixia.webp)Иксия+1,3%](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача+1,2%](https://boostmlbb.ru/heroes/gatotkaca.html)
 
 ## Скины Роджера
 
@@ -393,7 +393,7 @@ D
 
 Какой процент побед у Роджера сейчас?
 
-40,89% в Мифической славе за последние 7 дней и 48,89% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+40,45% в Мифической славе за последние 7 дней и 48,96% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Роджера?
 
@@ -401,8 +401,8 @@ D
 
 Стоит ли брать Роджера в текущей мете?
 
-Тир D, 114-е место из 134 героев и 36-е среди бойцов. По взвешенной статистике турниров Роджера берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,7% матчей (бан 0,0%) и выигрывает 40,9%.
+Тир D, 117-е место из 134 героев и 37-е среди бойцов. По взвешенной статистике турниров Роджера берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,0%) и выигрывает 40,5%.
 
 Какая сборка на Роджера лучшая?
 
-Полная сборка: «Сапоги спешки», «Говорящий с ветром», «Когти Хааса», «Ярость берсерка», «Копье Великого дракона» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Мастер оружий» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Пронзающий небеса» и «Золотой метеор» выигрывают 55,52% матчей.
+Полная сборка: «Сапоги спешки», «Говорящий с ветром», «Когти Хааса», «Ярость берсерка», «Копье Великого дракона» и «Золотой метеор»; эмблема стрелка с талантами «Фатальность», «Мастер оружий» и «Убийственный пир»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Говорящий с ветром», «Пронзающий небеса» и «Золотой метеор» выигрывают 55,69% матчей.

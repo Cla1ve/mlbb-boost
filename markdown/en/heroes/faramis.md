@@ -1,6 +1,6 @@
 ---
 title: "Faramis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 45.92% win rate, tier D."
+description: "Faramis in Mobile Legends: ranked build, skill combos, how to play and who counters Faramis. Mage and support, 46.75% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/faramis.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.9%
+46.8%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#110**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#113**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#27**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#32**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#33**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 -   [**#25**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **49.2%**![](/images/ranks/Epic.webp)Epic
 2.  **50.4%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -358,16 +358,16 @@ Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP suppor
 
 ### Who Faramis counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/layla.webp)Layla](https://boostmlbb.ru/en/heroes/layla.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/julian.webp)Julian](https://boostmlbb.ru/en/heroes/julian.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
 ### Best teammates for Faramis
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kaja.webp)Kaja+2.5%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.2%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/floryn.webp)Floryn+2.1%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Angela+2.1%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Angela+2.3%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/kaja.webp)Kaja+2.2%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/moskov.webp)Moskov+2.0%](https://boostmlbb.ru/en/heroes/moskov.html)
 
 ## Faramis skins
 
@@ -437,7 +437,7 @@ Level "Ghost Bursters" first and take the ultimate whenever it is available. Eve
 
 What is Faramis’s win rate right now?
 
-45.92% at Mythical Glory over the last 7 days and 50.15% across all ranks over 30 days, as of 27 December 2026.
+46.75% at Mythical Glory over the last 7 days and 50.15% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Faramis play?
 
@@ -445,11 +445,11 @@ Mage and support, played in the Mid Lane or on roam.
 
 Is Faramis strong in the current meta?
 
-Tier D, #110 of 134 heroes and #27 among mages. In weighted tournament drafts Faramis is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.1%) and wins 45.9%.
+Tier D, #113 of 134 heroes and #27 among mages. In weighted tournament drafts Faramis is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.1%) and wins 46.8%.
 
 What is the best build for Faramis?
 
-A full build: Arcane Boots, Wishing Lantern, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Blood Wings first win 58.07% of matches.
+A full build: Arcane Boots, Wishing Lantern, Glowing Wand, Genius Wand, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Impure Rage and Purify. Ranked players who build Glowing Wand, Lightning Truncheon and Blood Wings first win 58.16% of matches.
 
 When was Faramis last changed?
 

@@ -52,19 +52,19 @@ Golden Staff
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/freya.webp)Фрейя60,0%](https://boostmlbb.ru/heroes/freya.html#build)
--   [![](/images/heroes/melissa.webp)Мелисса55,4%](https://boostmlbb.ru/heroes/melissa.html#build)
--   [![](/images/heroes/claude.webp)Клауд54,2%](https://boostmlbb.ru/heroes/claude.html#build)
--   [![](/images/heroes/badang.webp)Баданг55,3%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/freya.webp)Фрейя60,2%](https://boostmlbb.ru/heroes/freya.html#build)
+-   [![](/images/heroes/melissa.webp)Мелисса55,5%](https://boostmlbb.ru/heroes/melissa.html#build)
+-   [![](/images/heroes/claude.webp)Клауд54,5%](https://boostmlbb.ru/heroes/claude.html#build)
+-   [![](/images/heroes/badang.webp)Баданг56,2%](https://boostmlbb.ru/heroes/badang.html#build)
 -   [![](/images/heroes/moskov.webp)Москов56,9%](https://boostmlbb.ru/heroes/moskov.html#build)
--   [![](/images/heroes/hanabi.webp)Ханаби58,2%](https://boostmlbb.ru/heroes/hanabi.html#build)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа54,6%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/minsitthar.webp)Минситтар59,0%](https://boostmlbb.ru/heroes/minsitthar.html#build)
--   [![](/images/heroes/miya.webp)Мия55,7%](https://boostmlbb.ru/heroes/miya.html#build)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа54,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
+-   [![](/images/heroes/minsitthar.webp)Минситтар60,0%](https://boostmlbb.ru/heroes/minsitthar.html#build)
+-   [![](/images/heroes/hanabi.webp)Ханаби57,9%](https://boostmlbb.ru/heroes/hanabi.html#build)
+-   [![](/images/heroes/miya.webp)Мия55,3%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/obsidia.webp)Обсидия54,1%](https://boostmlbb.ru/heroes/obsidia.html#build)
--   [![](/images/heroes/karrie.webp)Кэрри55,7%](https://boostmlbb.ru/heroes/karrie.html#build)
--   [![](/images/heroes/sun.webp)Сан55,9%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/hanzo.webp)Ханзо57,3%](https://boostmlbb.ru/heroes/hanzo.html#build)
+-   [![](/images/heroes/karrie.webp)Кэрри55,8%](https://boostmlbb.ru/heroes/karrie.html#build)
+-   [![](/images/heroes/sun.webp)Сан55,3%](https://boostmlbb.ru/heroes/sun.html#build)
+-   [![](/images/heroes/hanzo.webp)Ханзо57,6%](https://boostmlbb.ru/heroes/hanzo.html#build)
 
 ## История
 
@@ -90,4 +90,4 @@ Golden Staff
 
 Каким героям собирать предмет «Золотой посох»?
 
-Предмет есть в популярных сборках 13 героев в рейтинге, среди них Фрейя, Мелисса, Клауд, Баданг, Москов и Ханаби.
+Предмет есть в популярных сборках 13 героев в рейтинге, среди них Фрейя, Мелисса, Клауд, Баданг, Москов и Пополь и Купа.

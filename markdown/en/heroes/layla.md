@@ -1,6 +1,6 @@
 ---
 title: "Layla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 42.24% win rate, tier D."
+description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 42.11% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/layla.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-42.2%
+42.1%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.0%**![](/images/ranks/Epic.webp)Epic
-2.  **48.6%**![](/images/ranks/Legend.webp)Legend
-3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
+2.  **48.5%**![](/images/ranks/Legend.webp)Legend
+3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -353,10 +353,10 @@ As a late-game Marksman, Layla's farming speed was greatly affected by the decre
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.3%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/roger.webp)Roger+1.8%](https://boostmlbb.ru/en/heroes/roger.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.4%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/roger.webp)Roger+1.6%](https://boostmlbb.ru/en/heroes/roger.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.5%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+1.4%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.3%](https://boostmlbb.ru/en/heroes/rafaela.html)
 
 ## Layla skins
 
@@ -422,7 +422,7 @@ Level "Malefic Bomb" first and take the ultimate whenever it is available. Stron
 
 What is Layla’s win rate right now?
 
-42.24% at Mythical Glory over the last 7 days and 48.86% across all ranks over 30 days, as of 27 December 2026.
+42.11% at Mythical Glory over the last 7 days and 48.83% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Layla play?
 
@@ -430,11 +430,11 @@ Marksman, played in the Gold Lane.
 
 Is Layla strong in the current meta?
 
-Tier D, #127 of 134 heroes and #23 among marksmen. In weighted tournament drafts Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.1% of matches (banned in 0.3%) and wins 42.2%.
+Tier D, #127 of 134 heroes and #23 among marksmen. In weighted tournament drafts Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.2% of matches (banned in 0.3%) and wins 42.1%.
 
 What is the best build for Layla?
 
-A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Gun and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 53.91% of matches.
+A full build: Warrior Boots, Windtalker, Berserker's Fury, Haas's Claws, Malefic Gun and Sea Halberd, the Assassin emblem with Fatal, Bargain Hunter and Quantum Charge and Flicker. Ranked players who build Windtalker, Berserker's Fury and Haas's Claws first win 53.79% of matches.
 
 When was Layla last changed?
 

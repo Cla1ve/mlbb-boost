@@ -50,13 +50,12 @@ Parts cost 1,390, assembly adds 730 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/bruno.webp)Bruno63.3%](https://boostmlbb.ru/en/heroes/bruno.html#build)
--   [![](/images/heroes/clint.webp)Clint52.0%](https://boostmlbb.ru/en/heroes/clint.html#build)
--   [![](/images/heroes/brody.webp)Brody55.7%](https://boostmlbb.ru/en/heroes/brody.html#build)
--   [![](/images/heroes/lesley.webp)Lesley56.8%](https://boostmlbb.ru/en/heroes/lesley.html#build)
--   [![](/images/heroes/beatrix.webp)Beatrix51.7%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
--   [![](/images/heroes/ixia.webp)Ixia56.1%](https://boostmlbb.ru/en/heroes/ixia.html#build)
--   [![](/images/heroes/miya.webp)Miya55.7%](https://boostmlbb.ru/en/heroes/miya.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan56.7%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/clint.webp)Clint52.2%](https://boostmlbb.ru/en/heroes/clint.html#build)
+-   [![](/images/heroes/brody.webp)Brody55.9%](https://boostmlbb.ru/en/heroes/brody.html#build)
+-   [![](/images/heroes/lesley.webp)Lesley56.3%](https://boostmlbb.ru/en/heroes/lesley.html#build)
+-   [![](/images/heroes/beatrix.webp)Beatrix53.0%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
+-   [![](/images/heroes/miya.webp)Miya55.3%](https://boostmlbb.ru/en/heroes/miya.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan56.4%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
 
 ## Story
 
@@ -82,4 +81,4 @@ What does Malefic Gun give?
 
 Which heroes build Malefic Gun?
 
-It is in the popular ranked builds of 8 heroes, among them Bruno, Clint, Brody, Lesley, Beatrix and Ixia.
+It is in the popular ranked builds of 7 heroes, among them Bruno, Clint, Brody, Lesley, Beatrix and Miya.

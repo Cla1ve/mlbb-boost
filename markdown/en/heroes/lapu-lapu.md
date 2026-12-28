@@ -1,6 +1,6 @@
 ---
 title: "Lapu-Lapu MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 46.29% win rate, tier D."
+description: "Lapu-Lapu in Mobile Legends: ranked build, skill combos, how to play and who counters Lapu-Lapu. Fighter, 46.52% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lapu-lapu.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.3%
+46.5%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#77**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#76**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **52.0%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
-3.  **48.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **48.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## Lapu-Lapu build
 
@@ -344,16 +344,16 @@ New: Damage Dealt -6%
 
 ### Who Lapu-Lapu counters
 
-[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Best teammates for Lapu-Lapu
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/thamuz.webp)Thamuz+1.5%](https://boostmlbb.ru/en/heroes/thamuz.html)
--   [![](/images/heroes/dori.webp)Dori+1.5%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/thamuz.webp)Thamuz+1.3%](https://boostmlbb.ru/en/heroes/thamuz.html)
 -   [![](/images/heroes/sun.webp)Sun+1.2%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/melissa.webp)Melissa+1.2%](https://boostmlbb.ru/en/heroes/melissa.html)
+-   [![](/images/heroes/moskov.webp)Moskov+1.1%](https://boostmlbb.ru/en/heroes/moskov.html)
+-   [![](/images/heroes/saber.webp)Saber+1.0%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Lapu-Lapu skins
 
@@ -415,7 +415,7 @@ Level "Justice Blades" first and take the ultimate whenever it is available. Str
 
 What is Lapu-Lapu’s win rate right now?
 
-46.29% at Mythical Glory over the last 7 days and 49.30% across all ranks over 30 days, as of 27 December 2026.
+46.52% at Mythical Glory over the last 7 days and 49.38% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Lapu-Lapu play?
 
@@ -423,11 +423,11 @@ Fighter, played in the EXP Lane.
 
 Is Lapu-Lapu strong in the current meta?
 
-Tier D, #77 of 134 heroes and #22 among fighters. In weighted tournament drafts Lapu-Lapu is picked or banned in 2.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 0.2%) and wins 46.3%.
+Tier D, #76 of 134 heroes and #22 among fighters. In weighted tournament drafts Lapu-Lapu is picked or banned in 3.4% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 0.2%) and wins 46.5%.
 
 What is the best build for Lapu-Lapu?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Oracle and Chastise Pauldron, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Chastise Pauldron first win 55.84% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Dominance Ice, Oracle and Chastise Pauldron, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Queen's Wings and Oracle first win 58.46% of matches.
 
 When was Lapu-Lapu last changed?
 

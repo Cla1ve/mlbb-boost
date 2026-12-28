@@ -52,13 +52,12 @@ Malefic Gun
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/bruno.webp)Бруно63,3%](https://boostmlbb.ru/heroes/bruno.html#build)
--   [![](/images/heroes/clint.webp)Клинт52,0%](https://boostmlbb.ru/heroes/clint.html#build)
--   [![](/images/heroes/brody.webp)Броуди55,7%](https://boostmlbb.ru/heroes/brody.html#build)
--   [![](/images/heroes/lesley.webp)Лесли56,8%](https://boostmlbb.ru/heroes/lesley.html#build)
--   [![](/images/heroes/beatrix.webp)Беатрис51,7%](https://boostmlbb.ru/heroes/beatrix.html#build)
--   [![](/images/heroes/ixia.webp)Иксия56,1%](https://boostmlbb.ru/heroes/ixia.html#build)
--   [![](/images/heroes/miya.webp)Мия55,7%](https://boostmlbb.ru/heroes/miya.html#build)
--   [![](/images/heroes/wanwan.webp)Ванван56,7%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/clint.webp)Клинт52,2%](https://boostmlbb.ru/heroes/clint.html#build)
+-   [![](/images/heroes/brody.webp)Броуди55,9%](https://boostmlbb.ru/heroes/brody.html#build)
+-   [![](/images/heroes/lesley.webp)Лесли56,3%](https://boostmlbb.ru/heroes/lesley.html#build)
+-   [![](/images/heroes/beatrix.webp)Беатрис53,0%](https://boostmlbb.ru/heroes/beatrix.html#build)
+-   [![](/images/heroes/miya.webp)Мия55,3%](https://boostmlbb.ru/heroes/miya.html#build)
+-   [![](/images/heroes/wanwan.webp)Ванван56,4%](https://boostmlbb.ru/heroes/wanwan.html#build)
 
 ## История
 
@@ -84,4 +83,4 @@ Malefic Gun
 
 Каким героям собирать предмет «Губительный пулемет»?
 
-Предмет есть в популярных сборках 8 героев в рейтинге, среди них Бруно, Клинт, Броуди, Лесли, Беатрис и Иксия.
+Предмет есть в популярных сборках 7 героев в рейтинге, среди них Бруно, Клинт, Броуди, Лесли, Беатрис и Мия.

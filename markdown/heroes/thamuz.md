@@ -1,6 +1,6 @@
 ---
 title: "Тамуз MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 45,29% побед, тир D."
+description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 45,72% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/thamuz.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,3%
+45,7%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№121**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№31**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№111**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№29**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№36**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Тамуза
 
@@ -360,9 +360,9 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/benedetta.webp)Бенедетта+2,3%](https://boostmlbb.ru/heroes/benedetta.html)
--   [![](/images/heroes/yu-zhong.webp)Чонг+1,5%](https://boostmlbb.ru/heroes/yu-zhong.html)
--   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+1,5%](https://boostmlbb.ru/heroes/lapu-lapu.html)
--   [![](/images/heroes/atlas.webp)Атлас+1,5%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/atlas.webp)Атлас+1,4%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/yu-zhong.webp)Чонг+1,4%](https://boostmlbb.ru/heroes/yu-zhong.html)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу+1,3%](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ## Скины Тамуза
 
@@ -418,7 +418,7 @@ D
 
 Какой процент побед у Тамуза сейчас?
 
-45,29% в Мифической славе за последние 7 дней и 48,46% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+45,72% в Мифической славе за последние 7 дней и 48,42% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Тамуза?
 
@@ -426,11 +426,11 @@ D
 
 Стоит ли брать Тамуза в текущей мете?
 
-Тир D, 121-е место из 134 героев и 38-е среди бойцов. По взвешенной статистике турниров Тамуза берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 3,7% матчей (бан 0,3%) и выигрывает 45,3%.
+Тир D, 111-е место из 134 героев и 36-е среди бойцов. По взвешенной статистике турниров Тамуза берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,3%) и выигрывает 45,7%.
 
 Какая сборка на Тамуза лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Коса коррозии», «Оракул», «Крылья королевы» и «Защитный шлем»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Коса коррозии», «Топор войны» и «Оракул» выигрывают 55,37% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Коса коррозии», «Оракул», «Крылья королевы» и «Защитный шлем»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Коса коррозии», «Топор войны» и «Оракул» выигрывают 55,30% матчей.
 
 Когда последний раз меняли Тамуза?
 

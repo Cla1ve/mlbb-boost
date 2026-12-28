@@ -1,6 +1,6 @@
 ---
 title: "Marcel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 49.26% win rate, tier S."
+description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 49.20% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/marcel.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-49.3%
+49.2%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-82.5%
+83.0%
 
 Mythical Glory, 7 days
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **58.6%**![](/images/ranks/Epic.webp)Epic
-2.  **59.0%**![](/images/ranks/Legend.webp)Legend
-3.  **57.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **57.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **58.9%**![](/images/ranks/Legend.webp)Legend
+3.  **56.9%**![](/images/ranks/Mythic.webp)Mythic
+4.  **57.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Marcel[All counters](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
+[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)
 
 ## Marcel build
 
@@ -379,10 +379,10 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+4.9%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+4.0%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/natalia.webp)Natalia+3.1%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/jawhead.webp)Jawhead+1.7%](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/kalea.webp)Kalea+5.1%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/saber.webp)Saber+3.9%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/natalia.webp)Natalia+3.0%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/jawhead.webp)Jawhead+1.8%](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## Marcel skins
 
@@ -486,7 +486,7 @@ Level "Framed Moment" first and take the ultimate whenever it is available. Stro
 
 What is Marcel’s win rate right now?
 
-49.26% at Mythical Glory over the last 7 days and 57.77% across all ranks over 30 days, as of 27 December 2026.
+49.20% at Mythical Glory over the last 7 days and 57.72% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Marcel play?
 
@@ -494,11 +494,11 @@ Support, played on roam.
 
 Is Marcel strong in the current meta?
 
-Tier S, #2 of 134 heroes and #1 among supports. In weighted tournament drafts Marcel is picked or banned in 95.1% of them; at Mythical Glory over 7 days the hero is in the draft of 86.8% of matches (banned in 82.5%) and wins 49.3%.
+Tier S, #2 of 134 heroes and #1 among supports. In weighted tournament drafts Marcel is picked or banned in 95.4% of them; at Mythical Glory over 7 days the hero is in the draft of 87.1% of matches (banned in 83.0%) and wins 49.2%.
 
 What is the best build for Marcel?
 
-A full build: Rapid Boots, Thunder Belt, Dominance Ice, Flask of the Oasis, Oracle and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Flask of the Oasis first win 58.54% of matches.
+A full build: Rapid Boots, Thunder Belt, Dominance Ice, Flask of the Oasis, Oracle and Immortality, the Support emblem with Agility, Wilderness Blessing and Concussive Blast and Revitalize. Ranked players who build Thunder Belt, Dominance Ice and Oracle first win 62.77% of matches.
 
 When was Marcel last changed?
 

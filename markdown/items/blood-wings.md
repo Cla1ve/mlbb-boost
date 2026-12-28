@@ -44,15 +44,14 @@ Blood Wings
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/selena.webp)Селена56,1%](https://boostmlbb.ru/heroes/selena.html#build)
--   [![](/images/heroes/valentina.webp)Валентина51,9%](https://boostmlbb.ru/heroes/valentina.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда54,4%](https://boostmlbb.ru/heroes/mathilda.html#build)
--   [![](/images/heroes/eudora.webp)Эйдора55,9%](https://boostmlbb.ru/heroes/eudora.html#build)
--   [![](/images/heroes/pharsa.webp)Фаша52,5%](https://boostmlbb.ru/heroes/pharsa.html#build)
--   [![](/images/heroes/faramis.webp)Фарамис58,1%](https://boostmlbb.ru/heroes/faramis.html#build)
--   [![](/images/heroes/vale.webp)Вэйл53,4%](https://boostmlbb.ru/heroes/vale.html#build)
--   [![](/images/heroes/aurora.webp)Аврора54,4%](https://boostmlbb.ru/heroes/aurora.html#build)
--   [![](/images/heroes/nana.webp)Нана51,3%](https://boostmlbb.ru/heroes/nana.html#build)
+-   [![](/images/heroes/valentina.webp)Валентина51,7%](https://boostmlbb.ru/heroes/valentina.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда54,8%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/eudora.webp)Эйдора55,8%](https://boostmlbb.ru/heroes/eudora.html#build)
+-   [![](/images/heroes/pharsa.webp)Фаша52,3%](https://boostmlbb.ru/heroes/pharsa.html#build)
+-   [![](/images/heroes/faramis.webp)Фарамис58,2%](https://boostmlbb.ru/heroes/faramis.html#build)
+-   [![](/images/heroes/vale.webp)Вэйл53,3%](https://boostmlbb.ru/heroes/vale.html#build)
+-   [![](/images/heroes/aurora.webp)Аврора54,3%](https://boostmlbb.ru/heroes/aurora.html#build)
+-   [![](/images/heroes/nana.webp)Нана51,0%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История
 
@@ -78,4 +77,4 @@ Blood Wings
 
 Каким героям собирать предмет «Кровавые крылья»?
 
-Предмет есть в популярных сборках 9 героев в рейтинге, среди них Селена, Валентина, Матильда, Эйдора, Фаша и Фарамис.
+Предмет есть в популярных сборках 8 героев в рейтинге, среди них Валентина, Матильда, Эйдора, Фаша, Фарамис и Вэйл.

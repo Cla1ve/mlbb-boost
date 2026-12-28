@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 55.68% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 55.85% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -17,20 +17,20 @@ C
 
 Win rate
 
-55.7%
+55.9%
 
 Pick rate
 
-1.1%
+1.2%
 
 Ban rate
 
-14.5%
+15.7%
 
 Mythical Glory, 7 days
 
--   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#16**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#54**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **56.7%**![](/images/ranks/Epic.webp)Epic
-2.  **57.6%**![](/images/ranks/Legend.webp)Legend
+2.  **57.7%**![](/images/ranks/Legend.webp)Legend
 3.  **57.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **57.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **57.4%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **57.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Argus[All counters](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## Argus build
 
@@ -422,15 +422,15 @@ We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighte
 
 ### Who Argus counters
 
-[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/terizla.webp)Terizla](https://boostmlbb.ru/en/heroes/terizla.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ### Best teammates for Argus
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/alice.webp)Alice+2.6%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/alice.webp)Alice+2.7%](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/chip.webp)Chip+2.5%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/gloo.webp)Gloo+1.5%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.4%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg+1.4%](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## Argus skins
@@ -509,7 +509,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-55.68% at Mythical Glory over the last 7 days and 57.28% across all ranks over 30 days, as of 27 December 2026.
+55.85% at Mythical Glory over the last 7 days and 57.33% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Argus play?
 
@@ -517,11 +517,11 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #55 of 134 heroes and #16 among fighters. In weighted tournament drafts Argus is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 25.8% of matches (banned in 14.5%) and wins 55.7%.
+Tier C, #54 of 134 heroes and #15 among fighters. In weighted tournament drafts Argus is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 27.4% of matches (banned in 15.7%) and wins 55.9%.
 
 What is the best build for Argus?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe, Sea Halberd and Demon Hunter Sword first win 63.39% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe, Sea Halberd and Demon Hunter Sword first win 63.69% of matches.
 
 When was Argus last changed?
 

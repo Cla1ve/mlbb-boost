@@ -1,6 +1,6 @@
 ---
 title: "Masha MLBB guide: build, combos and counters | MLBB Boost"
-description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 49.44% win rate, tier B."
+description: "Masha in Mobile Legends: ranked build, skill combos, how to play and who counters Masha. Tank and fighter, 49.50% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/masha.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-49.4%
+49.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-10.8%
+10.2%
 
 Mythical Glory, 7 days
 
@@ -62,16 +62,16 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.8%**![](/images/ranks/Epic.webp)Epic
-2.  **54.8%**![](/images/ranks/Legend.webp)Legend
-3.  **55.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **58.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **54.9%**![](/images/ranks/Legend.webp)Legend
+3.  **55.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **57.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **59.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Masha[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 -   [![](/images/heroes/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 -   [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
@@ -375,7 +375,7 @@ To improve Masha's lane clear and help her push minion waves faster, we've moved
 
 ### Who counters Masha
 
-[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/lesley.webp)Lesley](https://boostmlbb.ru/en/heroes/lesley.html)[![](/images/heroes/art/cici.webp)Cici](https://boostmlbb.ru/en/heroes/cici.html)[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### Who Masha counters
 
@@ -386,9 +386,9 @@ To improve Masha's lane clear and help her push minion waves faster, we've moved
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/freya.webp)Freya+2.2%](https://boostmlbb.ru/en/heroes/freya.html)
--   [![](/images/heroes/saber.webp)Saber+2.1%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.9%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/bane.webp)Bane+1.7%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/saber.webp)Saber+1.9%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/alice.webp)Alice+1.7%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.7%](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ## Masha skins
 
@@ -416,7 +416,7 @@ She used her own cloth to bind the wounds sustained by the bears and placed them
 
 Who counters Masha in MLBB?
 
-Over the last 30 days the toughest opponents are Lesley, Aamon, Cici, Eudora and Johnson.
+Over the last 30 days the toughest opponents are Lesley, Cici, Aamon, Eudora and Johnson.
 
 How do you play Masha?
 
@@ -424,19 +424,19 @@ Level "Feral Swipe" first and take the ultimate whenever it is available. Even t
 
 What is Masha’s win rate right now?
 
-49.44% at Mythical Glory over the last 7 days and 57.68% across all ranks over 30 days, as of 27 December 2026.
+49.50% at Mythical Glory over the last 7 days and 57.57% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Masha play?
 
-Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (83%) of the hero's picks over 60 days.
+Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (82%) of the hero's picks over 60 days.
 
 Is Masha strong in the current meta?
 
-Tier B, #37 of 134 heroes and #9 among tanks. In weighted tournament drafts Masha is picked or banned in 16.7% of them; at Mythical Glory over 7 days the hero is in the draft of 15.1% of matches (banned in 10.8%) and wins 49.4%.
+Tier B, #37 of 134 heroes and #9 among tanks. In weighted tournament drafts Masha is picked or banned in 15.4% of them; at Mythical Glory over 7 days the hero is in the draft of 14.4% of matches (banned in 10.2%) and wins 49.5%.
 
 What is the best build for Masha?
 
-A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Sea Halberd and Demon Hunter Sword, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 59.60% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Thunder Belt, Guardian Helmet, Sea Halberd and Demon Hunter Sword, the Tank emblem with Swift, Wilderness Blessing and War Cry and Petrify. Ranked players who build Thunder Belt, Corrosion Scythe and Guardian Helmet first win 58.84% of matches.
 
 When was Masha last changed?
 

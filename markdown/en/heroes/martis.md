@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 42.96% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 43.52% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-43.0%
+43.5%
 
 Pick rate
 
-0.2%
+0.3%
 
 Ban rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **46.5%**![](/images/ranks/Epic.webp)Epic
-2.  **46.8%**![](/images/ranks/Legend.webp)Legend
+2.  **46.9%**![](/images/ranks/Legend.webp)Legend
 3.  **47.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.6%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Martis build
 
@@ -344,9 +344,9 @@ Win rate gain with this hero on the team, 30 days.
 
 ## Martis skins
 
-[![](/images/skins/cards/martis/warlord-king.webp)Warlord KingCommon · 2025](https://boostmlbb.ru/en/skins/martis/warlord-king.html)[![](/images/skins/cards/martis/darkwater-terror.webp)Darkwater TerrorExceptional · 2024](https://boostmlbb.ru/en/skins/martis/darkwater-terror.html)[![](/images/skins/cards/martis/levi.webp)LeviGrand · 2024](https://boostmlbb.ru/en/skins/martis/levi.html)[![](/images/skins/cards/martis/capricorn.webp)CapricornDeluxe · 2022](https://boostmlbb.ru/en/skins/martis/capricorn.html)[![](/images/skins/cards/martis/deathrock.webp)DeathrockExceptional · 2022](https://boostmlbb.ru/en/skins/martis/deathrock.html)[![](/images/skins/cards/martis/god-of-war.webp)God of WarExquisite · 2020](https://boostmlbb.ru/en/skins/martis/god-of-war.html)[![](/images/skins/cards/martis/searing-maw.webp)Searing MawExceptional · 2018](https://boostmlbb.ru/en/skins/martis/searing-maw.html)[![](/images/skins/cards/martis/tyrant.webp)TyrantCommon · 2018](https://boostmlbb.ru/en/skins/martis/tyrant.html)[![](/images/skins/cards/martis/wild-renegade.webp)Wild Renegade](https://boostmlbb.ru/en/skins/martis/wild-renegade.html)
+[![](/images/skins/cards/martis/warlord-king.webp)Warlord KingCommon · 2025](https://boostmlbb.ru/en/skins/martis/warlord-king.html)[![](/images/skins/cards/martis/darkwater-terror.webp)Darkwater TerrorExceptional · 2024](https://boostmlbb.ru/en/skins/martis/darkwater-terror.html)[![](/images/skins/cards/martis/levi.webp)LeviGrand · 2024](https://boostmlbb.ru/en/skins/martis/levi.html)[![](/images/skins/cards/martis/capricorn.webp)CapricornDeluxe · 2022](https://boostmlbb.ru/en/skins/martis/capricorn.html)[![](/images/skins/cards/martis/deathrock.webp)DeathrockExceptional · 2022](https://boostmlbb.ru/en/skins/martis/deathrock.html)[![](/images/skins/cards/martis/god-of-war.webp)God of WarExquisite · 2020](https://boostmlbb.ru/en/skins/martis/god-of-war.html)[![](/images/skins/cards/martis/searing-maw.webp)Searing MawExceptional · 2018](https://boostmlbb.ru/en/skins/martis/searing-maw.html)[![](/images/skins/cards/martis/tyrant.webp)TyrantCommon · 2018](https://boostmlbb.ru/en/skins/martis/tyrant.html)
 
-[All 9 Martis skins: prices and how to get them](https://boostmlbb.ru/en/skins/martis.html)
+[All 8 Martis skins: prices and how to get them](https://boostmlbb.ru/en/skins/martis.html)
 
 ## Martis story
 
@@ -372,7 +372,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Even th
 
 What is Martis’s win rate right now?
 
-42.96% at Mythical Glory over the last 7 days and 47.01% across all ranks over 30 days, as of 27 December 2026.
+43.52% at Mythical Glory over the last 7 days and 47.00% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Martis play?
 
@@ -380,11 +380,11 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #131 of 134 heroes and #42 among fighters. In weighted tournament drafts Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.5% of matches (banned in 0.1%) and wins 43.0%.
+Tier D, #131 of 134 heroes and #42 among fighters. In weighted tournament drafts Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.1%) and wins 43.5%.
 
 What is the best build for Martis?
 
-A full build: Tough Boots, War Axe, Sky Piercer, Sea Halberd, Queen's Wings and Immortality, the Fighter emblem with Agility, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, War Axe and Queen's Wings first win 56.01% of matches.
+A full build: Tough Boots, War Axe, Sky Piercer, Sea Halberd, Queen's Wings and Immortality, the Fighter emblem with Agility, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build Sky Piercer, War Axe and Queen's Wings first win 55.72% of matches.
 
 When was Martis last changed?
 

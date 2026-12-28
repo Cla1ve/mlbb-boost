@@ -1,6 +1,6 @@
 ---
 title: "Лукас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 51,11% побед, тир A."
+description: "Лукас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лукаса. Боец, 51,16% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/lukas.html
 language: ru
 ---
@@ -17,20 +17,20 @@ A
 
 Победы
 
-51,1%
+51,2%
 
 Выбор
 
-1,5%
+1,4%
 
 Баны
 
-24,6%
+24,7%
 
 Мифическая слава, 7 дней
 
 -   [**№12**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№6**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№8**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№4**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ A
 
 1.  **52,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **51,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лукаса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ A
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 ## Сборка на Лукаса
 
@@ -396,16 +396,16 @@ A
 
 ### Кого контрит Лукас
 
-[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### С кем Лукас выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/chip.webp)Чип+3,5%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/floryn.webp)Флорин+2,0%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/phoveus.webp)Фовиус+1,3%](https://boostmlbb.ru/heroes/phoveus.html)
--   [![](/images/heroes/granger.webp)Грейнджер+1,2%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,9%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+1,1%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус+1,1%](https://boostmlbb.ru/heroes/phoveus.html)
 
 ## Скины Лукаса
 
@@ -485,7 +485,7 @@ A
 
 Какой процент побед у Лукаса сейчас?
 
-51,11% в Мифической славе за последние 7 дней и 51,72% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+51,16% в Мифической славе за последние 7 дней и 51,77% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Лукаса?
 
@@ -493,7 +493,7 @@ A
 
 Стоит ли брать Лукаса в текущей мете?
 
-Тир A, 12-е место из 134 героев и 4-е среди бойцов. По взвешенной статистике турниров Лукаса берут или банят в 51,5% игр; в Мифической славе за 7 дней герой попадает в драфт 39,5% матчей (бан 24,6%) и выигрывает 51,1%.
+Тир A, 12-е место из 134 героев и 4-е среди бойцов. По взвешенной статистике турниров Лукаса берут или банят в 52,2% игр; в Мифической славе за 7 дней герой попадает в драфт 39,2% матчей (бан 24,7%) и выигрывает 51,2%.
 
 Какая сборка на Лукаса лучшая?
 

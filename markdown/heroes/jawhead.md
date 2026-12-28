@@ -1,6 +1,6 @@
 ---
 title: "Кусака MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,18% побед, тир D."
+description: "Кусака, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кусаку. Боец, 47,32% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/jawhead.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,2%
+47,3%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№109**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№110**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№35**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№31**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
@@ -60,10 +60,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кусаку[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Кусаку
 
@@ -308,7 +308,7 @@ D
 -   [![](/images/heroes/estes.webp)Эстес+2,6%](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль+2,5%](https://boostmlbb.ru/heroes/rafaela.html)
 -   [![](/images/heroes/belerick.webp)Белерик+2,1%](https://boostmlbb.ru/heroes/belerick.html)
--   [![](/images/heroes/lolita.webp)Лолита+2,0%](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/minotaur.webp)Минотавр+1,9%](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Скины Кусаки
 
@@ -344,7 +344,7 @@ D
 
 Какой процент побед у Кусаки сейчас?
 
-47,18% в Мифической славе за последние 7 дней и 48,69% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+47,32% в Мифической славе за последние 7 дней и 48,77% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Кусаки?
 
@@ -352,11 +352,11 @@ D
 
 Стоит ли брать Кусаку в текущей мете?
 
-Тир D, 109-е место из 134 героев и 35-е среди бойцов. По взвешенной статистике турниров Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,1%) и выигрывает 47,2%.
+Тир D, 110-е место из 134 героев и 35-е среди бойцов. По взвешенной статистике турниров Кусаку берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,1% матчей (бан 0,1%) и выигрывает 47,3%.
 
 Какая сборка на Кусаку лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Господство льда», «Древняя кираса», «Наплечник наказания», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Удар охотника» и «Злобный рык» выигрывают 58,04% матчей.
+Полная сборка: «Сапоги-скороходы», «Господство льда», «Древняя кираса», «Наплечник наказания», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Клинок семи морей», «Удар охотника» и «Злобный рык» выигрывают 58,20% матчей.
 
 Когда последний раз меняли Кусаку?
 

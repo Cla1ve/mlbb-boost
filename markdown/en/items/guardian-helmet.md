@@ -49,11 +49,12 @@ Parts cost 1,400, assembly adds 1,100 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/kalea.webp)Kalea54.6%](https://boostmlbb.ru/en/heroes/kalea.html#build)
--   [![](/images/heroes/belerick.webp)Belerick59.7%](https://boostmlbb.ru/en/heroes/belerick.html#build)
--   [![](/images/heroes/diggie.webp)Diggie63.0%](https://boostmlbb.ru/en/heroes/diggie.html#build)
--   [![](/images/heroes/masha.webp)Masha59.6%](https://boostmlbb.ru/en/heroes/masha.html#build)
--   [![](/images/heroes/akai.webp)Akai54.0%](https://boostmlbb.ru/en/heroes/akai.html#build)
+-   [![](/images/heroes/kalea.webp)Kalea54.4%](https://boostmlbb.ru/en/heroes/kalea.html#build)
+-   [![](/images/heroes/belerick.webp)Belerick59.5%](https://boostmlbb.ru/en/heroes/belerick.html#build)
+-   [![](/images/heroes/sora.webp)Sora54.6%](https://boostmlbb.ru/en/heroes/sora.html#build)
+-   [![](/images/heroes/diggie.webp)Diggie62.9%](https://boostmlbb.ru/en/heroes/diggie.html#build)
+-   [![](/images/heroes/masha.webp)Masha58.8%](https://boostmlbb.ru/en/heroes/masha.html#build)
+-   [![](/images/heroes/akai.webp)Akai53.7%](https://boostmlbb.ru/en/heroes/akai.html#build)
 
 ## Patch changes
 
@@ -97,4 +98,4 @@ What does Guardian Helmet give?
 
 Which heroes build Guardian Helmet?
 
-It is in the popular ranked builds of 5 heroes, among them Kalea, Belerick, Diggie, Masha and Akai.
+It is in the popular ranked builds of 6 heroes, among them Kalea, Belerick, Sora, Diggie, Masha and Akai.

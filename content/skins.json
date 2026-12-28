@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "sources": {
   "list": "MLBBDex API (mlbbdex.com/api/v1), data from the Mobile Legends Wiki, CC BY-SA",
   "details": "Mobile Legends Wiki (mobile-legends.fandom.com), Module:Skin/data, CC BY-SA",
   "art": "MOONTON artwork via MLBBDex"
  },
- "total": 960,
+ "total": 941,
  "heroes": {
   "aamon": [
    {
@@ -770,7 +770,7 @@
     "en": "Dreaming Monarch",
     "base": false,
     "release": "2026-05",
-    "availability": "Limited",
+    "availability": "",
     "tier": "",
     "series": "Collector",
     "price": {},
@@ -781,21 +781,6 @@
    }
   ],
   "alpha": [
-   {
-    "id": "102810",
-    "slug": "edict-of-the-sands",
-    "en": "Edict of the Sands",
-    "base": false,
-    "release": "",
-    "availability": "Available",
-    "tier": "",
-    "series": "Epic",
-    "price": {},
-    "features": [],
-    "painted": [],
-    "card": true,
-    "art": true
-   },
    {
     "id": "281",
     "slug": "blade-of-enmity",
@@ -1294,21 +1279,6 @@
      "Appearance",
      "Attribute"
     ],
-    "painted": [],
-    "card": true,
-    "art": true
-   },
-   {
-    "id": "105512",
-    "slug": "wind-up-courier",
-    "en": "Wind-up Courier",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "Special",
-    "price": {},
-    "features": [],
     "painted": [],
     "card": true,
     "art": true
@@ -1934,21 +1904,6 @@
     "painted": [],
     "card": true,
     "art": true
-   },
-   {
-    "id": "938",
-    "slug": "maelstrom-lurker",
-    "en": "Maelstrom Lurker",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "Elite",
-    "price": {},
-    "features": [],
-    "painted": [],
-    "card": true,
-    "art": true
    }
   ],
   "aulus": [
@@ -2059,7 +2014,7 @@
     "en": "Starwake Corsair",
     "base": false,
     "release": "2026-08",
-    "availability": "Limited",
+    "availability": "",
     "tier": "",
     "series": "StarLight",
     "price": {},
@@ -2225,21 +2180,6 @@
      "Appearance",
      "Attribute"
     ],
-    "painted": [],
-    "card": true,
-    "art": true
-   },
-   {
-    "id": "368",
-    "slug": "candle-s-vigil",
-    "en": "Candle's Vigil",
-    "base": false,
-    "release": "",
-    "availability": "Available",
-    "tier": "",
-    "series": "Epic",
-    "price": {},
-    "features": [],
     "painted": [],
     "card": true,
     "art": true
@@ -2644,34 +2584,12 @@
     "art": true
    },
    {
-    "id": "100210",
-    "slug": "ironhide-berserker",
-    "en": "Ironhide Berserker",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "Common",
-    "series": "S39",
-    "price": {
-     "other": "Season 39"
-    },
-    "features": [
-     "Effect Color Change",
-     "Display Animation",
-     "Appearance",
-     "Attribute"
-    ],
-    "painted": [],
-    "card": true,
-    "art": true
-   },
-   {
     "id": "100211",
     "slug": "vulcanlionheart",
     "en": "Vulcan Lionheart",
     "base": false,
     "release": "2026-08",
-    "availability": "Limited",
+    "availability": "",
     "tier": "",
     "series": "Collector",
     "price": {},
@@ -3086,21 +3004,6 @@
      "Appearance",
      "Attribute"
     ],
-    "painted": [],
-    "card": true,
-    "art": true
-   },
-   {
-    "id": "877",
-    "slug": "aegis-of-honor",
-    "en": "Aegis of Honor",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "MSC",
-    "price": {},
-    "features": [],
     "painted": [],
     "card": true,
     "art": true
@@ -5413,21 +5316,6 @@
     "art": true
    },
    {
-    "id": "101313",
-    "slug": "vessel-of-ruin",
-    "en": "Vessel of Ruin",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "Soul Vessel",
-    "price": {},
-    "features": [],
-    "painted": [],
-    "card": true,
-    "art": true
-   },
-   {
     "id": "131",
     "slug": "west-justice",
     "en": "West Justice",
@@ -6555,28 +6443,6 @@
     "art": true
    },
    {
-    "id": "343",
-    "slug": "galaxy-dominator",
-    "en": "Galaxy Dominator",
-    "base": false,
-    "release": "2017X",
-    "availability": "Limited",
-    "tier": "Exquisite",
-    "series": "Luckybox",
-    "price": {},
-    "features": [
-     "Voiceover",
-     "Display Scene",
-     "New Effect",
-     "Display Animation",
-     "Appearance",
-     "Attribute"
-    ],
-    "painted": [],
-    "card": true,
-    "art": true
-   },
-   {
     "id": "344",
     "slug": "white-crane",
     "en": "White Crane",
@@ -6998,21 +6864,6 @@
     "painted": [],
     "card": true,
     "art": false
-   },
-   {
-    "id": "101713",
-    "slug": "galactic-starhawk",
-    "en": "Galactic Starhawk",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "Legend",
-    "price": {},
-    "features": [],
-    "painted": [],
-    "card": true,
-    "art": true
    },
    {
     "id": "101714",
@@ -7945,7 +7796,7 @@
     "en": "Starborn Resolve",
     "base": false,
     "release": "2026-03",
-    "availability": "Limited",
+    "availability": "",
     "tier": "",
     "series": "StarLight",
     "price": {},
@@ -8319,21 +8170,6 @@
     "painted": [],
     "card": true,
     "art": true
-   },
-   {
-    "id": "419",
-    "slug": "solar-spark",
-    "en": "Solar Spark",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "Special",
-    "price": {},
-    "features": [],
-    "painted": [],
-    "card": true,
-    "art": true
    }
   ],
   "gloo": [
@@ -8420,21 +8256,6 @@
     "painted": [],
     "card": true,
     "art": false
-   },
-   {
-    "id": "1045",
-    "slug": "abominable-snowgloo",
-    "en": "Abominable Snowgloo",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "Elite",
-    "price": {},
-    "features": [],
-    "painted": [],
-    "card": true,
-    "art": true
    }
   ],
   "gord": [
@@ -8669,36 +8490,6 @@
      "Appearance",
      "Attribute"
     ],
-    "painted": [],
-    "card": true,
-    "art": true
-   },
-   {
-    "id": "107912",
-    "slug": "thunder-ascendant",
-    "en": "Thunder Ascendant",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "M7",
-    "price": {},
-    "features": [],
-    "painted": [],
-    "card": true,
-    "art": true
-   },
-   {
-    "id": "107913",
-    "slug": "cosmic-finality",
-    "en": "Cosmic Finality",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "PRIME",
-    "price": {},
-    "features": [],
     "painted": [],
     "card": true,
     "art": true
@@ -9440,21 +9231,6 @@
     "art": true
    },
    {
-    "id": "105614",
-    "slug": "minato-namikaze",
-    "en": "Minato Namikaze",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "Naruto Shippuden",
-    "price": {},
-    "features": [],
-    "painted": [],
-    "card": true,
-    "art": false
-   },
-   {
     "id": "561",
     "slug": "holy-blade",
     "en": "Holy Blade",
@@ -10119,7 +9895,7 @@
     "en": "Rebel Emberfang",
     "base": false,
     "release": "2026-06",
-    "availability": "Limited",
+    "availability": "",
     "tier": "",
     "series": "StarLight",
     "price": {},
@@ -12294,21 +12070,6 @@
     "painted": [],
     "card": true,
     "art": false
-   },
-   {
-    "id": "1168",
-    "slug": "itachi-uchiha",
-    "en": "Itachi Uchiha",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "Naruto Shippuden",
-    "price": {},
-    "features": [],
-    "painted": [],
-    "card": true,
-    "art": false
    }
   ],
   "kadita": [
@@ -12376,21 +12137,6 @@
       }
      }
     ],
-    "card": true,
-    "art": true
-   },
-   {
-    "id": "754",
-    "slug": "anthem-of-tides",
-    "en": "Anthem of Tides",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "Elite",
-    "price": {},
-    "features": [],
-    "painted": [],
     "card": true,
     "art": true
    },
@@ -12508,21 +12254,6 @@
      "Appearance",
      "Attribute"
     ],
-    "painted": [],
-    "card": true,
-    "art": true
-   },
-   {
-    "id": "102512",
-    "slug": "feast-of-eternity",
-    "en": "Feast of Eternity",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "Legend",
-    "price": {},
-    "features": [],
     "painted": [],
     "card": true,
     "art": true
@@ -12977,7 +12708,7 @@
     "en": "Tideborn Sailor",
     "base": false,
     "release": "2026-11",
-    "availability": "Limited",
+    "availability": "",
     "tier": "",
     "series": "StarLight",
     "price": {},
@@ -13771,7 +13502,7 @@
     "en": "Starbound Sentry",
     "base": false,
     "release": "2026-06",
-    "availability": "Limited",
+    "availability": "",
     "tier": "",
     "series": "Collector",
     "price": {},
@@ -16485,21 +16216,6 @@
   ],
   "martis": [
    {
-    "id": "105810",
-    "slug": "wild-renegade",
-    "en": "Wild Renegade",
-    "base": false,
-    "release": "",
-    "availability": "Available",
-    "tier": "",
-    "series": "Epic",
-    "price": {},
-    "features": [],
-    "painted": [],
-    "card": true,
-    "art": true
-   },
-   {
     "id": "581",
     "slug": "ashura-king",
     "en": "Ashura King",
@@ -18770,7 +18486,7 @@
     "en": "Magitech Wraith",
     "base": false,
     "release": "2026-05",
-    "availability": "Limited",
+    "availability": "",
     "tier": "",
     "series": "StarLight",
     "price": {},
@@ -19243,21 +18959,6 @@
     "painted": [],
     "card": true,
     "art": true
-   },
-   {
-    "id": "110311",
-    "slug": "ryuoutfit2",
-    "en": "Ryu (Outfit 2)",
-    "base": false,
-    "release": "",
-    "availability": "Limited",
-    "tier": "",
-    "series": "Street Fighter",
-    "price": {},
-    "features": [],
-    "painted": [],
-    "card": false,
-    "art": false
    }
   ],
   "pharsa": [

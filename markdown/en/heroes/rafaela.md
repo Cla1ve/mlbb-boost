@@ -1,6 +1,6 @@
 ---
 title: "Rafaela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.71% win rate, tier B."
+description: "Rafaela in Mobile Legends: ranked build, skill combos, how to play and who counters Rafaela. Support, 53.68% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/rafaela.html
 language: en
 ---
@@ -21,16 +21,16 @@ Win rate
 
 Pick rate
 
-1.5%
+1.4%
 
 Ban rate
 
-9.3%
+9.1%
 
 Mythical Glory, 7 days
 
--   [**#33**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#9**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#34**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 -   [**#8**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **55.8%**![](/images/ranks/Epic.webp)Epic
-2.  **54.9%**![](/images/ranks/Legend.webp)Legend
+2.  **55.1%**![](/images/ranks/Legend.webp)Legend
 3.  **54.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **53.5%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **53.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Rafaela[All counters](https://boostmlbb.ru/#draft)
 
@@ -337,9 +337,9 @@ Increased Rafaela's healing and speed-up effects as a Support.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kalea.webp)Kalea+3.5%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/kalea.webp)Kalea+3.6%](https://boostmlbb.ru/en/heroes/kalea.html)
 -   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/carmilla.webp)Carmilla+2.5%](https://boostmlbb.ru/en/heroes/carmilla.html)
+-   [![](/images/heroes/akai.webp)Akai+2.5%](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/jawhead.webp)Jawhead+2.5%](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## Rafaela skins
@@ -414,19 +414,19 @@ Level "Light of Retribution" first and take the ultimate whenever it is availabl
 
 What is Rafaela’s win rate right now?
 
-53.71% at Mythical Glory over the last 7 days and 54.48% across all ranks over 30 days, as of 27 December 2026.
+53.68% at Mythical Glory over the last 7 days and 54.55% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Rafaela play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (43%) of the hero's picks over 60 days.
+Support, played on roam. In professional games the hero also goes in the Mid Lane (41%) of the hero's picks over 60 days.
 
 Is Rafaela strong in the current meta?
 
-Tier B, #33 of 134 heroes and #7 among supports. In weighted tournament drafts Rafaela is picked or banned in 17.0% of them; at Mythical Glory over 7 days the hero is in the draft of 24.0% of matches (banned in 9.3%) and wins 53.7%.
+Tier B, #34 of 134 heroes and #8 among supports. In weighted tournament drafts Rafaela is picked or banned in 17.2% of them; at Mythical Glory over 7 days the hero is in the draft of 23.3% of matches (banned in 9.1%) and wins 53.7%.
 
 What is the best build for Rafaela?
 
-A full build: Rapid Boots, Enchanted Talisman, Flask of the Oasis, Ice Queen Wand, Blood Wings and Immortality, the Support emblem with Inspire, Wilderness Blessing and Impure Rage and Sprint. Ranked players who build Flask of the Oasis, Enchanted Talisman and Queen's Wings first win 60.67% of matches.
+A full build: Rapid Boots, Enchanted Talisman, Flask of the Oasis, Ice Queen Wand, Blood Wings and Immortality, the Support emblem with Inspire, Wilderness Blessing and Impure Rage and Sprint. Ranked players who build Flask of the Oasis, Enchanted Talisman and Queen's Wings first win 60.44% of matches.
 
 When was Rafaela last changed?
 

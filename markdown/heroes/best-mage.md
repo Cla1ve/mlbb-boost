@@ -1,6 +1,6 @@
 ---
 title: "Лучшие маги MLBB: рейтинг на декабрь 2026 | MLBB Boost"
-description: "Рейтинг магов Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Ксавьер, Эсмеральда и Валир."
+description: "Рейтинг магов Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Ксавьер, Валир и Эсмеральда."
 canonical: https://boostmlbb.ru/heroes/best-mage.html
 language: ru
 ---
@@ -13,7 +13,7 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди магов сейчас лидируют Ксавьер, Эсмеральда и Валир. Ксавьер: 51,6% побед и бан в 10,4% матчей Мифической славы за 7 дней. В списке 33 героя, из них 9 в тире S или A.
+Среди магов сейчас лидируют Ксавьер, Валир и Эсмеральда. Ксавьер: 51,5% побед и бан в 10,1% матчей Мифической славы за 7 дней. В списке 33 героя, из них 9 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,7 +27,7 @@ S
 
 Победы
 
-51,6%
+51,5%
 
 Выбор
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-10,4%
+10,1%
 
 [
 
@@ -71,63 +71,9 @@ S
 
 Вспышка
 
-[![](/images/heroes/art/esmeralda.webp)](https://boostmlbb.ru/heroes/esmeralda.html)
-
-2
-
-### [Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
-
-A
-
-Победы
-
-48,0%
-
-Выбор
-
-1,0%
-
-Баны
-
-2,1%
-
-[
-
-![](/images/mlbb/items/2106.webp)
-
-Зачарованный талисман
-
-
-
-](https://boostmlbb.ru/items/enchanted-talisman.html)[
-
-![](/images/mlbb/items/3204.webp)
-
-Оракул
-
-
-
-](https://boostmlbb.ru/items/oracle.html)[
-
-![](/images/mlbb/items/3206.webp)
-
-Господство льда
-
-
-
-](https://boostmlbb.ru/items/dominance-ice.html)
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
-![](/images/mlbb/spells/20190.webp)
-
-Месть
-
 [![](/images/heroes/art/valir.webp)](https://boostmlbb.ru/heroes/valir.html)
 
-3
+2
 
 ### [Валир](https://boostmlbb.ru/heroes/valir.html)
 
@@ -135,7 +81,7 @@ A
 
 Победы
 
-49,6%
+50,0%
 
 Выбор
 
@@ -143,7 +89,7 @@ A
 
 Баны
 
-4,6%
+4,5%
 
 [
 
@@ -179,6 +125,60 @@ A
 
 Вспышка
 
+[![](/images/heroes/art/esmeralda.webp)](https://boostmlbb.ru/heroes/esmeralda.html)
+
+3
+
+### [Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
+
+A
+
+Победы
+
+47,8%
+
+Выбор
+
+1,0%
+
+Баны
+
+2,0%
+
+[
+
+![](/images/mlbb/items/2106.webp)
+
+Зачарованный талисман
+
+
+
+](https://boostmlbb.ru/items/enchanted-talisman.html)[
+
+![](/images/mlbb/items/3204.webp)
+
+Оракул
+
+
+
+](https://boostmlbb.ru/items/oracle.html)[
+
+![](/images/mlbb/items/3206.webp)
+
+Господство льда
+
+
+
+](https://boostmlbb.ru/items/dominance-ice.html)
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+![](/images/mlbb/spells/20190.webp)
+
+Месть
+
 ## Все маги по рейтингу
 
 Мифическая слава, 7 дней. «Турниры»: взвешенная доля карт на турнирах, где героя взяли или забанили.
@@ -203,69 +203,69 @@ A
 
 S
 
-51,6%
+51,5%
 
 3,8%
 
-10,4%
+10,1%
 
 61,4%
 
 2
 
-[![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
-
-A
-
-48,0%
-
-1,0%
-
-2,1%
-
-54,5%
-
-3
-
 [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
 A
 
-49,6%
+50,0%
 
 0,9%
 
-4,6%
+4,5%
 
-54,8%
+56,5%
 
-4
+3
 
-[![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
+[![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 A
 
-53,3%
+47,8%
 
-1,5%
+1,0%
 
-2,5%
+2,0%
 
-43,8%
+53,4%
 
-5
+4
 
 [![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
 
 A
 
-45,6%
+45,7%
 
 0,4%
 
 0,1%
 
-46,0%
+46,3%
+
+5
+
+[![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
+
+A
+
+52,7%
+
+1,4%
+
+2,2%
+
+42,2%
 
 6
 
@@ -273,29 +273,15 @@ A
 
 A
 
-52,3%
+52,2%
 
 1,7%
 
-3,5%
+3,4%
 
-30,5%
+32,5%
 
 7
-
-[![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
-
-A
-
-48,7%
-
-1,1%
-
-3,3%
-
-35,5%
-
-8
 
 [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
@@ -305,9 +291,23 @@ A
 
 0,8%
 
-1,6%
+1,4%
 
-34,1%
+34,5%
+
+8
+
+[![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+
+A
+
+49,1%
+
+1,1%
+
+3,4%
+
+33,6%
 
 9
 
@@ -315,13 +315,13 @@ A
 
 A
 
-49,4%
+48,8%
 
 0,5%
 
 0,2%
 
-35,1%
+34,1%
 
 10
 
@@ -329,13 +329,13 @@ A
 
 B
 
-48,7%
+48,4%
 
 0,3%
 
 0,1%
 
-23,7%
+22,8%
 
 11
 
@@ -343,13 +343,13 @@ B
 
 B
 
-48,7%
+49,1%
 
 0,8%
 
-3,8%
+4,2%
 
-17,2%
+16,0%
 
 12
 
@@ -357,15 +357,29 @@ B
 
 B
 
-50,9%
+50,8%
 
 1,5%
 
-37,7%
+37,2%
 
 —
 
 13
+
+[![](/images/heroes/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
+
+C
+
+47,5%
+
+0,8%
+
+0,3%
+
+11,7%
+
+14
 
 [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
@@ -377,49 +391,35 @@ C
 
 0,3%
 
-14,5%
+13,4%
 
-14
+15
 
 [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 C
 
-52,6%
+52,5%
 
-0,5%
+0,4%
 
 0,1%
 
-14,1%
+13,2%
 
-15
+16
 
 [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 C
 
-52,4%
+52,8%
 
 0,2%
 
 0,0%
 
-13,0%
-
-16
-
-[![](/images/heroes/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
-
-C
-
-47,4%
-
-0,8%
-
-0,3%
-
-10,4%
+12,8%
 
 17
 
@@ -427,9 +427,9 @@ C
 
 C
 
-43,2%
+44,1%
 
-0,9%
+1,0%
 
 0,3%
 
@@ -441,13 +441,13 @@ C
 
 C
 
-49,7%
+49,8%
 
 0,2%
 
 0,0%
 
-9,1%
+8,5%
 
 19
 
@@ -455,11 +455,11 @@ C
 
 C
 
-52,9%
+52,5%
 
-1,6%
+1,5%
 
-2,0%
+1,8%
 
 —
 
@@ -471,7 +471,7 @@ D
 
 52,2%
 
-1,3%
+1,4%
 
 1,9%
 
@@ -483,7 +483,7 @@ D
 
 D
 
-55,2%
+54,9%
 
 0,6%
 
@@ -497,39 +497,39 @@ D
 
 D
 
-48,2%
+48,5%
 
 0,6%
 
 0,1%
 
-1,4%
+1,3%
 
 23
-
-[![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
-
-D
-
-48,2%
-
-0,3%
-
-0,1%
-
-0,6%
-
-24
 
 [![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 D
 
-46,9%
+46,7%
 
 0,1%
 
 0,0%
+
+1,3%
+
+24
+
+[![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
+
+D
+
+48,8%
+
+0,3%
+
+0,1%
 
 0,6%
 
@@ -539,7 +539,7 @@ D
 
 D
 
-49,8%
+50,1%
 
 0,3%
 
@@ -567,7 +567,7 @@ D
 
 D
 
-45,9%
+46,8%
 
 0,1%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-48,6%
+48,3%
 
 0,1%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-45,8%
+46,6%
 
 0,1%
 
@@ -609,9 +609,9 @@ D
 
 D
 
-39,1%
+40,4%
 
-0,2%
+0,3%
 
 0,0%
 
@@ -623,7 +623,7 @@ D
 
 D
 
-44,0%
+44,7%
 
 0,3%
 
@@ -637,7 +637,7 @@ D
 
 D
 
-43,0%
+42,9%
 
 0,1%
 
@@ -651,7 +651,7 @@ D
 
 D
 
-38,4%
+38,7%
 
 0,2%
 
@@ -661,25 +661,25 @@ D
 
 ## Что собирают чаще всего
 
--   [![](/images/mlbb/items/3105.webp)Пылающий жезлу 23 из 33](https://boostmlbb.ru/items/glowing-wand.html)
--   [![](/images/mlbb/items/3101.webp)Божественный мечу 16 из 33](https://boostmlbb.ru/items/divine-glaive.html)
--   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 8 из 33](https://boostmlbb.ru/items/sky-piercer.html)
--   [![](/images/mlbb/items/3110.webp)Жезл молнийу 8 из 33](https://boostmlbb.ru/items/lightning-truncheon.html)
+-   [![](/images/mlbb/items/3105.webp)Пылающий жезлу 24 из 33](https://boostmlbb.ru/items/glowing-wand.html)
+-   [![](/images/mlbb/items/3101.webp)Божественный мечу 15 из 33](https://boostmlbb.ru/items/divine-glaive.html)
+-   [![](/images/mlbb/items/3110.webp)Жезл молнийу 9 из 33](https://boostmlbb.ru/items/lightning-truncheon.html)
+-   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 7 из 33](https://boostmlbb.ru/items/sky-piercer.html)
 -   [![](/images/mlbb/items/2106.webp)Зачарованный талисману 7 из 33](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [![](/images/mlbb/items/2112.webp)Фонарь желанийу 6 из 33](https://boostmlbb.ru/items/wishing-lantern.html)
+-   [![](/images/mlbb/items/3111.webp)Палочка генияу 7 из 33](https://boostmlbb.ru/items/genius-wand.html)
 
-Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 22 и «Огненный выстрел» у 6. Эмблема мага у 18, эмблема убийцы у 9.
+Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 23 и «Огненный выстрел» у 5. Эмблема мага у 19, эмблема убийцы у 8.
 
 ## Кого брать в соло
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
 1.  [![](/images/heroes/valir.webp)Валир53,6%](https://boostmlbb.ru/heroes/valir.html)
-2.  [![](/images/heroes/zhask.webp)Заск52,8%](https://boostmlbb.ru/heroes/zhask.html)
+2.  [![](/images/heroes/zhask.webp)Заск52,7%](https://boostmlbb.ru/heroes/zhask.html)
 3.  [![](/images/heroes/xavier.webp)Ксавьер52,6%](https://boostmlbb.ru/heroes/xavier.html)
-4.  [![](/images/heroes/bane.webp)Бэйн52,4%](https://boostmlbb.ru/heroes/bane.html)
+4.  [![](/images/heroes/bane.webp)Бэйн52,5%](https://boostmlbb.ru/heroes/bane.html)
 5.  [![](/images/heroes/gord.webp)Горд52,3%](https://boostmlbb.ru/heroes/gord.html)
-6.  [![](/images/heroes/lunox.webp)Люнокс52,0%](https://boostmlbb.ru/heroes/lunox.html)
+6.  [![](/images/heroes/lunox.webp)Люнокс52,1%](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Кто обыгрывает магов
 
@@ -689,14 +689,14 @@ D
 2.  [![](/images/heroes/phoveus.webp)Фовиус7 из 33](https://boostmlbb.ru/heroes/phoveus.html)
 3.  [![](/images/heroes/chip.webp)Чип6 из 33](https://boostmlbb.ru/heroes/chip.html)
 4.  [![](/images/heroes/odette.webp)Одетта6 из 33](https://boostmlbb.ru/heroes/odette.html)
-5.  [![](/images/heroes/alice.webp)Алиса5 из 33](https://boostmlbb.ru/heroes/alice.html)
-6.  [![](/images/heroes/barats.webp)Бартс5 из 33](https://boostmlbb.ru/heroes/barats.html)
+5.  [![](/images/heroes/x-borg.webp)Икс.Борг6 из 33](https://boostmlbb.ru/heroes/x-borg.html)
+6.  [![](/images/heroes/alice.webp)Алиса5 из 33](https://boostmlbb.ru/heroes/alice.html)
 
 ## Частые вопросы
 
 Кто лучший маг в MLBB сейчас?
 
-Ксавьер: тир S, 51,6% побед, бан в 10,4% матчей Мифической славы за 7 дней. Следом идут Эсмеральда и Валир. Данные на 27 декабря 2026 года.
+Ксавьер: тир S, 51,5% побед, бан в 10,1% матчей Мифической славы за 7 дней. Следом идут Валир и Эсмеральда. Данные на 27 декабря 2026 года.
 
 Что выбрать новичку среди магов?
 
@@ -704,7 +704,7 @@ D
 
 Каких магов чаще всего банят?
 
-Дори (37,7%), Ксавьер (10,4%) и Валир (4,6%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Дори (37,2%), Ксавьер (10,1%) и Валир (4,5%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько магов в Mobile Legends?
 
@@ -712,4 +712,4 @@ D
 
 Какие предметы чаще всего собирают на магах?
 
-В самой частой сборке героя чаще всего встречаются «Пылающий жезл» (у 23 из 33), «Божественный меч» (у 16 из 33) и «Пронзающий небеса» (у 8 из 33). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Пылающий жезл» (у 24 из 33), «Божественный меч» (у 15 из 33) и «Жезл молний» (у 9 из 33). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».

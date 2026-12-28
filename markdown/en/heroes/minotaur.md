@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 53.71% win rate, tier A."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 54.23% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -17,15 +17,15 @@ A
 
 Win rate
 
-53.7%
+54.2%
 
 Pick rate
 
-1.7%
+1.6%
 
 Ban rate
 
-25.9%
+25.4%
 
 Mythical Glory, 7 days
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **55.7%**![](/images/ranks/Epic.webp)Epic
 2.  **55.2%**![](/images/ranks/Legend.webp)Legend
-3.  **54.9%**![](/images/ranks/Mythic.webp)Mythic
+3.  **54.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **54.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Minotaur build
 
@@ -359,9 +359,9 @@ As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his t
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/saber.webp)Saber+3.0%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.8%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.5%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/jawhead.webp)Jawhead+1.8%](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.9%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.6%](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/jawhead.webp)Jawhead+1.9%](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## Minotaur skins
 
@@ -427,7 +427,7 @@ Level "Despair Stomp" first and take the ultimate whenever it is available. Stro
 
 What is Minotaur’s win rate right now?
 
-53.71% at Mythical Glory over the last 7 days and 54.62% across all ranks over 30 days, as of 27 December 2026.
+54.23% at Mythical Glory over the last 7 days and 54.66% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Minotaur play?
 
@@ -435,11 +435,11 @@ Tank and support, played on roam.
 
 Is Minotaur strong in the current meta?
 
-Tier A, #27 of 134 heroes and #8 among tanks. In weighted tournament drafts Minotaur is picked or banned in 22.4% of them; at Mythical Glory over 7 days the hero is in the draft of 42.7% of matches (banned in 25.9%) and wins 53.7%.
+Tier A, #27 of 134 heroes and #8 among tanks. In weighted tournament drafts Minotaur is picked or banned in 21.6% of them; at Mythical Glory over 7 days the hero is in the draft of 41.8% of matches (banned in 25.4%) and wins 54.2%.
 
 What is the best build for Minotaur?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Chastise Pauldron, Oracle and Antique Cuirass, the Support emblem with Vitality, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Dominance Ice and Athena's Shield first win 60.12% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Chastise Pauldron, Oracle and Antique Cuirass, the Support emblem with Vitality, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Dominance Ice and Athena's Shield first win 60.10% of matches.
 
 When was Minotaur last changed?
 

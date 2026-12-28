@@ -1,6 +1,6 @@
 ---
 title: "Kadita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 52.22% win rate, tier D."
+description: "Kadita in Mobile Legends: ranked build, skill combos, how to play and who counters Kadita. Assassin and mage, 52.16% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/kadita.html
 language: en
 ---
@@ -21,7 +21,7 @@ Win rate
 
 Pick rate
 
-1.3%
+1.4%
 
 Ban rate
 
@@ -62,16 +62,16 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **50.9%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
-3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+3.  **50.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kadita[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
--   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 -   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
@@ -338,22 +338,22 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who counters Kadita
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
 ### Best teammates for Kadita
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/floryn.webp)Floryn+2.0%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Angela+1.7%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+1.6%](https://boostmlbb.ru/en/heroes/mathilda.html)
--   [![](/images/heroes/zhuxin.webp)Zhuxin+1.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+2.6%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.9%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Angela+1.6%](https://boostmlbb.ru/en/heroes/angela.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+1.5%](https://boostmlbb.ru/en/heroes/mathilda.html)
 
 ## Kadita skins
 
-[![](/images/skins/cards/kadita/maiden-of-the-tide.webp)Maiden of the TideExceptional · 2025](https://boostmlbb.ru/en/skins/kadita/maiden-of-the-tide.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Heart of the SeaDeluxe · 2024](https://boostmlbb.ru/en/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/kadita/hydromancer.webp)Hydro­mancerExceptional · 2023](https://boostmlbb.ru/en/skins/kadita/hydromancer.html)[![](/images/skins/cards/kadita/white-robin.webp)White RobinExceptional · 2019](https://boostmlbb.ru/en/skins/kadita/white-robin.html)[![](/images/skins/cards/kadita/atlantean-princess.webp)Atlantean PrincessCommon · 2018](https://boostmlbb.ru/en/skins/kadita/atlantean-princess.html)[![](/images/skins/cards/kadita/anthem-of-tides.webp)Anthem of Tides](https://boostmlbb.ru/en/skins/kadita/anthem-of-tides.html)
+[![](/images/skins/cards/kadita/maiden-of-the-tide.webp)Maiden of the TideExceptional · 2025](https://boostmlbb.ru/en/skins/kadita/maiden-of-the-tide.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Heart of the SeaDeluxe · 2024](https://boostmlbb.ru/en/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/kadita/hydromancer.webp)Hydro­mancerExceptional · 2023](https://boostmlbb.ru/en/skins/kadita/hydromancer.html)[![](/images/skins/cards/kadita/white-robin.webp)White RobinExceptional · 2019](https://boostmlbb.ru/en/skins/kadita/white-robin.html)[![](/images/skins/cards/kadita/atlantean-princess.webp)Atlantean PrincessCommon · 2018](https://boostmlbb.ru/en/skins/kadita/atlantean-princess.html)
 
-[All 6 Kadita skins: prices and how to get them](https://boostmlbb.ru/en/skins/kadita.html)
+[All 5 Kadita skins: prices and how to get them](https://boostmlbb.ru/en/skins/kadita.html)
 
 ## Kadita story
 
@@ -437,7 +437,7 @@ She turned back to look at Kalea and Badang with a gentle smile upon her face:
 
 Who counters Kadita in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Ixia, Johnson, Silvanna and Odette.
+Over the last 30 days the toughest opponents are Lolita, Johnson, Ixia, Silvanna and Odette.
 
 How do you play Kadita?
 
@@ -445,7 +445,7 @@ Level "Ocean Ode" first and take the ultimate whenever it is available. Stronger
 
 What is Kadita’s win rate right now?
 
-52.22% at Mythical Glory over the last 7 days and 50.99% across all ranks over 30 days, as of 27 December 2026.
+52.16% at Mythical Glory over the last 7 days and 51.02% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Kadita play?
 
@@ -453,11 +453,11 @@ Assassin and mage, played in the Mid Lane.
 
 Is Kadita strong in the current meta?
 
-Tier D, #74 of 134 heroes and #17 among assassins. In weighted tournament drafts Kadita is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.3% of matches (banned in 1.9%) and wins 52.2%.
+Tier D, #74 of 134 heroes and #17 among assassins. In weighted tournament drafts Kadita is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 15.4% of matches (banned in 1.9%) and wins 52.2%.
 
 What is the best build for Kadita?
 
-A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Divine Glaive and Glowing Wand first win 52.50% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Genius Wand, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Pull Yourself Together and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Divine Glaive and Glowing Wand first win 52.55% of matches.
 
 When was Kadita last changed?
 

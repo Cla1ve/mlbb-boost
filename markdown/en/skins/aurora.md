@@ -1,5 +1,5 @@
 ---
-title: "Aurora skins MLBB: all 7 skins, prices and how to get | MLBB Boost"
+title: "Aurora skins MLBB: all 6 skins, prices and how to get | MLBB Boost"
 description: "Every Aurora skin in Mobile Legends: Veil of the Celestials, Kula Diamond, Aquarius and more. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/aurora.html
 language: en
@@ -15,7 +15,7 @@ language: en
 
 Skins
 
-7
+6
 
 In the shop
 
@@ -29,15 +29,13 @@ Latest
 
 ## All skins
 
-AllGrandExquisiteDeluxeExceptionalCommon
-
-[![](/images/skins/cards/aurora/veil-of-the-celestials.webp)Veil of the CelestialsExquisite · 2025](https://boostmlbb.ru/en/skins/aurora/veil-of-the-celestials.html)[![](/images/skins/cards/aurora/kula-diamond.webp)Kula DiamondGrand · 2019](https://boostmlbb.ru/en/skins/aurora/kula-diamond.html)[![](/images/skins/cards/aurora/aquarius.webp)AquariusDeluxe · 2019](https://boostmlbb.ru/en/skins/aurora/aquarius.html)[![](/images/skins/cards/aurora/foxy-lady.webp)Foxy LadyExceptional · 2018](https://boostmlbb.ru/en/skins/aurora/foxy-lady.html)[![](/images/skins/cards/aurora/heartbreak-empress.webp)Heartbreak EmpressExceptional · 2017](https://boostmlbb.ru/en/skins/aurora/heartbreak-empress.html)[![](/images/skins/cards/aurora/nature-s-throne.webp)Nature's ThroneCommon · 2017](https://boostmlbb.ru/en/skins/aurora/nature-s-throne.html)[![](/images/skins/cards/aurora/candle-s-vigil.webp)Candle's Vigil](https://boostmlbb.ru/en/skins/aurora/candle-s-vigil.html)
+[![](/images/skins/cards/aurora/veil-of-the-celestials.webp)Veil of the CelestialsExquisite · 2025](https://boostmlbb.ru/en/skins/aurora/veil-of-the-celestials.html)[![](/images/skins/cards/aurora/kula-diamond.webp)Kula DiamondGrand · 2019](https://boostmlbb.ru/en/skins/aurora/kula-diamond.html)[![](/images/skins/cards/aurora/aquarius.webp)AquariusDeluxe · 2019](https://boostmlbb.ru/en/skins/aurora/aquarius.html)[![](/images/skins/cards/aurora/foxy-lady.webp)Foxy LadyExceptional · 2018](https://boostmlbb.ru/en/skins/aurora/foxy-lady.html)[![](/images/skins/cards/aurora/heartbreak-empress.webp)Heartbreak EmpressExceptional · 2017](https://boostmlbb.ru/en/skins/aurora/heartbreak-empress.html)[![](/images/skins/cards/aurora/nature-s-throne.webp)Nature's ThroneCommon · 2017](https://boostmlbb.ru/en/skins/aurora/nature-s-throne.html)
 
 ## Frequently asked questions
 
 How many skins does Aurora have?
 
-7 skins, the default look not counted. The newest is Veil of the Celestials (3 January 2025).
+6 skins, the default look not counted. The newest is Veil of the Celestials (3 January 2025).
 
 Which Aurora skins can you buy now?
 

@@ -1,6 +1,6 @@
 ---
 title: "Клинт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 49,12% побед, тир A."
+description: "Клинт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клинта. Стрелок, 49,28% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/clint.html
 language: ru
 ---
@@ -17,11 +17,11 @@ A
 
 Победы
 
-49,1%
+49,3%
 
 Выбор
 
-1,3%
+1,2%
 
 Баны
 
@@ -61,7 +61,7 @@ A
 
 1.  **49,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -348,15 +348,15 @@ A
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/harith.webp)Харит+3,8%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+2,7%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/yve.webp)Ив+1,6%](https://boostmlbb.ru/heroes/yve.html)
--   [![](/images/heroes/dori.webp)Дори+1,5%](https://boostmlbb.ru/heroes/dori.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+3,1%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/yve.webp)Ив+1,4%](https://boostmlbb.ru/heroes/yve.html)
+-   [![](/images/heroes/dori.webp)Дори+1,3%](https://boostmlbb.ru/heroes/dori.html)
 
 ## Скины Клинта
 
-[![](/images/skins/cards/clint/scarlet-musketeer.webp)Алый мушкетёрОбычный · 2026](https://boostmlbb.ru/skins/clint/scarlet-musketeer.html)[![](/images/skins/cards/clint/dragon-s-maw.webp)Пасть драконаДелюкс · 2024](https://boostmlbb.ru/skins/clint/dragon-s-maw.html)[![](/images/skins/cards/clint/captain-of-the-reefs.webp)Капитан рифовДелюкс · 2024](https://boostmlbb.ru/skins/clint/captain-of-the-reefs.html)[![](/images/skins/cards/clint/crimson-blast.webp)Багровый залпИзысканный · 2023](https://boostmlbb.ru/skins/clint/crimson-blast.html)[![](/images/skins/cards/clint/operator-cl.webp)Оператор CLИсключительный · 2022](https://boostmlbb.ru/skins/clint/operator-cl.html)[![](/images/skins/cards/clint/shadow-omen.webp)Теневое знамениеДелюкс · 2020](https://boostmlbb.ru/skins/clint/shadow-omen.html)[![](/images/skins/cards/clint/witch-hunter.webp)Охотник на ведьмОбычный · 2020](https://boostmlbb.ru/skins/clint/witch-hunter.html)[![](/images/skins/cards/clint/badminton-champion.webp)Чемпион по бадминтонуИсключительный · 2019](https://boostmlbb.ru/skins/clint/badminton-champion.html)[![](/images/skins/cards/clint/rock-and-roll.webp)Рок-н-роллИсключительный · 2017](https://boostmlbb.ru/skins/clint/rock-and-roll.html)[![](/images/skins/cards/clint/guns-and-roses.webp)Пушки и розыИсключительный · 2017](https://boostmlbb.ru/skins/clint/guns-and-roses.html)[![](/images/skins/cards/clint/sun-n-sand.webp)Солнце и песокИсключительный · 2016](https://boostmlbb.ru/skins/clint/sun-n-sand.html)[![](/images/skins/cards/clint/vessel-of-ruin.webp)Сосуд разрушения](https://boostmlbb.ru/skins/clint/vessel-of-ruin.html)
+[![](/images/skins/cards/clint/scarlet-musketeer.webp)Алый мушкетёрОбычный · 2026](https://boostmlbb.ru/skins/clint/scarlet-musketeer.html)[![](/images/skins/cards/clint/dragon-s-maw.webp)Пасть драконаДелюкс · 2024](https://boostmlbb.ru/skins/clint/dragon-s-maw.html)[![](/images/skins/cards/clint/captain-of-the-reefs.webp)Капитан рифовДелюкс · 2024](https://boostmlbb.ru/skins/clint/captain-of-the-reefs.html)[![](/images/skins/cards/clint/crimson-blast.webp)Багровый залпИзысканный · 2023](https://boostmlbb.ru/skins/clint/crimson-blast.html)[![](/images/skins/cards/clint/operator-cl.webp)Оператор CLИсключительный · 2022](https://boostmlbb.ru/skins/clint/operator-cl.html)[![](/images/skins/cards/clint/shadow-omen.webp)Теневое знамениеДелюкс · 2020](https://boostmlbb.ru/skins/clint/shadow-omen.html)[![](/images/skins/cards/clint/witch-hunter.webp)Охотник на ведьмОбычный · 2020](https://boostmlbb.ru/skins/clint/witch-hunter.html)[![](/images/skins/cards/clint/badminton-champion.webp)Чемпион по бадминтонуИсключительный · 2019](https://boostmlbb.ru/skins/clint/badminton-champion.html)[![](/images/skins/cards/clint/rock-and-roll.webp)Рок-н-роллИсключительный · 2017](https://boostmlbb.ru/skins/clint/rock-and-roll.html)[![](/images/skins/cards/clint/guns-and-roses.webp)Пушки и розыИсключительный · 2017](https://boostmlbb.ru/skins/clint/guns-and-roses.html)[![](/images/skins/cards/clint/sun-n-sand.webp)Солнце и песокИсключительный · 2016](https://boostmlbb.ru/skins/clint/sun-n-sand.html)
 
-[Все 12 скинов Клинта: цены и как получить](https://boostmlbb.ru/skins/clint.html)
+[Все 11 скинов Клинта: цены и как получить](https://boostmlbb.ru/skins/clint.html)
 
 ## История Клинта
 
@@ -410,7 +410,7 @@ A
 
 Какой процент побед у Клинта сейчас?
 
-49,12% в Мифической славе за последние 7 дней и 50,12% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+49,28% в Мифической славе за последние 7 дней и 50,14% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Клинта?
 
@@ -418,11 +418,11 @@ A
 
 Стоит ли брать Клинта в текущей мете?
 
-Тир A, 17-е место из 134 героев и 3-е среди стрелков. По взвешенной статистике турниров Клинта берут или банят в 46,4% игр; в Мифической славе за 7 дней герой попадает в драфт 12,9% матчей (бан 0,4%) и выигрывает 49,1%.
+Тир A, 17-е место из 134 героев и 3-е среди стрелков. По взвешенной статистике турниров Клинта берут или банят в 45,2% игр; в Мифической славе за 7 дней герой попадает в драфт 12,5% матчей (бан 0,4%) и выигрывает 49,3%.
 
 Какая сборка на Клинта лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Бесконечная битва», «Ярость берсерка», «Копье Великого дракона», «Губительный пулемет» и «Клинок отчаяния»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Бесконечная битва» и «Губительный пулемет» выигрывают 51,97% матчей.
+Полная сборка: «Сапоги-скороходы», «Бесконечная битва», «Ярость берсерка», «Копье Великого дракона», «Губительный пулемет» и «Клинок отчаяния»; эмблема убийцы с талантами «Трепет», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Бесконечная битва» и «Губительный пулемет» выигрывают 52,21% матчей.
 
 Когда последний раз меняли Клинта?
 

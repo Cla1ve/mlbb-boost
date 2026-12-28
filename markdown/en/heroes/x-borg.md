@@ -1,6 +1,6 @@
 ---
 title: "X.Borg MLBB guide: build, combos and counters | MLBB Boost"
-description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 44.04% win rate, tier D."
+description: "X.Borg in Mobile Legends: ranked build, skill combos, how to play and who counters X.Borg. Fighter, 44.17% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/x-borg.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.0%
+44.2%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#120**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#37**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#122**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#38**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## X.Borg build
 
@@ -341,16 +341,16 @@ New: Damage Dealt +4%
 
 ### Who X.Borg counters
 
-[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
+[![](/images/heroes/art/angela.webp)Angela](https://boostmlbb.ru/en/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Best teammates for X.Borg
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cici.webp)Cici+2.5%](https://boostmlbb.ru/en/heroes/cici.html)
+-   [![](/images/heroes/cici.webp)Cici+2.9%](https://boostmlbb.ru/en/heroes/cici.html)
 -   [![](/images/heroes/sun.webp)Sun+2.5%](https://boostmlbb.ru/en/heroes/sun.html)
--   [![](/images/heroes/aldous.webp)Aldous+1.9%](https://boostmlbb.ru/en/heroes/aldous.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.7%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/aldous.webp)Aldous+2.0%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/masha.webp)Masha+1.7%](https://boostmlbb.ru/en/heroes/masha.html)
 
 ## X.Borg skins
 
@@ -424,7 +424,7 @@ Level "Fire Missiles" first and take the ultimate whenever it is available. Stro
 
 What is X.Borg’s win rate right now?
 
-44.04% at Mythical Glory over the last 7 days and 50.02% across all ranks over 30 days, as of 27 December 2026.
+44.17% at Mythical Glory over the last 7 days and 50.03% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does X.Borg play?
 
@@ -432,11 +432,11 @@ Fighter, played in the EXP Lane.
 
 Is X.Borg strong in the current meta?
 
-Tier D, #120 of 134 heroes and #37 among fighters. In weighted tournament drafts X.Borg is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.1%) and wins 44.0%.
+Tier D, #122 of 134 heroes and #38 among fighters. In weighted tournament drafts X.Borg is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.1%) and wins 44.2%.
 
 What is the best build for X.Borg?
 
-A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Tank emblem with Agility, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.65% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Ice Queen Wand, Oracle and Dominance Ice, the Tank emblem with Agility, Festival of Blood and Impure Rage and Flicker. Ranked players who build War Axe, Dominance Ice and Brute Force Breastplate first win 54.77% of matches.
 
 When was X.Borg last changed?
 

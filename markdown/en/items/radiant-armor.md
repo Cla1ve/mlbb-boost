@@ -45,13 +45,14 @@ Parts cost 1,380, assembly adds 500 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/atlas.webp)Atlas52.5%](https://boostmlbb.ru/en/heroes/atlas.html#build)
--   [![](/images/heroes/baxia.webp)Baxia54.5%](https://boostmlbb.ru/en/heroes/baxia.html#build)
--   [![](/images/heroes/edith.webp)Edith59.6%](https://boostmlbb.ru/en/heroes/edith.html#build)
--   [![](/images/heroes/grock.webp)Grock50.7%](https://boostmlbb.ru/en/heroes/grock.html#build)
--   [![](/images/heroes/hylos.webp)Hylos54.2%](https://boostmlbb.ru/en/heroes/hylos.html#build)
--   [![](/images/heroes/lolita.webp)Lolita60.8%](https://boostmlbb.ru/en/heroes/lolita.html#build)
--   [![](/images/heroes/tigreal.webp)Tigreal48.3%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
+-   [![](/images/heroes/uranus.webp)Uranus55.1%](https://boostmlbb.ru/en/heroes/uranus.html#build)
+-   [![](/images/heroes/atlas.webp)Atlas52.6%](https://boostmlbb.ru/en/heroes/atlas.html#build)
+-   [![](/images/heroes/edith.webp)Edith59.4%](https://boostmlbb.ru/en/heroes/edith.html#build)
+-   [![](/images/heroes/baxia.webp)Baxia54.4%](https://boostmlbb.ru/en/heroes/baxia.html#build)
+-   [![](/images/heroes/grock.webp)Grock50.5%](https://boostmlbb.ru/en/heroes/grock.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos53.8%](https://boostmlbb.ru/en/heroes/hylos.html#build)
+-   [![](/images/heroes/tigreal.webp)Tigreal48.0%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
+-   [![](/images/heroes/lolita.webp)Lolita60.4%](https://boostmlbb.ru/en/heroes/lolita.html#build)
 
 ## Story
 
@@ -77,4 +78,4 @@ What does Radiant Armor give?
 
 Which heroes build Radiant Armor?
 
-It is in the popular ranked builds of 7 heroes, among them Atlas, Baxia, Edith, Grock, Hylos and Lolita.
+It is in the popular ranked builds of 8 heroes, among them Uranus, Atlas, Edith, Baxia, Grock and Hylos.

@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 43.44% win rate, tier D."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 44.06% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -17,19 +17,19 @@ D
 
 Win rate
 
-43.4%
+44.1%
 
 Pick rate
 
-2.1%
+2.2%
 
 Ban rate
 
-19.7%
+20.1%
 
 Mythical Glory, 7 days
 
--   [**#78**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#73**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **51.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.2%**![](/images/ranks/Legend.webp)Legend
-3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More supports on this lane
 
-[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
+[![](/images/heroes/art/marcel.webp)Marcel](https://boostmlbb.ru/en/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Angela build
 
@@ -367,16 +367,16 @@ To balance, we've reduced the Movement Speed boost of the Passive and increased 
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+4.0%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
--   [![](/images/heroes/kaja.webp)Kaja+3.8%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/akai.webp)Akai+3.6%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+3.9%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/akai.webp)Akai+3.8%](https://boostmlbb.ru/en/heroes/akai.html)
+-   [![](/images/heroes/kaja.webp)Kaja+3.7%](https://boostmlbb.ru/en/heroes/kaja.html)
 -   [![](/images/heroes/uranus.webp)Uranus+3.6%](https://boostmlbb.ru/en/heroes/uranus.html)
 
 ## Angela skins
 
-[![](/images/skins/cards/angela/strings-of-fate.webp)Strings of FateGrand · 2025](https://boostmlbb.ru/en/skins/angela/strings-of-fate.html)[![](/images/skins/cards/angela/avatar-of-time.webp)Avatar of TimeExquisite · 2023](https://boostmlbb.ru/en/skins/angela/avatar-of-time.html)[![](/images/skins/cards/angela/heartstring.webp)HeartstringGrand · 2022](https://boostmlbb.ru/en/skins/angela/heartstring.html)[![](/images/skins/cards/angela/floral-elf.webp)Floral ElfExquisite · 2021](https://boostmlbb.ru/en/skins/angela/floral-elf.html)[![](/images/skins/cards/angela/cyber-cherubin.webp)Cyber CherubinGrand · 2020](https://boostmlbb.ru/en/skins/angela/cyber-cherubin.html)[![](/images/skins/cards/angela/scream-doll.webp)Scream DollExceptional · 2019](https://boostmlbb.ru/en/skins/angela/scream-doll.html)[![](/images/skins/cards/angela/v-e-n-o-m-vespid.webp)V.E.N.O.M. VespidDeluxe · 2019](https://boostmlbb.ru/en/skins/angela/v-e-n-o-m-vespid.html)[![](/images/skins/cards/angela/summer-vibes.webp)Summer VibesExceptional · 2019](https://boostmlbb.ru/en/skins/angela/summer-vibes.html)[![](/images/skins/cards/angela/shanghai-maiden.webp)Shanghai MaidenExceptional · 2018](https://boostmlbb.ru/en/skins/angela/shanghai-maiden.html)[![](/images/skins/cards/angela/dove-love.webp)Dove&LoveCommon · 2018](https://boostmlbb.ru/en/skins/angela/dove-love.html)[![](/images/skins/cards/angela/wind-up-courier.webp)Wind-up Courier](https://boostmlbb.ru/en/skins/angela/wind-up-courier.html)
+[![](/images/skins/cards/angela/strings-of-fate.webp)Strings of FateGrand · 2025](https://boostmlbb.ru/en/skins/angela/strings-of-fate.html)[![](/images/skins/cards/angela/avatar-of-time.webp)Avatar of TimeExquisite · 2023](https://boostmlbb.ru/en/skins/angela/avatar-of-time.html)[![](/images/skins/cards/angela/heartstring.webp)HeartstringGrand · 2022](https://boostmlbb.ru/en/skins/angela/heartstring.html)[![](/images/skins/cards/angela/floral-elf.webp)Floral ElfExquisite · 2021](https://boostmlbb.ru/en/skins/angela/floral-elf.html)[![](/images/skins/cards/angela/cyber-cherubin.webp)Cyber CherubinGrand · 2020](https://boostmlbb.ru/en/skins/angela/cyber-cherubin.html)[![](/images/skins/cards/angela/scream-doll.webp)Scream DollExceptional · 2019](https://boostmlbb.ru/en/skins/angela/scream-doll.html)[![](/images/skins/cards/angela/v-e-n-o-m-vespid.webp)V.E.N.O.M. VespidDeluxe · 2019](https://boostmlbb.ru/en/skins/angela/v-e-n-o-m-vespid.html)[![](/images/skins/cards/angela/summer-vibes.webp)Summer VibesExceptional · 2019](https://boostmlbb.ru/en/skins/angela/summer-vibes.html)[![](/images/skins/cards/angela/shanghai-maiden.webp)Shanghai MaidenExceptional · 2018](https://boostmlbb.ru/en/skins/angela/shanghai-maiden.html)[![](/images/skins/cards/angela/dove-love.webp)Dove&LoveCommon · 2018](https://boostmlbb.ru/en/skins/angela/dove-love.html)
 
-[All 11 Angela skins: prices and how to get them](https://boostmlbb.ru/en/skins/angela.html)
+[All 10 Angela skins: prices and how to get them](https://boostmlbb.ru/en/skins/angela.html)
 
 ## Angela story
 
@@ -406,7 +406,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-43.44% at Mythical Glory over the last 7 days and 49.99% across all ranks over 30 days, as of 27 December 2026.
+44.06% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Angela play?
 
@@ -414,11 +414,11 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier D, #78 of 134 heroes and #12 among supports. In weighted tournament drafts Angela is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 41.1% of matches (banned in 19.7%) and wins 43.4%.
+Tier D, #73 of 134 heroes and #12 among supports. In weighted tournament drafts Angela is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 42.1% of matches (banned in 20.1%) and wins 44.1%.
 
 What is the best build for Angela?
 
-A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.30% of matches.
+A full build: Magic Boots, Flask of the Oasis, Fleeting Time, Glowing Wand, Ice Queen Wand and Holy Crystal, the Support emblem with Inspire, Bargain Hunter and Focusing Mark and Flicker. Ranked players who build Flask of the Oasis, Glowing Wand and Enchanted Talisman first win 56.14% of matches.
 
 When was Angela last changed?
 

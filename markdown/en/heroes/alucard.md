@@ -1,6 +1,6 @@
 ---
 title: "Alucard MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 48.27% win rate, tier D."
+description: "Alucard in Mobile Legends: ranked build, skill combos, how to play and who counters Alucard. Fighter and assassin, 48.79% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/alucard.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.3%
+48.8%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#99**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#26**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#32**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#23**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#101**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#31**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 ### Who counters Alucard[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
--   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
@@ -333,20 +333,20 @@ Alucard's scaling ability is too strong in the current patch, so we've reduced h
 
 ### Who counters Alucard
 
-[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Who Alucard counters
 
-[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
+[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)[![](/images/heroes/art/thamuz.webp)Thamuz](https://boostmlbb.ru/en/heroes/thamuz.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 
 ### Best teammates for Alucard
 
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/tigreal.webp)Tigreal+2.1%](https://boostmlbb.ru/en/heroes/tigreal.html)
--   [![](/images/heroes/joy.webp)Joy+1.5%](https://boostmlbb.ru/en/heroes/joy.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.4%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/sora.webp)Sora+1.4%](https://boostmlbb.ru/en/heroes/sora.html)
+-   [![](/images/heroes/kaja.webp)Kaja+1.4%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/joy.webp)Joy+1.4%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.3%](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ## Alucard skins
 
@@ -388,7 +388,7 @@ After a string of epic battles, Alucard became known as one of the most legendar
 
 Who counters Alucard in MLBB?
 
-Over the last 30 days the toughest opponents are Mathilda, Sun, Natalia, Saber and Harith.
+Over the last 30 days the toughest opponents are Mathilda, Natalia, Sun, Saber and Harith.
 
 How do you play Alucard?
 
@@ -396,7 +396,7 @@ Level "Whirling Smash" first and take the ultimate whenever it is available. Str
 
 What is Alucard’s win rate right now?
 
-48.27% at Mythical Glory over the last 7 days and 49.47% across all ranks over 30 days, as of 27 December 2026.
+48.79% at Mythical Glory over the last 7 days and 49.47% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Alucard play?
 
@@ -404,11 +404,11 @@ Fighter and assassin, played in the jungle.
 
 Is Alucard strong in the current meta?
 
-Tier D, #99 of 134 heroes and #32 among fighters. In weighted tournament drafts Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.6% of matches (banned in 0.1%) and wins 48.3%.
+Tier D, #101 of 134 heroes and #31 among fighters. In weighted tournament drafts Alucard is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.1%) and wins 48.8%.
 
 What is the best build for Alucard?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Endless Battle, Blade of Despair and Malefic Roar, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 60.42% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Endless Battle, Blade of Despair and Malefic Roar, the Assassin emblem with Thrill, Weapons Master and Temporal Reign and Retribution. Ranked players who build War Axe, Endless Battle and Blade of Despair first win 60.30% of matches.
 
 When was Alucard last changed?
 

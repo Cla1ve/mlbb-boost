@@ -1,6 +1,6 @@
 ---
 title: "Silvanna MLBB guide: build, combos and counters | MLBB Boost"
-description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 45.27% win rate, tier D."
+description: "Silvanna in Mobile Legends: ranked build, skill combos, how to play and who counters Silvanna. Fighter, 46.52% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/silvanna.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.3%
+46.5%
 
 Pick rate
 
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **52.7%**![](/images/ranks/Epic.webp)Epic
+1.  **52.8%**![](/images/ranks/Epic.webp)Epic
 2.  **51.7%**![](/images/ranks/Legend.webp)Legend
-3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **52.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## Silvanna build
 
@@ -301,16 +301,16 @@ Part of the EXP Lane update: this hero’s skills gain more from each skill leve
 
 ### Who Silvanna counters
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Best teammates for Silvanna
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/hilda.webp)Hilda+2.4%](https://boostmlbb.ru/en/heroes/hilda.html)
--   [![](/images/heroes/khaleed.webp)Khaleed+2.0%](https://boostmlbb.ru/en/heroes/khaleed.html)
--   [![](/images/heroes/hylos.webp)Hylos+1.9%](https://boostmlbb.ru/en/heroes/hylos.html)
--   [![](/images/heroes/lolita.webp)Lolita+1.9%](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/hilda.webp)Hilda+2.3%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/khaleed.webp)Khaleed+2.1%](https://boostmlbb.ru/en/heroes/khaleed.html)
+-   [![](/images/heroes/sun.webp)Sun+1.8%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/hylos.webp)Hylos+1.8%](https://boostmlbb.ru/en/heroes/hylos.html)
 
 ## Silvanna skins
 
@@ -354,7 +354,7 @@ Level "Spiral Strangling" first and take the ultimate whenever it is available. 
 
 What is Silvanna’s win rate right now?
 
-45.27% at Mythical Glory over the last 7 days and 51.87% across all ranks over 30 days, as of 27 December 2026.
+46.52% at Mythical Glory over the last 7 days and 51.89% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Silvanna play?
 
@@ -362,11 +362,11 @@ Fighter, played in the EXP Lane.
 
 Is Silvanna strong in the current meta?
 
-Tier D, #108 of 134 heroes and #34 among fighters. In weighted tournament drafts Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 45.3%.
+Tier D, #108 of 134 heroes and #34 among fighters. In weighted tournament drafts Silvanna is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.9% of matches (banned in 0.1%) and wins 46.5%.
 
 What is the best build for Silvanna?
 
-A full build: Arcane Boots, Genius Wand, Feather of Heaven, Concentrated Energy, Winter Crown and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Genius Wand, Feather of Heaven and Concentrated Energy first win 56.70% of matches.
+A full build: Arcane Boots, Genius Wand, Feather of Heaven, Concentrated Energy, Winter Crown and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Petrify. Ranked players who build Feather of Heaven, Genius Wand and Concentrated Energy first win 56.49% of matches.
 
 When was Silvanna last changed?
 

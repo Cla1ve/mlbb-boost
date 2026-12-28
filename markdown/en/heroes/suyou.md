@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.97% win rate, tier A."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.85% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -17,20 +17,20 @@ A
 
 Win rate
 
-50.0%
+49.9%
 
 Pick rate
 
-2.3%
+2.2%
 
 Ban rate
 
-3.7%
+3.8%
 
 Mythical Glory, 7 days
 
 -   [**#26**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#7**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#6**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#7**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#5**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **52.0%**![](/images/ranks/Epic.webp)Epic
 2.  **51.2%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -354,10 +354,10 @@ Improved the hero's skill casting flexibility in the mid to late game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/dori.webp)Dori+1.6%](https://boostmlbb.ru/en/heroes/dori.html)
 -   [![](/images/heroes/freya.webp)Freya+1.2%](https://boostmlbb.ru/en/heroes/freya.html)
--   [![](/images/heroes/harith.webp)Harith+1.0%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/odette.webp)Odette+1.0%](https://boostmlbb.ru/en/heroes/odette.html)
+-   [![](/images/heroes/harith.webp)Harith+1.2%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/dori.webp)Dori+1.1%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/granger.webp)Granger+1.0%](https://boostmlbb.ru/en/heroes/granger.html)
 
 ## Suyou skins
 
@@ -417,7 +417,7 @@ Level "Soul Sever" first and take the ultimate whenever it is available. Stronge
 
 What is Suyou’s win rate right now?
 
-49.97% at Mythical Glory over the last 7 days and 50.08% across all ranks over 30 days, as of 27 December 2026.
+49.85% at Mythical Glory over the last 7 days and 50.14% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Suyou play?
 
@@ -425,11 +425,11 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier A, #26 of 134 heroes and #7 among fighters. In weighted tournament drafts Suyou is picked or banned in 26.8% of them; at Mythical Glory over 7 days the hero is in the draft of 26.2% of matches (banned in 3.7%) and wins 50.0%.
+Tier A, #26 of 134 heroes and #7 among fighters. In weighted tournament drafts Suyou is picked or banned in 26.3% of them; at Mythical Glory over 7 days the hero is in the draft of 26.0% of matches (banned in 3.8%) and wins 49.9%.
 
 What is the best build for Suyou?
 
-A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 54.21% of matches.
+A full build: Tough Boots, War Axe, Hunter Strike, Queen's Wings, Brute Force Breastplate and Immortality, the Fighter emblem with Firmness, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Hunter Strike, War Axe and Queen's Wings first win 54.56% of matches.
 
 When was Suyou last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Чонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,76% побед, тир C."
+description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,67% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/yu-zhong.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,8%
+48,7%
 
 Выбор
 
@@ -25,12 +25,12 @@ C
 
 Баны
 
-0,9%
+0,8%
 
 Мифическая слава, 7 дней
 
--   [**№47**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№13**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№45**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№12**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ C
 
 1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -79,7 +79,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ## Сборка на Чонга
 
@@ -349,16 +349,16 @@ C
 
 ### Кто контрит Чонга
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
 ### С кем Чонг выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bane.webp)Бэйн+1,7%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/thamuz.webp)Тамуз+1,5%](https://boostmlbb.ru/heroes/thamuz.html)
--   [![](/images/heroes/sun.webp)Сан+1,4%](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/alice.webp)Алиса+1,4%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,5%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/sun.webp)Сан+1,5%](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/thamuz.webp)Тамуз+1,4%](https://boostmlbb.ru/heroes/thamuz.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг+1,3%](https://boostmlbb.ru/heroes/x-borg.html)
 
 ## Скины Чонга
 
@@ -410,7 +410,7 @@ C
 
 Кто контрит Чонга в MLBB?
 
-За последние 30 дней Чонга чаще всего обыгрывают Глу, Сильвана, Минситтар, Пополь и Купа и Атлас.
+За последние 30 дней Чонга чаще всего обыгрывают Глу, Сильвана, Минситтар, Пополь и Купа и Карина.
 
 Как играть за Чонга?
 
@@ -418,7 +418,7 @@ C
 
 Какой процент побед у Чонга сейчас?
 
-48,76% в Мифической славе за последние 7 дней и 49,28% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+48,67% в Мифической славе за последние 7 дней и 49,30% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Чонга?
 
@@ -426,11 +426,11 @@ C
 
 Стоит ли брать Чонга в текущей мете?
 
-Тир C, 47-е место из 134 героев и 13-е среди бойцов. По взвешенной статистике турниров Чонга берут или банят в 10,7% игр; в Мифической славе за 7 дней герой попадает в драфт 11,1% матчей (бан 0,9%) и выигрывает 48,8%.
+Тир C, 45-е место из 134 героев и 12-е среди бойцов. По взвешенной статистике турниров Чонга берут или банят в 13,6% игр; в Мифической славе за 7 дней герой попадает в драфт 10,8% матчей (бан 0,8%) и выигрывает 48,7%.
 
 Какая сборка на Чонга лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Оракул», «Крылья королевы», «Удар охотника» и «Кираса грубой силы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 61,49% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Оракул», «Крылья королевы», «Удар охотника» и «Кираса грубой силы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Боевой клич»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Крылья королевы» выигрывают 61,57% матчей.
 
 Когда последний раз меняли Чонга?
 

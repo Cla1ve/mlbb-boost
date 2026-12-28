@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 47.50% win rate, tier D."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 47.88% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.5%
+47.9%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#90**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#22**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#89**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#21**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#27**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **50.7%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Leomord[All counters](https://boostmlbb.ru/#draft)
@@ -371,10 +371,10 @@ To balance this, we've removed the shield granted in skill 1.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/joy.webp)Joy+3.3%](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/joy.webp)Joy+3.1%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/floryn.webp)Floryn+1.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/diggie.webp)Diggie+1.1%](https://boostmlbb.ru/en/heroes/diggie.html)
 -   [![](/images/heroes/angela.webp)Angela+1.1%](https://boostmlbb.ru/en/heroes/angela.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.0%](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 ## Leomord skins
 
@@ -474,7 +474,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Stronger 
 
 What is Leomord’s win rate right now?
 
-47.50% at Mythical Glory over the last 7 days and 50.25% across all ranks over 30 days, as of 27 December 2026.
+47.88% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Leomord play?
 
@@ -482,11 +482,11 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier D, #90 of 134 heroes and #27 among fighters. In weighted tournament drafts Leomord is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.1%) and wins 47.5%.
+Tier D, #89 of 134 heroes and #27 among fighters. In weighted tournament drafts Leomord is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 47.9%.
 
 What is the best build for Leomord?
 
-A full build: Tough Boots, War Axe, Brute Force Breastplate, Endless Battle, Queen's Wings and Rose Gold Meteor, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.04% of matches.
+A full build: Tough Boots, War Axe, Brute Force Breastplate, Endless Battle, Queen's Wings and Rose Gold Meteor, the Assassin emblem with Thrill, Seasoned Hunter and Killing Spree and Retribution. Ranked players who build War Axe, Brute Force Breastplate and Endless Battle first win 56.01% of matches.
 
 When was Leomord last changed?
 

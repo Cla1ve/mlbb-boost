@@ -1,6 +1,6 @@
 ---
 title: "Лесли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лесли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лесли. Убийца и стрелок, 48,72% побед, тир C."
+description: "Лесли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лесли. Убийца и стрелок, 48,30% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/lesley.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,7%
+48,3%
 
 Выбор
 
@@ -25,13 +25,13 @@ C
 
 Баны
 
-4,1%
+4,2%
 
 Мифическая слава, 7 дней
 
--   [**№53**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№8**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
--   [**№11**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№43**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№6**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№10**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **48,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -333,16 +333,16 @@ C
 
 ### Кого контрит Лесли
 
-[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 ### С кем Лесли выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+3,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/harith.webp)Харит+2,9%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/roger.webp)Роджер+1,5%](https://boostmlbb.ru/heroes/roger.html)
--   [![](/images/heroes/bane.webp)Бэйн+1,2%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа+3,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/harith.webp)Харит+2,8%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/roger.webp)Роджер+1,3%](https://boostmlbb.ru/heroes/roger.html)
+-   [![](/images/heroes/bane.webp)Бэйн+1,1%](https://boostmlbb.ru/heroes/bane.html)
 
 ## Скины Лесли
 
@@ -378,7 +378,7 @@ C
 
 Какой процент побед у Лесли сейчас?
 
-48,72% в Мифической славе за последние 7 дней и 48,39% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+48,30% в Мифической славе за последние 7 дней и 48,39% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Лесли?
 
@@ -386,11 +386,11 @@ C
 
 Стоит ли брать Лесли в текущей мете?
 
-Тир C, 53-е место из 134 героев и 11-е среди убийц. По взвешенной статистике турниров Лесли берут или банят в 8,0% игр; в Мифической славе за 7 дней герой попадает в драфт 16,6% матчей (бан 4,1%) и выигрывает 48,7%.
+Тир C, 43-е место из 134 героев и 10-е среди убийц. По взвешенной статистике турниров Лесли берут или банят в 12,9% игр; в Мифической славе за 7 дней герой попадает в драфт 17,0% матчей (бан 4,2%) и выигрывает 48,3%.
 
 Какая сборка на Лесли лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Ярость берсерка», «Бесконечная битва», «Клинок отчаяния», «Губительный пулемет» и «Трезубец»; эмблема стрелка с талантами «Фатальность», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Ярость берсерка», «Губительный пулемет» и «Клинок отчаяния» выигрывают 56,78% матчей.
+Полная сборка: «Сапоги-скороходы», «Ярость берсерка», «Бесконечная битва», «Клинок отчаяния», «Губительный пулемет» и «Трезубец»; эмблема стрелка с талантами «Фатальность», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Ярость берсерка», «Губительный пулемет» и «Клинок отчаяния» выигрывают 56,29% матчей.
 
 Когда последний раз меняли Лесли?
 

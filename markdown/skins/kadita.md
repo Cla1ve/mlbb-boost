@@ -1,5 +1,5 @@
 ---
-title: "Скины Кадиты MLBB: все 6 скинов, цены и как получить | MLBB Boost"
+title: "Скины Кадиты MLBB: все 5 скинов, цены и как получить | MLBB Boost"
 description: "Все скины Кадиты (Kadita) в Mobile Legends: Дева прилива (Maiden of the Tide), Сердце моря (Heart of the Sea), Гидромант (Hydromancer) и другие. Класс, цена в алмазах, дата выхода и как получить каждый облик."
 canonical: https://boostmlbb.ru/skins/kadita.html
 language: ru
@@ -15,7 +15,7 @@ language: ru
 
 Скинов
 
-6
+5
 
 Можно купить
 
@@ -29,13 +29,13 @@ language: ru
 
 ## Все скины
 
-[![](/images/skins/cards/kadita/maiden-of-the-tide.webp)Дева приливаИсключительный · 2025](https://boostmlbb.ru/skins/kadita/maiden-of-the-tide.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Сердце моряДелюкс · 2024](https://boostmlbb.ru/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/kadita/hydromancer.webp)ГидромантИсключительный · 2023](https://boostmlbb.ru/skins/kadita/hydromancer.html)[![](/images/skins/cards/kadita/white-robin.webp)Белая малиновкаИсключительный · 2019](https://boostmlbb.ru/skins/kadita/white-robin.html)[![](/images/skins/cards/kadita/atlantean-princess.webp)Принцесса АтлантидыОбычный · 2018](https://boostmlbb.ru/skins/kadita/atlantean-princess.html)[![](/images/skins/cards/kadita/anthem-of-tides.webp)Гимн приливов](https://boostmlbb.ru/skins/kadita/anthem-of-tides.html)
+[![](/images/skins/cards/kadita/maiden-of-the-tide.webp)Дева приливаИсключительный · 2025](https://boostmlbb.ru/skins/kadita/maiden-of-the-tide.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Сердце моряДелюкс · 2024](https://boostmlbb.ru/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/kadita/hydromancer.webp)ГидромантИсключительный · 2023](https://boostmlbb.ru/skins/kadita/hydromancer.html)[![](/images/skins/cards/kadita/white-robin.webp)Белая малиновкаИсключительный · 2019](https://boostmlbb.ru/skins/kadita/white-robin.html)[![](/images/skins/cards/kadita/atlantean-princess.webp)Принцесса АтлантидыОбычный · 2018](https://boostmlbb.ru/skins/kadita/atlantean-princess.html)
 
 ## Частые вопросы
 
 Сколько скинов у Кадиты?
 
-6 скинов без стандартного облика. Последний — «Дева прилива» (Maiden of the Tide), 1 августа 2025.
+5 скинов без стандартного облика. Последний — «Дева прилива» (Maiden of the Tide), 1 августа 2025.
 
 Какие скины Кадиты можно купить сейчас?
 

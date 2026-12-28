@@ -107,7 +107,7 @@ Party
 
 215 ₽
 
-375 ₽
+370 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
@@ -127,7 +127,7 @@ Party
 
 160 ₽
 
-295 ₽
+290 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 

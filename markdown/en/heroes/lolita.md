@@ -1,6 +1,6 @@
 ---
 title: "Lolita MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 54.11% win rate, tier D."
+description: "Lolita in Mobile Legends: ranked build, skill combos, how to play and who counters Lolita. Tank and support, 53.85% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/lolita.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-54.1%
+53.9%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#111**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#23**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#33**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#24**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#34**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **55.8%**![](/images/ranks/Epic.webp)Epic
-2.  **55.6%**![](/images/ranks/Legend.webp)Legend
-3.  **55.6%**![](/images/ranks/Mythic.webp)Mythic
+2.  **55.7%**![](/images/ranks/Legend.webp)Legend
+3.  **55.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **55.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 
 ## Lolita build
 
@@ -317,9 +317,9 @@ To balance this, we've reduced the shield effect granted to allies.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/saber.webp)Saber+2.9%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/natalia.webp)Natalia+2.4%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+2.0%](https://boostmlbb.ru/en/heroes/helcurt.html)
--   [![](/images/heroes/jawhead.webp)Jawhead+2.0%](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/natalia.webp)Natalia+2.5%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+2.2%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/jawhead.webp)Jawhead+1.8%](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 ## Lolita skins
 
@@ -421,7 +421,7 @@ Level "Power Charge" first and take the ultimate whenever it is available. Stron
 
 What is Lolita’s win rate right now?
 
-54.11% at Mythical Glory over the last 7 days and 54.68% across all ranks over 30 days, as of 27 December 2026.
+53.85% at Mythical Glory over the last 7 days and 54.75% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Lolita play?
 
@@ -429,11 +429,11 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #111 of 134 heroes and #23 among tanks. In weighted tournament drafts Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.2% of matches (banned in 0.3%) and wins 54.1%.
+Tier D, #114 of 134 heroes and #24 among tanks. In weighted tournament drafts Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.2% of matches (banned in 0.3%) and wins 53.9%.
 
 What is the best build for Lolita?
 
-A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Radiant Armor, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Dominance Ice, Flask of the Oasis and Chastise Pauldron first win 65.71% of matches.
+A full build: Tough Boots, Flask of the Oasis, Dominance Ice, Oracle, Chastise Pauldron and Radiant Armor, the Support emblem with Inspire, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Flask of the Oasis, Dominance Ice and Radiant Armor first win 60.44% of matches.
 
 When was Lolita last changed?
 

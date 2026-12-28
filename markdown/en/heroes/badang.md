@@ -1,6 +1,6 @@
 ---
 title: "Badang MLBB guide: build, combos and counters | MLBB Boost"
-description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 46.10% win rate, tier C."
+description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 46.18% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-46.1%
+46.2%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-5.7%
+6.1%
 
 Mythical Glory, 7 days
 
--   [**#46**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#12**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#47**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#15**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
 2.  **50.3%**![](/images/ranks/Legend.webp)Legend
 3.  **50.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Badang[All counters](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
--   [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Badang build
 
@@ -325,16 +325,16 @@ Badang is immune to control effects for the duration.
 
 ### Who counters Badang
 
-[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/hayabusa.webp)Hayabusa](https://boostmlbb.ru/en/heroes/hayabusa.html)
 
 ### Best teammates for Badang
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/natalia.webp)Natalia+1.7%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/saber.webp)Saber+1.7%](https://boostmlbb.ru/en/heroes/saber.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.6%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/x-borg.webp)X.Borg+1.2%](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/aldous.webp)Aldous+1.2%](https://boostmlbb.ru/en/heroes/aldous.html)
+-   [![](/images/heroes/x-borg.webp)X.Borg+1.3%](https://boostmlbb.ru/en/heroes/x-borg.html)
+-   [![](/images/heroes/aldous.webp)Aldous+1.3%](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## Badang skins
 
@@ -390,7 +390,7 @@ Badang clenched his fist. The power had always been there, within his hands—wa
 
 Who counters Badang in MLBB?
 
-Over the last 30 days the toughest opponents are Fanny, Sun, Zilong, Hayabusa and Popol and Kupa.
+Over the last 30 days the toughest opponents are Fanny, Sun, Zilong, Popol and Kupa and Hayabusa.
 
 How do you play Badang?
 
@@ -398,7 +398,7 @@ Level "Fist Wind" first and take the ultimate whenever it is available. Even thr
 
 What is Badang’s win rate right now?
 
-46.10% at Mythical Glory over the last 7 days and 50.08% across all ranks over 30 days, as of 27 December 2026.
+46.18% at Mythical Glory over the last 7 days and 50.10% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Badang play?
 
@@ -406,11 +406,11 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Badang strong in the current meta?
 
-Tier C, #46 of 134 heroes and #12 among fighters. In weighted tournament drafts Badang is picked or banned in 11.3% of them; at Mythical Glory over 7 days the hero is in the draft of 16.2% of matches (banned in 5.7%) and wins 46.1%.
+Tier C, #47 of 134 heroes and #13 among fighters. In weighted tournament drafts Badang is picked or banned in 11.3% of them; at Mythical Glory over 7 days the hero is in the draft of 17.0% of matches (banned in 6.1%) and wins 46.2%.
 
 What is the best build for Badang?
 
-A full build: Tough Boots, Demon Hunter Sword, Golden Staff, Corrosion Scythe, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Rupture, Master Assassin and Quantum Charge and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Antique Cuirass first win 55.73% of matches.
+A full build: Tough Boots, Demon Hunter Sword, Golden Staff, Corrosion Scythe, Malefic Roar and Rose Gold Meteor, the Assassin emblem with Rupture, Master Assassin and Quantum Charge and Flicker. Ranked players who build Demon Hunter Sword, Golden Staff and Malefic Roar first win 56.20% of matches.
 
 When was Badang last changed?
 

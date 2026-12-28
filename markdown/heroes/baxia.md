@@ -1,6 +1,6 @@
 ---
 title: "Баксий MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 49,94% побед, тир D."
+description: "Баксий, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баксия. Танк, 50,80% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/baxia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,9%
+50,8%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№69**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№70**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№15**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№15**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№16**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 -   [**№21**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,11 +61,11 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **46,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **46,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **46,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **46,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **46,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **45,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **46,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **46,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **45,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Баксия[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -81,7 +81,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Сборка на Баксия
 
@@ -332,22 +332,22 @@ D
 
 ### Кого контрит Баксий
 
-[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
 ### С кем Баксий выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+10,5%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/granger.webp)Грейнджер+7,4%](https://boostmlbb.ru/heroes/granger.html)
--   [![](/images/heroes/floryn.webp)Флорин+5,9%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/ixia.webp)Иксия+5,1%](https://boostmlbb.ru/heroes/ixia.html)
+-   [![](/images/heroes/diggie.webp)Дигги+9,7%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/granger.webp)Грейнджер+6,4%](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/floryn.webp)Флорин+5,1%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/ixia.webp)Иксия+4,8%](https://boostmlbb.ru/heroes/ixia.html)
 
 ## Скины Баксия
 
-[![](/images/skins/cards/baxia/dauntless-shield.webp)Бесстрашный щитИсключительный · 2024](https://boostmlbb.ru/skins/baxia/dauntless-shield.html)[![](/images/skins/cards/baxia/black-tortoise.webp)Чёрная черепахаОбычный · 2023](https://boostmlbb.ru/skins/baxia/black-tortoise.html)[![](/images/skins/cards/baxia/ba-tender.webp)Ба-рменИсключительный · 2021](https://boostmlbb.ru/skins/baxia/ba-tender.html)[![](/images/skins/cards/baxia/badass-roller.webp)Крутой роллерОбычный · 2020](https://boostmlbb.ru/skins/baxia/badass-roller.html)[![](/images/skins/cards/baxia/wild-totem.webp)Дикий тотемОбычный · 2019](https://boostmlbb.ru/skins/baxia/wild-totem.html)[![](/images/skins/cards/baxia/aegis-of-honor.webp)Эгида чести](https://boostmlbb.ru/skins/baxia/aegis-of-honor.html)
+[![](/images/skins/cards/baxia/dauntless-shield.webp)Бесстрашный щитИсключительный · 2024](https://boostmlbb.ru/skins/baxia/dauntless-shield.html)[![](/images/skins/cards/baxia/black-tortoise.webp)Чёрная черепахаОбычный · 2023](https://boostmlbb.ru/skins/baxia/black-tortoise.html)[![](/images/skins/cards/baxia/ba-tender.webp)Ба-рменИсключительный · 2021](https://boostmlbb.ru/skins/baxia/ba-tender.html)[![](/images/skins/cards/baxia/badass-roller.webp)Крутой роллерОбычный · 2020](https://boostmlbb.ru/skins/baxia/badass-roller.html)[![](/images/skins/cards/baxia/wild-totem.webp)Дикий тотемОбычный · 2019](https://boostmlbb.ru/skins/baxia/wild-totem.html)
 
-[Все 6 скинов Баксия: цены и как получить](https://boostmlbb.ru/skins/baxia.html)
+[Все 5 скинов Баксия: цены и как получить](https://boostmlbb.ru/skins/baxia.html)
 
 ## История Баксия
 
@@ -377,7 +377,7 @@ D
 
 Какой процент побед у Баксия сейчас?
 
-49,94% в Мифической славе за последние 7 дней и 46,13% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+50,80% в Мифической славе за последние 7 дней и 46,17% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Баксия?
 
@@ -385,11 +385,11 @@ D
 
 Стоит ли брать Баксия в текущей мете?
 
-Тир D, 69-е место из 134 героев и 15-е среди танков. По взвешенной статистике турниров Баксия берут или банят в 5,6% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,1%) и выигрывает 49,9%.
+Тир D, 70-е место из 134 героев и 16-е среди танков. По взвешенной статистике турниров Баксия берут или банят в 5,2% игр; в Мифической славе за 7 дней герой попадает в драфт 1,8% матчей (бан 0,1%) и выигрывает 50,8%.
 
 Какая сборка на Баксия лучшая?
 
-Полная сборка: «Прочные сапоги», «Господство льда», «Щит валькирии», «Древняя кираса», «Бессмертие» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Сияющая броня» выигрывают 54,49% матчей.
+Полная сборка: «Прочные сапоги», «Господство льда», «Щит валькирии», «Древняя кираса», «Бессмертие» и «Защитный шлем»; эмблема танка с талантами «Живучесть», «Стойкость» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Проклятый шлем», «Наплечник наказания» и «Сияющая броня» выигрывают 54,43% матчей.
 
 Когда последний раз меняли Баксия?
 

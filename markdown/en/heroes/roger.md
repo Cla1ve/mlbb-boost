@@ -1,6 +1,6 @@
 ---
 title: "Roger MLBB guide: build, combos and counters | MLBB Boost"
-description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 40.89% win rate, tier D."
+description: "Roger in Mobile Legends: ranked build, skill combos, how to play and who counters Roger. Fighter and marksman, 40.45% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/roger.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-40.9%
+40.5%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#29**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#19**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
--   [**#36**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#117**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#30**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#20**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#37**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.5%**![](/images/ranks/Epic.webp)Epic
-2.  **49.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **49.6%**![](/images/ranks/Legend.webp)Legend
+3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Roger[All counters](https://boostmlbb.ru/#draft)
@@ -77,10 +77,10 @@ Mythical Glory, 7 days
 
 ### Best teammates for Roger
 
--   [![](/images/heroes/layla.webp)Layla+1.8%](https://boostmlbb.ru/en/heroes/layla.html)
--   [![](/images/heroes/lesley.webp)Lesley+1.5%](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/hanabi.webp)Hanabi+1.4%](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/ixia.webp)Ixia+1.4%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/layla.webp)Layla+1.6%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Lesley+1.3%](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/ixia.webp)Ixia+1.3%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+1.2%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ### More fighters on this lane
 
@@ -340,10 +340,10 @@ Roger has not changed on the live server since November 4, 2025.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/layla.webp)Layla+1.8%](https://boostmlbb.ru/en/heroes/layla.html)
--   [![](/images/heroes/lesley.webp)Lesley+1.5%](https://boostmlbb.ru/en/heroes/lesley.html)
--   [![](/images/heroes/hanabi.webp)Hanabi+1.4%](https://boostmlbb.ru/en/heroes/hanabi.html)
--   [![](/images/heroes/ixia.webp)Ixia+1.4%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/layla.webp)Layla+1.6%](https://boostmlbb.ru/en/heroes/layla.html)
+-   [![](/images/heroes/lesley.webp)Lesley+1.3%](https://boostmlbb.ru/en/heroes/lesley.html)
+-   [![](/images/heroes/ixia.webp)Ixia+1.3%](https://boostmlbb.ru/en/heroes/ixia.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+1.2%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## Roger skins
 
@@ -393,7 +393,7 @@ Level "Open Fire" first and take the ultimate whenever it is available. Even thr
 
 What is Roger’s win rate right now?
 
-40.89% at Mythical Glory over the last 7 days and 48.89% across all ranks over 30 days, as of 27 December 2026.
+40.45% at Mythical Glory over the last 7 days and 48.96% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Roger play?
 
@@ -401,8 +401,8 @@ Fighter and marksman, played in the jungle.
 
 Is Roger strong in the current meta?
 
-Tier D, #114 of 134 heroes and #36 among fighters. In weighted tournament drafts Roger is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.7% of matches (banned in 0.0%) and wins 40.9%.
+Tier D, #117 of 134 heroes and #37 among fighters. In weighted tournament drafts Roger is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.0%) and wins 40.5%.
 
 What is the best build for Roger?
 
-A full build: Swift Boots, Windtalker, Haas's Claws, Berserker's Fury, Great Dragon Spear and Rose Gold Meteor, the Marksman emblem with Fatal, Weapons Master and Killing Spree and Inspire. Ranked players who build Windtalker, Sky Piercer and Rose Gold Meteor first win 55.52% of matches.
+A full build: Swift Boots, Windtalker, Haas's Claws, Berserker's Fury, Great Dragon Spear and Rose Gold Meteor, the Marksman emblem with Fatal, Weapons Master and Killing Spree and Inspire. Ranked players who build Windtalker, Sky Piercer and Rose Gold Meteor first win 55.69% of matches.

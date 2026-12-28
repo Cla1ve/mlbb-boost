@@ -45,8 +45,8 @@ Immortality
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/chip.webp)Чип50,8%](https://boostmlbb.ru/heroes/chip.html#build)
--   [![](/images/heroes/x-borg.webp)Икс.Борг55,4%](https://boostmlbb.ru/heroes/x-borg.html#build)
+-   [![](/images/heroes/chip.webp)Чип51,1%](https://boostmlbb.ru/heroes/chip.html#build)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг54,9%](https://boostmlbb.ru/heroes/x-borg.html#build)
 
 ## История
 

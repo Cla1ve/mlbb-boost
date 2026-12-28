@@ -15,7 +15,7 @@ language: en
 
 # Tideborn Sailor
 
-[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)Limited
+[StarLight](https://boostmlbb.ru/en/news/mlbb-starlight/)
 
 How to get
 

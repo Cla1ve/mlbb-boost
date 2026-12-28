@@ -1,6 +1,6 @@
 ---
 title: "Gord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 49.77% win rate, tier D."
+description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 50.13% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gord.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.8%
+50.1%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#102**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#103**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#23**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -358,9 +358,9 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/cyclops.webp)Cyclops+2.2%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/hilda.webp)Hilda+1.3%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+2.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Harley+1.3%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/hilda.webp)Hilda+1.2%](https://boostmlbb.ru/en/heroes/hilda.html)
 -   [![](/images/heroes/aldous.webp)Aldous+1.1%](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ## Gord skins
@@ -395,7 +395,7 @@ Level "Mystic Injunction" first and take the ultimate whenever it is available. 
 
 What is Gord’s win rate right now?
 
-49.77% at Mythical Glory over the last 7 days and 52.05% across all ranks over 30 days, as of 27 December 2026.
+50.13% at Mythical Glory over the last 7 days and 52.04% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Gord play?
 
@@ -403,11 +403,11 @@ Mage, played in the Mid Lane.
 
 Is Gord strong in the current meta?
 
-Tier D, #102 of 134 heroes and #25 among mages. In weighted tournament drafts Gord is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.0%) and wins 49.8%.
+Tier D, #103 of 134 heroes and #25 among mages. In weighted tournament drafts Gord is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.0%) and wins 50.1%.
 
 What is the best build for Gord?
 
-A full build: Arcane Boots, Glowing Wand, Wishing Lantern, Sky Piercer, Genius Wand and Divine Glaive, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Ice Queen Wand first win 55.14% of matches.
+A full build: Arcane Boots, Glowing Wand, Wishing Lantern, Sky Piercer, Genius Wand and Divine Glaive, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Ice Queen Wand first win 55.03% of matches.
 
 When was Gord last changed?
 

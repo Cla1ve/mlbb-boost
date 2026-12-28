@@ -47,16 +47,16 @@ Flask of the Oasis
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/marcel.webp)Марсель58,5%](https://boostmlbb.ru/heroes/marcel.html#build)
--   [![](/images/heroes/kalea.webp)Калеа54,6%](https://boostmlbb.ru/heroes/kalea.html#build)
+-   [![](/images/heroes/marcel.webp)Марсель64,6%](https://boostmlbb.ru/heroes/marcel.html#build)
+-   [![](/images/heroes/kalea.webp)Калеа54,4%](https://boostmlbb.ru/heroes/kalea.html#build)
 -   [![](/images/heroes/minotaur.webp)Минотавр60,1%](https://boostmlbb.ru/heroes/minotaur.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда54,4%](https://boostmlbb.ru/heroes/mathilda.html#build)
--   [![](/images/heroes/floryn.webp)Флорин55,5%](https://boostmlbb.ru/heroes/floryn.html#build)
--   [![](/images/heroes/rafaela.webp)Рафаэль60,7%](https://boostmlbb.ru/heroes/rafaela.html#build)
--   [![](/images/heroes/diggie.webp)Дигги63,0%](https://boostmlbb.ru/heroes/diggie.html#build)
--   [![](/images/heroes/estes.webp)Эстес57,0%](https://boostmlbb.ru/heroes/estes.html#build)
--   [![](/images/heroes/angela.webp)Ангела56,3%](https://boostmlbb.ru/heroes/angela.html#build)
--   [![](/images/heroes/lolita.webp)Лолита65,7%](https://boostmlbb.ru/heroes/lolita.html#build)
+-   [![](/images/heroes/floryn.webp)Флорин55,9%](https://boostmlbb.ru/heroes/floryn.html#build)
+-   [![](/images/heroes/diggie.webp)Дигги62,9%](https://boostmlbb.ru/heroes/diggie.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда54,8%](https://boostmlbb.ru/heroes/mathilda.html#build)
+-   [![](/images/heroes/rafaela.webp)Рафаэль60,4%](https://boostmlbb.ru/heroes/rafaela.html#build)
+-   [![](/images/heroes/estes.webp)Эстес56,6%](https://boostmlbb.ru/heroes/estes.html#build)
+-   [![](/images/heroes/angela.webp)Ангела56,1%](https://boostmlbb.ru/heroes/angela.html#build)
+-   [![](/images/heroes/lolita.webp)Лолита60,4%](https://boostmlbb.ru/heroes/lolita.html#build)
 
 ## История
 
@@ -82,4 +82,4 @@ Flask of the Oasis
 
 Каким героям собирать предмет «Фляга Оазиса»?
 
-Предмет есть в популярных сборках 10 героев в рейтинге, среди них Марсель, Калеа, Минотавр, Матильда, Флорин и Рафаэль.
+Предмет есть в популярных сборках 10 героев в рейтинге, среди них Марсель, Калеа, Минотавр, Флорин, Дигги и Матильда.

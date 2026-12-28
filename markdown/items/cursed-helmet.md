@@ -53,10 +53,10 @@ Cursed Helmet
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/carmilla.webp)Кармилла56,6%](https://boostmlbb.ru/heroes/carmilla.html#build)
--   [![](/images/heroes/khufra.webp)Хуфра61,4%](https://boostmlbb.ru/heroes/khufra.html#build)
--   [![](/images/heroes/gloo.webp)Глу57,2%](https://boostmlbb.ru/heroes/gloo.html#build)
--   [![](/images/heroes/baxia.webp)Баксий54,5%](https://boostmlbb.ru/heroes/baxia.html#build)
--   [![](/images/heroes/balmond.webp)Бальмонд50,7%](https://boostmlbb.ru/heroes/balmond.html#build)
+-   [![](/images/heroes/khufra.webp)Хуфра61,3%](https://boostmlbb.ru/heroes/khufra.html#build)
+-   [![](/images/heroes/gloo.webp)Глу57,1%](https://boostmlbb.ru/heroes/gloo.html#build)
+-   [![](/images/heroes/baxia.webp)Баксий54,4%](https://boostmlbb.ru/heroes/baxia.html#build)
+-   [![](/images/heroes/balmond.webp)Бальмонд50,3%](https://boostmlbb.ru/heroes/balmond.html#build)
 
 ## История
 

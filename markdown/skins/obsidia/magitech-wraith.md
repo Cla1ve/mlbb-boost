@@ -17,7 +17,7 @@ language: ru
 
 Magitech Wraith
 
-[Звёздный участник](https://boostmlbb.ru/news/mlbb-starlight/)Ограниченный
+[Звёздный участник](https://boostmlbb.ru/news/mlbb-starlight/)
 
 Как получить
 

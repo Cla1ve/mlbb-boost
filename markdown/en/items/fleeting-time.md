@@ -44,18 +44,18 @@ Parts cost 1,400, assembly adds 650 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/kalea.webp)Kalea53.1%](https://boostmlbb.ru/en/heroes/kalea.html#build)
--   [![](/images/heroes/atlas.webp)Atlas52.5%](https://boostmlbb.ru/en/heroes/atlas.html#build)
--   [![](/images/heroes/floryn.webp)Floryn55.5%](https://boostmlbb.ru/en/heroes/floryn.html#build)
--   [![](/images/heroes/diggie.webp)Diggie63.0%](https://boostmlbb.ru/en/heroes/diggie.html#build)
--   [![](/images/heroes/estes.webp)Estes57.0%](https://boostmlbb.ru/en/heroes/estes.html#build)
--   [![](/images/heroes/zetian.webp)Zetian56.7%](https://boostmlbb.ru/en/heroes/zetian.html#build)
--   [![](/images/heroes/kaja.webp)Kaja54.0%](https://boostmlbb.ru/en/heroes/kaja.html#build)
--   [![](/images/heroes/chip.webp)Chip52.1%](https://boostmlbb.ru/en/heroes/chip.html#build)
--   [![](/images/heroes/angela.webp)Angela55.9%](https://boostmlbb.ru/en/heroes/angela.html#build)
--   [![](/images/heroes/johnson.webp)Johnson51.0%](https://boostmlbb.ru/en/heroes/johnson.html#build)
--   [![](/images/heroes/akai.webp)Akai54.0%](https://boostmlbb.ru/en/heroes/akai.html#build)
--   [![](/images/heroes/tigreal.webp)Tigreal47.5%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
--   [![](/images/heroes/franco.webp)Franco47.5%](https://boostmlbb.ru/en/heroes/franco.html#build)
+-   [![](/images/heroes/atlas.webp)Atlas53.9%](https://boostmlbb.ru/en/heroes/atlas.html#build)
+-   [![](/images/heroes/floryn.webp)Floryn55.9%](https://boostmlbb.ru/en/heroes/floryn.html#build)
+-   [![](/images/heroes/diggie.webp)Diggie62.9%](https://boostmlbb.ru/en/heroes/diggie.html#build)
+-   [![](/images/heroes/estes.webp)Estes56.6%](https://boostmlbb.ru/en/heroes/estes.html#build)
+-   [![](/images/heroes/zetian.webp)Zetian56.3%](https://boostmlbb.ru/en/heroes/zetian.html#build)
+-   [![](/images/heroes/kaja.webp)Kaja54.2%](https://boostmlbb.ru/en/heroes/kaja.html#build)
+-   [![](/images/heroes/chip.webp)Chip51.8%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/angela.webp)Angela56.2%](https://boostmlbb.ru/en/heroes/angela.html#build)
+-   [![](/images/heroes/johnson.webp)Johnson50.5%](https://boostmlbb.ru/en/heroes/johnson.html#build)
+-   [![](/images/heroes/akai.webp)Akai53.7%](https://boostmlbb.ru/en/heroes/akai.html#build)
+-   [![](/images/heroes/tigreal.webp)Tigreal47.2%](https://boostmlbb.ru/en/heroes/tigreal.html#build)
+-   [![](/images/heroes/franco.webp)Franco47.4%](https://boostmlbb.ru/en/heroes/franco.html#build)
 
 ## Story
 

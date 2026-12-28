@@ -1,6 +1,6 @@
 ---
 title: "Esmeralda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 48.00% win rate, tier A."
+description: "Esmeralda in Mobile Legends: ranked build, skill combos, how to play and who counters Esmeralda. Tank and mage, 47.78% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/esmeralda.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-48.0%
+47.8%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-2.1%
+2.0%
 
 Mythical Glory, 7 days
 
--   [**#13**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#2**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#14**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#3**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#5**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.3%**![](/images/ranks/Epic.webp)Epic
+1.  **49.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.2%**![](/images/ranks/Legend.webp)Legend
-3.  **47.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **47.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **46.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Esmeralda[All counters](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
 -   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
--   [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 -   [![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
+-   [![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -348,7 +348,7 @@ Slightly increased Esmeralda's early-to-mid game performance.
 
 ### Who counters Esmeralda
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)[![](/images/heroes/art/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 
 ### Who Esmeralda counters
 
@@ -358,10 +358,10 @@ Slightly increased Esmeralda's early-to-mid game performance.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+2.0%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/helcurt.webp)Helcurt+1.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/bane.webp)Bane+1.8%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/natalia.webp)Natalia+1.5%](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt+1.4%](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/julian.webp)Julian+1.4%](https://boostmlbb.ru/en/heroes/julian.html)
--   [![](/images/heroes/natalia.webp)Natalia+1.4%](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ## Esmeralda skins
 
@@ -387,7 +387,7 @@ After becoming the successor of the astrologers, Esmeralda guards the Starmoon C
 
 Who counters Esmeralda in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Mathilda, Phoveus, Aldous and Jawhead.
+Over the last 30 days the toughest opponents are Lolita, Mathilda, Phoveus, Jawhead and Aldous.
 
 How do you play Esmeralda?
 
@@ -395,7 +395,7 @@ Level "Stardust Dance" first and take the ultimate whenever it is available. Str
 
 What is Esmeralda’s win rate right now?
 
-48.00% at Mythical Glory over the last 7 days and 47.77% across all ranks over 30 days, as of 27 December 2026.
+47.78% at Mythical Glory over the last 7 days and 47.82% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Esmeralda play?
 
@@ -403,11 +403,11 @@ Tank and mage, played in the EXP Lane.
 
 Is Esmeralda strong in the current meta?
 
-Tier A, #13 of 134 heroes and #5 among tanks. In weighted tournament drafts Esmeralda is picked or banned in 54.5% of them; at Mythical Glory over 7 days the hero is in the draft of 11.7% of matches (banned in 2.1%) and wins 48.0%.
+Tier A, #14 of 134 heroes and #5 among tanks. In weighted tournament drafts Esmeralda is picked or banned in 53.4% of them; at Mythical Glory over 7 days the hero is in the draft of 11.6% of matches (banned in 2.0%) and wins 47.8%.
 
 What is the best build for Esmeralda?
 
-A full build: Rapid Boots, Enchanted Talisman, Oracle, Dominance Ice, Chastise Pauldron and Radiant Armor, the Support emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Oracle and Dominance Ice first win 55.14% of matches.
+A full build: Rapid Boots, Enchanted Talisman, Oracle, Dominance Ice, Chastise Pauldron and Radiant Armor, the Support emblem with Inspire, Festival of Blood and Impure Rage and Flicker. Ranked players who build Enchanted Talisman, Oracle and Dominance Ice first win 55.18% of matches.
 
 When was Esmeralda last changed?
 

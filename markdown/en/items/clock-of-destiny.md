@@ -1,6 +1,6 @@
 ---
 title: "Clock of Destiny MLBB: 2,030 gold, recipe and effect | MLBB Boost"
-description: "Clock of Destiny in Mobile Legends: 2,030 gold, +45 Magic Power, +400 HP, +400 Mana. Builds from Elegant Gem and Book of Sages. Built by Alice, Zhuxin and Cecilion."
+description: "Clock of Destiny in Mobile Legends: 2,030 gold, +45 Magic Power, +400 HP, +400 Mana. Builds from Elegant Gem and Book of Sages. Built by Zhuxin, Alice and Cecilion."
 canonical: https://boostmlbb.ru/en/items/clock-of-destiny.html
 language: en
 ---
@@ -51,12 +51,12 @@ Parts cost 1,150, assembly adds 880 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
+-   [![](/images/heroes/zhuxin.webp)Zhuxin57.2%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
 -   [![](/images/heroes/alice.webp)Alice56.6%](https://boostmlbb.ru/en/heroes/alice.html#build)
--   [![](/images/heroes/zhuxin.webp)Zhuxin57.0%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
--   [![](/images/heroes/cecilion.webp)Cecilion53.7%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
--   [![](/images/heroes/hylos.webp)Hylos54.5%](https://boostmlbb.ru/en/heroes/hylos.html#build)
--   [![](/images/heroes/cyclops.webp)Cyclops59.7%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
--   [![](/images/heroes/karina.webp)Karina62.6%](https://boostmlbb.ru/en/heroes/karina.html#build)
+-   [![](/images/heroes/cecilion.webp)Cecilion53.5%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
+-   [![](/images/heroes/karina.webp)Karina62.8%](https://boostmlbb.ru/en/heroes/karina.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos54.2%](https://boostmlbb.ru/en/heroes/hylos.html#build)
+-   [![](/images/heroes/cyclops.webp)Cyclops59.5%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
 
 ## Story
 
@@ -82,4 +82,4 @@ What does Clock of Destiny give?
 
 Which heroes build Clock of Destiny?
 
-It is in the popular ranked builds of 6 heroes, among them Alice, Zhuxin, Cecilion, Hylos, Cyclops and Karina.
+It is in the popular ranked builds of 6 heroes, among them Zhuxin, Alice, Cecilion, Karina, Hylos and Cyclops.

@@ -1,6 +1,6 @@
 ---
-title: "Gloo skins MLBB: all 4 skins, prices and how to get | MLBB Boost"
-description: "Every Gloo skin in Mobile Legends: Patrick, Jellyman, Verdant Enchanter and more. Class, diamond price, release date and how to get each skin."
+title: "Gloo skins MLBB: all 3 skins, prices and how to get | MLBB Boost"
+description: "Every Gloo skin in Mobile Legends: Patrick, Jellyman, Verdant Enchanter. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/gloo.html
 language: en
 ---
@@ -15,7 +15,7 @@ language: en
 
 Skins
 
-4
+3
 
 In the shop
 
@@ -29,13 +29,13 @@ Latest
 
 ## All skins
 
-[![](/images/skins/cards/gloo/patrick.webp)PatrickDeluxe · 2025](https://boostmlbb.ru/en/skins/gloo/patrick.html)[![](/images/skins/cards/gloo/jellyman.webp)JellymanExceptional · 2023](https://boostmlbb.ru/en/skins/gloo/jellyman.html)[![](/images/skins/cards/gloo/verdant-enchanter.webp)Verdant EnchanterCommon · 2021](https://boostmlbb.ru/en/skins/gloo/verdant-enchanter.html)[![](/images/skins/cards/gloo/abominable-snowgloo.webp)Abominable Snowgloo](https://boostmlbb.ru/en/skins/gloo/abominable-snowgloo.html)
+[![](/images/skins/cards/gloo/patrick.webp)PatrickDeluxe · 2025](https://boostmlbb.ru/en/skins/gloo/patrick.html)[![](/images/skins/cards/gloo/jellyman.webp)JellymanExceptional · 2023](https://boostmlbb.ru/en/skins/gloo/jellyman.html)[![](/images/skins/cards/gloo/verdant-enchanter.webp)Verdant EnchanterCommon · 2021](https://boostmlbb.ru/en/skins/gloo/verdant-enchanter.html)
 
 ## Frequently asked questions
 
 How many skins does Gloo have?
 
-4 skins, the default look not counted. The newest is Patrick (21 December 2025).
+3 skins, the default look not counted. The newest is Patrick (21 December 2025).
 
 Which Gloo skins can you buy now?
 

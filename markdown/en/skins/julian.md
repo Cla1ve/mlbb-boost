@@ -1,5 +1,5 @@
 ---
-title: "Julian skins MLBB: all 5 skins, prices and how to get | MLBB Boost"
+title: "Julian skins MLBB: all 4 skins, prices and how to get | MLBB Boost"
 description: "Every Julian skin in Mobile Legends: Meowkin Tracker, Kurapika, Megumi Fushiguro and more. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/julian.html
 language: en
@@ -15,7 +15,7 @@ language: en
 
 Skins
 
-5
+4
 
 In the shop
 
@@ -29,13 +29,13 @@ Latest
 
 ## All skins
 
-[![](/images/skins/cards/julian/meowkin-tracker.webp)Meowkin TrackerDeluxe · 2025](https://boostmlbb.ru/en/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/julian/kurapika.webp)KurapikaGrand · 2025](https://boostmlbb.ru/en/skins/julian/kurapika.html)[![](/images/skins/cards/julian/megumi-fushiguro.webp)Megumi FushiguroGrand · 2023](https://boostmlbb.ru/en/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/julian/silent-edge.webp)Silent EdgeCommon · 2022](https://boostmlbb.ru/en/skins/julian/silent-edge.html)[![](/images/skins/cards/julian/itachi-uchiha.webp)Itachi Uchiha](https://boostmlbb.ru/en/skins/julian/itachi-uchiha.html)
+[![](/images/skins/cards/julian/meowkin-tracker.webp)Meowkin TrackerDeluxe · 2025](https://boostmlbb.ru/en/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/julian/kurapika.webp)KurapikaGrand · 2025](https://boostmlbb.ru/en/skins/julian/kurapika.html)[![](/images/skins/cards/julian/megumi-fushiguro.webp)Megumi FushiguroGrand · 2023](https://boostmlbb.ru/en/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/julian/silent-edge.webp)Silent EdgeCommon · 2022](https://boostmlbb.ru/en/skins/julian/silent-edge.html)
 
 ## Frequently asked questions
 
 How many skins does Julian have?
 
-5 skins, the default look not counted. The newest is Meowkin Tracker (6 August 2025).
+4 skins, the default look not counted. The newest is Meowkin Tracker (6 August 2025).
 
 Which Julian skins can you buy now?
 

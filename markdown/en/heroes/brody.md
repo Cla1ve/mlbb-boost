@@ -1,6 +1,6 @@
 ---
 title: "Brody MLBB guide: build, combos and counters | MLBB Boost"
-description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 48.09% win rate, tier B."
+description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 47.83% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/brody.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.1%
+47.8%
 
 Pick rate
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -348,7 +348,7 @@ Adjusted Brody's power curve by buffing his early and late game while slightly t
 
 ### Who counters Brody
 
-[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 
 ### Who Brody counters
 
@@ -358,10 +358,10 @@ Adjusted Brody's power curve by buffing his early and late game while slightly t
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.8%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/harith.webp)Harith+2.8%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/floryn.webp)Floryn+1.1%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/estes.webp)Estes+1.1%](https://boostmlbb.ru/en/heroes/estes.html)
+-   [![](/images/heroes/harith.webp)Harith+3.4%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+3.1%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.2%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/estes.webp)Estes+1.0%](https://boostmlbb.ru/en/heroes/estes.html)
 
 ## Brody skins
 
@@ -445,7 +445,7 @@ Brody will fight on for his second homeland.
 
 Who counters Brody in MLBB?
 
-Over the last 30 days the toughest opponents are Karina, Belerick, Irithel, Natalia and Joy.
+Over the last 30 days the toughest opponents are Karina, Belerick, Irithel, Natalia and Helcurt.
 
 How do you play Brody?
 
@@ -453,7 +453,7 @@ Level "Abyss Impact" first and take the ultimate whenever it is available. Stron
 
 What is Brody’s win rate right now?
 
-48.09% at Mythical Glory over the last 7 days and 50.36% across all ranks over 30 days, as of 27 December 2026.
+47.83% at Mythical Glory over the last 7 days and 50.37% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Brody play?
 
@@ -461,11 +461,11 @@ Marksman, played in the Gold Lane.
 
 Is Brody strong in the current meta?
 
-Tier B, #36 of 134 heroes and #5 among marksmen. In weighted tournament drafts Brody is picked or banned in 19.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.3%) and wins 48.1%.
+Tier B, #36 of 134 heroes and #5 among marksmen. In weighted tournament drafts Brody is picked or banned in 19.2% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.3%) and wins 47.8%.
 
 What is the best build for Brody?
 
-A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Gun, Rose Gold Meteor and Sea Halberd, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 55.70% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, Sky Piercer, Malefic Gun, Rose Gold Meteor and Sea Halberd, the Fighter emblem with Rupture, Tenacity and Quantum Charge and Flicker. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Gun first win 55.85% of matches.
 
 When was Brody last changed?
 

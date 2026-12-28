@@ -1,6 +1,6 @@
 ---
 title: "Джулиан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 44,30% побед, тир D."
+description: "Джулиан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джулиана. Боец и убийца, 43,87% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/julian.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,3%
+43,9%
 
 Выбор
 
@@ -63,7 +63,7 @@ D
 
 1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -77,14 +77,14 @@ D
 
 ### С кем Джулиан выигрывает чаще
 
--   [![](/images/heroes/johnson.webp)Джонсон+1,8%](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил+1,8%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,8%](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта+1,7%](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/atlas.webp)Атлас+1,7%](https://boostmlbb.ru/heroes/atlas.html)
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Джулиана
 
@@ -326,16 +326,16 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/johnson.webp)Джонсон+1,8%](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил+1,8%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,8%](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/benedetta.webp)Бенедетта+1,7%](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/atlas.webp)Атлас+1,7%](https://boostmlbb.ru/heroes/atlas.html)
 
 ## Скины Джулиана
 
-[![](/images/skins/cards/julian/meowkin-tracker.webp)Следопыт МяукиновДелюкс · 2025](https://boostmlbb.ru/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/julian/kurapika.webp)КурапикаГрандиозный · 2025](https://boostmlbb.ru/skins/julian/kurapika.html)[![](/images/skins/cards/julian/megumi-fushiguro.webp)Мегуми ФушигуроГрандиозный · 2023](https://boostmlbb.ru/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/julian/silent-edge.webp)Безмолвный клинокОбычный · 2022](https://boostmlbb.ru/skins/julian/silent-edge.html)[![](/images/skins/cards/julian/itachi-uchiha.webp)Итачи Учиха](https://boostmlbb.ru/skins/julian/itachi-uchiha.html)
+[![](/images/skins/cards/julian/meowkin-tracker.webp)Следопыт МяукиновДелюкс · 2025](https://boostmlbb.ru/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/julian/kurapika.webp)КурапикаГрандиозный · 2025](https://boostmlbb.ru/skins/julian/kurapika.html)[![](/images/skins/cards/julian/megumi-fushiguro.webp)Мегуми ФушигуроГрандиозный · 2023](https://boostmlbb.ru/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/julian/silent-edge.webp)Безмолвный клинокОбычный · 2022](https://boostmlbb.ru/skins/julian/silent-edge.html)
 
-[Все 5 скинов Джулиана: цены и как получить](https://boostmlbb.ru/skins/julian.html)
+[Все 4 скина Джулиана: цены и как получить](https://boostmlbb.ru/skins/julian.html)
 
 ## История Джулиана
 
@@ -449,7 +449,7 @@ D
 
 Какой процент побед у Джулиана сейчас?
 
-44,30% в Мифической славе за последние 7 дней и 49,33% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+43,87% в Мифической славе за последние 7 дней и 49,29% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Джулиана?
 
@@ -457,8 +457,8 @@ D
 
 Стоит ли брать Джулиана в текущей мете?
 
-Тир D, 125-е место из 134 героев и 40-е среди бойцов. По взвешенной статистике турниров Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,8% матчей (бан 0,1%) и выигрывает 44,3%.
+Тир D, 125-е место из 134 героев и 40-е среди бойцов. По взвешенной статистике турниров Джулиана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,1%) и выигрывает 43,9%.
 
 Какая сборка на Джулиана лучшая?
 
-Полная сборка: «Прочные сапоги», «Палочка гения», «Райское перо», «Старлиумовая коса», «Священный кристалл» и «Зимняя корона»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 51,23% матчей.
+Полная сборка: «Прочные сапоги», «Палочка гения», «Райское перо», «Старлиумовая коса», «Священный кристалл» и «Зимняя корона»; эмблема мага с талантами «Разрыв», «Охотник за скидками» и «Смертельное воспламенение». В рейтинге с ключевыми предметами «Райское перо», «Концентрированная энергия» и «Говорящий с ветром» выигрывают 50,95% матчей.

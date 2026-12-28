@@ -1,6 +1,6 @@
 ---
 title: "Sora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 48.70% win rate, tier A."
+description: "Sora in Mobile Legends: ranked build, skill combos, how to play and who counters Sora. Fighter and assassin, 48.81% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/sora.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-48.7%
+48.8%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-1.8%
+1.9%
 
 Mythical Glory, 7 days
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **50.1%**![](/images/ranks/Epic.webp)Epic
 2.  **50.0%**![](/images/ranks/Legend.webp)Legend
-3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ## Sora build
 
@@ -395,8 +395,8 @@ Hero Feature: Adaptable cloud warrior with multiple combat styles.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bane.webp)Bane+2.4%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/floryn.webp)Floryn+2.0%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/bane.webp)Bane+2.3%](https://boostmlbb.ru/en/heroes/bane.html)
+-   [![](/images/heroes/floryn.webp)Floryn+1.9%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/julian.webp)Julian+1.6%](https://boostmlbb.ru/en/heroes/julian.html)
 -   [![](/images/heroes/diggie.webp)Diggie+1.6%](https://boostmlbb.ru/en/heroes/diggie.html)
 
@@ -480,7 +480,7 @@ Level "Sundering Strike" first and take the ultimate whenever it is available. S
 
 What is Sora’s win rate right now?
 
-48.70% at Mythical Glory over the last 7 days and 49.72% across all ranks over 30 days, as of 27 December 2026.
+48.81% at Mythical Glory over the last 7 days and 49.74% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Sora play?
 
@@ -488,11 +488,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Sora strong in the current meta?
 
-Tier A, #21 of 134 heroes and #6 among fighters. In weighted tournament drafts Sora is picked or banned in 39.5% of them; at Mythical Glory over 7 days the hero is in the draft of 15.0% of matches (banned in 1.8%) and wins 48.7%.
+Tier A, #21 of 134 heroes and #6 among fighters. In weighted tournament drafts Sora is picked or banned in 40.3% of them; at Mythical Glory over 7 days the hero is in the draft of 15.0% of matches (banned in 1.9%) and wins 48.8%.
 
 What is the best build for Sora?
 
-A full build: Tough Boots, Queen's Wings, Oracle, Dominance Ice, Brute Force Breastplate and Rose Gold Meteor, the Fighter emblem with Vitality, Festival of Blood and Concussive Blast and Flicker. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.24% of matches.
+A full build: Tough Boots, Queen's Wings, Oracle, Dominance Ice, Brute Force Breastplate and Rose Gold Meteor, the Fighter emblem with Vitality, Festival of Blood and Concussive Blast and Flicker. Ranked players who build Queen's Wings, Oracle and Dominance Ice first win 54.25% of matches.
 
 When was Sora last changed?
 

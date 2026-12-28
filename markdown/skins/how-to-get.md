@@ -21,7 +21,7 @@ language: ru
 
 Обычный Common
 
-276
+275
 
 269 или 599 алмазов в магазине
 
@@ -39,7 +39,7 @@ language: ru
 
 Изысканный Exquisite
 
-108
+107
 
 Коллекционные: розыгрыш «Изысканная коллекция», обычно 2 500–3 500 алмазов
 
@@ -59,7 +59,7 @@ language: ru
 
 Награды за сезон
 
-Каждый рейтинговый сезон даёт облик за нужный ранг — таких уже 39.
+Каждый рейтинговый сезон даёт облик за нужный ранг — таких уже 38.
 
 События
 
@@ -81,7 +81,7 @@ language: ru
 
 ## Серии скинов
 
-[![](/images/skins/cards/bruno/the-purifier.webp)**Коллекционные**63 скина](https://boostmlbb.ru/skins/collector.html)[![](/images/skins/cards/alpha/revenant-of-roses.webp)**Легендарные**16 скинов](https://boostmlbb.ru/skins/legend.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)**Аспиранты**10 скинов](https://boostmlbb.ru/skins/aspirants.html)[![](/images/skins/cards/martis/capricorn.webp)**Зодиак**13 скинов](https://boostmlbb.ru/skins/zodiac.html)[![](/images/skins/cards/suyou/frostblade-duelist.webp)**Звёздный участник**118 скинов](https://boostmlbb.ru/news/mlbb-starlight/)
+[![](/images/skins/cards/bruno/the-purifier.webp)**Коллекционные**63 скина](https://boostmlbb.ru/skins/collector.html)[![](/images/skins/cards/alpha/revenant-of-roses.webp)**Легендарные**14 скинов](https://boostmlbb.ru/skins/legend.html)[![](/images/skins/cards/selena/silverbolt-raiko.webp)**Аспиранты**10 скинов](https://boostmlbb.ru/skins/aspirants.html)[![](/images/skins/cards/martis/capricorn.webp)**Зодиак**13 скинов](https://boostmlbb.ru/skins/zodiac.html)[![](/images/skins/cards/suyou/frostblade-duelist.webp)**Звёздный участник**118 скинов](https://boostmlbb.ru/news/mlbb-starlight/)
 
 ## Частые вопросы
 

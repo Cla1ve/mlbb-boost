@@ -48,14 +48,14 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/bruno.webp)Bruno63.3%](https://boostmlbb.ru/en/heroes/bruno.html#build)
 -   [![](/images/heroes/melissa.webp)Melissa63.0%](https://boostmlbb.ru/en/heroes/melissa.html#build)
--   [![](/images/heroes/masha.webp)Masha60.3%](https://boostmlbb.ru/en/heroes/masha.html#build)
--   [![](/images/heroes/ling.webp)Ling58.6%](https://boostmlbb.ru/en/heroes/ling.html#build)
+-   [![](/images/heroes/masha.webp)Masha60.4%](https://boostmlbb.ru/en/heroes/masha.html#build)
+-   [![](/images/heroes/ling.webp)Ling58.9%](https://boostmlbb.ru/en/heroes/ling.html#build)
 -   [![](/images/heroes/miya.webp)Miya56.0%](https://boostmlbb.ru/en/heroes/miya.html#build)
--   [![](/images/heroes/roger.webp)Roger56.3%](https://boostmlbb.ru/en/heroes/roger.html#build)
--   [![](/images/heroes/irithel.webp)Irithel58.5%](https://boostmlbb.ru/en/heroes/irithel.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan60.6%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
--   [![](/images/heroes/layla.webp)Layla53.9%](https://boostmlbb.ru/en/heroes/layla.html#build)
--   [![](/images/heroes/zilong.webp)Zilong52.4%](https://boostmlbb.ru/en/heroes/zilong.html#build)
+-   [![](/images/heroes/irithel.webp)Irithel58.3%](https://boostmlbb.ru/en/heroes/irithel.html#build)
+-   [![](/images/heroes/roger.webp)Roger56.5%](https://boostmlbb.ru/en/heroes/roger.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan60.8%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/layla.webp)Layla53.8%](https://boostmlbb.ru/en/heroes/layla.html#build)
+-   [![](/images/heroes/zilong.webp)Zilong52.5%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Story
 
@@ -81,4 +81,4 @@ What does Haas's Claws give?
 
 Which heroes build Haas's Claws?
 
-It is in the popular ranked builds of 10 heroes, among them Bruno, Melissa, Masha, Ling, Miya and Roger.
+It is in the popular ranked builds of 10 heroes, among them Bruno, Melissa, Masha, Ling, Miya and Irithel.

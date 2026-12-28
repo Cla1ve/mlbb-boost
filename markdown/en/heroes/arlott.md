@@ -1,6 +1,6 @@
 ---
 title: "Arlott MLBB guide: build, combos and counters | MLBB Boost"
-description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 52.14% win rate, tier C."
+description: "Arlott in Mobile Legends: ranked build, skill combos, how to play and who counters Arlott. Fighter and assassin, 51.32% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/arlott.html
 language: en
 ---
@@ -17,20 +17,20 @@ C
 
 Win rate
 
-52.1%
+51.3%
 
 Pick rate
 
-1.0%
+0.9%
 
 Ban rate
 
-1.4%
+1.3%
 
 Mythical Glory, 7 days
 
--   [**#54**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#56**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **48.6%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
-3.  **47.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **47.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **47.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Arlott[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## Arlott build
 
@@ -348,10 +348,10 @@ Arlott's damage was too high with the defense build, so we've slightly reduced h
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+4.4%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/chip.webp)Chip+4.3%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/bane.webp)Bane+2.6%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/alice.webp)Alice+2.2%](https://boostmlbb.ru/en/heroes/alice.html)
--   [![](/images/heroes/aulus.webp)Aulus+1.9%](https://boostmlbb.ru/en/heroes/aulus.html)
+-   [![](/images/heroes/alice.webp)Alice+2.3%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/aulus.webp)Aulus+1.8%](https://boostmlbb.ru/en/heroes/aulus.html)
 
 ## Arlott skins
 
@@ -451,7 +451,7 @@ Level "Vengeance" first and take the ultimate whenever it is available. Stronger
 
 What is Arlott’s win rate right now?
 
-52.14% at Mythical Glory over the last 7 days and 48.03% across all ranks over 30 days, as of 27 December 2026.
+51.32% at Mythical Glory over the last 7 days and 48.07% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Arlott play?
 
@@ -459,11 +459,11 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Arlott strong in the current meta?
 
-Tier C, #54 of 134 heroes and #15 among fighters. In weighted tournament drafts Arlott is picked or banned in 9.2% of them; at Mythical Glory over 7 days the hero is in the draft of 11.1% of matches (banned in 1.4%) and wins 52.1%.
+Tier C, #56 of 134 heroes and #16 among fighters. In weighted tournament drafts Arlott is picked or banned in 8.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 1.3%) and wins 51.3%.
 
 What is the best build for Arlott?
 
-A full build: Tough Boots, War Axe, Dominance Ice, Oracle, Chastise Pauldron and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Petrify. Ranked players who build Sea Halberd, Sky Piercer and Malefic Roar first win 53.36% of matches.
+A full build: Tough Boots, War Axe, Dominance Ice, Oracle, Chastise Pauldron and Queen's Wings, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Petrify. Ranked players who build Sea Halberd, Sky Piercer and Malefic Roar first win 53.50% of matches.
 
 When was Arlott last changed?
 

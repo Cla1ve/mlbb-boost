@@ -1,6 +1,6 @@
 ---
 title: "Кайя MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 45,60% побед, тир C."
+description: "Кайя, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кайю. Поддержка, 46,12% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/kaja.html
 language: ru
 ---
@@ -17,19 +17,19 @@ C
 
 Победы
 
-45,6%
+46,1%
 
 Выбор
 
-0,8%
+0,9%
 
 Баны
 
-22,6%
+25,1%
 
 Мифическая слава, 7 дней
 
--   [**№65**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№63**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№18**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ C
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 ## Сборка на Кайю
 
@@ -378,10 +378,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+4,5%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/angela.webp)Ангела+3,8%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/aurora.webp)Аврора+2,8%](https://boostmlbb.ru/heroes/aurora.html)
--   [![](/images/heroes/saber.webp)Сабер+2,8%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Калеа+4,0%](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/angela.webp)Ангела+3,7%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/natalia.webp)Наталья+3,0%](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/aurora.webp)Аврора+2,9%](https://boostmlbb.ru/heroes/aurora.html)
 
 ## Скины Кайи
 
@@ -463,7 +463,7 @@ C
 
 Какой процент побед у Кайи сейчас?
 
-45,60% в Мифической славе за последние 7 дней и 50,26% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+46,12% в Мифической славе за последние 7 дней и 50,37% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Кайи?
 
@@ -471,11 +471,11 @@ C
 
 Стоит ли брать Кайю в текущей мете?
 
-Тир C, 65-е место из 134 героев и 10-е среди героев поддержки. По взвешенной статистике турниров Кайю берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 30,8% матчей (бан 22,6%) и выигрывает 45,6%.
+Тир C, 63-е место из 134 героев и 10-е среди героев поддержки. По взвешенной статистике турниров Кайю берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 33,8% матчей (бан 25,1%) и выигрывает 46,1%.
 
 Какая сборка на Кайю лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Господство льда», «Наплечник наказания», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Мимолетное время» и «Кираса грубой силы» выигрывают 53,99% матчей.
+Полная сборка: «Сапоги-скороходы», «Мимолетное время», «Господство льда», «Наплечник наказания», «Щит валькирии» и «Бессмертие»; эмблема поддержки с талантами «Ловкость», «Благословение природы» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Штормовой пояс», «Мимолетное время» и «Кираса грубой силы» выигрывают 54,24% матчей.
 
 Когда последний раз меняли Кайю?
 

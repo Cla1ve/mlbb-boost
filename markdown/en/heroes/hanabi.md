@@ -1,6 +1,6 @@
 ---
 title: "Hanabi MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 45.51% win rate, tier D."
+description: "Hanabi in Mobile Legends: ranked build, skill combos, how to play and who counters Hanabi. Marksman, 45.22% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hanabi.html
 language: en
 ---
@@ -17,11 +17,11 @@ D
 
 Win rate
 
-45.5%
+45.2%
 
 Pick rate
 
-0.3%
+0.4%
 
 Ban rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#81**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#14**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#87**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#15**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.9%**![](/images/ranks/Epic.webp)Epic
-2.  **51.9%**![](/images/ranks/Legend.webp)Legend
-3.  **53.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **51.8%**![](/images/ranks/Legend.webp)Legend
+3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Hanabi[All counters](https://boostmlbb.ru/#draft)
@@ -351,10 +351,10 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/balmond.webp)Balmond+2.0%](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/franco.webp)Franco+1.9%](https://boostmlbb.ru/en/heroes/franco.html)
--   [![](/images/heroes/gatotkaca.webp)Gatotkaca+1.7%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+-   [![](/images/heroes/balmond.webp)Balmond+2.1%](https://boostmlbb.ru/en/heroes/balmond.html)
+-   [![](/images/heroes/franco.webp)Franco+1.8%](https://boostmlbb.ru/en/heroes/franco.html)
 -   [![](/images/heroes/hilda.webp)Hilda+1.7%](https://boostmlbb.ru/en/heroes/hilda.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+1.6%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## Hanabi skins
 
@@ -436,7 +436,7 @@ Level "Ninjutsu: Soul Scroll" first and take the ultimate whenever it is availab
 
 What is Hanabi’s win rate right now?
 
-45.51% at Mythical Glory over the last 7 days and 52.44% across all ranks over 30 days, as of 27 December 2026.
+45.22% at Mythical Glory over the last 7 days and 52.39% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Hanabi play?
 
@@ -444,11 +444,11 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier D, #81 of 134 heroes and #14 among marksmen. In weighted tournament drafts Hanabi is picked or banned in 2.7% of them; at Mythical Glory over 7 days the hero is in the draft of 3.5% of matches (banned in 0.1%) and wins 45.5%.
+Tier D, #87 of 134 heroes and #15 among marksmen. In weighted tournament drafts Hanabi is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.8% of matches (banned in 0.1%) and wins 45.2%.
 
 What is the best build for Hanabi?
 
-A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 58.21% of matches.
+A full build: Rapid Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Rose Gold Meteor, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Aegis. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 57.92% of matches.
 
 When was Hanabi last changed?
 

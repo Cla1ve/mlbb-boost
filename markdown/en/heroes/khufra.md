@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 54.21% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 54.25% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-54.2%
+54.3%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-18.1%
+18.2%
 
 Mythical Glory, 7 days
 
--   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#10**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#13**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#44**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#14**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **55.9%**![](/images/ranks/Epic.webp)Epic
 2.  **56.9%**![](/images/ranks/Legend.webp)Legend
-3.  **56.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **55.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **56.2%**![](/images/ranks/Mythic.webp)Mythic
+4.  **55.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **55.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Khufra[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
 
 ## Khufra build
 
@@ -343,10 +343,10 @@ Improved Khufra's poke capability in the early to mid game.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/natalia.webp)Natalia+4.0%](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/kalea.webp)Kalea+2.8%](https://boostmlbb.ru/en/heroes/kalea.html)
--   [![](/images/heroes/saber.webp)Saber+2.7%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/natalia.webp)Natalia+4.1%](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt+2.5%](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/saber.webp)Saber+2.5%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/kalea.webp)Kalea+2.4%](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ## Khufra skins
 
@@ -386,7 +386,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Stro
 
 What is Khufra’s win rate right now?
 
-54.21% at Mythical Glory over the last 7 days and 55.90% across all ranks over 30 days, as of 27 December 2026.
+54.25% at Mythical Glory over the last 7 days and 55.95% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Khufra play?
 
@@ -394,11 +394,11 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #42 of 134 heroes and #10 among tanks. In weighted tournament drafts Khufra is picked or banned in 4.7% of them; at Mythical Glory over 7 days the hero is in the draft of 31.9% of matches (banned in 18.1%) and wins 54.2%.
+Tier C, #44 of 134 heroes and #11 among tanks. In weighted tournament drafts Khufra is picked or banned in 4.3% of them; at Mythical Glory over 7 days the hero is in the draft of 31.9% of matches (banned in 18.2%) and wins 54.3%.
 
 What is the best build for Khufra?
 
-A full build: Tough Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.39% of matches.
+A full build: Tough Boots, Thunder Belt, Dominance Ice, Cursed Helmet, Chastise Pauldron and Immortality, the Tank emblem with Agility, Wilderness Blessing and Concussive Blast and Flicker. Ranked players who build Thunder Belt, Dominance Ice and Cursed Helmet first win 61.27% of matches.
 
 When was Khufra last changed?
 

@@ -1,6 +1,6 @@
 ---
 title: "Aamon MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 53.38% win rate, tier D."
+description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 53.33% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aamon.html
 language: en
 ---
@@ -17,20 +17,20 @@ D
 
 Win rate
 
-53.4%
+53.3%
 
 Pick rate
 
-0.6%
+0.5%
 
 Ban rate
 
-0.5%
+0.4%
 
 Mythical Glory, 7 days
 
--   [**#87**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#21**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#90**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#20**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **48.5%**![](/images/ranks/Epic.webp)Epic
-2.  **48.4%**![](/images/ranks/Legend.webp)Legend
+2.  **48.3%**![](/images/ranks/Legend.webp)Legend
 3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -342,10 +342,10 @@ Fixed some issues and reduced his damage against high-HP targets.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/gloo.webp)Gloo+1.2%](https://boostmlbb.ru/en/heroes/gloo.html)
+-   [![](/images/heroes/gloo.webp)Gloo+1.1%](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.1%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/terizla.webp)Terizla+1.0%](https://boostmlbb.ru/en/heroes/terizla.html)
 -   [![](/images/heroes/grock.webp)Grock+1.0%](https://boostmlbb.ru/en/heroes/grock.html)
--   [![](/images/heroes/akai.webp)Akai+1.0%](https://boostmlbb.ru/en/heroes/akai.html)
 
 ## Aamon skins
 
@@ -399,7 +399,7 @@ Level "Soul Shards" first and take the ultimate whenever it is available. Strong
 
 What is Aamon’s win rate right now?
 
-53.38% at Mythical Glory over the last 7 days and 48.81% across all ranks over 30 days, as of 27 December 2026.
+53.33% at Mythical Glory over the last 7 days and 48.79% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Aamon play?
 
@@ -407,11 +407,11 @@ Assassin, played in the jungle.
 
 Is Aamon strong in the current meta?
 
-Tier D, #87 of 134 heroes and #20 among assassins. In weighted tournament drafts Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.0% of matches (banned in 0.5%) and wins 53.4%.
+Tier D, #90 of 134 heroes and #20 among assassins. In weighted tournament drafts Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.7% of matches (banned in 0.4%) and wins 53.3%.
 
 What is the best build for Aamon?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Feather of Heaven, Divine Glaive and Blood Wings, the Mage emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Sky Piercer, Genius Wand and Holy Crystal first win 53.48% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Feather of Heaven, Divine Glaive and Blood Wings, the Mage emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Sky Piercer, Genius Wand and Holy Crystal first win 53.34% of matches.
 
 When was Aamon last changed?
 

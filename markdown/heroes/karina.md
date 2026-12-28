@@ -1,6 +1,6 @@
 ---
 title: "Карина MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 45,33% побед, тир D."
+description: "Карина, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Карину. Убийца, 45,82% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/karina.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-45,3%
+45,8%
 
 Выбор
 
-0,5%
+0,6%
 
 Баны
 
-4,9%
+5,1%
 
 Мифическая слава, 7 дней
 
--   [**№104**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№28**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№25**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№96**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№24**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№21**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,9 +62,9 @@ D
 
 1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **49,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Карину[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -337,15 +337,15 @@ D
 
 ### Кого контрит Карина
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### С кем Карина выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+2,2%](https://boostmlbb.ru/heroes/chip.html)
--   [![](/images/heroes/minsitthar.webp)Минситтар+1,1%](https://boostmlbb.ru/heroes/minsitthar.html)
+-   [![](/images/heroes/chip.webp)Чип+2,5%](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил+1,1%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/zetian.webp)Цзэтянь+1,1%](https://boostmlbb.ru/heroes/zetian.html)
 -   [![](/images/heroes/claude.webp)Клауд+1,1%](https://boostmlbb.ru/heroes/claude.html)
 
 ## Скины Карины
@@ -414,7 +414,7 @@ D
 
 Какой процент побед у Карины сейчас?
 
-45,33% в Мифической славе за последние 7 дней и 49,03% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+45,82% в Мифической славе за последние 7 дней и 49,00% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Карины?
 
@@ -422,11 +422,11 @@ D
 
 Стоит ли брать Карину в текущей мете?
 
-Тир D, 104-е место из 134 героев и 25-е среди убийц. По взвешенной статистике турниров Карину берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,3% матчей (бан 4,9%) и выигрывает 45,3%.
+Тир D, 96-е место из 134 героев и 21-е среди убийц. По взвешенной статистике турниров Карину берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 5,1%) и выигрывает 45,8%.
 
 Какая сборка на Карину лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Старлиумовая коса», «Священный кристалл», «Концентрированная энергия», «Божественный меч» и «Крылья королевы»; эмблема мага с талантами «Трепет», «Мастер оружий» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл» выигрывают 55,88% матчей.
+Полная сборка: «Сапоги заклинателя», «Старлиумовая коса», «Священный кристалл», «Концентрированная энергия», «Божественный меч» и «Крылья королевы»; эмблема мага с талантами «Трепет», «Мастер оружий» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Старлиумовая коса» и «Священный кристалл» выигрывают 55,77% матчей.
 
 Когда последний раз меняли Карину?
 

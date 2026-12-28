@@ -1,5 +1,5 @@
 ---
-title: "Estes skins MLBB: all 8 skins, prices and how to get | MLBB Boost"
+title: "Estes skins MLBB: all 7 skins, prices and how to get | MLBB Boost"
 description: "Every Estes skin in Mobile Legends: Arcane Magistrate, SPARKLE Estes, Blacklist International and more. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/estes.html
 language: en
@@ -15,7 +15,7 @@ language: en
 
 Skins
 
-8
+7
 
 In the shop
 
@@ -29,15 +29,15 @@ Latest
 
 ## All skins
 
-AllExquisiteDeluxeExceptionalCommon
+AllDeluxeExceptionalCommon
 
-[![](/images/skins/cards/estes/arcane-magistrate.webp)Arcane MagistrateExceptional · 2025](https://boostmlbb.ru/en/skins/estes/arcane-magistrate.html)[![](/images/skins/cards/estes/sparkle-estes.webp)SPARKLE EstesDeluxe · 2024](https://boostmlbb.ru/en/skins/estes/sparkle-estes.html)[![](/images/skins/cards/estes/blacklist-international.webp)Blacklist Interna­tionalDeluxe · 2024](https://boostmlbb.ru/en/skins/estes/blacklist-international.html)[![](/images/skins/cards/estes/crow-bishop.webp)Crow BishopExceptional · 2020](https://boostmlbb.ru/en/skins/estes/crow-bishop.html)[![](/images/skins/cards/estes/white-crane.webp)White CraneCommon · 2018](https://boostmlbb.ru/en/skins/estes/white-crane.html)[![](/images/skins/cards/estes/galaxy-dominator.webp)Galaxy DominatorExquisite](https://boostmlbb.ru/en/skins/estes/galaxy-dominator.html)[![](/images/skins/cards/estes/rattan-dragon.webp)Rattan DragonDeluxe · 2017](https://boostmlbb.ru/en/skins/estes/rattan-dragon.html)[![](/images/skins/cards/estes/holy-priest.webp)Holy PriestCommon · 2017](https://boostmlbb.ru/en/skins/estes/holy-priest.html)
+[![](/images/skins/cards/estes/arcane-magistrate.webp)Arcane MagistrateExceptional · 2025](https://boostmlbb.ru/en/skins/estes/arcane-magistrate.html)[![](/images/skins/cards/estes/sparkle-estes.webp)SPARKLE EstesDeluxe · 2024](https://boostmlbb.ru/en/skins/estes/sparkle-estes.html)[![](/images/skins/cards/estes/blacklist-international.webp)Blacklist Interna­tionalDeluxe · 2024](https://boostmlbb.ru/en/skins/estes/blacklist-international.html)[![](/images/skins/cards/estes/crow-bishop.webp)Crow BishopExceptional · 2020](https://boostmlbb.ru/en/skins/estes/crow-bishop.html)[![](/images/skins/cards/estes/white-crane.webp)White CraneCommon · 2018](https://boostmlbb.ru/en/skins/estes/white-crane.html)[![](/images/skins/cards/estes/rattan-dragon.webp)Rattan DragonDeluxe · 2017](https://boostmlbb.ru/en/skins/estes/rattan-dragon.html)[![](/images/skins/cards/estes/holy-priest.webp)Holy PriestCommon · 2017](https://boostmlbb.ru/en/skins/estes/holy-priest.html)
 
 ## Frequently asked questions
 
 How many skins does Estes have?
 
-8 skins, the default look not counted. The newest is Arcane Magistrate (23 May 2025).
+7 skins, the default look not counted. The newest is Arcane Magistrate (23 May 2025).
 
 Which Estes skins can you buy now?
 
@@ -45,4 +45,4 @@ Crow Bishop (749 diamonds), Rattan Dragon (899 diamonds), Holy Priest (269 diamo
 
 What is the rarest Estes skin?
 
-Galaxy Dominator, Exquisite class, Luckybox series. Came out of Lucky Boxes in events. Limited skins come back in event draws from time to time.
+SPARKLE Estes, Deluxe class, Sparkle series. Released in the Sparkle event. Limited skins come back in event draws from time to time.

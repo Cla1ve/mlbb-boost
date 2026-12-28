@@ -44,23 +44,22 @@ Parts cost 1,420, assembly adds 580 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/xavier.webp)Xavier53.6%](https://boostmlbb.ru/en/heroes/xavier.html#build)
--   [![](/images/heroes/lunox.webp)Lunox54.2%](https://boostmlbb.ru/en/heroes/lunox.html#build)
--   [![](/images/heroes/mathilda.webp)Mathilda53.5%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
--   [![](/images/heroes/harley.webp)Harley48.1%](https://boostmlbb.ru/en/heroes/harley.html#build)
--   [![](/images/heroes/eudora.webp)Eudora55.9%](https://boostmlbb.ru/en/heroes/eudora.html#build)
--   [![](/images/heroes/dori.webp)Dori51.1%](https://boostmlbb.ru/en/heroes/dori.html#build)
--   [![](/images/heroes/pharsa.webp)Pharsa51.4%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
--   [![](/images/heroes/kagura.webp)Kagura55.4%](https://boostmlbb.ru/en/heroes/kagura.html#build)
+-   [![](/images/heroes/lunox.webp)Lunox54.3%](https://boostmlbb.ru/en/heroes/lunox.html#build)
+-   [![](/images/heroes/mathilda.webp)Mathilda53.7%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
+-   [![](/images/heroes/harley.webp)Harley48.0%](https://boostmlbb.ru/en/heroes/harley.html#build)
+-   [![](/images/heroes/eudora.webp)Eudora55.8%](https://boostmlbb.ru/en/heroes/eudora.html#build)
+-   [![](/images/heroes/dori.webp)Dori51.3%](https://boostmlbb.ru/en/heroes/dori.html#build)
+-   [![](/images/heroes/pharsa.webp)Pharsa49.9%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
+-   [![](/images/heroes/kagura.webp)Kagura55.6%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita52.5%](https://boostmlbb.ru/en/heroes/kadita.html#build)
--   [![](/images/heroes/odette.webp)Odette50.8%](https://boostmlbb.ru/en/heroes/odette.html#build)
--   [![](/images/heroes/gusion.webp)Gusion55.1%](https://boostmlbb.ru/en/heroes/gusion.html#build)
--   [![](/images/heroes/joy.webp)Joy58.1%](https://boostmlbb.ru/en/heroes/joy.html#build)
--   [![](/images/heroes/aamon.webp)Aamon53.5%](https://boostmlbb.ru/en/heroes/aamon.html#build)
+-   [![](/images/heroes/odette.webp)Odette50.7%](https://boostmlbb.ru/en/heroes/odette.html#build)
+-   [![](/images/heroes/joy.webp)Joy57.6%](https://boostmlbb.ru/en/heroes/joy.html#build)
+-   [![](/images/heroes/gusion.webp)Gusion55.2%](https://boostmlbb.ru/en/heroes/gusion.html#build)
+-   [![](/images/heroes/aamon.webp)Aamon53.3%](https://boostmlbb.ru/en/heroes/aamon.html#build)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi49.0%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
--   [![](/images/heroes/silvanna.webp)Silvanna56.7%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
--   [![](/images/heroes/vale.webp)Vale55.1%](https://boostmlbb.ru/en/heroes/vale.html#build)
--   [![](/images/heroes/nana.webp)Nana51.3%](https://boostmlbb.ru/en/heroes/nana.html#build)
+-   [![](/images/heroes/silvanna.webp)Silvanna56.5%](https://boostmlbb.ru/en/heroes/silvanna.html#build)
+-   [![](/images/heroes/vale.webp)Vale55.0%](https://boostmlbb.ru/en/heroes/vale.html#build)
+-   [![](/images/heroes/nana.webp)Nana51.0%](https://boostmlbb.ru/en/heroes/nana.html#build)
 
 ## Story
 
@@ -86,4 +85,4 @@ What does Genius Wand give?
 
 Which heroes build Genius Wand?
 
-It is in the popular ranked builds of 17 heroes, among them Xavier, Lunox, Mathilda, Harley, Eudora and Dori.
+It is in the popular ranked builds of 16 heroes, among them Lunox, Mathilda, Harley, Eudora, Dori and Pharsa.

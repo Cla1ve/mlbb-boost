@@ -1,6 +1,6 @@
 ---
 title: "Хирара MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хирара, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хирару. Убийца, 46,61% побед, тир S."
+description: "Хирара, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хирару. Убийца, 46,65% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/hirara.html
 language: ru
 ---
@@ -21,11 +21,11 @@ S
 
 Выбор
 
-1,5%
+1,4%
 
 Баны
 
-68,3%
+70,4%
 
 Мифическая слава, 7 дней
 
@@ -60,9 +60,9 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **53,5%**![](/images/ranks/Epic.webp)Эпик
+1.  **53,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ S
 -   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
--   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 -   [![](/images/heroes/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ S
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ## Сборка на Хирару
 
@@ -319,16 +319,16 @@ S
 
 ### Кто контрит Хирару
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/alpha.webp)Альфа](https://boostmlbb.ru/heroes/alpha.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
 
 ### С кем Хирара выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/angela.webp)Ангела+2,7%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/dori.webp)Дори+1,1%](https://boostmlbb.ru/heroes/dori.html)
--   [![](/images/heroes/floryn.webp)Флорин+1,0%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/melissa.webp)Мелисса+0,9%](https://boostmlbb.ru/heroes/melissa.html)
+-   [![](/images/heroes/angela.webp)Ангела+2,6%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Флорин+0,9%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/dyrroth.webp)Дариус+0,8%](https://boostmlbb.ru/heroes/dyrroth.html)
+-   [![](/images/heroes/melissa.webp)Мелисса+0,8%](https://boostmlbb.ru/heroes/melissa.html)
 
 ## Скины Хирары
 
@@ -386,7 +386,7 @@ S
 
 Кто контрит Хирару в MLBB?
 
-За последние 30 дней Хирару чаще всего обыгрывают Карина, Инь, Сан, Ханзо и Альфа.
+За последние 30 дней Хирару чаще всего обыгрывают Карина, Инь, Сан, Альфа и Ханзо.
 
 Как играть за Хирару?
 
@@ -394,7 +394,7 @@ S
 
 Какой процент побед у Хирары сейчас?
 
-46,61% в Мифической славе за последние 7 дней и 51,45% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+46,65% в Мифической славе за последние 7 дней и 51,53% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Хирары?
 
@@ -402,11 +402,11 @@ S
 
 Стоит ли брать Хирару в текущей мете?
 
-Тир S, 4-е место из 134 героев и 1-е среди убийц. По взвешенной статистике турниров Хирару берут или банят в 83,4% игр; в Мифической славе за 7 дней герой попадает в драфт 83,4% матчей (бан 68,3%) и выигрывает 46,6%.
+Тир S, 4-е место из 134 героев и 1-е среди убийц. По взвешенной статистике турниров Хирару берут или банят в 83,8% игр; в Мифической славе за 7 дней герой попадает в драфт 84,9% матчей (бан 70,4%) и выигрывает 46,6%.
 
 Какая сборка на Хирару лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Топор войны», «Злобный рык» и «Клинок отчаяния»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Топор войны» выигрывают 58,68% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Пронзающий небеса», «Топор войны», «Злобный рык» и «Клинок отчаяния»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Топор войны» выигрывают 59,05% матчей.
 
 Когда последний раз меняли Хирару?
 

@@ -1,6 +1,6 @@
 ---
 title: "Иксия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 52,39% побед, тир D."
+description: "Иксия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иксию. Стрелок, 53,07% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ixia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-52,4%
+53,1%
 
 Выбор
 
@@ -25,11 +25,11 @@ D
 
 Баны
 
-1,9%
+1,7%
 
 Мифическая слава, 7 дней
 
--   [**№75**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№77**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№13**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,8 +60,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
+2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,8 +70,8 @@ D
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -361,7 +361,7 @@ D
 
 ### Кто контрит Иксию
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
 ### Кого контрит Иксия
 
@@ -371,10 +371,10 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+7,5%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/baxia.webp)Баксий+5,1%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/harith.webp)Харит+4,5%](https://boostmlbb.ru/heroes/harith.html)
--   [![](/images/heroes/estes.webp)Эстес+2,9%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/diggie.webp)Дигги+7,4%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/baxia.webp)Баксий+4,8%](https://boostmlbb.ru/heroes/baxia.html)
+-   [![](/images/heroes/harith.webp)Харит+4,6%](https://boostmlbb.ru/heroes/harith.html)
+-   [![](/images/heroes/estes.webp)Эстес+3,0%](https://boostmlbb.ru/heroes/estes.html)
 
 ## Скины Иксии
 
@@ -448,7 +448,7 @@ D
 
 Кто контрит Иксию в MLBB?
 
-За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Флорин, Циклоп и Рафаэль.
+За последние 30 дней Иксию чаще всего обыгрывают Эстес, Лолита, Флорин, Рафаэль и Циклоп.
 
 Как играть за Иксию?
 
@@ -456,7 +456,7 @@ D
 
 Какой процент побед у Иксии сейчас?
 
-52,39% в Мифической славе за последние 7 дней и 49,75% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+53,07% в Мифической славе за последние 7 дней и 49,72% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Иксии?
 
@@ -464,11 +464,11 @@ D
 
 Стоит ли брать Иксию в текущей мете?
 
-Тир D, 75-е место из 134 героев и 13-е среди стрелков. По взвешенной статистике турниров Иксию берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 1,9%) и выигрывает 52,4%.
+Тир D, 77-е место из 134 героев и 13-е среди стрелков. По взвешенной статистике турниров Иксию берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 10,5% матчей (бан 1,7%) и выигрывает 53,1%.
 
 Какая сборка на Иксию лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Трезубец», «Губительный пулемет» и «Пронзающий небеса»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Коса коррозии» выигрывают 53,02% матчей.
+Полная сборка: «Сапоги-скороходы», «Коса коррозии», «Меч охотника на демонов», «Трезубец», «Губительный пулемет» и «Пронзающий небеса»; эмблема стрелка с талантами «Трепет», «Мастер оружий» и «Боевой клич»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Коса коррозии» выигрывают 53,05% матчей.
 
 Когда последний раз меняли Иксию?
 

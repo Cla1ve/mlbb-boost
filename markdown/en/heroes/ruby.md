@@ -1,6 +1,6 @@
 ---
 title: "Ruby MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.42% win rate, tier C."
+description: "Ruby in Mobile Legends: ranked build, skill combos, how to play and who counters Ruby. Fighter, 49.40% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/ruby.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#65**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#19**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **50.9%**![](/images/ranks/Epic.webp)Epic
 2.  **50.9%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Ruby[All counters](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## Ruby build
 
@@ -361,8 +361,8 @@ Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/floryn.webp)Floryn+1.5%](https://boostmlbb.ru/en/heroes/floryn.html)
 -   [![](/images/heroes/estes.webp)Estes+1.5%](https://boostmlbb.ru/en/heroes/estes.html)
--   [![](/images/heroes/bane.webp)Bane+1.4%](https://boostmlbb.ru/en/heroes/bane.html)
--   [![](/images/heroes/alice.webp)Alice+1.2%](https://boostmlbb.ru/en/heroes/alice.html)
+-   [![](/images/heroes/faramis.webp)Faramis+1.3%](https://boostmlbb.ru/en/heroes/faramis.html)
+-   [![](/images/heroes/alice.webp)Alice+1.3%](https://boostmlbb.ru/en/heroes/alice.html)
 
 ## Ruby skins
 
@@ -404,7 +404,7 @@ Level "Be Good!" first and take the ultimate whenever it is available. Stronger 
 
 What is Ruby’s win rate right now?
 
-49.42% at Mythical Glory over the last 7 days and 50.07% across all ranks over 30 days, as of 27 December 2026.
+49.40% at Mythical Glory over the last 7 days and 50.11% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Ruby play?
 
@@ -412,11 +412,11 @@ Fighter, played in the EXP Lane.
 
 Is Ruby strong in the current meta?
 
-Tier C, #64 of 134 heroes and #19 among fighters. In weighted tournament drafts Ruby is picked or banned in 5.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.6% of matches (banned in 0.2%) and wins 49.4%.
+Tier C, #65 of 134 heroes and #19 among fighters. In weighted tournament drafts Ruby is picked or banned in 4.9% of them; at Mythical Glory over 7 days the hero is in the draft of 6.5% of matches (banned in 0.2%) and wins 49.4%.
 
 What is the best build for Ruby?
 
-A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Hunter Strike and Brute Force Breastplate, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.24% of matches.
+A full build: Tough Boots, War Axe, Queen's Wings, Endless Battle, Hunter Strike and Brute Force Breastplate, the Fighter emblem with Thrill, Festival of Blood and Brave Smite and Flicker. Ranked players who build War Axe, Hunter Strike and Queen's Wings first win 54.29% of matches.
 
 When was Ruby last changed?
 

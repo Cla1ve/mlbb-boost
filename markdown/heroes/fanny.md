@@ -1,6 +1,6 @@
 ---
 title: "Фанни MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 54,24% побед, тир A."
+description: "Фанни, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фанни. Убийца, 52,70% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/fanny.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-54,2%
+52,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ A
 
 Баны
 
-8,0%
+6,9%
 
 Мифическая слава, 7 дней
 
@@ -62,8 +62,8 @@ A
 
 1.  **43,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **44,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **42,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **43,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **42,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фанни[Все контрпики](https://boostmlbb.ru/#draft)
@@ -76,14 +76,14 @@ A
 
 ### С кем Фанни выигрывает чаще
 
--   [![](/images/heroes/bruno.webp)Бруно+2,0%](https://boostmlbb.ru/heroes/bruno.html)
+-   [![](/images/heroes/joy.webp)Джой+2,0%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/khufra.webp)Хуфра+1,9%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/bruno.webp)Бруно+1,9%](https://boostmlbb.ru/heroes/bruno.html)
 -   [![](/images/heroes/natan.webp)Натан+1,8%](https://boostmlbb.ru/heroes/natan.html)
--   [![](/images/heroes/freya.webp)Фрейя+1,7%](https://boostmlbb.ru/heroes/freya.html)
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ## Сборка на Фанни
 
@@ -322,22 +322,22 @@ A
 
 ### Кого контрит Фанни
 
-[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
 
 ### С кем Фанни выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bruno.webp)Бруно+2,0%](https://boostmlbb.ru/heroes/bruno.html)
+-   [![](/images/heroes/joy.webp)Джой+2,0%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/khufra.webp)Хуфра+1,9%](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/bruno.webp)Бруно+1,9%](https://boostmlbb.ru/heroes/bruno.html)
 -   [![](/images/heroes/natan.webp)Натан+1,8%](https://boostmlbb.ru/heroes/natan.html)
--   [![](/images/heroes/freya.webp)Фрейя+1,7%](https://boostmlbb.ru/heroes/freya.html)
 
 ## Скины Фанни
 
 [![](/images/skins/cards/fanny/p-ace-fanny.webp)Фанни P.ACEДелюкс · 2025](https://boostmlbb.ru/skins/fanny/p-ace-fanny.html)[![](/images/skins/cards/fanny/mikasa.webp)МикасаГрандиозный · 2023](https://boostmlbb.ru/skins/fanny/mikasa.html)[![](/images/skins/cards/fanny/heart-afloat.webp)Парящее сердцеДелюкс · 2022](https://boostmlbb.ru/skins/fanny/heart-afloat.html)[![](/images/skins/cards/fanny/blade-of-kibou.webp)Клинок надеждыГрандиозный · 2022](https://boostmlbb.ru/skins/fanny/blade-of-kibou.html)[![](/images/skins/cards/fanny/imperial-warrior.webp)Имперская вои­тельницаОбычный · 2021](https://boostmlbb.ru/skins/fanny/imperial-warrior.html)[![](/images/skins/cards/fanny/christmas-carnival.webp)Рож­дественский карнавалИсключительный · 2020](https://boostmlbb.ru/skins/fanny/christmas-carnival.html)[![](/images/skins/cards/fanny/lightborn-ranger.webp)Рождённая светом: РейнджерДелюкс · 2019](https://boostmlbb.ru/skins/fanny/lightborn-ranger.html)[![](/images/skins/cards/fanny/lifeguard.webp)Спаса­тельницаИсключительный · 2019](https://boostmlbb.ru/skins/fanny/lifeguard.html)[![](/images/skins/cards/fanny/royal-cavalry.webp)Коро­левская кавалерияИсключительный · 2018](https://boostmlbb.ru/skins/fanny/royal-cavalry.html)[![](/images/skins/cards/fanny/skylark.webp)ЖаворонокИзысканный · 2018](https://boostmlbb.ru/skins/fanny/skylark.html)[![](/images/skins/cards/fanny/punk-princess.webp)Принцесса-панкОбычный · 2017](https://boostmlbb.ru/skins/fanny/punk-princess.html)[![](/images/skins/cards/fanny/campus-youth.webp)СтуденткаОбычный · 2016](https://boostmlbb.ru/skins/fanny/campus-youth.html)
 
-[Все 13 скинов Фанни: цены и как получить](https://boostmlbb.ru/skins/fanny.html)
+[Все 12 скинов Фанни: цены и как получить](https://boostmlbb.ru/skins/fanny.html)
 
 ## История Фанни
 
@@ -377,7 +377,7 @@ A
 
 Какой процент побед у Фанни сейчас?
 
-54,24% в Мифической славе за последние 7 дней и 43,25% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+52,70% в Мифической славе за последние 7 дней и 43,28% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Фанни?
 
@@ -385,8 +385,8 @@ A
 
 Стоит ли брать Фанни в текущей мете?
 
-Тир A, 15-е место из 134 героев и 2-е среди убийц. По взвешенной статистике турниров Фанни берут или банят в 50,4% игр; в Мифической славе за 7 дней герой попадает в драфт 18,4% матчей (бан 8,0%) и выигрывает 54,2%.
+Тир A, 15-е место из 134 героев и 2-е среди убийц. По взвешенной статистике турниров Фанни берут или банят в 51,1% игр; в Мифической славе за 7 дней герой попадает в драфт 16,9% матчей (бан 6,9%) и выигрывает 52,7%.
 
 Какая сборка на Фанни лучшая?
 
-Полная сборка: «Прочные сапоги», «Клинок семи морей», «Топор войны», «Злобный рык», «Крылья королевы» и «Золотой метеор»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Злобный рык» выигрывают 52,00% матчей.
+Полная сборка: «Прочные сапоги», «Клинок семи морей», «Топор войны», «Злобный рык», «Крылья королевы» и «Золотой метеор»; эмблема убийцы с талантами «Разрыв», «Кровавое пиршество» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Клинок семи морей», «Пронзающий небеса» и «Злобный рык» выигрывают 52,56% матчей.

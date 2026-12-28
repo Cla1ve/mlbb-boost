@@ -45,12 +45,13 @@ Parts cost 1,820, assembly adds 1,190 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/lesley.webp)Lesley56.8%](https://boostmlbb.ru/en/heroes/lesley.html#build)
--   [![](/images/heroes/chou.webp)Chou53.4%](https://boostmlbb.ru/en/heroes/chou.html#build)
--   [![](/images/heroes/beatrix.webp)Beatrix51.7%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
+-   [![](/images/heroes/lesley.webp)Lesley56.3%](https://boostmlbb.ru/en/heroes/lesley.html#build)
+-   [![](/images/heroes/chou.webp)Chou53.1%](https://boostmlbb.ru/en/heroes/chou.html#build)
+-   [![](/images/heroes/beatrix.webp)Beatrix53.0%](https://boostmlbb.ru/en/heroes/beatrix.html#build)
+-   [![](/images/heroes/benedetta.webp)Benedetta54.2%](https://boostmlbb.ru/en/heroes/benedetta.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa56.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/bane.webp)Bane54.7%](https://boostmlbb.ru/en/heroes/bane.html#build)
--   [![](/images/heroes/alucard.webp)Alucard60.4%](https://boostmlbb.ru/en/heroes/alucard.html#build)
+-   [![](/images/heroes/bane.webp)Bane54.4%](https://boostmlbb.ru/en/heroes/bane.html#build)
+-   [![](/images/heroes/alucard.webp)Alucard60.3%](https://boostmlbb.ru/en/heroes/alucard.html#build)
 
 ## Story
 
@@ -76,4 +77,4 @@ What does Blade of Despair give?
 
 Which heroes build Blade of Despair?
 
-It is in the popular ranked builds of 6 heroes, among them Lesley, Chou, Beatrix, Popol and Kupa, Bane and Alucard.
+It is in the popular ranked builds of 7 heroes, among them Lesley, Chou, Beatrix, Benedetta, Popol and Kupa and Bane.

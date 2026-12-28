@@ -33,7 +33,7 @@ language: ru
 
 **около 6 ч**медиана на заказ в Мифике
 
-**1 464**отзывов в Telegram
+**1 469**отзывов в Telegram
 
 **120 ₽**за звезду Мифика
 
@@ -61,7 +61,7 @@ language: ru
 
 215 ₽
 
-375 ₽
+370 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
@@ -81,7 +81,7 @@ language: ru
 
 160 ₽
 
-295 ₽
+290 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -140,11 +140,11 @@ language: ru
 
 Последние отзывы из Telegram-канала, без правок.
 
-I
+E
 
 Бустер
 
-Izy
+Entropy
 
 Проверенный бустер
 
@@ -154,21 +154,21 @@ Izy
 
 На герое
 
-Старт![](/images/ranks/Mythic.webp)Мифик, 18⭐
+Старт![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 67⭐
 
-Цель![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+Цель![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 100⭐
 
-👍🏻отлично.советую 👍🏻🤩
+Благодарю за работу, все круто
 
-ГеройКалеа
+ГеройСан
 
-Срок4ч 49м после оплаты
+Срок1д 8ч 10м после оплаты
 
-[Рассчитать · Калеа](https://boostmlbb.ru/order.html?type=hero&hero=kalea&hn=Калеа)
+[Рассчитать · Сан](https://boostmlbb.ru/order.html?type=hero&hero=sun&hn=Сан)
 
-26 декабря 2026
+28 декабря 2026
 
-[Открыть отзыв](https://t.me/Cla1ve_boost/2514)
+[Открыть отзыв](https://t.me/Cla1ve_boost/2521)
 
 V
 
@@ -184,23 +184,23 @@ VenomSkie.
 
 Стандартный
 
-Старт![](/images/ranks/Epic.webp)Эпик I, 1⭐
+Старт![](/images/ranks/Mythic.webp)Мифик, 11⭐
 
-Цель![](/images/ranks/Mythic.webp)Мифик, 15⭐
+Цель![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
 
-Лучший, обращусь ещё
+Беру уже 2 раз буст. Все быстро и качественно! Спасибо
 
-Срок1д 34м после оплаты
+Срок1д 3ч 38м после оплаты
 
-26 декабря 2026
+27 декабря 2026
 
-[Открыть отзыв](https://t.me/Cla1ve_boost/2512)
+[Открыть отзыв](https://t.me/Cla1ve_boost/2518)
 
-L
+V
 
 Бустер
 
-Legit
+VenomSkie.
 
 Проверенный бустер
 
@@ -208,19 +208,19 @@ Legit
 
 Оценка клиента
 
-Стандартный
+В пати
 
-Старт![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+Старт![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 30⭐
 
-Цель![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 35⭐
+Цель![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
 
-Лучший, советую
+надёжный как швейцарские часы 100/100
 
-Срок5ч 4м после оплаты
+Срок4ч 10м после оплаты
 
-26 декабря 2026
+27 декабря 2026
 
-[Открыть отзыв](https://t.me/Cla1ve_boost/2511)
+[Открыть отзыв](https://t.me/Cla1ve_boost/2517)
 
 ## Посчитайте свой путь
 

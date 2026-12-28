@@ -1,6 +1,6 @@
 ---
 title: "Fanny MLBB guide: build, combos and counters | MLBB Boost"
-description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 54.24% win rate, tier A."
+description: "Fanny in Mobile Legends: ranked build, skill combos, how to play and who counters Fanny. Assassin, 52.70% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/fanny.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-54.2%
+52.7%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-8.0%
+6.9%
 
 Mythical Glory, 7 days
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **43.7%**![](/images/ranks/Epic.webp)Epic
 2.  **44.1%**![](/images/ranks/Legend.webp)Legend
-3.  **42.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **42.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **43.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **42.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **42.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Fanny[All counters](https://boostmlbb.ru/#draft)
@@ -76,14 +76,14 @@ Mythical Glory, 7 days
 
 ### Best teammates for Fanny
 
--   [![](/images/heroes/bruno.webp)Bruno+2.0%](https://boostmlbb.ru/en/heroes/bruno.html)
+-   [![](/images/heroes/joy.webp)Joy+2.0%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.9%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/bruno.webp)Bruno+1.9%](https://boostmlbb.ru/en/heroes/bruno.html)
 -   [![](/images/heroes/natan.webp)Natan+1.8%](https://boostmlbb.ru/en/heroes/natan.html)
--   [![](/images/heroes/freya.webp)Freya+1.7%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Fanny build
 
@@ -322,22 +322,22 @@ Fanny has not changed on the live server since November 4, 2025.
 
 ### Who Fanny counters
 
-[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
+[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/chou.webp)Chou](https://boostmlbb.ru/en/heroes/chou.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
 
 ### Best teammates for Fanny
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/bruno.webp)Bruno+2.0%](https://boostmlbb.ru/en/heroes/bruno.html)
+-   [![](/images/heroes/joy.webp)Joy+2.0%](https://boostmlbb.ru/en/heroes/joy.html)
 -   [![](/images/heroes/khufra.webp)Khufra+1.9%](https://boostmlbb.ru/en/heroes/khufra.html)
+-   [![](/images/heroes/bruno.webp)Bruno+1.9%](https://boostmlbb.ru/en/heroes/bruno.html)
 -   [![](/images/heroes/natan.webp)Natan+1.8%](https://boostmlbb.ru/en/heroes/natan.html)
--   [![](/images/heroes/freya.webp)Freya+1.7%](https://boostmlbb.ru/en/heroes/freya.html)
 
 ## Fanny skins
 
 [![](/images/skins/cards/fanny/p-ace-fanny.webp)P.ACE FannyDeluxe · 2025](https://boostmlbb.ru/en/skins/fanny/p-ace-fanny.html)[![](/images/skins/cards/fanny/mikasa.webp)MikasaGrand · 2023](https://boostmlbb.ru/en/skins/fanny/mikasa.html)[![](/images/skins/cards/fanny/heart-afloat.webp)Heart AfloatDeluxe · 2022](https://boostmlbb.ru/en/skins/fanny/heart-afloat.html)[![](/images/skins/cards/fanny/blade-of-kibou.webp)Blade of KibouGrand · 2022](https://boostmlbb.ru/en/skins/fanny/blade-of-kibou.html)[![](/images/skins/cards/fanny/imperial-warrior.webp)Imperial WarriorCommon · 2021](https://boostmlbb.ru/en/skins/fanny/imperial-warrior.html)[![](/images/skins/cards/fanny/christmas-carnival.webp)Christmas CarnivalExceptional · 2020](https://boostmlbb.ru/en/skins/fanny/christmas-carnival.html)[![](/images/skins/cards/fanny/lightborn-ranger.webp)Lightborn - RangerDeluxe · 2019](https://boostmlbb.ru/en/skins/fanny/lightborn-ranger.html)[![](/images/skins/cards/fanny/lifeguard.webp)LifeguardExceptional · 2019](https://boostmlbb.ru/en/skins/fanny/lifeguard.html)[![](/images/skins/cards/fanny/royal-cavalry.webp)Royal CavalryExceptional · 2018](https://boostmlbb.ru/en/skins/fanny/royal-cavalry.html)[![](/images/skins/cards/fanny/skylark.webp)SkylarkExquisite · 2018](https://boostmlbb.ru/en/skins/fanny/skylark.html)[![](/images/skins/cards/fanny/punk-princess.webp)Punk PrincessCommon · 2017](https://boostmlbb.ru/en/skins/fanny/punk-princess.html)[![](/images/skins/cards/fanny/campus-youth.webp)Campus YouthCommon · 2016](https://boostmlbb.ru/en/skins/fanny/campus-youth.html)
 
-[All 13 Fanny skins: prices and how to get them](https://boostmlbb.ru/en/skins/fanny.html)
+[All 12 Fanny skins: prices and how to get them](https://boostmlbb.ru/en/skins/fanny.html)
 
 ## Fanny story
 
@@ -377,7 +377,7 @@ Level "Steel Cable" first and take the ultimate whenever it is available. Strong
 
 What is Fanny’s win rate right now?
 
-54.24% at Mythical Glory over the last 7 days and 43.25% across all ranks over 30 days, as of 27 December 2026.
+52.70% at Mythical Glory over the last 7 days and 43.28% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Fanny play?
 
@@ -385,8 +385,8 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier A, #15 of 134 heroes and #2 among assassins. In weighted tournament drafts Fanny is picked or banned in 50.4% of them; at Mythical Glory over 7 days the hero is in the draft of 18.4% of matches (banned in 8.0%) and wins 54.2%.
+Tier A, #15 of 134 heroes and #2 among assassins. In weighted tournament drafts Fanny is picked or banned in 51.1% of them; at Mythical Glory over 7 days the hero is in the draft of 16.9% of matches (banned in 6.9%) and wins 52.7%.
 
 What is the best build for Fanny?
 
-A full build: Tough Boots, Blade of the Heptaseas, War Axe, Malefic Roar, Queen's Wings and Rose Gold Meteor, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Roar first win 52.00% of matches.
+A full build: Tough Boots, Blade of the Heptaseas, War Axe, Malefic Roar, Queen's Wings and Rose Gold Meteor, the Assassin emblem with Rupture, Festival of Blood and Lethal Ignition and Retribution. Ranked players who build Blade of the Heptaseas, Sky Piercer and Malefic Roar first win 52.56% of matches.

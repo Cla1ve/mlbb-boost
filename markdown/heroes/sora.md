@@ -1,6 +1,6 @@
 ---
 title: "Сора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 48,70% побед, тир A."
+description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 48,81% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/sora.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-48,7%
+48,8%
 
 Выбор
 
@@ -25,7 +25,7 @@ A
 
 Баны
 
-1,8%
+1,9%
 
 Мифическая слава, 7 дней
 
@@ -62,7 +62,7 @@ A
 
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ A
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/arlott.webp)Арлотт](https://boostmlbb.ru/heroes/arlott.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ## Сборка на Сору
 
@@ -395,8 +395,8 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/bane.webp)Бэйн+2,4%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/floryn.webp)Флорин+2,0%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/bane.webp)Бэйн+2,3%](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,9%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/julian.webp)Джулиан+1,6%](https://boostmlbb.ru/heroes/julian.html)
 -   [![](/images/heroes/diggie.webp)Дигги+1,6%](https://boostmlbb.ru/heroes/diggie.html)
 
@@ -480,7 +480,7 @@ A
 
 Какой процент побед у Соры сейчас?
 
-48,70% в Мифической славе за последние 7 дней и 49,72% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+48,81% в Мифической славе за последние 7 дней и 49,74% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Соры?
 
@@ -488,11 +488,11 @@ A
 
 Стоит ли брать Сору в текущей мете?
 
-Тир A, 21-е место из 134 героев и 6-е среди бойцов. По взвешенной статистике турниров Сору берут или банят в 39,5% игр; в Мифической славе за 7 дней герой попадает в драфт 15,0% матчей (бан 1,8%) и выигрывает 48,7%.
+Тир A, 21-е место из 134 героев и 6-е среди бойцов. По взвешенной статистике турниров Сору берут или банят в 40,3% игр; в Мифической славе за 7 дней герой попадает в драфт 15,0% матчей (бан 1,9%) и выигрывает 48,8%.
 
 Какая сборка на Сору лучшая?
 
-Полная сборка: «Прочные сапоги», «Крылья королевы», «Оракул», «Господство льда», «Кираса грубой силы» и «Золотой метеор»; эмблема бойца с талантами «Живучесть», «Кровавое пиршество» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Крылья королевы», «Оракул» и «Господство льда» выигрывают 54,24% матчей.
+Полная сборка: «Прочные сапоги», «Крылья королевы», «Оракул», «Господство льда», «Кираса грубой силы» и «Золотой метеор»; эмблема бойца с талантами «Живучесть», «Кровавое пиршество» и «Ударная волна»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Крылья королевы», «Оракул» и «Господство льда» выигрывают 54,25% матчей.
 
 Когда последний раз меняли Сору?
 

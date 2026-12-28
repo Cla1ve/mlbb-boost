@@ -1,6 +1,6 @@
 ---
 title: "Сабер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 56,45% побед, тир C."
+description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 56,87% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/saber.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-56,5%
+56,9%
 
 Выбор
 
@@ -25,13 +25,13 @@ C
 
 Баны
 
-16,3%
+17,1%
 
 Мифическая слава, 7 дней
 
--   [**№52**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№10**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№50**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№11**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№11**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№16**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ C
 
 1.  **48,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
+3.  **51,7%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -352,10 +352,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+8,5%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/marcel.webp)Марсель+4,0%](https://boostmlbb.ru/heroes/marcel.html)
--   [![](/images/heroes/estes.webp)Эстес+3,9%](https://boostmlbb.ru/heroes/estes.html)
--   [![](/images/heroes/floryn.webp)Флорин+3,5%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/diggie.webp)Дигги+7,8%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/marcel.webp)Марсель+3,9%](https://boostmlbb.ru/heroes/marcel.html)
+-   [![](/images/heroes/estes.webp)Эстес+3,8%](https://boostmlbb.ru/heroes/estes.html)
+-   [![](/images/heroes/floryn.webp)Флорин+3,3%](https://boostmlbb.ru/heroes/floryn.html)
 
 ## Скины Сабера
 
@@ -417,7 +417,7 @@ C
 
 Какой процент побед у Сабера сейчас?
 
-56,45% в Мифической славе за последние 7 дней и 50,88% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+56,87% в Мифической славе за последние 7 дней и 50,83% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Сабера?
 
@@ -425,11 +425,11 @@ C
 
 Стоит ли брать Сабера в текущей мете?
 
-Тир C, 52-е место из 134 героев и 10-е среди убийц. По взвешенной статистике турниров Сабера берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 26,6% матчей (бан 16,3%) и выигрывает 56,5%.
+Тир C, 50-е место из 134 героев и 11-е среди убийц. По взвешенной статистике турниров Сабера берут или банят в 0,4% игр; в Мифической славе за 7 дней герой попадает в драфт 27,3% матчей (бан 17,1%) и выигрывает 56,9%.
 
 Какая сборка на Сабера лучшая?
 
-Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Бесконечная битва», «Злобный рык» и «Золотой метеор»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 59,78% матчей.
+Полная сборка: «Магические ботинки», «Удар охотника», «Топор войны», «Бесконечная битва», «Злобный рык» и «Золотой метеор»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Временное правление»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Топор войны» и «Бесконечная битва» выигрывают 59,71% матчей.
 
 Когда последний раз меняли Сабера?
 

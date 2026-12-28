@@ -1,6 +1,6 @@
 ---
 title: "Ангела MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 43,44% побед, тир D."
+description: "Ангела, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ангелу. Поддержка, 44,06% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/angela.html
 language: ru
 ---
@@ -17,19 +17,19 @@ D
 
 Победы
 
-43,4%
+44,1%
 
 Выбор
 
-2,1%
+2,2%
 
 Баны
 
-19,7%
+20,1%
 
 Мифическая слава, 7 дней
 
--   [**№78**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№73**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№22**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ D
 
 1.  **51,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,5%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ D
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)
 
 ## Сборка на Ангелу
 
@@ -367,16 +367,16 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/gatotkaca.webp)Гатоткача+4,0%](https://boostmlbb.ru/heroes/gatotkaca.html)
--   [![](/images/heroes/kaja.webp)Кайя+3,8%](https://boostmlbb.ru/heroes/kaja.html)
--   [![](/images/heroes/akai.webp)Акай+3,6%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача+3,9%](https://boostmlbb.ru/heroes/gatotkaca.html)
+-   [![](/images/heroes/akai.webp)Акай+3,8%](https://boostmlbb.ru/heroes/akai.html)
+-   [![](/images/heroes/kaja.webp)Кайя+3,7%](https://boostmlbb.ru/heroes/kaja.html)
 -   [![](/images/heroes/uranus.webp)Уранус+3,6%](https://boostmlbb.ru/heroes/uranus.html)
 
 ## Скины Ангелы
 
-[![](/images/skins/cards/angela/strings-of-fate.webp)Нити судьбыГрандиозный · 2025](https://boostmlbb.ru/skins/angela/strings-of-fate.html)[![](/images/skins/cards/angela/avatar-of-time.webp)Аватар времениИзысканный · 2023](https://boostmlbb.ru/skins/angela/avatar-of-time.html)[![](/images/skins/cards/angela/heartstring.webp)Струны сердцаГрандиозный · 2022](https://boostmlbb.ru/skins/angela/heartstring.html)[![](/images/skins/cards/angela/floral-elf.webp)Цветочная эльфийкаИзысканный · 2021](https://boostmlbb.ru/skins/angela/floral-elf.html)[![](/images/skins/cards/angela/cyber-cherubin.webp)Кибер-херувимГрандиозный · 2020](https://boostmlbb.ru/skins/angela/cyber-cherubin.html)[![](/images/skins/cards/angela/scream-doll.webp)Кричащая куклаИсключительный · 2019](https://boostmlbb.ru/skins/angela/scream-doll.html)[![](/images/skins/cards/angela/v-e-n-o-m-vespid.webp)Оса V.E.N.O.M.Делюкс · 2019](https://boostmlbb.ru/skins/angela/v-e-n-o-m-vespid.html)[![](/images/skins/cards/angela/summer-vibes.webp)Летнее настроениеИсключительный · 2019](https://boostmlbb.ru/skins/angela/summer-vibes.html)[![](/images/skins/cards/angela/shanghai-maiden.webp)Шанхайская деваИсключительный · 2018](https://boostmlbb.ru/skins/angela/shanghai-maiden.html)[![](/images/skins/cards/angela/dove-love.webp)Голубка любвиОбычный · 2018](https://boostmlbb.ru/skins/angela/dove-love.html)[![](/images/skins/cards/angela/wind-up-courier.webp)Заводная курьерша](https://boostmlbb.ru/skins/angela/wind-up-courier.html)
+[![](/images/skins/cards/angela/strings-of-fate.webp)Нити судьбыГрандиозный · 2025](https://boostmlbb.ru/skins/angela/strings-of-fate.html)[![](/images/skins/cards/angela/avatar-of-time.webp)Аватар времениИзысканный · 2023](https://boostmlbb.ru/skins/angela/avatar-of-time.html)[![](/images/skins/cards/angela/heartstring.webp)Струны сердцаГрандиозный · 2022](https://boostmlbb.ru/skins/angela/heartstring.html)[![](/images/skins/cards/angela/floral-elf.webp)Цветочная эльфийкаИзысканный · 2021](https://boostmlbb.ru/skins/angela/floral-elf.html)[![](/images/skins/cards/angela/cyber-cherubin.webp)Кибер-херувимГрандиозный · 2020](https://boostmlbb.ru/skins/angela/cyber-cherubin.html)[![](/images/skins/cards/angela/scream-doll.webp)Кричащая куклаИсключительный · 2019](https://boostmlbb.ru/skins/angela/scream-doll.html)[![](/images/skins/cards/angela/v-e-n-o-m-vespid.webp)Оса V.E.N.O.M.Делюкс · 2019](https://boostmlbb.ru/skins/angela/v-e-n-o-m-vespid.html)[![](/images/skins/cards/angela/summer-vibes.webp)Летнее настроениеИсключительный · 2019](https://boostmlbb.ru/skins/angela/summer-vibes.html)[![](/images/skins/cards/angela/shanghai-maiden.webp)Шанхайская деваИсключительный · 2018](https://boostmlbb.ru/skins/angela/shanghai-maiden.html)[![](/images/skins/cards/angela/dove-love.webp)Голубка любвиОбычный · 2018](https://boostmlbb.ru/skins/angela/dove-love.html)
 
-[Все 11 скинов Ангелы: цены и как получить](https://boostmlbb.ru/skins/angela.html)
+[Все 10 скинов Ангелы: цены и как получить](https://boostmlbb.ru/skins/angela.html)
 
 ## История Ангелы
 
@@ -406,7 +406,7 @@ D
 
 Какой процент побед у Ангелы сейчас?
 
-43,44% в Мифической славе за последние 7 дней и 49,99% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+44,06% в Мифической славе за последние 7 дней и 50,00% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Ангелы?
 
@@ -414,11 +414,11 @@ D
 
 Стоит ли брать Ангелу в текущей мете?
 
-Тир D, 78-е место из 134 героев и 12-е среди героев поддержки. По взвешенной статистике турниров Ангелу берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 41,1% матчей (бан 19,7%) и выигрывает 43,4%.
+Тир D, 73-е место из 134 героев и 12-е среди героев поддержки. По взвешенной статистике турниров Ангелу берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 42,1% матчей (бан 20,1%) и выигрывает 44,1%.
 
 Какая сборка на Ангелу лучшая?
 
-Полная сборка: «Магические ботинки», «Фляга Оазиса», «Мимолетное время», «Пылающий жезл», «Жезл снежной королевы» и «Священный кристалл»; эмблема поддержки с талантами «Вдохновение», «Охотник за скидками» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Фляга Оазиса», «Пылающий жезл» и «Зачарованный талисман» выигрывают 56,30% матчей.
+Полная сборка: «Магические ботинки», «Фляга Оазиса», «Мимолетное время», «Пылающий жезл», «Жезл снежной королевы» и «Священный кристалл»; эмблема поддержки с талантами «Вдохновение», «Охотник за скидками» и «Фокус-метка»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Фляга Оазиса», «Пылающий жезл» и «Зачарованный талисман» выигрывают 56,14% матчей.
 
 Когда последний раз меняли Ангелу?
 

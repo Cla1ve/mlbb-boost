@@ -1,5 +1,5 @@
 ---
-title: "Скины Баксия MLBB: все 6 скинов, цены и как получить | MLBB Boost"
+title: "Скины Баксия MLBB: все 5 скинов, цены и как получить | MLBB Boost"
 description: "Все скины Баксия (Baxia) в Mobile Legends: Бесстрашный щит (Dauntless Shield), Чёрная черепаха (Black Tortoise), Ба-рмен (Ba-tender) и другие. Класс, цена в алмазах, дата выхода и как получить каждый облик."
 canonical: https://boostmlbb.ru/skins/baxia.html
 language: ru
@@ -15,7 +15,7 @@ language: ru
 
 Скинов
 
-6
+5
 
 Можно купить
 
@@ -29,13 +29,13 @@ language: ru
 
 ## Все скины
 
-[![](/images/skins/cards/baxia/dauntless-shield.webp)Бесстрашный щитИсключительный · 2024](https://boostmlbb.ru/skins/baxia/dauntless-shield.html)[![](/images/skins/cards/baxia/black-tortoise.webp)Чёрная черепахаОбычный · 2023](https://boostmlbb.ru/skins/baxia/black-tortoise.html)[![](/images/skins/cards/baxia/ba-tender.webp)Ба-рменИсключительный · 2021](https://boostmlbb.ru/skins/baxia/ba-tender.html)[![](/images/skins/cards/baxia/badass-roller.webp)Крутой роллерОбычный · 2020](https://boostmlbb.ru/skins/baxia/badass-roller.html)[![](/images/skins/cards/baxia/wild-totem.webp)Дикий тотемОбычный · 2019](https://boostmlbb.ru/skins/baxia/wild-totem.html)[![](/images/skins/cards/baxia/aegis-of-honor.webp)Эгида чести](https://boostmlbb.ru/skins/baxia/aegis-of-honor.html)
+[![](/images/skins/cards/baxia/dauntless-shield.webp)Бесстрашный щитИсключительный · 2024](https://boostmlbb.ru/skins/baxia/dauntless-shield.html)[![](/images/skins/cards/baxia/black-tortoise.webp)Чёрная черепахаОбычный · 2023](https://boostmlbb.ru/skins/baxia/black-tortoise.html)[![](/images/skins/cards/baxia/ba-tender.webp)Ба-рменИсключительный · 2021](https://boostmlbb.ru/skins/baxia/ba-tender.html)[![](/images/skins/cards/baxia/badass-roller.webp)Крутой роллерОбычный · 2020](https://boostmlbb.ru/skins/baxia/badass-roller.html)[![](/images/skins/cards/baxia/wild-totem.webp)Дикий тотемОбычный · 2019](https://boostmlbb.ru/skins/baxia/wild-totem.html)
 
 ## Частые вопросы
 
 Сколько скинов у Баксия?
 
-6 скинов без стандартного облика. Последний — «Бесстрашный щит» (Dauntless Shield), 18 ноября 2024.
+5 скинов без стандартного облика. Последний — «Бесстрашный щит» (Dauntless Shield), 18 ноября 2024.
 
 Какие скины Баксия можно купить сейчас?
 

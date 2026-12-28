@@ -1,6 +1,6 @@
 ---
 title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 44.03% win rate, tier D."
+description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 44.69% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.0%
+44.7%
 
 Pick rate
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **48.4%**![](/images/ranks/Epic.webp)Epic
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
-3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -362,16 +362,16 @@ Aurora was slightly underperforming among Mages. Therefore, we've enhanced her o
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/kaja.webp)Kaja+2.8%](https://boostmlbb.ru/en/heroes/kaja.html)
--   [![](/images/heroes/cyclops.webp)Cyclops+1.7%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/harley.webp)Harley+1.5%](https://boostmlbb.ru/en/heroes/harley.html)
--   [![](/images/heroes/sun.webp)Sun+0.9%](https://boostmlbb.ru/en/heroes/sun.html)
+-   [![](/images/heroes/kaja.webp)Kaja+2.9%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/cyclops.webp)Cyclops+1.6%](https://boostmlbb.ru/en/heroes/cyclops.html)
+-   [![](/images/heroes/harley.webp)Harley+1.4%](https://boostmlbb.ru/en/heroes/harley.html)
+-   [![](/images/heroes/sun.webp)Sun+1.0%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Aurora skins
 
-[![](/images/skins/cards/aurora/veil-of-the-celestials.webp)Veil of the CelestialsExquisite · 2025](https://boostmlbb.ru/en/skins/aurora/veil-of-the-celestials.html)[![](/images/skins/cards/aurora/kula-diamond.webp)Kula DiamondGrand · 2019](https://boostmlbb.ru/en/skins/aurora/kula-diamond.html)[![](/images/skins/cards/aurora/aquarius.webp)AquariusDeluxe · 2019](https://boostmlbb.ru/en/skins/aurora/aquarius.html)[![](/images/skins/cards/aurora/foxy-lady.webp)Foxy LadyExceptional · 2018](https://boostmlbb.ru/en/skins/aurora/foxy-lady.html)[![](/images/skins/cards/aurora/heartbreak-empress.webp)Heartbreak EmpressExceptional · 2017](https://boostmlbb.ru/en/skins/aurora/heartbreak-empress.html)[![](/images/skins/cards/aurora/nature-s-throne.webp)Nature's ThroneCommon · 2017](https://boostmlbb.ru/en/skins/aurora/nature-s-throne.html)[![](/images/skins/cards/aurora/candle-s-vigil.webp)Candle's Vigil](https://boostmlbb.ru/en/skins/aurora/candle-s-vigil.html)
+[![](/images/skins/cards/aurora/veil-of-the-celestials.webp)Veil of the CelestialsExquisite · 2025](https://boostmlbb.ru/en/skins/aurora/veil-of-the-celestials.html)[![](/images/skins/cards/aurora/kula-diamond.webp)Kula DiamondGrand · 2019](https://boostmlbb.ru/en/skins/aurora/kula-diamond.html)[![](/images/skins/cards/aurora/aquarius.webp)AquariusDeluxe · 2019](https://boostmlbb.ru/en/skins/aurora/aquarius.html)[![](/images/skins/cards/aurora/foxy-lady.webp)Foxy LadyExceptional · 2018](https://boostmlbb.ru/en/skins/aurora/foxy-lady.html)[![](/images/skins/cards/aurora/heartbreak-empress.webp)Heartbreak EmpressExceptional · 2017](https://boostmlbb.ru/en/skins/aurora/heartbreak-empress.html)[![](/images/skins/cards/aurora/nature-s-throne.webp)Nature's ThroneCommon · 2017](https://boostmlbb.ru/en/skins/aurora/nature-s-throne.html)
 
-[All 7 Aurora skins: prices and how to get them](https://boostmlbb.ru/en/skins/aurora.html)
+[All 6 Aurora skins: prices and how to get them](https://boostmlbb.ru/en/skins/aurora.html)
 
 ## Aurora story
 
@@ -519,7 +519,7 @@ Level "Hailstone Blast" first and take the ultimate whenever it is available. Ev
 
 What is Aurora’s win rate right now?
 
-44.03% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 27 December 2026.
+44.69% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Aurora play?
 
@@ -527,11 +527,11 @@ Mage, played in the Mid Lane.
 
 Is Aurora strong in the current meta?
 
-Tier D, #128 of 134 heroes and #31 among mages. In weighted tournament drafts Aurora is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.0%) and wins 44.0%.
+Tier D, #128 of 134 heroes and #31 among mages. In weighted tournament drafts Aurora is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.0%) and wins 44.7%.
 
 What is the best build for Aurora?
 
-A full build: Rapid Boots, Glowing Wand, Lightning Truncheon, Blood Wings, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Blood Wings and Divine Glaive first win 54.43% of matches.
+A full build: Rapid Boots, Glowing Wand, Lightning Truncheon, Blood Wings, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Impure Rage and Flicker. Ranked players who build Glowing Wand, Blood Wings and Divine Glaive first win 54.34% of matches.
 
 When was Aurora last changed?
 

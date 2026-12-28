@@ -1,5 +1,5 @@
 ---
-title: "Скины Джулиана MLBB: все 5 скинов, цены и как получить | MLBB Boost"
+title: "Скины Джулиана MLBB: все 4 скина, цены и как получить | MLBB Boost"
 description: "Все скины Джулиана (Julian) в Mobile Legends: Следопыт Мяукинов (Meowkin Tracker), Курапика (Kurapika), Мегуми Фушигуро (Megumi Fushiguro) и другие. Класс, цена в алмазах, дата выхода и как получить каждый облик."
 canonical: https://boostmlbb.ru/skins/julian.html
 language: ru
@@ -15,7 +15,7 @@ language: ru
 
 Скинов
 
-5
+4
 
 Можно купить
 
@@ -29,13 +29,13 @@ language: ru
 
 ## Все скины
 
-[![](/images/skins/cards/julian/meowkin-tracker.webp)Следопыт МяукиновДелюкс · 2025](https://boostmlbb.ru/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/julian/kurapika.webp)КурапикаГрандиозный · 2025](https://boostmlbb.ru/skins/julian/kurapika.html)[![](/images/skins/cards/julian/megumi-fushiguro.webp)Мегуми ФушигуроГрандиозный · 2023](https://boostmlbb.ru/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/julian/silent-edge.webp)Безмолвный клинокОбычный · 2022](https://boostmlbb.ru/skins/julian/silent-edge.html)[![](/images/skins/cards/julian/itachi-uchiha.webp)Итачи Учиха](https://boostmlbb.ru/skins/julian/itachi-uchiha.html)
+[![](/images/skins/cards/julian/meowkin-tracker.webp)Следопыт МяукиновДелюкс · 2025](https://boostmlbb.ru/skins/julian/meowkin-tracker.html)[![](/images/skins/cards/julian/kurapika.webp)КурапикаГрандиозный · 2025](https://boostmlbb.ru/skins/julian/kurapika.html)[![](/images/skins/cards/julian/megumi-fushiguro.webp)Мегуми ФушигуроГрандиозный · 2023](https://boostmlbb.ru/skins/julian/megumi-fushiguro.html)[![](/images/skins/cards/julian/silent-edge.webp)Безмолвный клинокОбычный · 2022](https://boostmlbb.ru/skins/julian/silent-edge.html)
 
 ## Частые вопросы
 
 Сколько скинов у Джулиана?
 
-5 скинов без стандартного облика. Последний — «Следопыт Мяукинов» (Meowkin Tracker), 6 августа 2025.
+4 скина без стандартного облика. Последний — «Следопыт Мяукинов» (Meowkin Tracker), 6 августа 2025.
 
 Какие скины Джулиана можно купить сейчас?
 

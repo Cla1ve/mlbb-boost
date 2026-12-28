@@ -1,6 +1,6 @@
 ---
 title: "Мартис MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 42,96% побед, тир D."
+description: "Мартис, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мартиса. Боец, 43,52% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/martis.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-43,0%
+43,5%
 
 Выбор
 
-0,2%
+0,3%
 
 Баны
 
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **46,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,8%**![](/images/ranks/Legend.webp)Легенда
+2.  **46,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,6%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Мартиса
 
@@ -344,9 +344,9 @@ D
 
 ## Скины Мартиса
 
-[![](/images/skins/cards/martis/warlord-king.webp)Король-воена­чальникОбычный · 2025](https://boostmlbb.ru/skins/martis/warlord-king.html)[![](/images/skins/cards/martis/darkwater-terror.webp)Ужас тёмных водИсключительный · 2024](https://boostmlbb.ru/skins/martis/darkwater-terror.html)[![](/images/skins/cards/martis/levi.webp)ЛевиГрандиозный · 2024](https://boostmlbb.ru/skins/martis/levi.html)[![](/images/skins/cards/martis/capricorn.webp)КозерогДелюкс · 2022](https://boostmlbb.ru/skins/martis/capricorn.html)[![](/images/skins/cards/martis/deathrock.webp)ДэтрокИсключительный · 2022](https://boostmlbb.ru/skins/martis/deathrock.html)[![](/images/skins/cards/martis/god-of-war.webp)Бог войныИзысканный · 2020](https://boostmlbb.ru/skins/martis/god-of-war.html)[![](/images/skins/cards/martis/searing-maw.webp)Обжигающая пастьИсключительный · 2018](https://boostmlbb.ru/skins/martis/searing-maw.html)[![](/images/skins/cards/martis/tyrant.webp)ТиранОбычный · 2018](https://boostmlbb.ru/skins/martis/tyrant.html)[![](/images/skins/cards/martis/wild-renegade.webp)Дикий отступник](https://boostmlbb.ru/skins/martis/wild-renegade.html)
+[![](/images/skins/cards/martis/warlord-king.webp)Король-воена­чальникОбычный · 2025](https://boostmlbb.ru/skins/martis/warlord-king.html)[![](/images/skins/cards/martis/darkwater-terror.webp)Ужас тёмных водИсключительный · 2024](https://boostmlbb.ru/skins/martis/darkwater-terror.html)[![](/images/skins/cards/martis/levi.webp)ЛевиГрандиозный · 2024](https://boostmlbb.ru/skins/martis/levi.html)[![](/images/skins/cards/martis/capricorn.webp)КозерогДелюкс · 2022](https://boostmlbb.ru/skins/martis/capricorn.html)[![](/images/skins/cards/martis/deathrock.webp)ДэтрокИсключительный · 2022](https://boostmlbb.ru/skins/martis/deathrock.html)[![](/images/skins/cards/martis/god-of-war.webp)Бог войныИзысканный · 2020](https://boostmlbb.ru/skins/martis/god-of-war.html)[![](/images/skins/cards/martis/searing-maw.webp)Обжигающая пастьИсключительный · 2018](https://boostmlbb.ru/skins/martis/searing-maw.html)[![](/images/skins/cards/martis/tyrant.webp)ТиранОбычный · 2018](https://boostmlbb.ru/skins/martis/tyrant.html)
 
-[Все 9 скинов Мартиса: цены и как получить](https://boostmlbb.ru/skins/martis.html)
+[Все 8 скинов Мартиса: цены и как получить](https://boostmlbb.ru/skins/martis.html)
 
 ## История Мартиса
 
@@ -372,7 +372,7 @@ D
 
 Какой процент побед у Мартиса сейчас?
 
-42,96% в Мифической славе за последние 7 дней и 47,01% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+43,52% в Мифической славе за последние 7 дней и 47,00% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Мартиса?
 
@@ -380,11 +380,11 @@ D
 
 Стоит ли брать Мартиса в текущей мете?
 
-Тир D, 131-е место из 134 героев и 42-е среди бойцов. По взвешенной статистике турниров Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 43,0%.
+Тир D, 131-е место из 134 героев и 42-е среди бойцов. По взвешенной статистике турниров Мартиса берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,7% матчей (бан 0,1%) и выигрывает 43,5%.
 
 Какая сборка на Мартиса лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Пронзающий небеса», «Трезубец», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Ловкость», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Топор войны» и «Крылья королевы» выигрывают 56,01% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Пронзающий небеса», «Трезубец», «Крылья королевы» и «Бессмертие»; эмблема бойца с талантами «Ловкость», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Пронзающий небеса», «Топор войны» и «Крылья королевы» выигрывают 55,72% матчей.
 
 Когда последний раз меняли Мартиса?
 

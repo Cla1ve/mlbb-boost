@@ -1,6 +1,6 @@
 ---
 title: "Лилия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Лилия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лилию. Маг, 45,61% побед, тир A."
+description: "Лилия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Лилию. Маг, 45,69% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/lylia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-45,6%
+45,7%
 
 Выбор
 
@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№19**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№5**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№4**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№18**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№4**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№3**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ A
 
 1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **48,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Лилию[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
 
 ## Сборка на Лилию
 
@@ -324,8 +324,8 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/zhuxin.webp)Чжусинь+2,7%](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/harley.webp)Харли+2,4%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+1,7%](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/johnson.webp)Джонсон+1,3%](https://boostmlbb.ru/heroes/johnson.html)
 -   [![](/images/heroes/franco.webp)Франко+1,0%](https://boostmlbb.ru/heroes/franco.html)
 
@@ -373,7 +373,7 @@ A
 
 Какой процент побед у Лилии сейчас?
 
-45,61% в Мифической славе за последние 7 дней и 48,77% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+45,69% в Мифической славе за последние 7 дней и 48,78% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Лилии?
 
@@ -381,11 +381,11 @@ A
 
 Стоит ли брать Лилию в текущей мете?
 
-Тир A, 19-е место из 134 героев и 5-е среди магов. По взвешенной статистике турниров Лилию берут или банят в 46,0% игр; в Мифической славе за 7 дней герой попадает в драфт 4,3% матчей (бан 0,1%) и выигрывает 45,6%.
+Тир A, 18-е место из 134 героев и 4-е среди магов. По взвешенной статистике турниров Лилию берут или банят в 46,3% игр; в Мифической славе за 7 дней герой попадает в драфт 4,3% матчей (бан 0,1%) и выигрывает 45,7%.
 
 Какая сборка на Лилию лучшая?
 
-Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Смертельное воспламенение»; заклинание «Очищение». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний» выигрывают 51,95% матчей.
+Полная сборка: «Магические ботинки», «Зачарованный талисман», «Пылающий жезл», «Фонарь желаний», «Священный кристалл» и «Божественный меч»; эмблема мага с талантами «Вдохновение», «Охотник за скидками» и «Смертельное воспламенение»; заклинание «Очищение». В рейтинге с ключевыми предметами «Зачарованный талисман», «Пылающий жезл» и «Фонарь желаний» выигрывают 51,82% матчей.
 
 Когда последний раз меняли Лилию?
 

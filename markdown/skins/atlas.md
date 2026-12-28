@@ -1,5 +1,5 @@
 ---
-title: "Скины Атласа MLBB: все 7 скинов, цены и как получить | MLBB Boost"
+title: "Скины Атласа MLBB: все 6 скинов, цены и как получить | MLBB Boost"
 description: "Все скины Атласа (Atlas) в Mobile Legends: Затонувшее проклятие (Sunken Curse), Меха-Инфернус (Mecha Infernus), Руна часового (Rune of Sentinel) и другие. Класс, цена в алмазах, дата выхода и как получить каждый облик."
 canonical: https://boostmlbb.ru/skins/atlas.html
 language: ru
@@ -15,7 +15,7 @@ language: ru
 
 Скинов
 
-7
+6
 
 Можно купить
 
@@ -29,15 +29,13 @@ language: ru
 
 ## Все скины
 
-ВсеИзысканныйДелюксИсключительныйОбычный
-
-[![](/images/skins/cards/atlas/sunken-curse.webp)Затонувшее проклятиеДелюкс · 2026](https://boostmlbb.ru/skins/atlas/sunken-curse.html)[![](/images/skins/cards/atlas/mecha-infernus.webp)Меха-ИнфернусИзысканный · 2024](https://boostmlbb.ru/skins/atlas/mecha-infernus.html)[![](/images/skins/cards/atlas/rune-of-sentinel.webp)Руна часовогоДелюкс · 2023](https://boostmlbb.ru/skins/atlas/rune-of-sentinel.html)[![](/images/skins/cards/atlas/space-mech.webp)Косми­ческий мехИсключительный · 2022](https://boostmlbb.ru/skins/atlas/space-mech.html)[![](/images/skins/cards/atlas/fuel-turbine.webp)Топливная турбинаОбычный · 2020](https://boostmlbb.ru/skins/atlas/fuel-turbine.html)[![](/images/skins/cards/atlas/reactor-core.webp)Ядро реактораОбычный · 2020](https://boostmlbb.ru/skins/atlas/reactor-core.html)[![](/images/skins/cards/atlas/maelstrom-lurker.webp)Тень водоворота](https://boostmlbb.ru/skins/atlas/maelstrom-lurker.html)
+[![](/images/skins/cards/atlas/sunken-curse.webp)Затонувшее проклятиеДелюкс · 2026](https://boostmlbb.ru/skins/atlas/sunken-curse.html)[![](/images/skins/cards/atlas/mecha-infernus.webp)Меха-ИнфернусИзысканный · 2024](https://boostmlbb.ru/skins/atlas/mecha-infernus.html)[![](/images/skins/cards/atlas/rune-of-sentinel.webp)Руна часовогоДелюкс · 2023](https://boostmlbb.ru/skins/atlas/rune-of-sentinel.html)[![](/images/skins/cards/atlas/space-mech.webp)Косми­ческий мехИсключительный · 2022](https://boostmlbb.ru/skins/atlas/space-mech.html)[![](/images/skins/cards/atlas/fuel-turbine.webp)Топливная турбинаОбычный · 2020](https://boostmlbb.ru/skins/atlas/fuel-turbine.html)[![](/images/skins/cards/atlas/reactor-core.webp)Ядро реактораОбычный · 2020](https://boostmlbb.ru/skins/atlas/reactor-core.html)
 
 ## Частые вопросы
 
 Сколько скинов у Атласа?
 
-7 скинов без стандартного облика. Последний — «Затонувшее проклятие» (Sunken Curse), 9 февраля 2026.
+6 скинов без стандартного облика. Последний — «Затонувшее проклятие» (Sunken Curse), 9 февраля 2026.
 
 Какие скины Атласа можно купить сейчас?
 

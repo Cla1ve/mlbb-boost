@@ -1,6 +1,6 @@
 ---
 title: "Beatrix MLBB guide: build, combos and counters | MLBB Boost"
-description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 51.71% win rate, tier C."
+description: "Beatrix in Mobile Legends: ranked build, skill combos, how to play and who counters Beatrix. Marksman, 51.89% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/beatrix.html
 language: en
 ---
@@ -17,20 +17,20 @@ C
 
 Win rate
 
-51.7%
+51.9%
 
 Pick rate
 
-1.5%
+1.4%
 
 Ban rate
 
-6.8%
+6.1%
 
 Mythical Glory, 7 days
 
--   [**#60**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#61**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **50.6%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -363,9 +363,9 @@ To match the attribute adjustments for Marksmen, we've reduced Beatrix's base Mo
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/harith.webp)Harith+5.7%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/diggie.webp)Diggie+4.7%](https://boostmlbb.ru/en/heroes/diggie.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.5%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/saber.webp)Saber+1.9%](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/diggie.webp)Diggie+4.3%](https://boostmlbb.ru/en/heroes/diggie.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.8%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/saber.webp)Saber+1.8%](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Beatrix skins
 
@@ -425,7 +425,7 @@ Level "Renner's Apathy" first and take the ultimate whenever it is available. Ev
 
 What is Beatrix’s win rate right now?
 
-51.71% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 27 December 2026.
+51.89% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Beatrix play?
 
@@ -433,11 +433,11 @@ Marksman, played in the Gold Lane.
 
 Is Beatrix strong in the current meta?
 
-Tier C, #60 of 134 heroes and #9 among marksmen. In weighted tournament drafts Beatrix is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 21.5% of matches (banned in 6.8%) and wins 51.7%.
+Tier C, #61 of 134 heroes and #10 among marksmen. In weighted tournament drafts Beatrix is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 20.4% of matches (banned in 6.1%) and wins 51.9%.
 
 What is the best build for Beatrix?
 
-A full build: Swift Boots, Blade of Despair, Malefic Gun, Sea Halberd, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Blade of Despair, Malefic Gun and Sea Halberd first win 51.66% of matches.
+A full build: Swift Boots, Blade of Despair, Malefic Gun, Sea Halberd, Rose Gold Meteor and Wind of Nature, the Marksman emblem with Swift, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Blade of Despair, Malefic Gun and Sea Halberd first win 53.04% of matches.
 
 When was Beatrix last changed?
 

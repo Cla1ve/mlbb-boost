@@ -1,6 +1,6 @@
 ---
 title: "Эстес MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эстес, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эстеса. Поддержка, 51,87% побед, тир B."
+description: "Эстес, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эстеса. Поддержка, 52,56% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/estes.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-51,9%
+52,6%
 
 Выбор
 
@@ -25,7 +25,7 @@ B
 
 Баны
 
-43,1%
+42,5%
 
 Мифическая слава, 7 дней
 
@@ -62,8 +62,8 @@ B
 
 1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **52,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Эстеса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ B
 
 ### Другие герои поддержки этой линии
 
-[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 ## Сборка на Эстеса
 
@@ -364,16 +364,16 @@ B
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/kalea.webp)Калеа+5,2%](https://boostmlbb.ru/heroes/kalea.html)
--   [![](/images/heroes/atlas.webp)Атлас+4,2%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/kalea.webp)Калеа+5,0%](https://boostmlbb.ru/heroes/kalea.html)
 -   [![](/images/heroes/baxia.webp)Баксий+3,9%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/saber.webp)Сабер+3,9%](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/atlas.webp)Атлас+3,9%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/saber.webp)Сабер+3,8%](https://boostmlbb.ru/heroes/saber.html)
 
 ## Скины Эстеса
 
-[![](/images/skins/cards/estes/arcane-magistrate.webp)Тайный магистратИсключительный · 2025](https://boostmlbb.ru/skins/estes/arcane-magistrate.html)[![](/images/skins/cards/estes/sparkle-estes.webp)Эстес SPARKLEДелюкс · 2024](https://boostmlbb.ru/skins/estes/sparkle-estes.html)[![](/images/skins/cards/estes/blacklist-international.webp)Blacklist Interna­tionalДелюкс · 2024](https://boostmlbb.ru/skins/estes/blacklist-international.html)[![](/images/skins/cards/estes/crow-bishop.webp)Епископ-воронИсключительный · 2020](https://boostmlbb.ru/skins/estes/crow-bishop.html)[![](/images/skins/cards/estes/white-crane.webp)Белый журавльОбычный · 2018](https://boostmlbb.ru/skins/estes/white-crane.html)[![](/images/skins/cards/estes/galaxy-dominator.webp)Повелитель галактикиИзысканный](https://boostmlbb.ru/skins/estes/galaxy-dominator.html)[![](/images/skins/cards/estes/rattan-dragon.webp)Ротанговый драконДелюкс · 2017](https://boostmlbb.ru/skins/estes/rattan-dragon.html)[![](/images/skins/cards/estes/holy-priest.webp)Святой жрецОбычный · 2017](https://boostmlbb.ru/skins/estes/holy-priest.html)
+[![](/images/skins/cards/estes/arcane-magistrate.webp)Тайный магистратИсключительный · 2025](https://boostmlbb.ru/skins/estes/arcane-magistrate.html)[![](/images/skins/cards/estes/sparkle-estes.webp)Эстес SPARKLEДелюкс · 2024](https://boostmlbb.ru/skins/estes/sparkle-estes.html)[![](/images/skins/cards/estes/blacklist-international.webp)Blacklist Interna­tionalДелюкс · 2024](https://boostmlbb.ru/skins/estes/blacklist-international.html)[![](/images/skins/cards/estes/crow-bishop.webp)Епископ-воронИсключительный · 2020](https://boostmlbb.ru/skins/estes/crow-bishop.html)[![](/images/skins/cards/estes/white-crane.webp)Белый журавльОбычный · 2018](https://boostmlbb.ru/skins/estes/white-crane.html)[![](/images/skins/cards/estes/rattan-dragon.webp)Ротанговый драконДелюкс · 2017](https://boostmlbb.ru/skins/estes/rattan-dragon.html)[![](/images/skins/cards/estes/holy-priest.webp)Святой жрецОбычный · 2017](https://boostmlbb.ru/skins/estes/holy-priest.html)
 
-[Все 8 скинов Эстеса: цены и как получить](https://boostmlbb.ru/skins/estes.html)
+[Все 7 скинов Эстеса: цены и как получить](https://boostmlbb.ru/skins/estes.html)
 
 ## История Эстеса
 
@@ -403,7 +403,7 @@ B
 
 Какой процент побед у Эстеса сейчас?
 
-51,87% в Мифической славе за последние 7 дней и 52,32% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+52,56% в Мифической славе за последние 7 дней и 52,30% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Эстеса?
 
@@ -411,11 +411,11 @@ B
 
 Стоит ли брать Эстеса в текущей мете?
 
-Тир B, 39-е место из 134 героев и 9-е среди героев поддержки. По взвешенной статистике турниров Эстеса берут или банят в 3,2% игр; в Мифической славе за 7 дней герой попадает в драфт 50,4% матчей (бан 43,1%) и выигрывает 51,9%.
+Тир B, 39-е место из 134 героев и 9-е среди героев поддержки. По взвешенной статистике турниров Эстеса берут или банят в 2,9% игр; в Мифической славе за 7 дней герой попадает в драфт 49,8% матчей (бан 42,5%) и выигрывает 52,6%.
 
 Какая сборка на Эстеса лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Фляга Оазиса», «Зачарованный талисман», «Священный кристалл», «Мимолетное время» и «Зимняя корона»; эмблема поддержки с талантами «Вдохновение», «Стойкость» и «Фокус-метка»; заклинание «Очищение». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Мимолетное время» выигрывают 56,99% матчей.
+Полная сборка: «Сапоги-скороходы», «Фляга Оазиса», «Зачарованный талисман», «Священный кристалл», «Мимолетное время» и «Зимняя корона»; эмблема поддержки с талантами «Вдохновение», «Стойкость» и «Фокус-метка»; заклинание «Очищение». В рейтинге с ключевыми предметами «Фляга Оазиса», «Зачарованный талисман» и «Мимолетное время» выигрывают 56,58% матчей.
 
 Когда последний раз меняли Эстеса?
 

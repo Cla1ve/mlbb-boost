@@ -1,6 +1,6 @@
 ---
 title: "Фредрин MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 53,76% побед, тир C."
+description: "Фредрин, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Фредрина. Танк и боец, 54,14% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/fredrinn.html
 language: ru
 ---
@@ -17,20 +17,20 @@ C
 
 Победы
 
-53,8%
+54,1%
 
 Выбор
 
-1,3%
+1,2%
 
 Баны
 
-4,1%
+3,8%
 
 Мифическая слава, 7 дней
 
--   [**№48**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№11**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№51**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№12**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№12**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
@@ -61,10 +61,10 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **50,8%**![](/images/ranks/Epic.webp)Эпик
+2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Фредрина[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,8 +72,8 @@ C
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
--   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+-   [![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -351,7 +351,7 @@ C
 
 ### Кто контрит Фредрина
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
 
 ### Кого контрит Фредрин
 
@@ -361,8 +361,8 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/diggie.webp)Дигги+3,5%](https://boostmlbb.ru/heroes/diggie.html)
--   [![](/images/heroes/joy.webp)Джой+3,1%](https://boostmlbb.ru/heroes/joy.html)
+-   [![](/images/heroes/diggie.webp)Дигги+3,7%](https://boostmlbb.ru/heroes/diggie.html)
+-   [![](/images/heroes/joy.webp)Джой+3,5%](https://boostmlbb.ru/heroes/joy.html)
 -   [![](/images/heroes/granger.webp)Грейнджер+3,0%](https://boostmlbb.ru/heroes/granger.html)
 -   [![](/images/heroes/angela.webp)Ангела+2,9%](https://boostmlbb.ru/heroes/angela.html)
 
@@ -478,7 +478,7 @@ C
 
 Кто контрит Фредрина в MLBB?
 
-За последние 30 дней Фредрина чаще всего обыгрывают Глу, Алукард, Эсмеральда, Джой и Халид.
+За последние 30 дней Фредрина чаще всего обыгрывают Глу, Алукард, Эсмеральда, Халид и Джой.
 
 Как играть за Фредрина?
 
@@ -486,7 +486,7 @@ C
 
 Какой процент побед у Фредрина сейчас?
 
-53,76% в Мифической славе за последние 7 дней и 51,80% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+54,14% в Мифической славе за последние 7 дней и 51,78% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Фредрина?
 
@@ -494,11 +494,11 @@ C
 
 Стоит ли брать Фредрина в текущей мете?
 
-Тир C, 48-е место из 134 героев и 12-е среди танков. По взвешенной статистике турниров Фредрина берут или банят в 7,3% игр; в Мифической славе за 7 дней герой попадает в драфт 16,6% матчей (бан 4,1%) и выигрывает 53,8%.
+Тир C, 51-е место из 134 героев и 12-е среди танков. По взвешенной статистике турниров Фредрина берут или банят в 6,8% игр; в Мифической славе за 7 дней герой попадает в драфт 15,9% матчей (бан 3,8%) и выигрывает 54,1%.
 
 Какая сборка на Фредрина лучшая?
 
-Полная сборка: «Прочные сапоги», «Кираса грубой силы», «Оракул», «Крылья королевы», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Живучесть», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Кираса грубой силы», «Оракул» и «Крылья королевы» выигрывают 60,95% матчей.
+Полная сборка: «Прочные сапоги», «Кираса грубой силы», «Оракул», «Крылья королевы», «Наплечник наказания» и «Защитный шлем»; эмблема поддержки с талантами «Живучесть», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Кираса грубой силы», «Оракул» и «Крылья королевы» выигрывают 60,89% матчей.
 
 Когда последний раз меняли Фредрина?
 

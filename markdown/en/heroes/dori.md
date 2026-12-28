@@ -1,6 +1,6 @@
 ---
 title: "Dori MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dori in Mobile Legends: ranked build, skill combos, how to play and who counters Dori. Mage, 50.85% win rate, tier B."
+description: "Dori in Mobile Legends: ranked build, skill combos, how to play and who counters Dori. Mage, 50.76% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/dori.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-50.9%
+50.8%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-37.7%
+37.2%
 
 Mythical Glory, 7 days
 
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 1.  **44.8%**![](/images/ranks/Epic.webp)Epic
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Dori[All counters](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
 
 ## Dori build
 
@@ -343,9 +343,9 @@ Dori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captai
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/zhuxin.webp)Zhuxin+3.0%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/floryn.webp)Floryn+2.6%](https://boostmlbb.ru/en/heroes/floryn.html)
--   [![](/images/heroes/harith.webp)Harith+2.1%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/rafaela.webp)Rafaela+2.1%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/floryn.webp)Floryn+2.3%](https://boostmlbb.ru/en/heroes/floryn.html)
+-   [![](/images/heroes/rafaela.webp)Rafaela+1.9%](https://boostmlbb.ru/en/heroes/rafaela.html)
+-   [![](/images/heroes/harith.webp)Harith+1.8%](https://boostmlbb.ru/en/heroes/harith.html)
 
 ## Dori story
 
@@ -365,7 +365,7 @@ Level "Banner Twirl" first and take the ultimate whenever it is available. Stron
 
 What is Dori’s win rate right now?
 
-50.85% at Mythical Glory over the last 7 days and 47.05% across all ranks over 30 days, as of 27 December 2026.
+50.76% at Mythical Glory over the last 7 days and 47.14% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Dori play?
 
@@ -373,11 +373,11 @@ Mage, played in the Mid Lane.
 
 Is Dori strong in the current meta?
 
-Tier B, #40 of 134 heroes and #12 among mages. In weighted tournament drafts Dori is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 53.0% of matches (banned in 37.7%) and wins 50.9%.
+Tier B, #40 of 134 heroes and #12 among mages. In weighted tournament drafts Dori is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 51.8% of matches (banned in 37.2%) and wins 50.8%.
 
 What is the best build for Dori?
 
-A full build: Arcane Boots, Glowing Wand, Lightning Truncheon, Divine Glaive, Holy Crystal and Blood Wings, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Enchanted Talisman, Glowing Wand and Divine Glaive first win 50.57% of matches.
+A full build: Arcane Boots, Glowing Wand, Lightning Truncheon, Divine Glaive, Holy Crystal and Blood Wings, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Enchanted Talisman, Glowing Wand and Divine Glaive first win 51.05% of matches.
 
 When was Dori last changed?
 

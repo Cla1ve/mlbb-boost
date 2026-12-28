@@ -1,6 +1,6 @@
 ---
 title: "Ling MLBB guide: build, combos and counters | MLBB Boost"
-description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 49.56% win rate, tier D."
+description: "Ling in Mobile Legends: ranked build, skill combos, how to play and who counters Ling. Assassin, 49.50% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/ling.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.6%
+49.5%
 
 Pick rate
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.6%**![](/images/ranks/Epic.webp)Epic
-2.  **53.9%**![](/images/ranks/Legend.webp)Legend
-3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
+2.  **54.0%**![](/images/ranks/Legend.webp)Legend
+3.  **52.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **52.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -70,8 +70,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)
+-   [![](/images/heroes/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)
 -   [![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ## Ling build
 
@@ -336,7 +336,7 @@ Slightly improved the hero's early-to-mid game jungling clear speed and damage.
 
 ### Who counters Ling
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/hanzo.webp)Hanzo](https://boostmlbb.ru/en/heroes/hanzo.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 ### Who Ling counters
 
@@ -346,10 +346,10 @@ Slightly improved the hero's early-to-mid game jungling clear speed and damage.
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/dyrroth.webp)Dyrroth+1.5%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/odette.webp)Odette+1.0%](https://boostmlbb.ru/en/heroes/odette.html)
--   [![](/images/heroes/dori.webp)Dori+0.9%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.3%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/odette.webp)Odette+1.1%](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/pharsa.webp)Pharsa+0.8%](https://boostmlbb.ru/en/heroes/pharsa.html)
+-   [![](/images/heroes/lesley.webp)Lesley+0.7%](https://boostmlbb.ru/en/heroes/lesley.html)
 
 ## Ling skins
 
@@ -385,7 +385,7 @@ Zilong knew that Ling’s confusion had been resolved and Ling could now fly thr
 
 Who counters Ling in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, X.Borg, Atlas, Hanzo and Silvanna.
+Over the last 30 days the toughest opponents are Gloo, X.Borg, Hanzo, Atlas and Silvanna.
 
 How do you play Ling?
 
@@ -393,7 +393,7 @@ Level "Defiant Sword" first and take the ultimate whenever it is available. Stro
 
 What is Ling’s win rate right now?
 
-49.56% at Mythical Glory over the last 7 days and 52.77% across all ranks over 30 days, as of 27 December 2026.
+49.50% at Mythical Glory over the last 7 days and 52.84% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Ling play?
 
@@ -401,11 +401,11 @@ Assassin, played in the jungle.
 
 Is Ling strong in the current meta?
 
-Tier D, #72 of 134 heroes and #16 among assassins. In weighted tournament drafts Ling is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 9.9% of matches (banned in 0.7%) and wins 49.6%.
+Tier D, #72 of 134 heroes and #16 among assassins. In weighted tournament drafts Ling is picked or banned in 2.3% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 0.7%) and wins 49.5%.
 
 What is the best build for Ling?
 
-A full build: Tough Boots, Berserker's Fury, Haas's Claws, Endless Battle, Blade of Despair and Malefic Roar, the Assassin emblem with Fatal, Seasoned Hunter and War Cry and Retribution. Ranked players who build Berserker's Fury, Haas's Claws and Endless Battle first win 58.58% of matches.
+A full build: Tough Boots, Berserker's Fury, Haas's Claws, Endless Battle, Blade of Despair and Malefic Roar, the Assassin emblem with Fatal, Seasoned Hunter and War Cry and Retribution. Ranked players who build Berserker's Fury, Haas's Claws and Endless Battle first win 58.92% of matches.
 
 When was Ling last changed?
 

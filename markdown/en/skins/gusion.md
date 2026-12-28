@@ -1,5 +1,5 @@
 ---
-title: "Gusion skins MLBB: all 12 skins, prices and how to get | MLBB Boost"
+title: "Gusion skins MLBB: all 11 skins, prices and how to get | MLBB Boost"
 description: "Every Gusion skin in Mobile Legends: Desert Spider, K', Dimension Walker and more. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/gusion.html
 language: en
@@ -15,7 +15,7 @@ language: en
 
 Skins
 
-12
+11
 
 In the shop
 
@@ -31,13 +31,13 @@ Latest
 
 AllSupremeGrandExquisiteDeluxeExceptionalCommon
 
-[![](/images/skins/cards/gusion/desert-spider.webp)Desert SpiderExceptional · 2024](https://boostmlbb.ru/en/skins/gusion/desert-spider.html)[![](/images/skins/cards/gusion/k.webp)K'Grand · 2024](https://boostmlbb.ru/en/skins/gusion/k.html)[![](/images/skins/cards/gusion/dimension-walker.webp)Dimension WalkerGrand · 2023](https://boostmlbb.ru/en/skins/gusion/dimension-walker.html)[![](/images/skins/cards/gusion/soul-revelation.webp)Soul RevelationDeluxe · 2023](https://boostmlbb.ru/en/skins/gusion/soul-revelation.html)[![](/images/skins/cards/gusion/cosmic-gleam.webp)Cosmic GleamSupreme · 2022](https://boostmlbb.ru/en/skins/gusion/cosmic-gleam.html)[![](/images/skins/cards/gusion/night-owl.webp)Night OwlExquisite · 2021](https://boostmlbb.ru/en/skins/gusion/night-owl.html)[![](/images/skins/cards/gusion/v-e-n-o-m-emperor-scorpion.webp)V.E.N.O.M. Emperor ScorpionDeluxe · 2019](https://boostmlbb.ru/en/skins/gusion/v-e-n-o-m-emperor-scorpion.html)[![](/images/skins/cards/gusion/dangerous-liaison.webp)Dangerous LiaisonExceptional · 2019](https://boostmlbb.ru/en/skins/gusion/dangerous-liaison.html)[![](/images/skins/cards/gusion/cyber-ops.webp)Cyber OpsExceptional · 2018](https://boostmlbb.ru/en/skins/gusion/cyber-ops.html)[![](/images/skins/cards/gusion/hairstylist.webp)Hairsty­listCommon · 2018](https://boostmlbb.ru/en/skins/gusion/hairstylist.html)[![](/images/skins/cards/gusion/moonlight-sonata.webp)Moonlight SonataCommon · 2018](https://boostmlbb.ru/en/skins/gusion/moonlight-sonata.html)[![](/images/skins/cards/gusion/minato-namikaze.webp)Minato Namikaze](https://boostmlbb.ru/en/skins/gusion/minato-namikaze.html)
+[![](/images/skins/cards/gusion/desert-spider.webp)Desert SpiderExceptional · 2024](https://boostmlbb.ru/en/skins/gusion/desert-spider.html)[![](/images/skins/cards/gusion/k.webp)K'Grand · 2024](https://boostmlbb.ru/en/skins/gusion/k.html)[![](/images/skins/cards/gusion/dimension-walker.webp)Dimension WalkerGrand · 2023](https://boostmlbb.ru/en/skins/gusion/dimension-walker.html)[![](/images/skins/cards/gusion/soul-revelation.webp)Soul RevelationDeluxe · 2023](https://boostmlbb.ru/en/skins/gusion/soul-revelation.html)[![](/images/skins/cards/gusion/cosmic-gleam.webp)Cosmic GleamSupreme · 2022](https://boostmlbb.ru/en/skins/gusion/cosmic-gleam.html)[![](/images/skins/cards/gusion/night-owl.webp)Night OwlExquisite · 2021](https://boostmlbb.ru/en/skins/gusion/night-owl.html)[![](/images/skins/cards/gusion/v-e-n-o-m-emperor-scorpion.webp)V.E.N.O.M. Emperor ScorpionDeluxe · 2019](https://boostmlbb.ru/en/skins/gusion/v-e-n-o-m-emperor-scorpion.html)[![](/images/skins/cards/gusion/dangerous-liaison.webp)Dangerous LiaisonExceptional · 2019](https://boostmlbb.ru/en/skins/gusion/dangerous-liaison.html)[![](/images/skins/cards/gusion/cyber-ops.webp)Cyber OpsExceptional · 2018](https://boostmlbb.ru/en/skins/gusion/cyber-ops.html)[![](/images/skins/cards/gusion/hairstylist.webp)Hairsty­listCommon · 2018](https://boostmlbb.ru/en/skins/gusion/hairstylist.html)[![](/images/skins/cards/gusion/moonlight-sonata.webp)Moonlight SonataCommon · 2018](https://boostmlbb.ru/en/skins/gusion/moonlight-sonata.html)
 
 ## Frequently asked questions
 
 How many skins does Gusion have?
 
-12 skins, the default look not counted. The newest is Desert Spider (1 July 2024).
+11 skins, the default look not counted. The newest is Desert Spider (1 July 2024).
 
 Which Gusion skins can you buy now?
 

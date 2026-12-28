@@ -1,6 +1,6 @@
 ---
 title: "Аулус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 53,92% побед, тир S."
+description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 54,17% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/aulus.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-53,9%
+54,2%
 
 Выбор
 
@@ -60,9 +60,9 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **52,4%**![](/images/ranks/Epic.webp)Эпик
+1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,0%**![](/images/ranks/Mythic.webp)Мифик
+3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **53,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ S
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 ## Сборка на Аулуса
 
@@ -443,10 +443,10 @@ S
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/arlott.webp)Арлотт+1,9%](https://boostmlbb.ru/heroes/arlott.html)
--   [![](/images/heroes/freya.webp)Фрейя+1,8%](https://boostmlbb.ru/heroes/freya.html)
--   [![](/images/heroes/sora.webp)Сора+1,5%](https://boostmlbb.ru/heroes/sora.html)
--   [![](/images/heroes/chip.webp)Чип+1,3%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/arlott.webp)Арлотт+1,8%](https://boostmlbb.ru/heroes/arlott.html)
+-   [![](/images/heroes/freya.webp)Фрейя+1,7%](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/chip.webp)Чип+1,6%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/sora.webp)Сора+1,4%](https://boostmlbb.ru/heroes/sora.html)
 
 ## Скины Аулуса
 
@@ -508,7 +508,7 @@ S
 
 Какой процент побед у Аулуса сейчас?
 
-53,92% в Мифической славе за последние 7 дней и 53,25% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+54,17% в Мифической славе за последние 7 дней и 53,26% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Аулуса?
 
@@ -516,11 +516,11 @@ S
 
 Стоит ли брать Аулуса в текущей мете?
 
-Тир S, 6-е место из 134 героев и 3-е среди бойцов. По взвешенной статистике турниров Аулуса берут или банят в 84,4% игр; в Мифической славе за 7 дней герой попадает в драфт 13,7% матчей (бан 4,5%) и выигрывает 53,9%.
+Тир S, 6-е место из 134 героев и 3-е среди бойцов. По взвешенной статистике турниров Аулуса берут или банят в 84,1% игр; в Мифической славе за 7 дней герой попадает в драфт 13,4% матчей (бан 4,5%) и выигрывает 54,2%.
 
 Какая сборка на Аулуса лучшая?
 
-Полная сборка: «Магические ботинки», «Топор войны», «Удар охотника», «Золотой метеор», «Крылья королевы» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Злобный рык» выигрывают 51,85% матчей.
+Полная сборка: «Магические ботинки», «Топор войны», «Удар охотника», «Золотой метеор», «Крылья королевы» и «Злобный рык»; эмблема убийцы с талантами «Трепет», «Опытный охотник» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Кираса грубой силы» и «Злобный рык» выигрывают 51,13% матчей.
 
 Когда последний раз меняли Аулуса?
 

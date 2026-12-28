@@ -1,6 +1,6 @@
 ---
 title: "Кадита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кадита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кадиту. Убийца и маг, 52,22% побед, тир D."
+description: "Кадита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кадиту. Убийца и маг, 52,16% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/kadita.html
 language: ru
 ---
@@ -21,7 +21,7 @@ D
 
 Выбор
 
-1,3%
+1,4%
 
 Баны
 
@@ -62,16 +62,16 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кадиту[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
--   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
@@ -338,22 +338,22 @@ D
 
 ### Кто контрит Кадиту
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
 ### С кем Кадита выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/floryn.webp)Флорин+2,0%](https://boostmlbb.ru/heroes/floryn.html)
--   [![](/images/heroes/angela.webp)Ангела+1,7%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/mathilda.webp)Матильда+1,6%](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь+1,6%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь+2,6%](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/floryn.webp)Флорин+1,9%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Ангела+1,6%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/mathilda.webp)Матильда+1,5%](https://boostmlbb.ru/heroes/mathilda.html)
 
 ## Скины Кадиты
 
-[![](/images/skins/cards/kadita/maiden-of-the-tide.webp)Дева приливаИсключительный · 2025](https://boostmlbb.ru/skins/kadita/maiden-of-the-tide.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Сердце моряДелюкс · 2024](https://boostmlbb.ru/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/kadita/hydromancer.webp)ГидромантИсключительный · 2023](https://boostmlbb.ru/skins/kadita/hydromancer.html)[![](/images/skins/cards/kadita/white-robin.webp)Белая малиновкаИсключительный · 2019](https://boostmlbb.ru/skins/kadita/white-robin.html)[![](/images/skins/cards/kadita/atlantean-princess.webp)Принцесса АтлантидыОбычный · 2018](https://boostmlbb.ru/skins/kadita/atlantean-princess.html)[![](/images/skins/cards/kadita/anthem-of-tides.webp)Гимн приливов](https://boostmlbb.ru/skins/kadita/anthem-of-tides.html)
+[![](/images/skins/cards/kadita/maiden-of-the-tide.webp)Дева приливаИсключительный · 2025](https://boostmlbb.ru/skins/kadita/maiden-of-the-tide.html)[![](/images/skins/cards/kadita/heart-of-the-sea.webp)Сердце моряДелюкс · 2024](https://boostmlbb.ru/skins/kadita/heart-of-the-sea.html)[![](/images/skins/cards/kadita/hydromancer.webp)ГидромантИсключительный · 2023](https://boostmlbb.ru/skins/kadita/hydromancer.html)[![](/images/skins/cards/kadita/white-robin.webp)Белая малиновкаИсключительный · 2019](https://boostmlbb.ru/skins/kadita/white-robin.html)[![](/images/skins/cards/kadita/atlantean-princess.webp)Принцесса АтлантидыОбычный · 2018](https://boostmlbb.ru/skins/kadita/atlantean-princess.html)
 
-[Все 6 скинов Кадиты: цены и как получить](https://boostmlbb.ru/skins/kadita.html)
+[Все 5 скинов Кадиты: цены и как получить](https://boostmlbb.ru/skins/kadita.html)
 
 ## История Кадиты
 
@@ -437,7 +437,7 @@ D
 
 Кто контрит Кадиту в MLBB?
 
-За последние 30 дней Кадиту чаще всего обыгрывают Лолита, Иксия, Джонсон, Сильвана и Одетта.
+За последние 30 дней Кадиту чаще всего обыгрывают Лолита, Джонсон, Иксия, Сильвана и Одетта.
 
 Как играть за Кадиту?
 
@@ -445,7 +445,7 @@ D
 
 Какой процент побед у Кадиты сейчас?
 
-52,22% в Мифической славе за последние 7 дней и 50,99% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+52,16% в Мифической славе за последние 7 дней и 51,02% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Кадиты?
 
@@ -453,11 +453,11 @@ D
 
 Стоит ли брать Кадиту в текущей мете?
 
-Тир D, 74-е место из 134 героев и 17-е среди убийц. По взвешенной статистике турниров Кадиту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 15,3% матчей (бан 1,9%) и выигрывает 52,2%.
+Тир D, 74-е место из 134 героев и 17-е среди убийц. По взвешенной статистике турниров Кадиту берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 15,4% матчей (бан 1,9%) и выигрывает 52,2%.
 
 Какая сборка на Кадиту лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Палочка гения», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Второе дыхание» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Пылающий жезл» выигрывают 52,50% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Палочка гения», «Священный кристалл», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Разрыв», «Второе дыхание» и «Смертельное воспламенение»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Палочка гения», «Божественный меч» и «Пылающий жезл» выигрывают 52,55% матчей.
 
 Когда последний раз меняли Кадиту?
 

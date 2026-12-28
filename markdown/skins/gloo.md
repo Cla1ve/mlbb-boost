@@ -1,6 +1,6 @@
 ---
-title: "Скины Глу MLBB: все 4 скина, цены и как получить | MLBB Boost"
-description: "Все скины Глу (Gloo) в Mobile Legends: Патрик (Patrick), Желейный человек (Jellyman), Зелёный чародей (Verdant Enchanter) и другие. Класс, цена в алмазах, дата выхода и как получить каждый облик."
+title: "Скины Глу MLBB: все 3 скина, цены и как получить | MLBB Boost"
+description: "Все скины Глу (Gloo) в Mobile Legends: Патрик (Patrick), Желейный человек (Jellyman), Зелёный чародей (Verdant Enchanter). Класс, цена в алмазах, дата выхода и как получить каждый облик."
 canonical: https://boostmlbb.ru/skins/gloo.html
 language: ru
 ---
@@ -15,7 +15,7 @@ language: ru
 
 Скинов
 
-4
+3
 
 Можно купить
 
@@ -29,13 +29,13 @@ language: ru
 
 ## Все скины
 
-[![](/images/skins/cards/gloo/patrick.webp)ПатрикДелюкс · 2025](https://boostmlbb.ru/skins/gloo/patrick.html)[![](/images/skins/cards/gloo/jellyman.webp)Желейный человекИсключительный · 2023](https://boostmlbb.ru/skins/gloo/jellyman.html)[![](/images/skins/cards/gloo/verdant-enchanter.webp)Зелёный чародейОбычный · 2021](https://boostmlbb.ru/skins/gloo/verdant-enchanter.html)[![](/images/skins/cards/gloo/abominable-snowgloo.webp)Снежный Глу](https://boostmlbb.ru/skins/gloo/abominable-snowgloo.html)
+[![](/images/skins/cards/gloo/patrick.webp)ПатрикДелюкс · 2025](https://boostmlbb.ru/skins/gloo/patrick.html)[![](/images/skins/cards/gloo/jellyman.webp)Желейный человекИсключительный · 2023](https://boostmlbb.ru/skins/gloo/jellyman.html)[![](/images/skins/cards/gloo/verdant-enchanter.webp)Зелёный чародейОбычный · 2021](https://boostmlbb.ru/skins/gloo/verdant-enchanter.html)
 
 ## Частые вопросы
 
 Сколько скинов у Глу?
 
-4 скина без стандартного облика. Последний — «Патрик» (Patrick), 21 декабря 2025.
+3 скина без стандартного облика. Последний — «Патрик» (Patrick), 21 декабря 2025.
 
 Какие скины Глу можно купить сейчас?
 

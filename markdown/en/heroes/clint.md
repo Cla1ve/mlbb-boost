@@ -1,6 +1,6 @@
 ---
 title: "Clint MLBB guide: build, combos and counters | MLBB Boost"
-description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 49.12% win rate, tier A."
+description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 49.28% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/clint.html
 language: en
 ---
@@ -17,11 +17,11 @@ A
 
 Win rate
 
-49.1%
+49.3%
 
 Pick rate
 
-1.3%
+1.2%
 
 Ban rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 
 1.  **49.6%**![](/images/ranks/Epic.webp)Epic
 2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -348,15 +348,15 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/harith.webp)Harith+3.8%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.7%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/yve.webp)Yve+1.6%](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/dori.webp)Dori+1.5%](https://boostmlbb.ru/en/heroes/dori.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+3.1%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/yve.webp)Yve+1.4%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/dori.webp)Dori+1.3%](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Clint skins
 
-[![](/images/skins/cards/clint/scarlet-musketeer.webp)Scarlet MusketeerCommon · 2026](https://boostmlbb.ru/en/skins/clint/scarlet-musketeer.html)[![](/images/skins/cards/clint/dragon-s-maw.webp)Dragon's MawDeluxe · 2024](https://boostmlbb.ru/en/skins/clint/dragon-s-maw.html)[![](/images/skins/cards/clint/captain-of-the-reefs.webp)Captain of the ReefsDeluxe · 2024](https://boostmlbb.ru/en/skins/clint/captain-of-the-reefs.html)[![](/images/skins/cards/clint/crimson-blast.webp)Crimson BlastExquisite · 2023](https://boostmlbb.ru/en/skins/clint/crimson-blast.html)[![](/images/skins/cards/clint/operator-cl.webp)Operator CLExceptional · 2022](https://boostmlbb.ru/en/skins/clint/operator-cl.html)[![](/images/skins/cards/clint/shadow-omen.webp)Shadow OmenDeluxe · 2020](https://boostmlbb.ru/en/skins/clint/shadow-omen.html)[![](/images/skins/cards/clint/witch-hunter.webp)Witch HunterCommon · 2020](https://boostmlbb.ru/en/skins/clint/witch-hunter.html)[![](/images/skins/cards/clint/badminton-champion.webp)Badminton ChampionExceptional · 2019](https://boostmlbb.ru/en/skins/clint/badminton-champion.html)[![](/images/skins/cards/clint/rock-and-roll.webp)Rock and RollExceptional · 2017](https://boostmlbb.ru/en/skins/clint/rock-and-roll.html)[![](/images/skins/cards/clint/guns-and-roses.webp)Guns and RosesExceptional · 2017](https://boostmlbb.ru/en/skins/clint/guns-and-roses.html)[![](/images/skins/cards/clint/sun-n-sand.webp)Sun n SandExceptional · 2016](https://boostmlbb.ru/en/skins/clint/sun-n-sand.html)[![](/images/skins/cards/clint/vessel-of-ruin.webp)Vessel of Ruin](https://boostmlbb.ru/en/skins/clint/vessel-of-ruin.html)
+[![](/images/skins/cards/clint/scarlet-musketeer.webp)Scarlet MusketeerCommon · 2026](https://boostmlbb.ru/en/skins/clint/scarlet-musketeer.html)[![](/images/skins/cards/clint/dragon-s-maw.webp)Dragon's MawDeluxe · 2024](https://boostmlbb.ru/en/skins/clint/dragon-s-maw.html)[![](/images/skins/cards/clint/captain-of-the-reefs.webp)Captain of the ReefsDeluxe · 2024](https://boostmlbb.ru/en/skins/clint/captain-of-the-reefs.html)[![](/images/skins/cards/clint/crimson-blast.webp)Crimson BlastExquisite · 2023](https://boostmlbb.ru/en/skins/clint/crimson-blast.html)[![](/images/skins/cards/clint/operator-cl.webp)Operator CLExceptional · 2022](https://boostmlbb.ru/en/skins/clint/operator-cl.html)[![](/images/skins/cards/clint/shadow-omen.webp)Shadow OmenDeluxe · 2020](https://boostmlbb.ru/en/skins/clint/shadow-omen.html)[![](/images/skins/cards/clint/witch-hunter.webp)Witch HunterCommon · 2020](https://boostmlbb.ru/en/skins/clint/witch-hunter.html)[![](/images/skins/cards/clint/badminton-champion.webp)Badminton ChampionExceptional · 2019](https://boostmlbb.ru/en/skins/clint/badminton-champion.html)[![](/images/skins/cards/clint/rock-and-roll.webp)Rock and RollExceptional · 2017](https://boostmlbb.ru/en/skins/clint/rock-and-roll.html)[![](/images/skins/cards/clint/guns-and-roses.webp)Guns and RosesExceptional · 2017](https://boostmlbb.ru/en/skins/clint/guns-and-roses.html)[![](/images/skins/cards/clint/sun-n-sand.webp)Sun n SandExceptional · 2016](https://boostmlbb.ru/en/skins/clint/sun-n-sand.html)
 
-[All 12 Clint skins: prices and how to get them](https://boostmlbb.ru/en/skins/clint.html)
+[All 11 Clint skins: prices and how to get them](https://boostmlbb.ru/en/skins/clint.html)
 
 ## Clint story
 
@@ -410,7 +410,7 @@ Level "Quick Draw" first and take the ultimate whenever it is available. Stronge
 
 What is Clint’s win rate right now?
 
-49.12% at Mythical Glory over the last 7 days and 50.12% across all ranks over 30 days, as of 27 December 2026.
+49.28% at Mythical Glory over the last 7 days and 50.14% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Clint play?
 
@@ -418,11 +418,11 @@ Marksman, played in the Gold Lane.
 
 Is Clint strong in the current meta?
 
-Tier A, #17 of 134 heroes and #3 among marksmen. In weighted tournament drafts Clint is picked or banned in 46.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.9% of matches (banned in 0.4%) and wins 49.1%.
+Tier A, #17 of 134 heroes and #3 among marksmen. In weighted tournament drafts Clint is picked or banned in 45.2% of them; at Mythical Glory over 7 days the hero is in the draft of 12.5% of matches (banned in 0.4%) and wins 49.3%.
 
 What is the best build for Clint?
 
-A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Impure Rage and Flicker. Ranked players who build Hunter Strike, Endless Battle and Malefic Gun first win 51.97% of matches.
+A full build: Rapid Boots, Endless Battle, Berserker's Fury, Great Dragon Spear, Malefic Gun and Blade of Despair, the Assassin emblem with Thrill, Weapons Master and Impure Rage and Flicker. Ranked players who build Hunter Strike, Endless Battle and Malefic Gun first win 52.21% of matches.
 
 When was Clint last changed?
 

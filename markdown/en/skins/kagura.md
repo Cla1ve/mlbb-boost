@@ -1,5 +1,5 @@
 ---
-title: "Kagura skins MLBB: all 11 skins, prices and how to get | MLBB Boost"
+title: "Kagura skins MLBB: all 10 skins, prices and how to get | MLBB Boost"
 description: "Every Kagura skin in Mobile Legends: Lady Parasol, Jade Blossom, Beyond the Clouds Kagura and more. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/kagura.html
 language: en
@@ -15,7 +15,7 @@ language: en
 
 Skins
 
-11
+10
 
 In the shop
 
@@ -31,13 +31,13 @@ Latest
 
 AllGrandExquisiteDeluxeExceptionalCommon
 
-[![](/images/skins/cards/kagura/lady-parasol.webp)Lady ParasolExceptional · 2025](https://boostmlbb.ru/en/skins/kagura/lady-parasol.html)[![](/images/skins/cards/kagura/jade-blossom.webp)Jade BlossomDeluxe · 2024](https://boostmlbb.ru/en/skins/kagura/jade-blossom.html)[![](/images/skins/cards/kagura/beyond-the-clouds-kagura.webp)Beyond the Clouds KaguraExquisite · 2023](https://boostmlbb.ru/en/skins/kagura/beyond-the-clouds-kagura.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Exorcist KaguraGrand · 2022](https://boostmlbb.ru/en/skins/kagura/exorcist-kagura.html)[![](/images/skins/cards/kagura/water-lily.webp)Water LilyExquisite · 2021](https://boostmlbb.ru/en/skins/kagura/water-lily.html)[![](/images/skins/cards/kagura/rainy-walk.webp)Rainy WalkExceptional · 2021](https://boostmlbb.ru/en/skins/kagura/rainy-walk.html)[![](/images/skins/cards/kagura/summer-festival.webp)Summer FestivalExceptional · 2019](https://boostmlbb.ru/en/skins/kagura/summer-festival.html)[![](/images/skins/cards/kagura/dragon-maiden.webp)Dragon MaidenExquisite · 2018](https://boostmlbb.ru/en/skins/kagura/dragon-maiden.html)[![](/images/skins/cards/kagura/cherry-witch.webp)Cherry WitchExceptional · 2017](https://boostmlbb.ru/en/skins/kagura/cherry-witch.html)[![](/images/skins/cards/kagura/flower-season.webp)Flower SeasonCommon · 2016](https://boostmlbb.ru/en/skins/kagura/flower-season.html)[![](/images/skins/cards/kagura/feast-of-eternity.webp)Feast of Eternity](https://boostmlbb.ru/en/skins/kagura/feast-of-eternity.html)
+[![](/images/skins/cards/kagura/lady-parasol.webp)Lady ParasolExceptional · 2025](https://boostmlbb.ru/en/skins/kagura/lady-parasol.html)[![](/images/skins/cards/kagura/jade-blossom.webp)Jade BlossomDeluxe · 2024](https://boostmlbb.ru/en/skins/kagura/jade-blossom.html)[![](/images/skins/cards/kagura/beyond-the-clouds-kagura.webp)Beyond the Clouds KaguraExquisite · 2023](https://boostmlbb.ru/en/skins/kagura/beyond-the-clouds-kagura.html)[![](/images/skins/cards/kagura/exorcist-kagura.webp)Exorcist KaguraGrand · 2022](https://boostmlbb.ru/en/skins/kagura/exorcist-kagura.html)[![](/images/skins/cards/kagura/water-lily.webp)Water LilyExquisite · 2021](https://boostmlbb.ru/en/skins/kagura/water-lily.html)[![](/images/skins/cards/kagura/rainy-walk.webp)Rainy WalkExceptional · 2021](https://boostmlbb.ru/en/skins/kagura/rainy-walk.html)[![](/images/skins/cards/kagura/summer-festival.webp)Summer FestivalExceptional · 2019](https://boostmlbb.ru/en/skins/kagura/summer-festival.html)[![](/images/skins/cards/kagura/dragon-maiden.webp)Dragon MaidenExquisite · 2018](https://boostmlbb.ru/en/skins/kagura/dragon-maiden.html)[![](/images/skins/cards/kagura/cherry-witch.webp)Cherry WitchExceptional · 2017](https://boostmlbb.ru/en/skins/kagura/cherry-witch.html)[![](/images/skins/cards/kagura/flower-season.webp)Flower SeasonCommon · 2016](https://boostmlbb.ru/en/skins/kagura/flower-season.html)
 
 ## Frequently asked questions
 
 How many skins does Kagura have?
 
-11 skins, the default look not counted. The newest is Lady Parasol (17 September 2025).
+10 skins, the default look not counted. The newest is Lady Parasol (17 September 2025).
 
 Which Kagura skins can you buy now?
 

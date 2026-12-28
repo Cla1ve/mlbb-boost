@@ -1,6 +1,6 @@
 ---
 title: "Арлотт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 52,14% побед, тир C."
+description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 51,32% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/arlott.html
 language: ru
 ---
@@ -17,20 +17,20 @@ C
 
 Победы
 
-52,1%
+51,3%
 
 Выбор
 
-1,0%
+0,9%
 
 Баны
 
-1,4%
+1,3%
 
 Мифическая слава, 7 дней
 
--   [**№54**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№56**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ C
 
 1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **47,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **47,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **47,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Арлотта[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 ## Сборка на Арлотта
 
@@ -348,10 +348,10 @@ C
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/chip.webp)Чип+4,4%](https://boostmlbb.ru/heroes/chip.html)
+-   [![](/images/heroes/chip.webp)Чип+4,3%](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/bane.webp)Бэйн+2,6%](https://boostmlbb.ru/heroes/bane.html)
--   [![](/images/heroes/alice.webp)Алиса+2,2%](https://boostmlbb.ru/heroes/alice.html)
--   [![](/images/heroes/aulus.webp)Аулус+1,9%](https://boostmlbb.ru/heroes/aulus.html)
+-   [![](/images/heroes/alice.webp)Алиса+2,3%](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/aulus.webp)Аулус+1,8%](https://boostmlbb.ru/heroes/aulus.html)
 
 ## Скины Арлотта
 
@@ -451,7 +451,7 @@ C
 
 Какой процент побед у Арлотта сейчас?
 
-52,14% в Мифической славе за последние 7 дней и 48,03% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+51,32% в Мифической славе за последние 7 дней и 48,07% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 
@@ -459,11 +459,11 @@ C
 
 Стоит ли брать Арлотта в текущей мете?
 
-Тир C, 54-е место из 134 героев и 15-е среди бойцов. По взвешенной статистике турниров Арлотта берут или банят в 9,2% игр; в Мифической славе за 7 дней герой попадает в драфт 11,1% матчей (бан 1,4%) и выигрывает 52,1%.
+Тир C, 56-е место из 134 героев и 16-е среди бойцов. По взвешенной статистике турниров Арлотта берут или банят в 8,5% игр; в Мифической славе за 7 дней герой попадает в драфт 10,7% матчей (бан 1,3%) и выигрывает 51,3%.
 
 Какая сборка на Арлотта лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Господство льда», «Оракул», «Наплечник наказания» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Злобный рык» выигрывают 53,36% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Господство льда», «Оракул», «Наплечник наказания» и «Крылья королевы»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Отвага»; заклинание «Оцепенение». В рейтинге с ключевыми предметами «Трезубец», «Пронзающий небеса» и «Злобный рык» выигрывают 53,50% матчей.
 
 Когда последний раз меняли Арлотта?
 

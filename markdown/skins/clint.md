@@ -1,5 +1,5 @@
 ---
-title: "Скины Клинта MLBB: все 12 скинов, цены и как получить | MLBB Boost"
+title: "Скины Клинта MLBB: все 11 скинов, цены и как получить | MLBB Boost"
 description: "Все скины Клинта (Clint) в Mobile Legends: Алый мушкетёр (Scarlet Musketeer), Пасть дракона (Dragon's Maw), Капитан рифов (Captain of the Reefs) и другие. Класс, цена в алмазах, дата выхода и как получить каждый облик."
 canonical: https://boostmlbb.ru/skins/clint.html
 language: ru
@@ -15,7 +15,7 @@ language: ru
 
 Скинов
 
-12
+11
 
 Можно купить
 
@@ -31,13 +31,13 @@ language: ru
 
 ВсеИзысканныйДелюксИсключительныйОбычный
 
-[![](/images/skins/cards/clint/scarlet-musketeer.webp)Алый мушкетёрОбычный · 2026](https://boostmlbb.ru/skins/clint/scarlet-musketeer.html)[![](/images/skins/cards/clint/dragon-s-maw.webp)Пасть драконаДелюкс · 2024](https://boostmlbb.ru/skins/clint/dragon-s-maw.html)[![](/images/skins/cards/clint/captain-of-the-reefs.webp)Капитан рифовДелюкс · 2024](https://boostmlbb.ru/skins/clint/captain-of-the-reefs.html)[![](/images/skins/cards/clint/crimson-blast.webp)Багровый залпИзысканный · 2023](https://boostmlbb.ru/skins/clint/crimson-blast.html)[![](/images/skins/cards/clint/operator-cl.webp)Оператор CLИсключительный · 2022](https://boostmlbb.ru/skins/clint/operator-cl.html)[![](/images/skins/cards/clint/shadow-omen.webp)Теневое знамениеДелюкс · 2020](https://boostmlbb.ru/skins/clint/shadow-omen.html)[![](/images/skins/cards/clint/witch-hunter.webp)Охотник на ведьмОбычный · 2020](https://boostmlbb.ru/skins/clint/witch-hunter.html)[![](/images/skins/cards/clint/badminton-champion.webp)Чемпион по бадминтонуИсключительный · 2019](https://boostmlbb.ru/skins/clint/badminton-champion.html)[![](/images/skins/cards/clint/rock-and-roll.webp)Рок-н-роллИсключительный · 2017](https://boostmlbb.ru/skins/clint/rock-and-roll.html)[![](/images/skins/cards/clint/guns-and-roses.webp)Пушки и розыИсключительный · 2017](https://boostmlbb.ru/skins/clint/guns-and-roses.html)[![](/images/skins/cards/clint/sun-n-sand.webp)Солнце и песокИсключительный · 2016](https://boostmlbb.ru/skins/clint/sun-n-sand.html)[![](/images/skins/cards/clint/vessel-of-ruin.webp)Сосуд разрушения](https://boostmlbb.ru/skins/clint/vessel-of-ruin.html)
+[![](/images/skins/cards/clint/scarlet-musketeer.webp)Алый мушкетёрОбычный · 2026](https://boostmlbb.ru/skins/clint/scarlet-musketeer.html)[![](/images/skins/cards/clint/dragon-s-maw.webp)Пасть драконаДелюкс · 2024](https://boostmlbb.ru/skins/clint/dragon-s-maw.html)[![](/images/skins/cards/clint/captain-of-the-reefs.webp)Капитан рифовДелюкс · 2024](https://boostmlbb.ru/skins/clint/captain-of-the-reefs.html)[![](/images/skins/cards/clint/crimson-blast.webp)Багровый залпИзысканный · 2023](https://boostmlbb.ru/skins/clint/crimson-blast.html)[![](/images/skins/cards/clint/operator-cl.webp)Оператор CLИсключительный · 2022](https://boostmlbb.ru/skins/clint/operator-cl.html)[![](/images/skins/cards/clint/shadow-omen.webp)Теневое знамениеДелюкс · 2020](https://boostmlbb.ru/skins/clint/shadow-omen.html)[![](/images/skins/cards/clint/witch-hunter.webp)Охотник на ведьмОбычный · 2020](https://boostmlbb.ru/skins/clint/witch-hunter.html)[![](/images/skins/cards/clint/badminton-champion.webp)Чемпион по бадминтонуИсключительный · 2019](https://boostmlbb.ru/skins/clint/badminton-champion.html)[![](/images/skins/cards/clint/rock-and-roll.webp)Рок-н-роллИсключительный · 2017](https://boostmlbb.ru/skins/clint/rock-and-roll.html)[![](/images/skins/cards/clint/guns-and-roses.webp)Пушки и розыИсключительный · 2017](https://boostmlbb.ru/skins/clint/guns-and-roses.html)[![](/images/skins/cards/clint/sun-n-sand.webp)Солнце и песокИсключительный · 2016](https://boostmlbb.ru/skins/clint/sun-n-sand.html)
 
 ## Частые вопросы
 
 Сколько скинов у Клинта?
 
-12 скинов без стандартного облика. Последний — «Алый мушкетёр» (Scarlet Musketeer), 16 сентября 2026.
+11 скинов без стандартного облика. Последний — «Алый мушкетёр» (Scarlet Musketeer), 16 сентября 2026.
 
 Какие скины Клинта можно купить сейчас?
 

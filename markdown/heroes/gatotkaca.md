@@ -1,6 +1,6 @@
 ---
 title: "Гатоткача MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 48,41% побед, тир C."
+description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 46,98% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
 ---
@@ -11,13 +11,13 @@ language: ru
 
 # Гатоткача
 
-C
+B
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роум
 
 Победы
 
-48,4%
+47,0%
 
 Выбор
 
@@ -29,10 +29,10 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№44**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№42**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№11**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№14**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№10**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№13**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,10 +62,10 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **45,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **44,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,3%**![](/images/ranks/Mythic.webp)Мифик
+2.  **44,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **44,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Гатоткачу[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -73,7 +73,7 @@ C
 -   [![](/images/heroes/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
--   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -81,7 +81,7 @@ C
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
 ## Сборка на Гатоткачу
 
@@ -303,26 +303,26 @@ C
 
 ### Кто контрит Гатоткачу
 
-[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 
 ### Кого контрит Гатоткача
 
-[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/art/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 ### С кем Гатоткача выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/angela.webp)Ангела+4,0%](https://boostmlbb.ru/heroes/angela.html)
--   [![](/images/heroes/floryn.webp)Флорин+2,9%](https://boostmlbb.ru/heroes/floryn.html)
+-   [![](/images/heroes/angela.webp)Ангела+3,9%](https://boostmlbb.ru/heroes/angela.html)
+-   [![](/images/heroes/floryn.webp)Флорин+3,1%](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/natalia.webp)Наталья+2,4%](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/alpha.webp)Альфа+2,2%](https://boostmlbb.ru/heroes/alpha.html)
+-   [![](/images/heroes/alpha.webp)Альфа+2,3%](https://boostmlbb.ru/heroes/alpha.html)
 
 ## Скины Гатоткачи
 
-[![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Щелкунчик-монархИсключительный · 2024](https://boostmlbb.ru/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Хранитель приливовДелюкс · 2024](https://boostmlbb.ru/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)ИскраОбычный · 2019](https://boostmlbb.ru/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)ЧасовойИзысканный · 2018](https://boostmlbb.ru/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Король архатовОбычный · 2018](https://boostmlbb.ru/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Могучий стражОбычный · 2017](https://boostmlbb.ru/skins/gatotkaca/mighty-guardian.html)[![](/images/skins/cards/gatotkaca/solar-spark.webp)Солнечная искра](https://boostmlbb.ru/skins/gatotkaca/solar-spark.html)
+[![](/images/skins/cards/gatotkaca/nutcracker-monarch.webp)Щелкунчик-монархИсключительный · 2024](https://boostmlbb.ru/skins/gatotkaca/nutcracker-monarch.html)[![](/images/skins/cards/gatotkaca/tide-preserver.webp)Хранитель приливовДелюкс · 2024](https://boostmlbb.ru/skins/gatotkaca/tide-preserver.html)[![](/images/skins/cards/gatotkaca/spark.webp)ИскраОбычный · 2019](https://boostmlbb.ru/skins/gatotkaca/spark.html)[![](/images/skins/cards/gatotkaca/sentinel.webp)ЧасовойИзысканный · 2018](https://boostmlbb.ru/skins/gatotkaca/sentinel.html)[![](/images/skins/cards/gatotkaca/arhat-king.webp)Король архатовОбычный · 2018](https://boostmlbb.ru/skins/gatotkaca/arhat-king.html)[![](/images/skins/cards/gatotkaca/mighty-guardian.webp)Могучий стражОбычный · 2017](https://boostmlbb.ru/skins/gatotkaca/mighty-guardian.html)
 
-[Все 7 скинов Гатоткачи: цены и как получить](https://boostmlbb.ru/skins/gatotkaca.html)
+[Все 6 скинов Гатоткачи: цены и как получить](https://boostmlbb.ru/skins/gatotkaca.html)
 
 ## История Гатоткачи
 
@@ -340,7 +340,7 @@ C
 
 Кто контрит Гатоткачу в MLBB?
 
-За последние 30 дней Гатоткачу чаще всего обыгрывают Одетта, Мия, Сабер, Алукард и Аргус.
+За последние 30 дней Гатоткачу чаще всего обыгрывают Одетта, Мия, Сабер, Алукард и Фрейя.
 
 Как играть за Гатоткачу?
 
@@ -348,7 +348,7 @@ C
 
 Какой процент побед у Гатоткачи сейчас?
 
-48,41% в Мифической славе за последние 7 дней и 44,93% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+46,98% в Мифической славе за последние 7 дней и 44,87% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Гатоткачи?
 
@@ -356,11 +356,11 @@ C
 
 Стоит ли брать Гатоткачу в текущей мете?
 
-Тир C, 44-е место из 134 героев и 11-е среди танков. По взвешенной статистике турниров Гатоткачу берут или банят в 15,2% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 48,4%.
+Тир B, 42-е место из 134 героев и 10-е среди танков. По взвешенной статистике турниров Гатоткачу берут или банят в 15,5% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 47,0%.
 
 Какая сборка на Гатоткачу лучшая?
 
-Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Оракул», «Древняя кираса» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Крылья королевы» выигрывают 56,83% матчей.
+Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Оракул», «Древняя кираса» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Крылья королевы» выигрывают 56,38% матчей.
 
 Когда последний раз меняли Гатоткачу?
 

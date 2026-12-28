@@ -1,6 +1,6 @@
 ---
 title: "Obsidia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 42.28% win rate, tier D."
+description: "Obsidia in Mobile Legends: ranked build, skill combos, how to play and who counters Obsidia. Marksman, 42.73% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/obsidia.html
 language: en
 ---
@@ -17,20 +17,20 @@ D
 
 Win rate
 
-42.3%
+42.7%
 
 Pick rate
 
-1.4%
+1.5%
 
 Ban rate
 
-12.7%
+13.7%
 
 Mythical Glory, 7 days
 
--   [**#94**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#17**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#97**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **50.9%**![](/images/ranks/Legend.webp)Legend
+3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Obsidia[All counters](https://boostmlbb.ru/#draft)
@@ -412,10 +412,10 @@ We aim to improve Obsidia's fighting capability when her Ultimate hits in the ea
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/harith.webp)Harith+2.6%](https://boostmlbb.ru/en/heroes/harith.html)
--   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+1.9%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
--   [![](/images/heroes/dyrroth.webp)Dyrroth+0.9%](https://boostmlbb.ru/en/heroes/dyrroth.html)
--   [![](/images/heroes/vexana.webp)Vexana+0.9%](https://boostmlbb.ru/en/heroes/vexana.html)
+-   [![](/images/heroes/harith.webp)Harith+2.7%](https://boostmlbb.ru/en/heroes/harith.html)
+-   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa+2.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)
+-   [![](/images/heroes/dyrroth.webp)Dyrroth+1.0%](https://boostmlbb.ru/en/heroes/dyrroth.html)
+-   [![](/images/heroes/gatotkaca.webp)Gatotkaca+0.9%](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 
 ## Obsidia skins
 
@@ -493,7 +493,7 @@ Level "Abyssal Bone Needle" first and take the ultimate whenever it is available
 
 What is Obsidia’s win rate right now?
 
-42.28% at Mythical Glory over the last 7 days and 52.16% across all ranks over 30 days, as of 27 December 2026.
+42.73% at Mythical Glory over the last 7 days and 52.10% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Obsidia play?
 
@@ -501,11 +501,11 @@ Marksman, played in the Gold Lane.
 
 Is Obsidia strong in the current meta?
 
-Tier D, #94 of 134 heroes and #17 among marksmen. In weighted tournament drafts Obsidia is picked or banned in 2.3% of them; at Mythical Glory over 7 days the hero is in the draft of 26.9% of matches (banned in 12.7%) and wins 42.3%.
+Tier D, #97 of 134 heroes and #18 among marksmen. In weighted tournament drafts Obsidia is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 28.3% of matches (banned in 13.7%) and wins 42.7%.
 
 What is the best build for Obsidia?
 
-A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sky Piercer, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Sky Piercer and Demon Hunter Sword first win 56.00% of matches.
+A full build: Warrior Boots, Corrosion Scythe, Demon Hunter Sword, Golden Staff, Malefic Gun and Sky Piercer, the Fighter emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Demon Hunter Sword and Golden Staff first win 54.12% of matches.
 
 When was Obsidia last changed?
 

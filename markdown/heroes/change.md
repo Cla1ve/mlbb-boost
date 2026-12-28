@@ -1,6 +1,6 @@
 ---
 title: "Чан'Э MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 42,99% побед, тир D."
+description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 42,92% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/change.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-43,0%
+42,9%
 
 Выбор
 
@@ -60,9 +60,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **49,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
+1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
+2.  **47,6%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -70,8 +70,8 @@ D
 
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
--   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -354,7 +354,7 @@ D
 
 ### Кто контрит Чан'Э
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/martis.webp)Мартис](https://boostmlbb.ru/heroes/martis.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
 
 ### Кого контрит Чан'Э
 
@@ -365,9 +365,9 @@ D
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
 -   [![](/images/heroes/harley.webp)Харли+2,0%](https://boostmlbb.ru/heroes/harley.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,6%](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+1,6%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/hilda.webp)Хильда+1,6%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/tigreal.webp)Тигрил+1,5%](https://boostmlbb.ru/heroes/tigreal.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,6%](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Скины Чан'Э
 
@@ -399,7 +399,7 @@ D
 
 Кто контрит Чан'Э в MLBB?
 
-За последние 30 дней Чан'Э чаще всего обыгрывают Дигги, Гатоткача, Икс.Борг, Мартис и Бальмонд.
+За последние 30 дней Чан'Э чаще всего обыгрывают Дигги, Гатоткача, Мартис, Икс.Борг и Бальмонд.
 
 Как играть за Чан'Э?
 
@@ -407,7 +407,7 @@ D
 
 Какой процент побед у Чан'Э сейчас?
 
-42,99% в Мифической славе за последние 7 дней и 47,89% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+42,92% в Мифической славе за последние 7 дней и 47,87% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Чан'Э?
 
@@ -415,11 +415,11 @@ D
 
 Стоит ли брать Чан'Э в текущей мете?
 
-Тир D, 130-е место из 134 героев и 32-е среди магов. По взвешенной статистике турниров Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,4% матчей (бан 0,0%) и выигрывает 43,0%.
+Тир D, 130-е место из 134 героев и 32-е среди магов. По взвешенной статистике турниров Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,0%) и выигрывает 42,9%.
 
 Какая сборка на Чан'Э лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Пронзающий небеса»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Божественный меч» выигрывают 52,13% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Пылающий жезл», «Божественный меч», «Священный кристалл» и «Пронзающий небеса»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пронзающий небеса», «Пылающий жезл» и «Божественный меч» выигрывают 52,09% матчей.
 
 Когда последний раз меняли Чан'Э?
 

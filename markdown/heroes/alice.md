@@ -1,6 +1,6 @@
 ---
 title: "Алиса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алиса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алису. Танк и маг, 48,67% побед, тир A."
+description: "Алиса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алису. Танк и маг, 49,10% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/alice.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-48,7%
+49,1%
 
 Выбор
 
@@ -25,13 +25,13 @@ A
 
 Баны
 
-3,3%
+3,4%
 
 Мифическая слава, 7 дней
 
--   [**№23**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№24**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№5**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№7**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№8**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№7**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ A
 
 ### Победы по рангам, 30 дней
 
-1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
+1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
+2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -81,7 +81,7 @@ A
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/edith.webp)Эдит](https://boostmlbb.ru/heroes/edith.html)
 
 ## Сборка на Алису
 
@@ -351,10 +351,10 @@ A
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
+-   [![](/images/heroes/argus.webp)Аргус+2,7%](https://boostmlbb.ru/heroes/argus.html)
+-   [![](/images/heroes/aldous.webp)Алдос+2,6%](https://boostmlbb.ru/heroes/aldous.html)
 -   [![](/images/heroes/cici.webp)Чичи+2,6%](https://boostmlbb.ru/heroes/cici.html)
--   [![](/images/heroes/argus.webp)Аргус+2,6%](https://boostmlbb.ru/heroes/argus.html)
--   [![](/images/heroes/aldous.webp)Алдос+2,5%](https://boostmlbb.ru/heroes/aldous.html)
--   [![](/images/heroes/benedetta.webp)Бенедетта+2,5%](https://boostmlbb.ru/heroes/benedetta.html)
+-   [![](/images/heroes/benedetta.webp)Бенедетта+2,6%](https://boostmlbb.ru/heroes/benedetta.html)
 
 ## Скины Алисы
 
@@ -422,7 +422,7 @@ A
 
 Какой процент побед у Алисы сейчас?
 
-48,67% в Мифической славе за последние 7 дней и 50,32% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+49,10% в Мифической славе за последние 7 дней и 50,34% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Алисы?
 
@@ -430,11 +430,11 @@ A
 
 Стоит ли брать Алису в текущей мете?
 
-Тир A, 23-е место из 134 героев и 7-е среди танков. По взвешенной статистике турниров Алису берут или банят в 35,5% игр; в Мифической славе за 7 дней герой попадает в драфт 14,0% матчей (бан 3,3%) и выигрывает 48,7%.
+Тир A, 24-е место из 134 героев и 7-е среди танков. По взвешенной статистике турниров Алису берут или банят в 33,6% игр; в Мифической славе за 7 дней герой попадает в драфт 14,0% матчей (бан 3,4%) и выигрывает 49,1%.
 
 Какая сборка на Алису лучшая?
 
-Полная сборка: «Прочные сапоги», «Часы судьбы», «Оракул», «Пылающий жезл», «Концентрированная энергия» и «Кираса грубой силы»; эмблема танка с талантами «Живучесть», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Часы судьбы», «Оракул» и «Концентрированная энергия» выигрывают 56,58% матчей.
+Полная сборка: «Прочные сапоги», «Часы судьбы», «Оракул», «Пылающий жезл», «Концентрированная энергия» и «Кираса грубой силы»; эмблема танка с талантами «Живучесть», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Часы судьбы», «Оракул» и «Концентрированная энергия» выигрывают 56,60% матчей.
 
 Когда последний раз меняли Алису?
 

@@ -48,11 +48,11 @@ Athena's Shield
 
 -   [![](/images/heroes/carmilla.webp)Кармилла58,4%](https://boostmlbb.ru/heroes/carmilla.html#build)
 -   [![](/images/heroes/minotaur.webp)Минотавр60,1%](https://boostmlbb.ru/heroes/minotaur.html#build)
--   [![](/images/heroes/khufra.webp)Хуфра59,1%](https://boostmlbb.ru/heroes/khufra.html#build)
--   [![](/images/heroes/johnson.webp)Джонсон51,0%](https://boostmlbb.ru/heroes/johnson.html#build)
--   [![](/images/heroes/hylos.webp)Хилос54,9%](https://boostmlbb.ru/heroes/hylos.html#build)
--   [![](/images/heroes/tigreal.webp)Тигрил47,5%](https://boostmlbb.ru/heroes/tigreal.html#build)
--   [![](/images/heroes/franco.webp)Франко46,0%](https://boostmlbb.ru/heroes/franco.html#build)
+-   [![](/images/heroes/khufra.webp)Хуфра59,4%](https://boostmlbb.ru/heroes/khufra.html#build)
+-   [![](/images/heroes/johnson.webp)Джонсон50,5%](https://boostmlbb.ru/heroes/johnson.html#build)
+-   [![](/images/heroes/hylos.webp)Хилос54,5%](https://boostmlbb.ru/heroes/hylos.html#build)
+-   [![](/images/heroes/tigreal.webp)Тигрил47,2%](https://boostmlbb.ru/heroes/tigreal.html#build)
+-   [![](/images/heroes/franco.webp)Франко45,6%](https://boostmlbb.ru/heroes/franco.html#build)
 
 ## История
 

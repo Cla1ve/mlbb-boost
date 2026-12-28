@@ -1,6 +1,6 @@
 ---
 title: "Karina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 45.33% win rate, tier D."
+description: "Karina in Mobile Legends: ranked build, skill combos, how to play and who counters Karina. Assassin, 45.82% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/karina.html
 language: en
 ---
@@ -17,21 +17,21 @@ D
 
 Win rate
 
-45.3%
+45.8%
 
 Pick rate
 
-0.5%
+0.6%
 
 Ban rate
 
-4.9%
+5.1%
 
 Mythical Glory, 7 days
 
--   [**#104**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#28**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#25**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#96**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#24**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#21**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **49.0%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Karina[All counters](https://boostmlbb.ru/#draft)
 
@@ -337,15 +337,15 @@ We aim to increase Karina's Skill 1 usage frequency and improve the effectivenes
 
 ### Who Karina counters
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
 
 ### Best teammates for Karina
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/chip.webp)Chip+2.2%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/minsitthar.webp)Minsitthar+1.1%](https://boostmlbb.ru/en/heroes/minsitthar.html)
+-   [![](/images/heroes/chip.webp)Chip+2.5%](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/tigreal.webp)Tigreal+1.1%](https://boostmlbb.ru/en/heroes/tigreal.html)
+-   [![](/images/heroes/zetian.webp)Zetian+1.1%](https://boostmlbb.ru/en/heroes/zetian.html)
 -   [![](/images/heroes/claude.webp)Claude+1.1%](https://boostmlbb.ru/en/heroes/claude.html)
 
 ## Karina skins
@@ -414,7 +414,7 @@ Level "Dance of Death" first and take the ultimate whenever it is available. Str
 
 What is Karina’s win rate right now?
 
-45.33% at Mythical Glory over the last 7 days and 49.03% across all ranks over 30 days, as of 27 December 2026.
+45.82% at Mythical Glory over the last 7 days and 49.00% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Karina play?
 
@@ -422,11 +422,11 @@ Assassin, played in the jungle.
 
 Is Karina strong in the current meta?
 
-Tier D, #104 of 134 heroes and #25 among assassins. In weighted tournament drafts Karina is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.3% of matches (banned in 4.9%) and wins 45.3%.
+Tier D, #96 of 134 heroes and #21 among assassins. In weighted tournament drafts Karina is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.7% of matches (banned in 5.1%) and wins 45.8%.
 
 What is the best build for Karina?
 
-A full build: Arcane Boots, Starlium Scythe, Holy Crystal, Concentrated Energy, Divine Glaive and Queen's Wings, the Mage emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Sky Piercer, Starlium Scythe and Holy Crystal first win 55.88% of matches.
+A full build: Arcane Boots, Starlium Scythe, Holy Crystal, Concentrated Energy, Divine Glaive and Queen's Wings, the Mage emblem with Thrill, Weapons Master and Killing Spree and Retribution. Ranked players who build Sky Piercer, Starlium Scythe and Holy Crystal first win 55.77% of matches.
 
 When was Karina last changed?
 

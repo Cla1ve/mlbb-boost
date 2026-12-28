@@ -1,6 +1,6 @@
 ---
 title: "Harley MLBB guide: build, combos and counters | MLBB Boost"
-description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.69% win rate, tier B."
+description: "Harley in Mobile Legends: ranked build, skill combos, how to play and who counters Harley. Assassin and mage, 48.44% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/harley.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-48.7%
+48.4%
 
 Pick rate
 
@@ -72,8 +72,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
--   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 -   [![](/images/heroes/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+-   [![](/images/heroes/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -316,7 +316,7 @@ Enhanced his mobility and the controls of his Ultimate.
 
 ### Who counters Harley
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/joy.webp)Joy](https://boostmlbb.ru/en/heroes/joy.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)
 
 ### Who Harley counters
 
@@ -327,7 +327,7 @@ Enhanced his mobility and the controls of his Ultimate.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/zhask.webp)Zhask+2.6%](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/yve.webp)Yve+2.4%](https://boostmlbb.ru/en/heroes/yve.html)
+-   [![](/images/heroes/yve.webp)Yve+2.5%](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/lylia.webp)Lylia+2.4%](https://boostmlbb.ru/en/heroes/lylia.html)
 -   [![](/images/heroes/zetian.webp)Zetian+2.0%](https://boostmlbb.ru/en/heroes/zetian.html)
 
@@ -419,7 +419,7 @@ He told Lesley to step down, and then he hired some other aides.
 
 Who counters Harley in MLBB?
 
-Over the last 30 days the toughest opponents are Valir, Alice, Yve, Melissa and Joy.
+Over the last 30 days the toughest opponents are Valir, Alice, Yve, Joy and Melissa.
 
 How do you play Harley?
 
@@ -427,7 +427,7 @@ Level "Poker Trick" first and take the ultimate whenever it is available. Strong
 
 What is Harley’s win rate right now?
 
-48.69% at Mythical Glory over the last 7 days and 47.76% across all ranks over 30 days, as of 27 December 2026.
+48.44% at Mythical Glory over the last 7 days and 47.74% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Harley play?
 
@@ -435,11 +435,11 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #35 of 134 heroes and #8 among assassins. In weighted tournament drafts Harley is picked or banned in 23.7% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 48.7%.
+Tier B, #35 of 134 heroes and #8 among assassins. In weighted tournament drafts Harley is picked or banned in 22.8% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.1%) and wins 48.4%.
 
 What is the best build for Harley?
 
-A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Sky Piercer, Concentrated Energy and Brute Force Breastplate first win 43.26% of matches.
+A full build: Arcane Boots, Genius Wand, Lightning Truncheon, Holy Crystal, Divine Glaive and Blood Wings, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flameshot. Ranked players who build Genius Wand, Lightning Truncheon and Glowing Wand first win 48.03% of matches.
 
 When was Harley last changed?
 

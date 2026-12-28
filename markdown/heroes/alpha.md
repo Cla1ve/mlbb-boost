@@ -1,6 +1,6 @@
 ---
 title: "Альфа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 37,45% побед, тир D."
+description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 38,41% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alpha.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-37,5%
+38,4%
 
 Выбор
 
@@ -61,9 +61,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Альфу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Альфу
 
@@ -347,16 +347,16 @@ D
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/gatotkaca.webp)Гатоткача+2,2%](https://boostmlbb.ru/heroes/gatotkaca.html)
+-   [![](/images/heroes/gatotkaca.webp)Гатоткача+2,3%](https://boostmlbb.ru/heroes/gatotkaca.html)
 -   [![](/images/heroes/hilda.webp)Хильда+1,9%](https://boostmlbb.ru/heroes/hilda.html)
--   [![](/images/heroes/johnson.webp)Джонсон+1,7%](https://boostmlbb.ru/heroes/johnson.html)
--   [![](/images/heroes/atlas.webp)Атлас+1,7%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/atlas.webp)Атлас+1,8%](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/johnson.webp)Джонсон+1,8%](https://boostmlbb.ru/heroes/johnson.html)
 
 ## Скины Альфы
 
-[![](/images/skins/cards/alpha/revenant-of-roses.webp)Призрак розВысший · 2025](https://boostmlbb.ru/skins/alpha/revenant-of-roses.html)[![](/images/skins/cards/alpha/mecha-king-perseus.webp)Меха-король ПерсейИзысканный · 2024](https://boostmlbb.ru/skins/alpha/mecha-king-perseus.html)[![](/images/skins/cards/alpha/general-void.webp)Генерал ПустотаГрандиозный · 2023](https://boostmlbb.ru/skins/alpha/general-void.html)[![](/images/skins/cards/alpha/star-enforcer.webp)Звёздный стражИсключительный · 2023](https://boostmlbb.ru/skins/alpha/star-enforcer.html)[![](/images/skins/cards/alpha/crimson-warrior.webp)Багровый воинИсключительный · 2020](https://boostmlbb.ru/skins/alpha/crimson-warrior.html)[![](/images/skins/cards/alpha/sea-gladiator.webp)Морской гладиаторОбычный · 2018](https://boostmlbb.ru/skins/alpha/sea-gladiator.html)[![](/images/skins/cards/alpha/fierce-dragon.webp)Свирепый драконОбычный · 2017](https://boostmlbb.ru/skins/alpha/fierce-dragon.html)[![](/images/skins/cards/alpha/onimusha-commander.webp)Командир ОнимусяИзысканный · 2017](https://boostmlbb.ru/skins/alpha/onimusha-commander.html)[![](/images/skins/cards/alpha/edict-of-the-sands.webp)Эдикт песков](https://boostmlbb.ru/skins/alpha/edict-of-the-sands.html)
+[![](/images/skins/cards/alpha/revenant-of-roses.webp)Призрак розВысший · 2025](https://boostmlbb.ru/skins/alpha/revenant-of-roses.html)[![](/images/skins/cards/alpha/mecha-king-perseus.webp)Меха-король ПерсейИзысканный · 2024](https://boostmlbb.ru/skins/alpha/mecha-king-perseus.html)[![](/images/skins/cards/alpha/general-void.webp)Генерал ПустотаГрандиозный · 2023](https://boostmlbb.ru/skins/alpha/general-void.html)[![](/images/skins/cards/alpha/star-enforcer.webp)Звёздный стражИсключительный · 2023](https://boostmlbb.ru/skins/alpha/star-enforcer.html)[![](/images/skins/cards/alpha/crimson-warrior.webp)Багровый воинИсключительный · 2020](https://boostmlbb.ru/skins/alpha/crimson-warrior.html)[![](/images/skins/cards/alpha/sea-gladiator.webp)Морской гладиаторОбычный · 2018](https://boostmlbb.ru/skins/alpha/sea-gladiator.html)[![](/images/skins/cards/alpha/fierce-dragon.webp)Свирепый драконОбычный · 2017](https://boostmlbb.ru/skins/alpha/fierce-dragon.html)[![](/images/skins/cards/alpha/onimusha-commander.webp)Командир ОнимусяИзысканный · 2017](https://boostmlbb.ru/skins/alpha/onimusha-commander.html)
 
-[Все 9 скинов Альфы: цены и как получить](https://boostmlbb.ru/skins/alpha.html)
+[Все 8 скинов Альфы: цены и как получить](https://boostmlbb.ru/skins/alpha.html)
 
 ## История Альфы
 
@@ -432,7 +432,7 @@ D
 
 Какой процент побед у Альфы сейчас?
 
-37,45% в Мифической славе за последние 7 дней и 48,02% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+38,41% в Мифической славе за последние 7 дней и 47,96% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Альфы?
 
@@ -440,11 +440,11 @@ D
 
 Стоит ли брать Альфу в текущей мете?
 
-Тир D, 129-е место из 134 героев и 41-е среди бойцов. По взвешенной статистике турниров Альфу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,1% матчей (бан 0,0%) и выигрывает 37,5%.
+Тир D, 129-е место из 134 героев и 41-е среди бойцов. По взвешенной статистике турниров Альфу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,0%) и выигрывает 38,4%.
 
 Какая сборка на Альфу лучшая?
 
-Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Клинок отчаяния», «Пронзающий небеса» и «Золотой метеор»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Крылья королевы» выигрывают 53,15% матчей.
+Полная сборка: «Прочные сапоги», «Топор войны», «Крылья королевы», «Клинок отчаяния», «Пронзающий небеса» и «Золотой метеор»; эмблема бойца с талантами «Трепет», «Кровавое пиршество» и «Убийственный пир»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Топор войны», «Пронзающий небеса» и «Крылья королевы» выигрывают 52,55% матчей.
 
 Когда последний раз меняли Альфу?
 

@@ -107,7 +107,7 @@ language: ru
 
 215 ₽
 
-375 ₽
+370 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
@@ -127,7 +127,7 @@ language: ru
 
 160 ₽
 
-295 ₽
+290 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Слава
 

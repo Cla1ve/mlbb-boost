@@ -1,6 +1,6 @@
 ---
 title: "Gusion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 49.78% win rate, tier D."
+description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 49.36% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gusion.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.8%
+49.4%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#80**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#17**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#18**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#81**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#19**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#21**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -78,9 +78,9 @@ Mythical Glory, 7 days
 ### Best teammates for Gusion
 
 -   [![](/images/heroes/zhask.webp)Zhask+1.4%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/change.webp)Chang'e+1.3%](https://boostmlbb.ru/en/heroes/change.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+1.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ### More assassins on this lane
 
@@ -342,15 +342,15 @@ Gusion has not changed on the live server since November 4, 2025.
 Win rate gain with this hero on the team, 30 days.
 
 -   [![](/images/heroes/zhask.webp)Zhask+1.4%](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
 -   [![](/images/heroes/change.webp)Chang'e+1.3%](https://boostmlbb.ru/en/heroes/change.html)
 -   [![](/images/heroes/cyclops.webp)Cyclops+1.3%](https://boostmlbb.ru/en/heroes/cyclops.html)
--   [![](/images/heroes/johnson.webp)Johnson+1.3%](https://boostmlbb.ru/en/heroes/johnson.html)
 
 ## Gusion skins
 
-[![](/images/skins/cards/gusion/desert-spider.webp)Desert SpiderExceptional · 2024](https://boostmlbb.ru/en/skins/gusion/desert-spider.html)[![](/images/skins/cards/gusion/k.webp)K'Grand · 2024](https://boostmlbb.ru/en/skins/gusion/k.html)[![](/images/skins/cards/gusion/dimension-walker.webp)Dimension WalkerGrand · 2023](https://boostmlbb.ru/en/skins/gusion/dimension-walker.html)[![](/images/skins/cards/gusion/soul-revelation.webp)Soul RevelationDeluxe · 2023](https://boostmlbb.ru/en/skins/gusion/soul-revelation.html)[![](/images/skins/cards/gusion/cosmic-gleam.webp)Cosmic GleamSupreme · 2022](https://boostmlbb.ru/en/skins/gusion/cosmic-gleam.html)[![](/images/skins/cards/gusion/night-owl.webp)Night OwlExquisite · 2021](https://boostmlbb.ru/en/skins/gusion/night-owl.html)[![](/images/skins/cards/gusion/v-e-n-o-m-emperor-scorpion.webp)V.E.N.O.M. Emperor ScorpionDeluxe · 2019](https://boostmlbb.ru/en/skins/gusion/v-e-n-o-m-emperor-scorpion.html)[![](/images/skins/cards/gusion/dangerous-liaison.webp)Dangerous LiaisonExceptional · 2019](https://boostmlbb.ru/en/skins/gusion/dangerous-liaison.html)[![](/images/skins/cards/gusion/cyber-ops.webp)Cyber OpsExceptional · 2018](https://boostmlbb.ru/en/skins/gusion/cyber-ops.html)[![](/images/skins/cards/gusion/hairstylist.webp)Hairsty­listCommon · 2018](https://boostmlbb.ru/en/skins/gusion/hairstylist.html)[![](/images/skins/cards/gusion/moonlight-sonata.webp)Moonlight SonataCommon · 2018](https://boostmlbb.ru/en/skins/gusion/moonlight-sonata.html)[![](/images/skins/cards/gusion/minato-namikaze.webp)Minato Namikaze](https://boostmlbb.ru/en/skins/gusion/minato-namikaze.html)
+[![](/images/skins/cards/gusion/desert-spider.webp)Desert SpiderExceptional · 2024](https://boostmlbb.ru/en/skins/gusion/desert-spider.html)[![](/images/skins/cards/gusion/k.webp)K'Grand · 2024](https://boostmlbb.ru/en/skins/gusion/k.html)[![](/images/skins/cards/gusion/dimension-walker.webp)Dimension WalkerGrand · 2023](https://boostmlbb.ru/en/skins/gusion/dimension-walker.html)[![](/images/skins/cards/gusion/soul-revelation.webp)Soul RevelationDeluxe · 2023](https://boostmlbb.ru/en/skins/gusion/soul-revelation.html)[![](/images/skins/cards/gusion/cosmic-gleam.webp)Cosmic GleamSupreme · 2022](https://boostmlbb.ru/en/skins/gusion/cosmic-gleam.html)[![](/images/skins/cards/gusion/night-owl.webp)Night OwlExquisite · 2021](https://boostmlbb.ru/en/skins/gusion/night-owl.html)[![](/images/skins/cards/gusion/v-e-n-o-m-emperor-scorpion.webp)V.E.N.O.M. Emperor ScorpionDeluxe · 2019](https://boostmlbb.ru/en/skins/gusion/v-e-n-o-m-emperor-scorpion.html)[![](/images/skins/cards/gusion/dangerous-liaison.webp)Dangerous LiaisonExceptional · 2019](https://boostmlbb.ru/en/skins/gusion/dangerous-liaison.html)[![](/images/skins/cards/gusion/cyber-ops.webp)Cyber OpsExceptional · 2018](https://boostmlbb.ru/en/skins/gusion/cyber-ops.html)[![](/images/skins/cards/gusion/hairstylist.webp)Hairsty­listCommon · 2018](https://boostmlbb.ru/en/skins/gusion/hairstylist.html)[![](/images/skins/cards/gusion/moonlight-sonata.webp)Moonlight SonataCommon · 2018](https://boostmlbb.ru/en/skins/gusion/moonlight-sonata.html)
 
-[All 12 Gusion skins: prices and how to get them](https://boostmlbb.ru/en/skins/gusion.html)
+[All 11 Gusion skins: prices and how to get them](https://boostmlbb.ru/en/skins/gusion.html)
 
 ## Gusion story
 
@@ -418,7 +418,7 @@ Level "Shadowblade Slaughter" first and take the ultimate whenever it is availab
 
 What is Gusion’s win rate right now?
 
-49.78% at Mythical Glory over the last 7 days and 48.61% across all ranks over 30 days, as of 27 December 2026.
+49.36% at Mythical Glory over the last 7 days and 48.61% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Gusion play?
 
@@ -426,8 +426,8 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier D, #80 of 134 heroes and #18 among assassins. In weighted tournament drafts Gusion is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.8% of matches (banned in 0.8%) and wins 49.8%.
+Tier D, #81 of 134 heroes and #19 among assassins. In weighted tournament drafts Gusion is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.8% of matches (banned in 0.8%) and wins 49.4%.
 
 What is the best build for Gusion?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Sky Piercer and Holy Crystal first win 55.06% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Sky Piercer and Holy Crystal first win 55.16% of matches.

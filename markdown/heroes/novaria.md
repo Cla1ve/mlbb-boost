@@ -1,6 +1,6 @@
 ---
 title: "Новария MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 47,36% побед, тир C."
+description: "Новария, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Новарию. Маг, 47,49% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/novaria.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-47,4%
+47,5%
 
 Выбор
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№51**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№16**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№14**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№46**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№13**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№12**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **49,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -72,7 +72,7 @@ C
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 -   [![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
--   [![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -348,16 +348,16 @@ C
 
 ### Кто контрит Новарию
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)[![](/images/heroes/art/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### С кем Новария выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
 
--   [![](/images/heroes/cyclops.webp)Циклоп+2,0%](https://boostmlbb.ru/heroes/cyclops.html)
+-   [![](/images/heroes/cyclops.webp)Циклоп+2,1%](https://boostmlbb.ru/heroes/cyclops.html)
 -   [![](/images/heroes/harley.webp)Харли+1,2%](https://boostmlbb.ru/heroes/harley.html)
+-   [![](/images/heroes/akai.webp)Акай+1,0%](https://boostmlbb.ru/heroes/akai.html)
 -   [![](/images/heroes/baxia.webp)Баксий+1,0%](https://boostmlbb.ru/heroes/baxia.html)
--   [![](/images/heroes/jawhead.webp)Кусака+0,9%](https://boostmlbb.ru/heroes/jawhead.html)
 
 ## Скины Новарии
 
@@ -431,7 +431,7 @@ C
 
 Кто контрит Новарию в MLBB?
 
-За последние 30 дней Новарию чаще всего обыгрывают Дигги, Валир, Ханаби, Ло Йи и Бэйн.
+За последние 30 дней Новарию чаще всего обыгрывают Дигги, Валир, Ханаби, Ло Йи и Икс.Борг.
 
 Как играть за Новарию?
 
@@ -439,7 +439,7 @@ C
 
 Какой процент побед у Новарии сейчас?
 
-47,36% в Мифической славе за последние 7 дней и 48,95% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+47,49% в Мифической славе за последние 7 дней и 48,98% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
 
 Какая роль и линия у Новарии?
 
@@ -447,11 +447,11 @@ C
 
 Стоит ли брать Новарию в текущей мете?
 
-Тир C, 51-е место из 134 героев и 16-е среди магов. По взвешенной статистике турниров Новарию берут или банят в 10,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,9% матчей (бан 0,3%) и выигрывает 47,4%.
+Тир C, 46-е место из 134 героев и 13-е среди магов. По взвешенной статистике турниров Новарию берут или банят в 11,7% игр; в Мифической славе за 7 дней герой попадает в драфт 8,2% матчей (бан 0,3%) и выигрывает 47,5%.
 
 Какая сборка на Новарию лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Жезл молний», «Священный кристалл», «Пылающий жезл», «Фонарь желаний» и «Божественный меч»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 52,69% матчей.
+Полная сборка: «Сапоги заклинателя», «Жезл молний», «Священный кристалл», «Пылающий жезл», «Фонарь желаний» и «Божественный меч»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Жезл молний» и «Божественный меч» выигрывают 52,77% матчей.
 
 Когда последний раз меняли Новарию?
 

@@ -1,5 +1,5 @@
 ---
-title: "Baxia skins MLBB: all 6 skins, prices and how to get | MLBB Boost"
+title: "Baxia skins MLBB: all 5 skins, prices and how to get | MLBB Boost"
 description: "Every Baxia skin in Mobile Legends: Dauntless Shield, Black Tortoise, Ba-tender and more. Class, diamond price, release date and how to get each skin."
 canonical: https://boostmlbb.ru/en/skins/baxia.html
 language: en
@@ -15,7 +15,7 @@ language: en
 
 Skins
 
-6
+5
 
 In the shop
 
@@ -29,13 +29,13 @@ Latest
 
 ## All skins
 
-[![](/images/skins/cards/baxia/dauntless-shield.webp)Dauntless ShieldExceptional · 2024](https://boostmlbb.ru/en/skins/baxia/dauntless-shield.html)[![](/images/skins/cards/baxia/black-tortoise.webp)Black TortoiseCommon · 2023](https://boostmlbb.ru/en/skins/baxia/black-tortoise.html)[![](/images/skins/cards/baxia/ba-tender.webp)Ba-tenderExceptional · 2021](https://boostmlbb.ru/en/skins/baxia/ba-tender.html)[![](/images/skins/cards/baxia/badass-roller.webp)Badass RollerCommon · 2020](https://boostmlbb.ru/en/skins/baxia/badass-roller.html)[![](/images/skins/cards/baxia/wild-totem.webp)Wild TotemCommon · 2019](https://boostmlbb.ru/en/skins/baxia/wild-totem.html)[![](/images/skins/cards/baxia/aegis-of-honor.webp)Aegis of Honor](https://boostmlbb.ru/en/skins/baxia/aegis-of-honor.html)
+[![](/images/skins/cards/baxia/dauntless-shield.webp)Dauntless ShieldExceptional · 2024](https://boostmlbb.ru/en/skins/baxia/dauntless-shield.html)[![](/images/skins/cards/baxia/black-tortoise.webp)Black TortoiseCommon · 2023](https://boostmlbb.ru/en/skins/baxia/black-tortoise.html)[![](/images/skins/cards/baxia/ba-tender.webp)Ba-tenderExceptional · 2021](https://boostmlbb.ru/en/skins/baxia/ba-tender.html)[![](/images/skins/cards/baxia/badass-roller.webp)Badass RollerCommon · 2020](https://boostmlbb.ru/en/skins/baxia/badass-roller.html)[![](/images/skins/cards/baxia/wild-totem.webp)Wild TotemCommon · 2019](https://boostmlbb.ru/en/skins/baxia/wild-totem.html)
 
 ## Frequently asked questions
 
 How many skins does Baxia have?
 
-6 skins, the default look not counted. The newest is Dauntless Shield (18 November 2024).
+5 skins, the default look not counted. The newest is Dauntless Shield (18 November 2024).
 
 Which Baxia skins can you buy now?
 

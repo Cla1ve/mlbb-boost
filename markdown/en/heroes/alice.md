@@ -1,6 +1,6 @@
 ---
 title: "Alice MLBB guide: build, combos and counters | MLBB Boost"
-description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 48.67% win rate, tier A."
+description: "Alice in Mobile Legends: ranked build, skill combos, how to play and who counters Alice. Tank and mage, 49.10% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/alice.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-48.7%
+49.1%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-3.3%
+3.4%
 
 Mythical Glory, 7 days
 
--   [**#23**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#24**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#5**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#7**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#8**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#7**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **50.9%**![](/images/ranks/Epic.webp)Epic
-2.  **50.4%**![](/images/ranks/Legend.webp)Legend
-3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
+1.  **51.0%**![](/images/ranks/Epic.webp)Epic
+2.  **50.5%**![](/images/ranks/Legend.webp)Legend
+3.  **50.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/baxia.webp)Baxia](https://boostmlbb.ru/en/heroes/baxia.html)
+[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
 ## Alice build
 
@@ -351,10 +351,10 @@ New: Damage Dealt -6%
 
 Win rate gain with this hero on the team, 30 days.
 
+-   [![](/images/heroes/argus.webp)Argus+2.7%](https://boostmlbb.ru/en/heroes/argus.html)
+-   [![](/images/heroes/aldous.webp)Aldous+2.6%](https://boostmlbb.ru/en/heroes/aldous.html)
 -   [![](/images/heroes/cici.webp)Cici+2.6%](https://boostmlbb.ru/en/heroes/cici.html)
--   [![](/images/heroes/argus.webp)Argus+2.6%](https://boostmlbb.ru/en/heroes/argus.html)
--   [![](/images/heroes/aldous.webp)Aldous+2.5%](https://boostmlbb.ru/en/heroes/aldous.html)
--   [![](/images/heroes/benedetta.webp)Benedetta+2.5%](https://boostmlbb.ru/en/heroes/benedetta.html)
+-   [![](/images/heroes/benedetta.webp)Benedetta+2.6%](https://boostmlbb.ru/en/heroes/benedetta.html)
 
 ## Alice skins
 
@@ -422,7 +422,7 @@ Level "Doom Waltz" first and take the ultimate whenever it is available. Stronge
 
 What is Alice’s win rate right now?
 
-48.67% at Mythical Glory over the last 7 days and 50.32% across all ranks over 30 days, as of 27 December 2026.
+49.10% at Mythical Glory over the last 7 days and 50.34% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Alice play?
 
@@ -430,11 +430,11 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #23 of 134 heroes and #7 among tanks. In weighted tournament drafts Alice is picked or banned in 35.5% of them; at Mythical Glory over 7 days the hero is in the draft of 14.0% of matches (banned in 3.3%) and wins 48.7%.
+Tier A, #24 of 134 heroes and #7 among tanks. In weighted tournament drafts Alice is picked or banned in 33.6% of them; at Mythical Glory over 7 days the hero is in the draft of 14.0% of matches (banned in 3.4%) and wins 49.1%.
 
 What is the best build for Alice?
 
-A full build: Tough Boots, Clock of Destiny, Oracle, Glowing Wand, Concentrated Energy and Brute Force Breastplate, the Tank emblem with Vitality, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Clock of Destiny, Oracle and Concentrated Energy first win 56.58% of matches.
+A full build: Tough Boots, Clock of Destiny, Oracle, Glowing Wand, Concentrated Energy and Brute Force Breastplate, the Tank emblem with Vitality, Festival of Blood and Brave Smite and Vengeance. Ranked players who build Clock of Destiny, Oracle and Concentrated Energy first win 56.60% of matches.
 
 When was Alice last changed?
 

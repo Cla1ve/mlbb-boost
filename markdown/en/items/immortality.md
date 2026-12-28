@@ -43,8 +43,8 @@ Parts cost 1,220, assembly adds 900 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/chip.webp)Chip50.8%](https://boostmlbb.ru/en/heroes/chip.html#build)
--   [![](/images/heroes/x-borg.webp)X.Borg55.4%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
+-   [![](/images/heroes/chip.webp)Chip51.1%](https://boostmlbb.ru/en/heroes/chip.html#build)
+-   [![](/images/heroes/x-borg.webp)X.Borg54.9%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
 
 ## Story
 

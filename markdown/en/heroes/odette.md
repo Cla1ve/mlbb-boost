@@ -1,6 +1,6 @@
 ---
 title: "Odette MLBB guide: build, combos and counters | MLBB Boost"
-description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 55.19% win rate, tier D."
+description: "Odette in Mobile Legends: ranked build, skill combos, how to play and who counters Odette. Mage, 54.89% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/odette.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-55.2%
+54.9%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#76**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#78**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#21**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#19**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -325,10 +325,10 @@ As a Mage with short range and no mobility skill, we have increased her HP and M
 
 Win rate gain with this hero on the team, 30 days.
 
--   [![](/images/heroes/zhuxin.webp)Zhuxin+9.7%](https://boostmlbb.ru/en/heroes/zhuxin.html)
--   [![](/images/heroes/chip.webp)Chip+5.4%](https://boostmlbb.ru/en/heroes/chip.html)
--   [![](/images/heroes/mathilda.webp)Mathilda+2.5%](https://boostmlbb.ru/en/heroes/mathilda.html)
--   [![](/images/heroes/kaja.webp)Kaja+2.0%](https://boostmlbb.ru/en/heroes/kaja.html)
+-   [![](/images/heroes/zhuxin.webp)Zhuxin+9.5%](https://boostmlbb.ru/en/heroes/zhuxin.html)
+-   [![](/images/heroes/chip.webp)Chip+5.6%](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/mathilda.webp)Mathilda+2.8%](https://boostmlbb.ru/en/heroes/mathilda.html)
+-   [![](/images/heroes/kaja.webp)Kaja+2.2%](https://boostmlbb.ru/en/heroes/kaja.html)
 
 ## Odette skins
 
@@ -392,7 +392,7 @@ Level "Avian Authority" first and take the ultimate whenever it is available. Ev
 
 What is Odette’s win rate right now?
 
-55.19% at Mythical Glory over the last 7 days and 49.52% across all ranks over 30 days, as of 27 December 2026.
+54.89% at Mythical Glory over the last 7 days and 49.49% across all ranks over 30 days, as of 27 December 2026.
 
 What role and lane does Odette play?
 
@@ -400,11 +400,11 @@ Mage, played in the Mid Lane.
 
 Is Odette strong in the current meta?
 
-Tier D, #76 of 134 heroes and #21 among mages. In weighted tournament drafts Odette is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 0.3%) and wins 55.2%.
+Tier D, #78 of 134 heroes and #21 among mages. In weighted tournament drafts Odette is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.1% of matches (banned in 0.3%) and wins 54.9%.
 
 What is the best build for Odette?
 
-A full build: Arcane Boots, Genius Wand, Divine Glaive, Winter Crown, Holy Crystal and Wishing Lantern, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Divine Glaive and Winter Crown first win 50.82% of matches.
+A full build: Arcane Boots, Genius Wand, Divine Glaive, Winter Crown, Holy Crystal and Wishing Lantern, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Genius Wand, Divine Glaive and Winter Crown first win 50.66% of matches.
 
 When was Odette last changed?
 

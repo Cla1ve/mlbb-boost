@@ -48,7 +48,7 @@ Released
 
 ## PRIME series
 
-[![](/images/skins/cards/yu-zhong/cosmic-dragon.webp)Cosmic DragonYu Zhong · 2023](https://boostmlbb.ru/en/skins/yu-zhong/cosmic-dragon.html)[![](/images/skins/cards/beatrix/stellar-briliance.webp)Stellar BrilianceBeatrix · 2022](https://boostmlbb.ru/en/skins/beatrix/stellar-briliance.html)[![](/images/skins/cards/roger/fiend-hunter.webp)Fiend HunterRoger · 2021](https://boostmlbb.ru/en/skins/roger/fiend-hunter.html)[![](/images/skins/cards/granger/cosmic-finality.webp)Cosmic FinalityGranger](https://boostmlbb.ru/en/skins/granger/cosmic-finality.html)
+[![](/images/skins/cards/yu-zhong/cosmic-dragon.webp)Cosmic DragonYu Zhong · 2023](https://boostmlbb.ru/en/skins/yu-zhong/cosmic-dragon.html)[![](/images/skins/cards/beatrix/stellar-briliance.webp)Stellar BrilianceBeatrix · 2022](https://boostmlbb.ru/en/skins/beatrix/stellar-briliance.html)[![](/images/skins/cards/roger/fiend-hunter.webp)Fiend HunterRoger · 2021](https://boostmlbb.ru/en/skins/roger/fiend-hunter.html)
 
 ## Frequently asked questions
 
