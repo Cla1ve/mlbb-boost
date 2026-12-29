@@ -1,6 +1,6 @@
 ---
 title: "Кармилла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кармилла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кармиллу. Танк и поддержка, 47,99% побед, тир S."
+description: "Кармилла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кармиллу. Танк и поддержка, 48,06% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/carmilla.html
 language: ru
 ---
@@ -17,15 +17,15 @@ S
 
 Победы
 
-48,0%
+48,1%
 
 Выбор
 
-1,6%
+1,5%
 
 Баны
 
-41,2%
+41,4%
 
 Мифическая слава, 7 дней
 
@@ -60,10 +60,10 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **54,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **54,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **52,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Кармиллу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ## Сборка на Кармиллу
 
@@ -389,15 +389,15 @@ S
 
 Какой процент побед у Кармиллы сейчас?
 
-47,99% в Мифической славе за последние 7 дней и 52,98% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+48,06% в Мифической славе за последние 7 дней и 52,99% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Кармиллы?
 
-Танк и поддержка, играет в роуме. В турнирах героя ставят ещё и на линии опыта (32%) — доля от всех выходов героя за 60 дней.
+Танк и поддержка, играет в роуме. В турнирах героя ставят ещё и на линии опыта (34%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Кармиллу в текущей мете?
 
-Тир S, 9-е место из 134 героев и 3-е среди танков. По взвешенной статистике турниров Кармиллу берут или банят в 61,3% игр; в Мифической славе за 7 дней герой попадает в драфт 56,8% матчей (бан 41,2%) и выигрывает 48,0%.
+Тир S, 9-е место из 134 героев и 3-е среди танков. По взвешенной статистике турниров Кармиллу берут или банят в 60,4% игр; в Мифической славе за 7 дней герой попадает в драфт 56,8% матчей (бан 41,4%) и выигрывает 48,1%.
 
 Какая сборка на Кармиллу лучшая?
 

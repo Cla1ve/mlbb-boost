@@ -76,7 +76,7 @@ Party
 
 215 ₽
 
-370 ₽
+365 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=standard)
 
@@ -94,11 +94,11 @@ From Legend V it is 25 stars to Mythic. Prices for them and for stars after plac
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-V
+М
 
 Booster
 
-VenomSkie.
+Мутант990
 
 Verified booster
 
@@ -106,19 +106,19 @@ Verified booster
 
 Client rating
 
-Standard
+Role
 
-Start![](/images/ranks/Mythic.webp)Мифик, 11⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 4⭐
 
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
+Target![](/images/ranks/Mythic.webp)Мифик, 12⭐
 
-Беру уже 2 раз буст. Все быстро и качественно! Спасибо
+буст отличный, бустер учёл все пожелания и выполнил их на высшем уровне. спасибо ему большое
 
-Time1д 3ч 38м после оплаты
+Time1ч 48м после оплаты
 
-27 December 2026
+29 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2518)
+[Open review](https://t.me/Cla1ve_boost/2526)
 
 H
 
@@ -194,7 +194,7 @@ Up to 10 Mythic stars — five wins.
 
 How much is a placement boost?
 
-It is priced per win: 165 ₽ for an account boost and 370 ₽ in a party. The calculator shows the total for the matches you have played.
+It is priced per win: 165 ₽ for an account boost and 365 ₽ in a party. The calculator shows the total for the matches you have played.
 
 Related
 

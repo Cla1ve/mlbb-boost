@@ -1,6 +1,6 @@
 ---
 title: "Freya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 57.38% win rate, tier S."
+description: "Freya in Mobile Legends: ranked build, skill combos, how to play and who counters Freya. Fighter, 57.21% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/freya.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-57.4%
+57.2%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-48.3%
+45.5%
 
 Mythical Glory, 7 days
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **47.5%**![](/images/ranks/Epic.webp)Epic
-2.  **50.0%**![](/images/ranks/Legend.webp)Legend
-3.  **50.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.7%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **52.9%**![](/images/ranks/Mythical_Glory.webp)Glory
+2.  **49.9%**![](/images/ranks/Legend.webp)Legend
+3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **53.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Freya[All counters](https://boostmlbb.ru/#draft)
 
@@ -472,15 +472,15 @@ Level "Valkyrie Slash" first and take the ultimate whenever it is available. Str
 
 What is Freya’s win rate right now?
 
-57.38% at Mythical Glory over the last 7 days and 50.73% across all ranks over 30 days, as of 27 December 2026.
+57.21% at Mythical Glory over the last 7 days and 50.68% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Freya play?
 
-Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (40%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (41%) of the hero's picks over 60 days.
 
 Is Freya strong in the current meta?
 
-Tier S, #1 of 134 heroes and #1 among fighters. In weighted tournament drafts Freya is picked or banned in 99.5% of them; at Mythical Glory over 7 days the hero is in the draft of 63.3% of matches (banned in 48.3%) and wins 57.4%.
+Tier S, #1 of 134 heroes and #1 among fighters. In weighted tournament drafts Freya is picked or banned in 99.6% of them; at Mythical Glory over 7 days the hero is in the draft of 60.1% of matches (banned in 45.5%) and wins 57.2%.
 
 What is the best build for Freya?
 

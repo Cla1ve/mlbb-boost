@@ -47,8 +47,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/melissa.webp)Melissa63.0%](https://boostmlbb.ru/en/heroes/melissa.html#build)
 -   [![](/images/heroes/argus.webp)Argus63.7%](https://boostmlbb.ru/en/heroes/argus.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa56.0%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/miya.webp)Miya56.0%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/natan.webp)Natan55.9%](https://boostmlbb.ru/en/heroes/natan.html#build)
+-   [![](/images/heroes/miya.webp)Miya56.0%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/irithel.webp)Irithel58.3%](https://boostmlbb.ru/en/heroes/irithel.html#build)
 -   [![](/images/heroes/roger.webp)Roger55.7%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/wanwan.webp)Wanwan54.5%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
@@ -81,4 +81,4 @@ What does Windtalker give?
 
 Which heroes build Windtalker?
 
-It is in the popular ranked builds of 12 heroes, among them Melissa, Argus, Popol and Kupa, Miya, Natan and Irithel.
+It is in the popular ranked builds of 12 heroes, among them Melissa, Argus, Popol and Kupa, Natan, Miya and Irithel.

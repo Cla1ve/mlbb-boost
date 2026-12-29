@@ -1,6 +1,6 @@
 ---
 title: "Ханзо MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 44,80% побед, тир D."
+description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 44,63% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hanzo.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,8%
+44,6%
 
 Выбор
 
@@ -25,7 +25,7 @@ D
 
 Баны
 
-0,4%
+0,5%
 
 Мифическая слава, 7 дней
 
@@ -63,7 +63,7 @@ D
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ханзо[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,7 +72,7 @@ D
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
--   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+-   [![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -381,11 +381,11 @@ D
 
 ### Кто контрит Ханзо
 
-[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
+[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 ### Кого контрит Ханзо
 
-[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 ### С кем Ханзо выигрывает чаще
 
@@ -456,7 +456,7 @@ D
 
 Кто контрит Ханзо в MLBB?
 
-За последние 30 дней Ханзо чаще всего обыгрывают Дигги, Иксия, Франко, Бальмонд и Атлас.
+За последние 30 дней Ханзо чаще всего обыгрывают Дигги, Иксия, Франко, Бальмонд и Бэйн.
 
 Как играть за Ханзо?
 
@@ -464,7 +464,7 @@ D
 
 Какой процент побед у Ханзо сейчас?
 
-44,80% в Мифической славе за последние 7 дней и 49,72% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+44,63% в Мифической славе за последние 7 дней и 49,72% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Ханзо?
 
@@ -472,7 +472,7 @@ D
 
 Стоит ли брать Ханзо в текущей мете?
 
-Тир D, 124-е место из 134 героев и 27-е среди убийц. По взвешенной статистике турниров Ханзо берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,4%) и выигрывает 44,8%.
+Тир D, 124-е место из 134 героев и 27-е среди убийц. По взвешенной статистике турниров Ханзо берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,5%) и выигрывает 44,6%.
 
 Какая сборка на Ханзо лучшая?
 

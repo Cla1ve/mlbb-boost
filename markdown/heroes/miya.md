@@ -1,6 +1,6 @@
 ---
 title: "Мия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 47,02% побед, тир D."
+description: "Мия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мию. Стрелок, 47,35% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/miya.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,0%
+47,4%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№91**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№17**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -69,8 +69,8 @@ D
 
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)
--   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 -   [![](/images/heroes/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)
+-   [![](/images/heroes/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -369,7 +369,7 @@ D
 
 ### Кто контрит Мию
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Иритель](https://boostmlbb.ru/heroes/irithel.html)[![](/images/heroes/art/kalea.webp)Калеа](https://boostmlbb.ru/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Кого контрит Мия
 
@@ -462,7 +462,7 @@ D
 
 Кто контрит Мию в MLBB?
 
-За последние 30 дней Мию чаще всего обыгрывают Сабер, Иритель, Москов, Калеа и Харит.
+За последние 30 дней Мию чаще всего обыгрывают Сабер, Иритель, Калеа, Москов и Харит.
 
 Как играть за Мию?
 
@@ -470,7 +470,7 @@ D
 
 Какой процент побед у Мии сейчас?
 
-47,02% в Мифической славе за последние 7 дней и 49,02% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+47,35% в Мифической славе за последние 7 дней и 48,99% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Мии?
 
@@ -478,7 +478,7 @@ D
 
 Стоит ли брать Мию в текущей мете?
 
-Тир D, 91-е место из 134 героев и 16-е среди стрелков. По взвешенной статистике турниров Мию берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,3% матчей (бан 0,2%) и выигрывает 47,0%.
+Тир D, 91-е место из 134 героев и 17-е среди стрелков. По взвешенной статистике турниров Мию берут или банят в 0,2% игр; в Мифической славе за 7 дней герой попадает в драфт 5,5% матчей (бан 0,2%) и выигрывает 47,4%.
 
 Какая сборка на Мию лучшая?
 

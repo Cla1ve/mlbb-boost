@@ -1,6 +1,6 @@
 ---
 title: "Аулус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 54,17% побед, тир S."
+description: "Аулус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аулуса. Боец, 54,39% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/aulus.html
 language: ru
 ---
@@ -17,11 +17,11 @@ S
 
 Победы
 
-54,2%
+54,4%
 
 Выбор
 
-0,9%
+0,8%
 
 Баны
 
@@ -63,7 +63,7 @@ S
 1.  **52,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,2%**![](/images/ranks/Legend.webp)Легенда
 3.  **53,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **53,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Аулуса[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ S
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
--   [![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -437,7 +437,7 @@ S
 
 ### Кто контрит Аулуса
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
 
 ### С кем Аулус выигрывает чаще
 
@@ -500,7 +500,7 @@ S
 
 Кто контрит Аулуса в MLBB?
 
-За последние 30 дней Аулуса чаще всего обыгрывают Глу, Минситтар, Наталья, Руби и Сабер.
+За последние 30 дней Аулуса чаще всего обыгрывают Глу, Минситтар, Наталья, Сабер и Руби.
 
 Как играть за Аулуса?
 
@@ -508,7 +508,7 @@ S
 
 Какой процент побед у Аулуса сейчас?
 
-54,17% в Мифической славе за последние 7 дней и 53,26% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+54,39% в Мифической славе за последние 7 дней и 53,26% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Аулуса?
 
@@ -516,7 +516,7 @@ S
 
 Стоит ли брать Аулуса в текущей мете?
 
-Тир S, 6-е место из 134 героев и 3-е среди бойцов. По взвешенной статистике турниров Аулуса берут или банят в 84,1% игр; в Мифической славе за 7 дней герой попадает в драфт 13,4% матчей (бан 4,5%) и выигрывает 54,2%.
+Тир S, 6-е место из 134 героев и 3-е среди бойцов. По взвешенной статистике турниров Аулуса берут или банят в 85,2% игр; в Мифической славе за 7 дней герой попадает в драфт 13,0% матчей (бан 4,5%) и выигрывает 54,4%.
 
 Какая сборка на Аулуса лучшая?
 

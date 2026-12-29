@@ -1,6 +1,6 @@
 ---
 title: "Wanwan MLBB guide: build, combos and counters | MLBB Boost"
-description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 44.10% win rate, tier D."
+description: "Wanwan in Mobile Legends: ranked build, skill combos, how to play and who counters Wanwan. Marksman, 44.08% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/wanwan.html
 language: en
 ---
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#118**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#21**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#122**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#22**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **49.7%**![](/images/ranks/Legend.webp)Legend
-3.  **47.8%**![](/images/ranks/Mythic.webp)Mythic
+2.  **49.8%**![](/images/ranks/Legend.webp)Legend
+3.  **48.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **46.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **46.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Wanwan[All counters](https://boostmlbb.ru/#draft)
 
@@ -350,7 +350,7 @@ Level "Swallow’s Path" first and take the ultimate whenever it is available. S
 
 What is Wanwan’s win rate right now?
 
-44.10% at Mythical Glory over the last 7 days and 49.12% across all ranks over 30 days, as of 27 December 2026.
+44.08% at Mythical Glory over the last 7 days and 49.21% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Wanwan play?
 
@@ -358,7 +358,7 @@ Marksman, played in the Gold Lane.
 
 Is Wanwan strong in the current meta?
 
-Tier D, #118 of 134 heroes and #21 among marksmen. In weighted tournament drafts Wanwan is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.9% of matches (banned in 0.1%) and wins 44.1%.
+Tier D, #122 of 134 heroes and #22 among marksmen. In weighted tournament drafts Wanwan is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.1%) and wins 44.1%.
 
 What is the best build for Wanwan?
 

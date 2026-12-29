@@ -1,6 +1,6 @@
 ---
 title: "Люнокс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 52,24% побед, тир A."
+description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 52,29% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/lunox.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-52,2%
+52,3%
 
 Выбор
 
@@ -368,7 +368,7 @@ A
 
 ### Кого контрит Люнокс
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
 
 ### С кем Люнокс выигрывает чаще
 
@@ -413,15 +413,15 @@ A
 
 Какой процент побед у Люнокс сейчас?
 
-52,24% в Мифической славе за последние 7 дней и 52,13% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+52,29% в Мифической славе за последние 7 дней и 52,14% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Люнокс?
 
-Маг, играет на средней линии. В турнирах героя ставят ещё и в лесу (45%) — доля от всех выходов героя за 60 дней.
+Маг, играет на средней линии. В турнирах героя ставят ещё и в лесу (42%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Люнокс в текущей мете?
 
-Тир A, 22-е место из 134 героев и 6-е среди магов. По взвешенной статистике турниров Люнокс берут или банят в 32,5% игр; в Мифической славе за 7 дней герой попадает в драфт 20,3% матчей (бан 3,4%) и выигрывает 52,2%.
+Тир A, 22-е место из 134 героев и 6-е среди магов. По взвешенной статистике турниров Люнокс берут или банят в 35,3% игр; в Мифической славе за 7 дней герой попадает в драфт 20,0% матчей (бан 3,4%) и выигрывает 52,3%.
 
 Какая сборка на Люнокс лучшая?
 

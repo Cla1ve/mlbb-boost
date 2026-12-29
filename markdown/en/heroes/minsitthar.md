@@ -1,6 +1,6 @@
 ---
 title: "Minsitthar MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 48.45% win rate, tier D."
+description: "Minsitthar in Mobile Legends: ranked build, skill combos, how to play and who counters Minsitthar. Fighter, 48.97% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/minsitthar.html
 language: en
 ---
@@ -17,20 +17,20 @@ D
 
 Win rate
 
-48.5%
+49.0%
 
 Pick rate
 
-0.5%
+0.6%
 
 Ban rate
 
-1.7%
+1.8%
 
 Mythical Glory, 7 days
 
 -   [**#84**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#24**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#23**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -439,7 +439,7 @@ Level "Shield Assault" first and take the ultimate whenever it is available. Str
 
 What is Minsitthar’s win rate right now?
 
-48.45% at Mythical Glory over the last 7 days and 53.10% across all ranks over 30 days, as of 27 December 2026.
+48.97% at Mythical Glory over the last 7 days and 53.13% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Minsitthar play?
 
@@ -447,7 +447,7 @@ Fighter, played in the EXP Lane.
 
 Is Minsitthar strong in the current meta?
 
-Tier D, #84 of 134 heroes and #24 among fighters. In weighted tournament drafts Minsitthar is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 1.7%) and wins 48.5%.
+Tier D, #84 of 134 heroes and #23 among fighters. In weighted tournament drafts Minsitthar is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 1.8%) and wins 49.0%.
 
 What is the best build for Minsitthar?
 

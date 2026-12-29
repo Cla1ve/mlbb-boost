@@ -1,6 +1,6 @@
 ---
 title: "Hilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 40.24% win rate, tier D."
+description: "Hilda in Mobile Legends: ranked build, skill combos, how to play and who counters Hilda. Tank and fighter, 40.53% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/hilda.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-40.2%
+40.5%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#92**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#19**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#25**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#86**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#25**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#17**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#23**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.5%**![](/images/ranks/Epic.webp)Epic
-2.  **49.6%**![](/images/ranks/Legend.webp)Legend
-3.  **52.7%**![](/images/ranks/Mythic.webp)Mythic
+2.  **49.5%**![](/images/ranks/Legend.webp)Legend
+3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -429,7 +429,7 @@ Level "Art of Hunting" first and take the ultimate whenever it is available. Str
 
 What is Hilda’s win rate right now?
 
-40.24% at Mythical Glory over the last 7 days and 50.47% across all ranks over 30 days, as of 27 December 2026.
+40.53% at Mythical Glory over the last 7 days and 50.43% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Hilda play?
 
@@ -437,7 +437,7 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Hilda strong in the current meta?
 
-Tier D, #92 of 134 heroes and #19 among tanks. In weighted tournament drafts Hilda is picked or banned in 1.8% of them; at Mythical Glory over 7 days the hero is in the draft of 1.0% of matches (banned in 0.2%) and wins 40.2%.
+Tier D, #86 of 134 heroes and #17 among tanks. In weighted tournament drafts Hilda is picked or banned in 2.3% of them; at Mythical Glory over 7 days the hero is in the draft of 1.1% of matches (banned in 0.2%) and wins 40.5%.
 
 What is the best build for Hilda?
 

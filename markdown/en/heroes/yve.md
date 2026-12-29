@@ -1,6 +1,6 @@
 ---
 title: "Yve MLBB guide: build, combos and counters | MLBB Boost"
-description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 52.80% win rate, tier C."
+description: "Yve in Mobile Legends: ranked build, skill combos, how to play and who counters Yve. Mage, 52.58% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/yve.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-52.8%
+52.6%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#53**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#16**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#14**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#15**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **51.2%**![](/images/ranks/Epic.webp)Epic
-2.  **52.5%**![](/images/ranks/Legend.webp)Legend
-3.  **51.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **52.4%**![](/images/ranks/Legend.webp)Legend
+3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Yve[All counters](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 -   [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
--   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 -   [![](/images/heroes/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+-   [![](/images/heroes/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -309,7 +309,7 @@ To align with the adjustments to Mage attributes, we have reduced the Slow Effec
 
 ### Who counters Yve
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)
 
 ### Who Yve counters
 
@@ -374,7 +374,7 @@ She knows that she and her destined nemesis will fight their final battle here.
 
 Who counters Yve in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Alice, X.Borg, Phoveus and Barats.
+Over the last 30 days the toughest opponents are Lolita, Alice, X.Borg, Barats and Phoveus.
 
 How do you play Yve?
 
@@ -382,7 +382,7 @@ Level "Void Blast" first and take the ultimate whenever it is available. Stronge
 
 What is Yve’s win rate right now?
 
-52.80% at Mythical Glory over the last 7 days and 51.51% across all ranks over 30 days, as of 27 December 2026.
+52.58% at Mythical Glory over the last 7 days and 51.53% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Yve play?
 
@@ -390,7 +390,7 @@ Mage, played in the Mid Lane.
 
 Is Yve strong in the current meta?
 
-Tier C, #53 of 134 heroes and #16 among mages. In weighted tournament drafts Yve is picked or banned in 12.8% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.0%) and wins 52.8%.
+Tier C, #55 of 134 heroes and #17 among mages. In weighted tournament drafts Yve is picked or banned in 12.1% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.0%) and wins 52.6%.
 
 What is the best build for Yve?
 

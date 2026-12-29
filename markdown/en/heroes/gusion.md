@@ -1,6 +1,6 @@
 ---
 title: "Gusion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 49.36% win rate, tier D."
+description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 49.04% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gusion.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.4%
+49.0%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#81**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#18**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#19**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#21**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#78**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#18**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#19**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -64,15 +64,15 @@ Mythical Glory, 7 days
 1.  **48.7%**![](/images/ranks/Epic.webp)Epic
 2.  **48.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Gusion[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)
 -   [![](/images/heroes/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)
--   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
+-   [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Best teammates for Gusion
@@ -331,7 +331,7 @@ Gusion has not changed on the live server since November 4, 2025.
 
 ### Who counters Gusion
 
-[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/aamon.webp)Aamon](https://boostmlbb.ru/en/heroes/aamon.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 
 ### Who Gusion counters
 
@@ -410,7 +410,7 @@ Aamon thought to himself as he watched Gusion walk away: "What I can do is to gi
 
 Who counters Gusion in MLBB?
 
-Over the last 30 days the toughest opponents are Aamon, Valir, Yve, Natalia and X.Borg.
+Over the last 30 days the toughest opponents are Aamon, Valir, Natalia, Yve and X.Borg.
 
 How do you play Gusion?
 
@@ -418,7 +418,7 @@ Level "Shadowblade Slaughter" first and take the ultimate whenever it is availab
 
 What is Gusion’s win rate right now?
 
-49.36% at Mythical Glory over the last 7 days and 48.61% across all ranks over 30 days, as of 27 December 2026.
+49.04% at Mythical Glory over the last 7 days and 48.60% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Gusion play?
 
@@ -426,7 +426,7 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier D, #81 of 134 heroes and #19 among assassins. In weighted tournament drafts Gusion is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.8% of matches (banned in 0.8%) and wins 49.4%.
+Tier D, #78 of 134 heroes and #18 among assassins. In weighted tournament drafts Gusion is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.9% of matches (banned in 0.8%) and wins 49.0%.
 
 What is the best build for Gusion?
 

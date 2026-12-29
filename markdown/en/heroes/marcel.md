@@ -1,6 +1,6 @@
 ---
 title: "Marcel MLBB guide: build, combos and counters | MLBB Boost"
-description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 49.20% win rate, tier S."
+description: "Marcel in Mobile Legends: ranked build, skill combos, how to play and who counters Marcel. Support, 49.79% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/marcel.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-49.2%
+49.8%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-83.0%
+83.4%
 
 Mythical Glory, 7 days
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **58.6%**![](/images/ranks/Epic.webp)Epic
-2.  **58.9%**![](/images/ranks/Legend.webp)Legend
-3.  **56.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **57.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **58.5%**![](/images/ranks/Epic.webp)Epic
+2.  **58.8%**![](/images/ranks/Legend.webp)Legend
+3.  **56.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **57.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Marcel[All counters](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
--   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+-   [![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -369,7 +369,7 @@ Marcel & Clemar, two souls in one body. The perfect coordination between the pho
 
 ### Who counters Marcel
 
-[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/akai.webp)Akai](https://boostmlbb.ru/en/heroes/akai.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
 ### Who Marcel counters
 
@@ -478,7 +478,7 @@ Now, he stands with Clemar, Looking through the view finder, ready to step forwa
 
 Who counters Marcel in MLBB?
 
-Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Belerick and Chip.
+Over the last 30 days the toughest opponents are Atlas, Sun, Akai, Belerick and Kadita.
 
 How do you play Marcel?
 
@@ -486,7 +486,7 @@ Level "Framed Moment" first and take the ultimate whenever it is available. Stro
 
 What is Marcel’s win rate right now?
 
-49.20% at Mythical Glory over the last 7 days and 57.72% across all ranks over 30 days, as of 27 December 2026.
+49.79% at Mythical Glory over the last 7 days and 57.69% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Marcel play?
 
@@ -494,7 +494,7 @@ Support, played on roam.
 
 Is Marcel strong in the current meta?
 
-Tier S, #2 of 134 heroes and #1 among supports. In weighted tournament drafts Marcel is picked or banned in 95.4% of them; at Mythical Glory over 7 days the hero is in the draft of 87.1% of matches (banned in 83.0%) and wins 49.2%.
+Tier S, #2 of 134 heroes and #1 among supports. In weighted tournament drafts Marcel is picked or banned in 96.0% of them; at Mythical Glory over 7 days the hero is in the draft of 87.4% of matches (banned in 83.4%) and wins 49.8%.
 
 What is the best build for Marcel?
 

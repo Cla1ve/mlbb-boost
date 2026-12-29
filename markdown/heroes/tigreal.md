@@ -1,6 +1,6 @@
 ---
 title: "Тигрил MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тигрил, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тигрила. Танк, 43,87% побед, тир D."
+description: "Тигрил, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тигрила. Танк, 43,50% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/tigreal.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-43,9%
+43,5%
 
 Выбор
 
-0,6%
+0,7%
 
 Баны
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№112**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№23**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№32**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№118**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№24**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№34**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **46,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **44,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **44,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **45,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **44,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **44,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **45,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Тигрила[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,7 +79,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Сборка на Тигрила
 
@@ -369,7 +369,7 @@ D
 
 Какой процент побед у Тигрила сейчас?
 
-43,87% в Мифической славе за последние 7 дней и 45,12% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+43,50% в Мифической славе за последние 7 дней и 45,08% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Тигрила?
 
@@ -377,7 +377,7 @@ D
 
 Стоит ли брать Тигрила в текущей мете?
 
-Тир D, 112-е место из 134 героев и 23-е среди танков. По взвешенной статистике турниров Тигрила берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 7,0% матчей (бан 0,8%) и выигрывает 43,9%.
+Тир D, 118-е место из 134 героев и 24-е среди танков. По взвешенной статистике турниров Тигрила берут или банят в 2,8% игр; в Мифической славе за 7 дней герой попадает в драфт 7,3% матчей (бан 0,8%) и выигрывает 43,5%.
 
 Какая сборка на Тигрила лучшая?
 

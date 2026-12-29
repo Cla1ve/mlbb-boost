@@ -1,6 +1,6 @@
 ---
 title: "Атлас MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 52,12% побед, тир S."
+description: "Атлас, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Атласа. Танк, 51,66% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/atlas.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-52,1%
+51,7%
 
 Выбор
 
@@ -25,7 +25,7 @@ S
 
 Баны
 
-6,1%
+5,7%
 
 Мифическая слава, 7 дней
 
@@ -62,8 +62,8 @@ S
 
 1.  **53,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Атласа[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ S
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 
 ## Сборка на Атласа
 
@@ -389,7 +389,7 @@ S
 
 ### Кого контрит Атлас
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 
 ### С кем Атлас выигрывает чаще
 
@@ -444,7 +444,7 @@ S
 
 Какой процент побед у Атласа сейчас?
 
-52,12% в Мифической славе за последние 7 дней и 50,62% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+51,66% в Мифической славе за последние 7 дней и 50,64% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Атласа?
 
@@ -452,7 +452,7 @@ S
 
 Стоит ли брать Атласа в текущей мете?
 
-Тир S, 11-е место из 134 героев и 4-е среди танков. По взвешенной статистике турниров Атласа берут или банят в 72,6% игр; в Мифической славе за 7 дней герой попадает в драфт 14,0% матчей (бан 6,1%) и выигрывает 52,1%.
+Тир S, 11-е место из 134 героев и 4-е среди танков. По взвешенной статистике турниров Атласа берут или банят в 69,9% игр; в Мифической славе за 7 дней герой попадает в драфт 13,3% матчей (бан 5,7%) и выигрывает 51,7%.
 
 Какая сборка на Атласа лучшая?
 

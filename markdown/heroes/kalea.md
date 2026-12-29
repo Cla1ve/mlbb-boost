@@ -1,6 +1,6 @@
 ---
 title: "Калеа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 57,20% побед, тир S."
+description: "Калеа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Калеа. Боец и поддержка, 56,91% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/kalea.html
 language: ru
 ---
@@ -17,15 +17,15 @@ S
 
 Победы
 
-57,2%
+56,9%
 
 Выбор
 
-1,2%
+1,1%
 
 Баны
 
-43,5%
+42,0%
 
 Мифическая слава, 7 дней
 
@@ -60,11 +60,11 @@ S
 
 ### Победы по рангам, 30 дней
 
-1.  **49,9%**![](/images/ranks/Epic.webp)Эпик
+1.  **49,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
 3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+4.  **50,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Калеа[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -72,7 +72,7 @@ S
 -   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+-   [![](/images/heroes/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -378,7 +378,7 @@ S
 
 ### Кто контрит Калеа
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)
 
 ### Кого контрит Калеа
 
@@ -459,7 +459,7 @@ S
 
 Кто контрит Калеа в MLBB?
 
-За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Хуфра, Матильда и Валентина.
+За последние 30 дней Калеа чаще всего обыгрывают Фанни, Ив, Хуфра, Матильда и Хирара.
 
 Как играть за Калеа?
 
@@ -467,7 +467,7 @@ S
 
 Какой процент побед у Калеа сейчас?
 
-57,20% в Мифической славе за последние 7 дней и 51,45% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+56,91% в Мифической славе за последние 7 дней и 51,42% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Калеа?
 
@@ -475,7 +475,7 @@ S
 
 Стоит ли брать Калеа в текущей мете?
 
-Тир S, 3-е место из 134 героев и 2-е среди бойцов. По взвешенной статистике турниров Калеа берут или банят в 100,0% игр; в Мифической славе за 7 дней герой попадает в драфт 55,1% матчей (бан 43,5%) и выигрывает 57,2%.
+Тир S, 3-е место из 134 героев и 2-е среди бойцов. По взвешенной статистике турниров Калеа берут или банят в 99,3% игр; в Мифической славе за 7 дней герой попадает в драфт 53,0% матчей (бан 42,0%) и выигрывает 56,9%.
 
 Какая сборка на Калеа лучшая?
 

@@ -51,8 +51,8 @@ Hunter Strike
 -   [![](/images/heroes/clint.webp)Клинт52,2%](https://boostmlbb.ru/heroes/clint.html#build)
 -   [![](/images/heroes/suyou.webp)Су Ё54,6%](https://boostmlbb.ru/heroes/suyou.html#build)
 -   [![](/images/heroes/paquito.webp)Пакито55,8%](https://boostmlbb.ru/heroes/paquito.html#build)
--   [![](/images/heroes/nolan.webp)Нолан50,9%](https://boostmlbb.ru/heroes/nolan.html#build)
 -   [![](/images/heroes/yu-zhong.webp)Чонг61,6%](https://boostmlbb.ru/heroes/yu-zhong.html#build)
+-   [![](/images/heroes/nolan.webp)Нолан50,9%](https://boostmlbb.ru/heroes/nolan.html#build)
 -   [![](/images/heroes/saber.webp)Сабер59,7%](https://boostmlbb.ru/heroes/saber.html#build)
 -   [![](/images/heroes/granger.webp)Грейнджер47,2%](https://boostmlbb.ru/heroes/granger.html#build)
 -   [![](/images/heroes/arlott.webp)Арлотт51,7%](https://boostmlbb.ru/heroes/arlott.html#build)
@@ -95,4 +95,4 @@ Hunter Strike
 
 Каким героям собирать предмет «Удар охотника»?
 
-Предмет есть в популярных сборках 24 героев в рейтинге, среди них Хирара, Лукас, Клинт, Су Ё, Пакито и Нолан.
+Предмет есть в популярных сборках 24 героев в рейтинге, среди них Хирара, Лукас, Клинт, Су Ё, Пакито и Чонг.

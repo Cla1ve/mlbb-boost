@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 46.03% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 45.97% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 1.  **49.7%**![](/images/ranks/Epic.webp)Epic
 2.  **49.0%**![](/images/ranks/Legend.webp)Legend
 3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.5%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Claude[All counters](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
 -   [![](/images/heroes/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)
--   [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+-   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -319,7 +319,7 @@ Fixed some issues and adjusted the damage structure of the Ultimate.
 
 ### Who counters Claude
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)[![](/images/heroes/art/balmond.webp)Balmond](https://boostmlbb.ru/en/heroes/balmond.html)[![](/images/heroes/art/lapu-lapu.webp)Lapu-Lapu](https://boostmlbb.ru/en/heroes/lapu-lapu.html)
 
 ### Who Claude counters
 
@@ -386,7 +386,7 @@ With this 'gift' from Dr. Rooney, Claude and Dexter made tracks for Los Pecados.
 
 Who counters Claude in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Ixia, Chang'e, Balmond and Johnson.
+Over the last 30 days the toughest opponents are Lolita, Ixia, Chang'e, Balmond and Lapu-Lapu.
 
 How do you play Claude?
 
@@ -394,7 +394,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-46.03% at Mythical Glory over the last 7 days and 48.60% across all ranks over 30 days, as of 27 December 2026.
+45.97% at Mythical Glory over the last 7 days and 48.62% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Claude play?
 
@@ -402,7 +402,7 @@ Marksman, played in the Gold Lane.
 
 Is Claude strong in the current meta?
 
-Tier B, #32 of 134 heroes and #4 among marksmen. In weighted tournament drafts Claude is picked or banned in 23.5% of them; at Mythical Glory over 7 days the hero is in the draft of 6.8% of matches (banned in 0.0%) and wins 46.0%.
+Tier B, #32 of 134 heroes and #4 among marksmen. In weighted tournament drafts Claude is picked or banned in 22.9% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 0.0%) and wins 46.0%.
 
 What is the best build for Claude?
 

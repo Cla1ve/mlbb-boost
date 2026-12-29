@@ -1,6 +1,6 @@
 ---
 title: "Вексана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Вексана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вексану. Маг, 40,38% побед, тир D."
+description: "Вексана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вексану. Маг, 41,41% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/vexana.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-40,4%
+41,4%
 
 Выбор
 
@@ -62,15 +62,15 @@ D
 
 1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Вексану[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
--   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+-   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 
@@ -293,7 +293,7 @@ D
 
 ### Кто контрит Вексану
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
 
 ### С кем Вексана выигрывает чаще
 
@@ -404,7 +404,7 @@ D
 
 Кто контрит Вексану в MLBB?
 
-За последние 30 дней Вексану чаще всего обыгрывают Глу, Одетта, Заск, Чип и Фрейя.
+За последние 30 дней Вексану чаще всего обыгрывают Глу, Заск, Одетта, Чип и Фрейя.
 
 Как играть за Вексану?
 
@@ -412,7 +412,7 @@ D
 
 Какой процент побед у Вексаны сейчас?
 
-40,38% в Мифической славе за последние 7 дней и 48,99% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+41,41% в Мифической славе за последние 7 дней и 48,97% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Вексаны?
 
@@ -420,7 +420,7 @@ D
 
 Стоит ли брать Вексану в текущей мете?
 
-Тир D, 126-е место из 134 героев и 30-е среди магов. По взвешенной статистике турниров Вексану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,6% матчей (бан 0,0%) и выигрывает 40,4%.
+Тир D, 126-е место из 134 героев и 30-е среди магов. По взвешенной статистике турниров Вексану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,8% матчей (бан 0,0%) и выигрывает 41,4%.
 
 Какая сборка на Вексану лучшая?
 

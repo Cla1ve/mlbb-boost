@@ -1,6 +1,6 @@
 ---
 title: "Джонсон MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 52,73% побед, тир D."
+description: "Джонсон, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Джонсона. Танк и поддержка, 51,87% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/johnson.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-52,7%
+51,9%
 
 Выбор
 
@@ -25,13 +25,13 @@ D
 
 Баны
 
-3,1%
+2,6%
 
 Мифическая слава, 7 дней
 
--   [**№86**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№17**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№23**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№87**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,18 +60,18 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **50,4%**![](/images/ranks/Epic.webp)Эпик
+2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Джонсона[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)
+-   [![](/images/heroes/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ D
 
 ### Другие танки этой линии
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)[![](/images/heroes/art/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
 ## Сборка на Джонсона
 
@@ -337,11 +337,11 @@ D
 
 ### Кто контрит Джонсона
 
-[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 
 ### Кого контрит Джонсон
 
-[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Кармилла](https://boostmlbb.ru/heroes/carmilla.html)[![](/images/heroes/art/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)[![](/images/heroes/art/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### С кем Джонсон выигрывает чаще
 
@@ -422,7 +422,7 @@ D
 
 Кто контрит Джонсона в MLBB?
 
-За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Сабер, Зилонг, Франко и Иксия.
+За последние 30 дней Джонсона чаще всего обыгрывают Лейла, Сабер, Франко, Зилонг и Иксия.
 
 Как играть за Джонсона?
 
@@ -430,7 +430,7 @@ D
 
 Какой процент побед у Джонсона сейчас?
 
-52,73% в Мифической славе за последние 7 дней и 49,34% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+51,87% в Мифической славе за последние 7 дней и 49,30% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Джонсона?
 
@@ -438,7 +438,7 @@ D
 
 Стоит ли брать Джонсона в текущей мете?
 
-Тир D, 86-е место из 134 героев и 17-е среди танков. По взвешенной статистике турниров Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,9% матчей (бан 3,1%) и выигрывает 52,7%.
+Тир D, 87-е место из 134 героев и 18-е среди танков. По взвешенной статистике турниров Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,4% матчей (бан 2,6%) и выигрывает 51,9%.
 
 Какая сборка на Джонсона лучшая?
 

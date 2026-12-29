@@ -1,6 +1,6 @@
 ---
 title: "Clint MLBB guide: build, combos and counters | MLBB Boost"
-description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 49.28% win rate, tier A."
+description: "Clint in Mobile Legends: ranked build, skill combos, how to play and who counters Clint. Marksman, 49.33% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/clint.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#17**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#20**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **49.6%**![](/images/ranks/Epic.webp)Epic
 2.  **50.8%**![](/images/ranks/Legend.webp)Legend
-3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Clint[All counters](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)
 -   [![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
 -   [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
--   [![](/images/heroes/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -337,7 +337,7 @@ Adjusted the hero to align with Marksman attributes and Mana Cost adjustments.
 
 ### Who counters Clint
 
-[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/karina.webp)Karina](https://boostmlbb.ru/en/heroes/karina.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 
 ### Who Clint counters
 
@@ -402,7 +402,7 @@ He knew that even if he wouldn’t go to find Kane, Kane would come to find him.
 
 Who counters Clint in MLBB?
 
-Over the last 30 days the toughest opponents are Lolita, Karina, Belerick, Lunox and Bruno.
+Over the last 30 days the toughest opponents are Lolita, Karina, Belerick, Lunox and Natalia.
 
 How do you play Clint?
 
@@ -410,7 +410,7 @@ Level "Quick Draw" first and take the ultimate whenever it is available. Stronge
 
 What is Clint’s win rate right now?
 
-49.28% at Mythical Glory over the last 7 days and 50.14% across all ranks over 30 days, as of 27 December 2026.
+49.33% at Mythical Glory over the last 7 days and 50.17% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Clint play?
 
@@ -418,7 +418,7 @@ Marksman, played in the Gold Lane.
 
 Is Clint strong in the current meta?
 
-Tier A, #17 of 134 heroes and #3 among marksmen. In weighted tournament drafts Clint is picked or banned in 45.2% of them; at Mythical Glory over 7 days the hero is in the draft of 12.5% of matches (banned in 0.4%) and wins 49.3%.
+Tier A, #20 of 134 heroes and #3 among marksmen. In weighted tournament drafts Clint is picked or banned in 42.9% of them; at Mythical Glory over 7 days the hero is in the draft of 12.3% of matches (banned in 0.4%) and wins 49.3%.
 
 What is the best build for Clint?
 

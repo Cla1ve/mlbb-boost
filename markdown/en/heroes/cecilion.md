@@ -1,6 +1,6 @@
 ---
 title: "Cecilion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 48.47% win rate, tier D."
+description: "Cecilion in Mobile Legends: ranked build, skill combos, how to play and who counters Cecilion. Mage, 48.62% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/cecilion.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-48.5%
+48.6%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#80**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#81**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#20**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#21**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **50.2%**![](/images/ranks/Epic.webp)Epic
 2.  **49.7%**![](/images/ranks/Legend.webp)Legend
 3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Cecilion[All counters](https://boostmlbb.ru/#draft)
@@ -423,7 +423,7 @@ Level "Bats Feast" first and take the ultimate whenever it is available. Even th
 
 What is Cecilion’s win rate right now?
 
-48.47% at Mythical Glory over the last 7 days and 50.27% across all ranks over 30 days, as of 27 December 2026.
+48.62% at Mythical Glory over the last 7 days and 50.25% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Cecilion play?
 
@@ -431,7 +431,7 @@ Mage, played in the Mid Lane.
 
 Is Cecilion strong in the current meta?
 
-Tier D, #80 of 134 heroes and #22 among mages. In weighted tournament drafts Cecilion is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.1%) and wins 48.5%.
+Tier D, #81 of 134 heroes and #22 among mages. In weighted tournament drafts Cecilion is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.1%) and wins 48.6%.
 
 What is the best build for Cecilion?
 

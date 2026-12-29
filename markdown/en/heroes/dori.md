@@ -1,6 +1,6 @@
 ---
 title: "Dori MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dori in Mobile Legends: ranked build, skill combos, how to play and who counters Dori. Mage, 50.76% win rate, tier B."
+description: "Dori in Mobile Legends: ranked build, skill combos, how to play and who counters Dori. Mage, 50.63% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/dori.html
 language: en
 ---
@@ -17,19 +17,19 @@ B
 
 Win rate
 
-50.8%
+50.6%
 
 Pick rate
 
-1.5%
+1.4%
 
 Ban rate
 
-37.2%
+36.8%
 
 Mythical Glory, 7 days
 
--   [**#40**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#41**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#11**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
 3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Dori[All counters](https://boostmlbb.ru/#draft)
 
@@ -365,7 +365,7 @@ Level "Banner Twirl" first and take the ultimate whenever it is available. Stron
 
 What is Dori’s win rate right now?
 
-50.76% at Mythical Glory over the last 7 days and 47.14% across all ranks over 30 days, as of 27 December 2026.
+50.63% at Mythical Glory over the last 7 days and 47.22% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Dori play?
 
@@ -373,7 +373,7 @@ Mage, played in the Mid Lane.
 
 Is Dori strong in the current meta?
 
-Tier B, #40 of 134 heroes and #12 among mages. In weighted tournament drafts Dori is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 51.8% of matches (banned in 37.2%) and wins 50.8%.
+Tier B, #41 of 134 heroes and #12 among mages. In weighted tournament drafts Dori is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 50.8% of matches (banned in 36.8%) and wins 50.6%.
 
 What is the best build for Dori?
 

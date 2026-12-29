@@ -1,6 +1,6 @@
 ---
 title: "Эсмеральда MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 47,78% побед, тир A."
+description: "Эсмеральда, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Эсмеральду. Танк и маг, 47,72% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/esmeralda.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-47,8%
+47,7%
 
 Выбор
 
@@ -29,8 +29,8 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№14**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№3**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№13**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№2**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№5**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ A
 ### Победы по рангам, 30 дней
 
 1.  **49,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,3%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,7%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -70,9 +70,9 @@ A
 
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
--   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 -   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
+-   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
+-   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -348,11 +348,11 @@ A
 
 ### Кто контрит Эсмеральду
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Кого контрит Эсмеральда
 
-[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
+[![](/images/heroes/art/dyrroth.webp)Дариус](https://boostmlbb.ru/heroes/dyrroth.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 
 ### С кем Эсмеральда выигрывает чаще
 
@@ -387,7 +387,7 @@ A
 
 Кто контрит Эсмеральду в MLBB?
 
-За последние 30 дней Эсмеральду чаще всего обыгрывают Лолита, Матильда, Фовиус, Кусака и Алдос.
+За последние 30 дней Эсмеральду чаще всего обыгрывают Лолита, Матильда, Алдос, Кусака и Фовиус.
 
 Как играть за Эсмеральду?
 
@@ -395,7 +395,7 @@ A
 
 Какой процент побед у Эсмеральды сейчас?
 
-47,78% в Мифической славе за последние 7 дней и 47,82% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+47,72% в Мифической славе за последние 7 дней и 47,87% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Эсмеральды?
 
@@ -403,7 +403,7 @@ A
 
 Стоит ли брать Эсмеральду в текущей мете?
 
-Тир A, 14-е место из 134 героев и 5-е среди танков. По взвешенной статистике турниров Эсмеральду берут или банят в 53,4% игр; в Мифической славе за 7 дней герой попадает в драфт 11,6% матчей (бан 2,0%) и выигрывает 47,8%.
+Тир A, 13-е место из 134 героев и 5-е среди танков. По взвешенной статистике турниров Эсмеральду берут или банят в 56,0% игр; в Мифической славе за 7 дней герой попадает в драфт 11,6% матчей (бан 2,0%) и выигрывает 47,7%.
 
 Какая сборка на Эсмеральду лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Чонг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,67% побед, тир C."
+description: "Чонг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чонга. Боец, 48,77% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/yu-zhong.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-48,7%
+48,8%
 
 Выбор
 
@@ -25,12 +25,12 @@ C
 
 Баны
 
-0,8%
+0,7%
 
 Мифическая слава, 7 дней
 
--   [**№45**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№43**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -59,7 +59,7 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **50,3%**![](/images/ranks/Epic.webp)Эпик
+1.  **50,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
--   [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+-   [![](/images/heroes/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -349,7 +349,7 @@ C
 
 ### Кто контрит Чонга
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/minsitthar.webp)Минситтар](https://boostmlbb.ru/heroes/minsitthar.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/atlas.webp)Атлас](https://boostmlbb.ru/heroes/atlas.html)
 
 ### С кем Чонг выигрывает чаще
 
@@ -410,7 +410,7 @@ C
 
 Кто контрит Чонга в MLBB?
 
-За последние 30 дней Чонга чаще всего обыгрывают Глу, Сильвана, Минситтар, Пополь и Купа и Карина.
+За последние 30 дней Чонга чаще всего обыгрывают Глу, Сильвана, Минситтар, Пополь и Купа и Атлас.
 
 Как играть за Чонга?
 
@@ -418,7 +418,7 @@ C
 
 Какой процент побед у Чонга сейчас?
 
-48,67% в Мифической славе за последние 7 дней и 49,30% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+48,77% в Мифической славе за последние 7 дней и 49,31% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Чонга?
 
@@ -426,7 +426,7 @@ C
 
 Стоит ли брать Чонга в текущей мете?
 
-Тир C, 45-е место из 134 героев и 12-е среди бойцов. По взвешенной статистике турниров Чонга берут или банят в 13,6% игр; в Мифической славе за 7 дней герой попадает в драфт 10,8% матчей (бан 0,8%) и выигрывает 48,7%.
+Тир C, 43-е место из 134 героев и 11-е среди бойцов. По взвешенной статистике турниров Чонга берут или банят в 14,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,6% матчей (бан 0,7%) и выигрывает 48,8%.
 
 Какая сборка на Чонга лучшая?
 

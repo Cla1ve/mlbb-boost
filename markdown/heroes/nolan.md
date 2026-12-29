@@ -1,6 +1,6 @@
 ---
 title: "Нолан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 46,86% побед, тир B."
+description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 46,83% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/nolan.html
 language: ru
 ---
@@ -11,13 +11,13 @@ language: ru
 
 # Нолан
 
-B
+C
 
 ![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/jungle.webp)Лес
 
 Победы
 
-46,9%
+46,8%
 
 Выбор
 
@@ -29,9 +29,9 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№41**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№46**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№10**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№9**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№10**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,16 +62,16 @@ B
 
 1.  **47,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Нолана[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
--   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
+-   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 -   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Нолана
 
@@ -335,7 +335,7 @@ B
 
 ### Кто контрит Нолана
 
-[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### Кого контрит Нолан
 
@@ -452,7 +452,7 @@ B
 
 Кто контрит Нолана в MLBB?
 
-За последние 30 дней Нолана чаще всего обыгрывают Эстес, Икс.Борг, Флорин, Бэйн и Чжусинь.
+За последние 30 дней Нолана чаще всего обыгрывают Эстес, Икс.Борг, Бэйн, Флорин и Чжусинь.
 
 Как играть за Нолана?
 
@@ -460,7 +460,7 @@ B
 
 Какой процент побед у Нолана сейчас?
 
-46,86% в Мифической славе за последние 7 дней и 48,92% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+46,83% в Мифической славе за последние 7 дней и 48,81% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -468,7 +468,7 @@ B
 
 Стоит ли брать Нолана в текущей мете?
 
-Тир B, 41-е место из 134 героев и 9-е среди убийц. По взвешенной статистике турниров Нолана берут или банят в 9,6% игр; в Мифической славе за 7 дней герой попадает в драфт 24,9% матчей (бан 12,4%) и выигрывает 46,9%.
+Тир C, 46-е место из 134 героев и 10-е среди убийц. По взвешенной статистике турниров Нолана берут или банят в 8,4% игр; в Мифической славе за 7 дней герой попадает в драфт 24,7% матчей (бан 12,4%) и выигрывает 46,8%.
 
 Какая сборка на Нолана лучшая?
 

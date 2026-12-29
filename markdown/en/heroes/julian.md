@@ -1,6 +1,6 @@
 ---
 title: "Julian MLBB guide: build, combos and counters | MLBB Boost"
-description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 43.87% win rate, tier D."
+description: "Julian in Mobile Legends: ranked build, skill combos, how to play and who counters Julian. Fighter and assassin, 43.66% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/julian.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-43.9%
+43.7%
 
 Pick rate
 
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **49.4%**![](/images/ranks/Epic.webp)Epic
-2.  **49.1%**![](/images/ranks/Legend.webp)Legend
-3.  **49.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **49.3%**![](/images/ranks/Epic.webp)Epic
+2.  **49.0%**![](/images/ranks/Legend.webp)Legend
+3.  **49.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Julian[All counters](https://boostmlbb.ru/#draft)
@@ -449,7 +449,7 @@ Level "Scythe" first and take the ultimate whenever it is available. Even throug
 
 What is Julian’s win rate right now?
 
-43.87% at Mythical Glory over the last 7 days and 49.29% across all ranks over 30 days, as of 27 December 2026.
+43.66% at Mythical Glory over the last 7 days and 49.25% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Julian play?
 
@@ -457,7 +457,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle.
 
 Is Julian strong in the current meta?
 
-Tier D, #125 of 134 heroes and #40 among fighters. In weighted tournament drafts Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.1%) and wins 43.9%.
+Tier D, #125 of 134 heroes and #40 among fighters. In weighted tournament drafts Julian is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 43.7%.
 
 What is the best build for Julian?
 

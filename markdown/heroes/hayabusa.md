@@ -1,6 +1,6 @@
 ---
 title: "Хаябуса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 44,58% побед, тир D."
+description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 45,18% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hayabusa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,6%
+45,2%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№119**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№31**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№113**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№30**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№26**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,7 +61,7 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,3%**![](/images/ranks/Legend.webp)Легенда
+2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -69,8 +69,8 @@ D
 ### Кто контрит Хаябусу[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
@@ -372,7 +372,7 @@ D
 
 ### Кто контрит Хаябусу
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Хаябуса
 
@@ -447,7 +447,7 @@ D
 
 Кто контрит Хаябусу в MLBB?
 
-За последние 30 дней Хаябусу чаще всего обыгрывают Эймон, Ив, Чжусинь, Грейнджер и Икс.Борг.
+За последние 30 дней Хаябусу чаще всего обыгрывают Эймон, Чжусинь, Ив, Грейнджер и Икс.Борг.
 
 Как играть за Хаябусу?
 
@@ -455,7 +455,7 @@ D
 
 Какой процент побед у Хаябусы сейчас?
 
-44,58% в Мифической славе за последние 7 дней и 48,13% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+45,18% в Мифической славе за последние 7 дней и 48,14% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Хаябусы?
 
@@ -463,7 +463,7 @@ D
 
 Стоит ли брать Хаябусу в текущей мете?
 
-Тир D, 119-е место из 134 героев и 26-е среди убийц. По взвешенной статистике турниров Хаябусу берут или банят в 1,4% игр; в Мифической славе за 7 дней герой попадает в драфт 4,0% матчей (бан 0,1%) и выигрывает 44,6%.
+Тир D, 113-е место из 134 героев и 26-е среди убийц. По взвешенной статистике турниров Хаябусу берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 4,3% матчей (бан 0,1%) и выигрывает 45,2%.
 
 Какая сборка на Хаябусу лучшая?
 

@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие лесники MLBB
 
-37 героев · Обновлено 27 декабря
+37 героев · Обновлено 28 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди лесников сейчас лидируют Хирара, Аулус и Фанни. Хирара: 46,6% побед и бан в 70,4% матчей Мифической славы за 7 дней. В списке 37 героев, из них 6 в тире S или A.
+Среди лесников сейчас лидируют Хирара, Аулус и Фанни. Хирара: 46,9% побед и бан в 72,1% матчей Мифической славы за 7 дней. В списке 37 героев, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,7 +27,7 @@ S
 
 Победы
 
-46,6%
+46,9%
 
 Выбор
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-70,4%
+72,1%
 
 [
 
@@ -81,11 +81,11 @@ S
 
 Победы
 
-54,2%
+54,4%
 
 Выбор
 
-0,9%
+0,8%
 
 Баны
 
@@ -135,7 +135,7 @@ A
 
 Победы
 
-52,7%
+51,5%
 
 Выбор
 
@@ -143,7 +143,7 @@ A
 
 Баны
 
-6,9%
+6,1%
 
 [
 
@@ -203,13 +203,13 @@ A
 
 S
 
-46,6%
+46,9%
 
 1,4%
 
-70,4%
+72,1%
 
-83,8%
+85,6%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 S
 
-54,2%
+54,4%
 
-0,9%
+0,8%
 
 4,5%
 
-84,1%
+85,2%
 
 3
 
@@ -231,13 +231,13 @@ S
 
 A
 
-52,7%
+51,5%
 
 1,0%
 
-6,9%
+6,1%
 
-51,1%
+52,0%
 
 4
 
@@ -245,41 +245,41 @@ A
 
 A
 
-52,2%
+52,3%
 
 1,7%
 
 3,4%
 
-32,5%
+35,3%
 
 5
-
-[![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
-
-A
-
-49,1%
-
-1,1%
-
-3,4%
-
-33,6%
-
-6
 
 [![](/images/heroes/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)
 
 A
 
-49,9%
+49,8%
 
 2,2%
 
-3,8%
+4,0%
 
-26,3%
+28,5%
+
+6
+
+[![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+
+A
+
+49,4%
+
+1,1%
+
+3,5%
+
+33,1%
 
 7
 
@@ -291,9 +291,9 @@ B
 
 1,3%
 
-2,2%
+2,3%
 
-27,4%
+30,9%
 
 8
 
@@ -301,13 +301,13 @@ B
 
 B
 
-51,2%
+51,5%
 
 1,4%
 
-24,7%
+25,0%
 
-52,2%
+49,6%
 
 9
 
@@ -315,55 +315,55 @@ B
 
 B
 
-48,4%
+48,5%
 
 0,3%
 
 0,1%
 
-22,8%
+22,2%
 
 10
 
 [![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
 
-B
+C
 
-46,9%
+46,8%
 
 1,2%
 
 12,4%
 
-9,6%
+8,4%
 
 11
-
-[![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
-
-C
-
-56,9%
-
-1,0%
-
-17,1%
-
-0,4%
-
-12
 
 [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
 
 C
 
-54,1%
+54,4%
 
 1,2%
 
-3,8%
+3,5%
 
-6,8%
+7,4%
+
+12
+
+[![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+
+C
+
+57,0%
+
+1,0%
+
+17,8%
+
+0,3%
 
 13
 
@@ -371,13 +371,13 @@ C
 
 C
 
-44,9%
+44,5%
 
 0,7%
 
 1,4%
 
-10,6%
+10,1%
 
 14
 
@@ -385,13 +385,13 @@ C
 
 C
 
-50,9%
+50,7%
 
 1,7%
 
-2,2%
+2,1%
 
-3,1%
+2,8%
 
 15
 
@@ -399,13 +399,13 @@ C
 
 D
 
-50,8%
+51,5%
 
 0,2%
 
 0,1%
 
-5,2%
+5,3%
 
 16
 
@@ -413,35 +413,21 @@ D
 
 D
 
-49,5%
+49,7%
 
-0,9%
+1,0%
 
 0,7%
 
-2,3%
+2,1%
 
 17
-
-[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
-
-D
-
-50,6%
-
-0,7%
-
-1,1%
-
-0,8%
-
-18
 
 [![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 D
 
-49,4%
+49,0%
 
 0,9%
 
@@ -449,13 +435,27 @@ D
 
 —
 
+18
+
+[![](/images/heroes/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+
+D
+
+50,8%
+
+0,6%
+
+1,2%
+
+0,7%
+
 19
 
 [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 
 D
 
-55,0%
+55,3%
 
 0,4%
 
@@ -469,13 +469,13 @@ D
 
 D
 
-47,7%
+48,0%
 
 0,4%
 
 0,2%
 
-1,0%
+0,9%
 
 21
 
@@ -489,7 +489,7 @@ D
 
 0,1%
 
-1,1%
+0,9%
 
 22
 
@@ -497,7 +497,7 @@ D
 
 D
 
-53,3%
+53,1%
 
 0,5%
 
@@ -511,13 +511,13 @@ D
 
 D
 
-48,8%
+49,7%
 
 0,3%
 
 0,1%
 
-0,6%
+0,5%
 
 24
 
@@ -525,11 +525,11 @@ D
 
 D
 
-45,8%
+45,6%
 
 0,6%
 
-5,1%
+5,3%
 
 —
 
@@ -549,6 +549,20 @@ D
 
 26
 
+[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
+
+D
+
+49,2%
+
+0,3%
+
+0,1%
+
+—
+
+27
+
 [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
 D
@@ -561,27 +575,13 @@ D
 
 —
 
-27
-
-[![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
-
-D
-
-48,8%
-
-0,3%
-
-0,1%
-
-—
-
 28
 
 [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 D
 
-49,1%
+48,2%
 
 0,3%
 
@@ -595,9 +595,9 @@ D
 
 D
 
-45,7%
+45,8%
 
-0,3%
+0,4%
 
 0,3%
 
@@ -605,11 +605,25 @@ D
 
 30
 
+[![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
+
+D
+
+45,2%
+
+0,4%
+
+0,1%
+
+1,2%
+
+31
+
 [![](/images/heroes/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)
 
 D
 
-40,5%
+40,4%
 
 0,1%
 
@@ -617,31 +631,17 @@ D
 
 —
 
-31
-
-[![](/images/heroes/hayabusa.webp)Хаябуса](https://boostmlbb.ru/heroes/hayabusa.html)
-
-D
-
-44,6%
-
-0,4%
-
-0,1%
-
-1,4%
-
 32
 
 [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
 
 D
 
-41,8%
+42,2%
 
 0,7%
 
-18,7%
+20,3%
 
 —
 
@@ -651,11 +651,11 @@ D
 
 D
 
-44,8%
+44,6%
 
 0,3%
 
-0,4%
+0,5%
 
 —
 
@@ -665,7 +665,7 @@ D
 
 D
 
-43,9%
+43,7%
 
 0,3%
 
@@ -679,7 +679,7 @@ D
 
 D
 
-38,4%
+38,7%
 
 0,1%
 
@@ -707,7 +707,7 @@ D
 
 D
 
-34,1%
+34,7%
 
 0,1%
 
@@ -730,11 +730,11 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа53,4%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
+1.  [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа53,6%](https://boostmlbb.ru/heroes/popol-and-kupa.html)
 2.  [![](/images/heroes/ling.webp)Линг53,4%](https://boostmlbb.ru/heroes/ling.html)
-3.  [![](/images/heroes/aulus.webp)Аулус53,1%](https://boostmlbb.ru/heroes/aulus.html)
-4.  [![](/images/heroes/sun.webp)Сан53,0%](https://boostmlbb.ru/heroes/sun.html)
-5.  [![](/images/heroes/bane.webp)Бэйн52,5%](https://boostmlbb.ru/heroes/bane.html)
+3.  [![](/images/heroes/aulus.webp)Аулус53,2%](https://boostmlbb.ru/heroes/aulus.html)
+4.  [![](/images/heroes/sun.webp)Сан52,8%](https://boostmlbb.ru/heroes/sun.html)
+5.  [![](/images/heroes/bane.webp)Бэйн52,6%](https://boostmlbb.ru/heroes/bane.html)
 6.  [![](/images/heroes/lunox.webp)Люнокс52,1%](https://boostmlbb.ru/heroes/lunox.html)
 
 ## Кто обыгрывает лесников
@@ -746,13 +746,13 @@ D
 3.  [![](/images/heroes/x-borg.webp)Икс.Борг8 из 37](https://boostmlbb.ru/heroes/x-borg.html)
 4.  [![](/images/heroes/gloo.webp)Глу6 из 37](https://boostmlbb.ru/heroes/gloo.html)
 5.  [![](/images/heroes/alice.webp)Алиса5 из 37](https://boostmlbb.ru/heroes/alice.html)
-6.  [![](/images/heroes/sun.webp)Сан5 из 37](https://boostmlbb.ru/heroes/sun.html)
+6.  [![](/images/heroes/hanzo.webp)Ханзо5 из 37](https://boostmlbb.ru/heroes/hanzo.html)
 
 ## Частые вопросы
 
 Кто лучший лесник в MLBB сейчас?
 
-Хирара: тир S, 46,6% побед, бан в 70,4% матчей Мифической славы за 7 дней. Следом идут Аулус и Фанни. Данные на 27 декабря 2026 года.
+Хирара: тир S, 46,9% побед, бан в 72,1% матчей Мифической славы за 7 дней. Следом идут Аулус и Фанни. Данные на 28 декабря 2026 года.
 
 Что выбрать новичку среди лесников?
 
@@ -760,11 +760,11 @@ D
 
 Каких лесников чаще всего банят?
 
-Хирара (70,4%), Лукас (24,7%) и Сан (18,7%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Хирара (72,1%), Лукас (25,0%) и Сан (20,3%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько лесников в Mobile Legends?
 
-37 из 134 героев на 27 декабря 2026 года. В списке все, кто играет в лесу по данным игры.
+37 из 134 героев на 28 декабря 2026 года. В списке все, кто играет в лесу по данным игры.
 
 Какие предметы чаще всего собирают на лесниках?
 

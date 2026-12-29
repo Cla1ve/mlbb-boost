@@ -1,6 +1,6 @@
 ---
 title: "Miya MLBB guide: build, combos and counters | MLBB Boost"
-description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 47.02% win rate, tier D."
+description: "Miya in Mobile Legends: ranked build, skill combos, how to play and who counters Miya. Marksman, 47.35% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/miya.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-47.0%
+47.4%
 
 Pick rate
 
@@ -30,7 +30,7 @@ Ban rate
 Mythical Glory, 7 days
 
 -   [**#91**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#16**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#17**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -69,8 +69,8 @@ Mythical Glory, 7 days
 
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 -   [![](/images/heroes/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)
--   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)
 -   [![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
@@ -369,7 +369,7 @@ Increased her early to mid game mobility and mid to late game damage.
 
 ### Who counters Miya
 
-[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/irithel.webp)Irithel](https://boostmlbb.ru/en/heroes/irithel.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
 
 ### Who Miya counters
 
@@ -462,7 +462,7 @@ The Moon Elves rushed out from the trees and caught the Abyss legion completely 
 
 Who counters Miya in MLBB?
 
-Over the last 30 days the toughest opponents are Saber, Irithel, Moskov, Kalea and Harith.
+Over the last 30 days the toughest opponents are Saber, Irithel, Kalea, Moskov and Harith.
 
 How do you play Miya?
 
@@ -470,7 +470,7 @@ Level "Moon Arrow" first and take the ultimate whenever it is available. Stronge
 
 What is Miya’s win rate right now?
 
-47.02% at Mythical Glory over the last 7 days and 49.02% across all ranks over 30 days, as of 27 December 2026.
+47.35% at Mythical Glory over the last 7 days and 48.99% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Miya play?
 
@@ -478,7 +478,7 @@ Marksman, played in the Gold Lane.
 
 Is Miya strong in the current meta?
 
-Tier D, #91 of 134 heroes and #16 among marksmen. In weighted tournament drafts Miya is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.2%) and wins 47.0%.
+Tier D, #91 of 134 heroes and #17 among marksmen. In weighted tournament drafts Miya is picked or banned in 0.2% of them; at Mythical Glory over 7 days the hero is in the draft of 5.5% of matches (banned in 0.2%) and wins 47.4%.
 
 What is the best build for Miya?
 

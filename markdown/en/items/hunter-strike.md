@@ -49,8 +49,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/clint.webp)Clint52.2%](https://boostmlbb.ru/en/heroes/clint.html#build)
 -   [![](/images/heroes/suyou.webp)Suyou54.6%](https://boostmlbb.ru/en/heroes/suyou.html#build)
 -   [![](/images/heroes/paquito.webp)Paquito55.8%](https://boostmlbb.ru/en/heroes/paquito.html#build)
--   [![](/images/heroes/nolan.webp)Nolan50.9%](https://boostmlbb.ru/en/heroes/nolan.html#build)
 -   [![](/images/heroes/yu-zhong.webp)Yu Zhong61.6%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
+-   [![](/images/heroes/nolan.webp)Nolan50.9%](https://boostmlbb.ru/en/heroes/nolan.html#build)
 -   [![](/images/heroes/saber.webp)Saber59.7%](https://boostmlbb.ru/en/heroes/saber.html#build)
 -   [![](/images/heroes/granger.webp)Granger47.2%](https://boostmlbb.ru/en/heroes/granger.html#build)
 -   [![](/images/heroes/arlott.webp)Arlott51.7%](https://boostmlbb.ru/en/heroes/arlott.html#build)
@@ -93,4 +93,4 @@ What does Hunter Strike give?
 
 Which heroes build Hunter Strike?
 
-It is in the popular ranked builds of 24 heroes, among them Hirara, Lukas, Clint, Suyou, Paquito and Nolan.
+It is in the popular ranked builds of 24 heroes, among them Hirara, Lukas, Clint, Suyou, Paquito and Yu Zhong.

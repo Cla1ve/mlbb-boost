@@ -50,8 +50,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/aulus.webp)Aulus51.1%](https://boostmlbb.ru/en/heroes/aulus.html#build)
 -   [![](/images/heroes/fanny.webp)Fanny52.6%](https://boostmlbb.ru/en/heroes/fanny.html#build)
 -   [![](/images/heroes/paquito.webp)Paquito55.8%](https://boostmlbb.ru/en/heroes/paquito.html#build)
--   [![](/images/heroes/nolan.webp)Nolan50.9%](https://boostmlbb.ru/en/heroes/nolan.html#build)
 -   [![](/images/heroes/badang.webp)Badang56.2%](https://boostmlbb.ru/en/heroes/badang.html#build)
+-   [![](/images/heroes/nolan.webp)Nolan50.9%](https://boostmlbb.ru/en/heroes/nolan.html#build)
 -   [![](/images/heroes/granger.webp)Granger47.2%](https://boostmlbb.ru/en/heroes/granger.html#build)
 -   [![](/images/heroes/arlott.webp)Arlott53.5%](https://boostmlbb.ru/en/heroes/arlott.html#build)
 -   [![](/images/heroes/chou.webp)Chou48.2%](https://boostmlbb.ru/en/heroes/chou.html#build)
@@ -87,4 +87,4 @@ What does Malefic Roar give?
 
 Which heroes build Malefic Roar?
 
-It is in the popular ranked builds of 15 heroes, among them Aulus, Fanny, Paquito, Nolan, Badang and Granger.
+It is in the popular ranked builds of 15 heroes, among them Aulus, Fanny, Paquito, Badang, Nolan and Granger.

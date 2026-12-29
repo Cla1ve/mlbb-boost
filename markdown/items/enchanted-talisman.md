@@ -55,10 +55,10 @@ Enchanted Talisman
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/xavier.webp)Ксавьер55,1%](https://boostmlbb.ru/heroes/xavier.html#build)
--   [![](/images/heroes/valir.webp)Валир56,1%](https://boostmlbb.ru/heroes/valir.html#build)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда55,2%](https://boostmlbb.ru/heroes/esmeralda.html#build)
--   [![](/images/heroes/lylia.webp)Лилия51,8%](https://boostmlbb.ru/heroes/lylia.html#build)
+-   [![](/images/heroes/valir.webp)Валир56,1%](https://boostmlbb.ru/heroes/valir.html#build)
 -   [![](/images/heroes/selena.webp)Селена54,3%](https://boostmlbb.ru/heroes/selena.html#build)
+-   [![](/images/heroes/lylia.webp)Лилия51,8%](https://boostmlbb.ru/heroes/lylia.html#build)
 -   [![](/images/heroes/mathilda.webp)Матильда54,8%](https://boostmlbb.ru/heroes/mathilda.html#build)
 -   [![](/images/heroes/rafaela.webp)Рафаэль60,4%](https://boostmlbb.ru/heroes/rafaela.html#build)
 -   [![](/images/heroes/estes.webp)Эстес56,6%](https://boostmlbb.ru/heroes/estes.html#build)
@@ -112,4 +112,4 @@ Enchanted Talisman
 
 Каким героям собирать предмет «Зачарованный талисман»?
 
-Предмет есть в популярных сборках 13 героев в рейтинге, среди них Ксавьер, Валир, Эсмеральда, Лилия, Селена и Матильда.
+Предмет есть в популярных сборках 13 героев в рейтинге, среди них Ксавьер, Эсмеральда, Валир, Селена, Лилия и Матильда.

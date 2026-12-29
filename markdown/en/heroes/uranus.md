@@ -1,6 +1,6 @@
 ---
 title: "Uranus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 52.56% win rate, tier S."
+description: "Uranus in Mobile Legends: ranked build, skill combos, how to play and who counters Uranus. Tank, 52.20% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/uranus.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-52.6%
+52.2%
 
 Pick rate
 
@@ -62,15 +62,15 @@ Mythical Glory, 7 days
 2.  **51.1%**![](/images/ranks/Legend.webp)Legend
 3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **49.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Uranus[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
 -   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
--   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 -   [![](/images/heroes/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+-   [![](/images/heroes/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -296,7 +296,7 @@ Changed Basic Attack's Splash Damage to Magic Damage.
 
 ### Who counters Uranus
 
-[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)
+[![](/images/heroes/art/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
 
 ### Who Uranus counters
 
@@ -331,7 +331,7 @@ When scholars from the Land of Dawn found and opened the gates to the Celestial 
 
 Who counters Uranus in MLBB?
 
-Over the last 30 days the toughest opponents are Gatotkaca, Yin, Zhask, Argus and Granger.
+Over the last 30 days the toughest opponents are Gatotkaca, Yin, Zhask, Granger and Argus.
 
 How do you play Uranus?
 
@@ -339,7 +339,7 @@ Level "Ionic Edge" first and take the ultimate whenever it is available. Stronge
 
 What is Uranus’s win rate right now?
 
-52.56% at Mythical Glory over the last 7 days and 50.64% across all ranks over 30 days, as of 27 December 2026.
+52.20% at Mythical Glory over the last 7 days and 50.68% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Uranus play?
 
@@ -347,7 +347,7 @@ Tank, played in the EXP Lane.
 
 Is Uranus strong in the current meta?
 
-Tier S, #8 of 134 heroes and #2 among tanks. In weighted tournament drafts Uranus is picked or banned in 78.2% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 0.7%) and wins 52.6%.
+Tier S, #8 of 134 heroes and #2 among tanks. In weighted tournament drafts Uranus is picked or banned in 78.7% of them; at Mythical Glory over 7 days the hero is in the draft of 6.7% of matches (banned in 0.7%) and wins 52.2%.
 
 What is the best build for Uranus?
 

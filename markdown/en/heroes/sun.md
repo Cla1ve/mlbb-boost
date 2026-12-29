@@ -1,6 +1,6 @@
 ---
 title: "Sun MLBB guide: build, combos and counters | MLBB Boost"
-description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 41.84% win rate, tier D."
+description: "Sun in Mobile Legends: ranked build, skill combos, how to play and who counters Sun. Fighter, 42.22% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/sun.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-41.8%
+42.2%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-18.7%
+20.3%
 
 Mythical Glory, 7 days
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **53.8%**![](/images/ranks/Epic.webp)Epic
 2.  **51.9%**![](/images/ranks/Legend.webp)Legend
-3.  **54.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Sun[All counters](https://boostmlbb.ru/#draft)
@@ -500,7 +500,7 @@ Level "Endless Variety" first and take the ultimate whenever it is available. St
 
 What is Sun’s win rate right now?
 
-41.84% at Mythical Glory over the last 7 days and 52.94% across all ranks over 30 days, as of 27 December 2026.
+42.22% at Mythical Glory over the last 7 days and 52.87% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Sun play?
 
@@ -508,7 +508,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Sun strong in the current meta?
 
-Tier D, #123 of 134 heroes and #39 among fighters. In weighted tournament drafts Sun is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 25.6% of matches (banned in 18.7%) and wins 41.8%.
+Tier D, #123 of 134 heroes and #39 among fighters. In weighted tournament drafts Sun is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 27.6% of matches (banned in 20.3%) and wins 42.2%.
 
 What is the best build for Sun?
 

@@ -50,13 +50,13 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/pharsa.webp)Pharsa51.4%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/kagura.webp)Kagura55.6%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita57.3%](https://boostmlbb.ru/en/heroes/kadita.html#build)
--   [![](/images/heroes/odette.webp)Odette53.7%](https://boostmlbb.ru/en/heroes/odette.html#build)
--   [![](/images/heroes/joy.webp)Joy57.6%](https://boostmlbb.ru/en/heroes/joy.html#build)
 -   [![](/images/heroes/gusion.webp)Gusion55.2%](https://boostmlbb.ru/en/heroes/gusion.html#build)
+-   [![](/images/heroes/joy.webp)Joy57.6%](https://boostmlbb.ru/en/heroes/joy.html#build)
+-   [![](/images/heroes/odette.webp)Odette53.7%](https://boostmlbb.ru/en/heroes/odette.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon53.3%](https://boostmlbb.ru/en/heroes/aamon.html#build)
 -   [![](/images/heroes/karina.webp)Karina55.8%](https://boostmlbb.ru/en/heroes/karina.html#build)
--   [![](/images/heroes/faramis.webp)Faramis56.4%](https://boostmlbb.ru/en/heroes/faramis.html#build)
 -   [![](/images/heroes/zhask.webp)Zhask56.7%](https://boostmlbb.ru/en/heroes/zhask.html#build)
+-   [![](/images/heroes/faramis.webp)Faramis56.4%](https://boostmlbb.ru/en/heroes/faramis.html#build)
 -   [![](/images/heroes/change.webp)Chang'e55.7%](https://boostmlbb.ru/en/heroes/change.html#build)
 
 ## Patch changes

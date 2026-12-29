@@ -1,6 +1,6 @@
 ---
 title: "Тамуз MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 45,72% побед, тир D."
+description: "Тамуз, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тамуза. Боец, 45,82% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/thamuz.html
 language: ru
 ---
@@ -17,11 +17,11 @@ D
 
 Победы
 
-45,7%
+45,8%
 
 Выбор
 
-0,3%
+0,4%
 
 Баны
 
@@ -62,8 +62,8 @@ D
 
 1.  **48,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Тамуза[Все контрпики](https://boostmlbb.ru/#draft)
@@ -353,7 +353,7 @@ D
 
 ### Кого контрит Тамуз
 
-[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
+[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/guinevere.webp)Гвиневра](https://boostmlbb.ru/heroes/guinevere.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
 
 ### С кем Тамуз выигрывает чаще
 
@@ -418,7 +418,7 @@ D
 
 Какой процент побед у Тамуза сейчас?
 
-45,72% в Мифической славе за последние 7 дней и 48,42% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+45,82% в Мифической славе за последние 7 дней и 48,39% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Тамуза?
 
@@ -426,7 +426,7 @@ D
 
 Стоит ли брать Тамуза в текущей мете?
 
-Тир D, 111-е место из 134 героев и 36-е среди бойцов. По взвешенной статистике турниров Тамуза берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 3,8% матчей (бан 0,3%) и выигрывает 45,7%.
+Тир D, 111-е место из 134 героев и 36-е среди бойцов. По взвешенной статистике турниров Тамуза берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 3,9% матчей (бан 0,3%) и выигрывает 45,8%.
 
 Какая сборка на Тамуза лучшая?
 

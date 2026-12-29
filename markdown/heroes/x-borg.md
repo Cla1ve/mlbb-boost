@@ -1,6 +1,6 @@
 ---
 title: "Икс.Борг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 44,17% побед, тир D."
+description: "Икс.Борг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Икс.Борга. Боец, 43,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/x-borg.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,2%
+43,7%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№122**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№121**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ D
 
 1.  **51,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,9%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **48,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Икс.Борга[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -341,7 +341,7 @@ D
 
 ### Кого контрит Икс.Борг
 
-[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+[![](/images/heroes/art/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/chou.webp)Чу](https://boostmlbb.ru/heroes/chou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
 ### С кем Икс.Борг выигрывает чаще
 
@@ -424,7 +424,7 @@ D
 
 Какой процент побед у Икс.Борга сейчас?
 
-44,17% в Мифической славе за последние 7 дней и 50,03% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+43,74% в Мифической славе за последние 7 дней и 50,05% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Икс.Борга?
 
@@ -432,7 +432,7 @@ D
 
 Стоит ли брать Икс.Борга в текущей мете?
 
-Тир D, 122-е место из 134 героев и 38-е среди бойцов. По взвешенной статистике турниров Икс.Борга берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,4% матчей (бан 0,1%) и выигрывает 44,2%.
+Тир D, 121-е место из 134 героев и 38-е среди бойцов. По взвешенной статистике турниров Икс.Борга берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,1%) и выигрывает 43,7%.
 
 Какая сборка на Икс.Борга лучшая?
 

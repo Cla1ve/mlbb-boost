@@ -1,6 +1,6 @@
 ---
 title: "Moskov MLBB guide: build, combos and counters | MLBB Boost"
-description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 49.03% win rate, tier C."
+description: "Moskov in Mobile Legends: ranked build, skill combos, how to play and who counters Moskov. Marksman, 49.18% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/moskov.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-49.0%
+49.2%
 
 Pick rate
 
@@ -59,11 +59,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **48.8%**![](/images/ranks/Epic.webp)Epic
+1.  **48.7%**![](/images/ranks/Epic.webp)Epic
 2.  **50.9%**![](/images/ranks/Legend.webp)Legend
-3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **50.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Moskov[All counters](https://boostmlbb.ru/#draft)
 
@@ -428,7 +428,7 @@ Level "Abyss Walker" first and take the ultimate whenever it is available. Stron
 
 What is Moskov’s win rate right now?
 
-49.03% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 27 December 2026.
+49.18% at Mythical Glory over the last 7 days and 50.31% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Moskov play?
 
@@ -436,7 +436,7 @@ Marksman, played in the Gold Lane.
 
 Is Moskov strong in the current meta?
 
-Tier C, #64 of 134 heroes and #11 among marksmen. In weighted tournament drafts Moskov is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 0.1%) and wins 49.0%.
+Tier C, #64 of 134 heroes and #11 among marksmen. In weighted tournament drafts Moskov is picked or banned in 4.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 0.1%) and wins 49.2%.
 
 What is the best build for Moskov?
 

@@ -1,6 +1,6 @@
 ---
 title: "Layla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 42.11% win rate, tier D."
+description: "Layla in Mobile Legends: ranked build, skill combos, how to play and who counters Layla. Marksman, 41.85% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/layla.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-42.1%
+41.9%
 
 Pick rate
 
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.0%**![](/images/ranks/Epic.webp)Epic
-2.  **48.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
+2.  **48.4%**![](/images/ranks/Legend.webp)Legend
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -422,7 +422,7 @@ Level "Malefic Bomb" first and take the ultimate whenever it is available. Stron
 
 What is Layla’s win rate right now?
 
-42.11% at Mythical Glory over the last 7 days and 48.83% across all ranks over 30 days, as of 27 December 2026.
+41.85% at Mythical Glory over the last 7 days and 48.79% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Layla play?
 
@@ -430,7 +430,7 @@ Marksman, played in the Gold Lane.
 
 Is Layla strong in the current meta?
 
-Tier D, #127 of 134 heroes and #23 among marksmen. In weighted tournament drafts Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.2% of matches (banned in 0.3%) and wins 42.1%.
+Tier D, #127 of 134 heroes and #23 among marksmen. In weighted tournament drafts Layla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.3%) and wins 41.9%.
 
 What is the best build for Layla?
 

@@ -1,6 +1,6 @@
 ---
 title: "Aurora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 44.69% win rate, tier D."
+description: "Aurora in Mobile Legends: ranked build, skill combos, how to play and who counters Aurora. Mage, 45.25% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aurora.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.7%
+45.3%
 
 Pick rate
 
@@ -519,7 +519,7 @@ Level "Hailstone Blast" first and take the ultimate whenever it is available. Ev
 
 What is Aurora’s win rate right now?
 
-44.69% at Mythical Glory over the last 7 days and 48.54% across all ranks over 30 days, as of 27 December 2026.
+45.25% at Mythical Glory over the last 7 days and 48.53% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Aurora play?
 
@@ -527,7 +527,7 @@ Mage, played in the Mid Lane.
 
 Is Aurora strong in the current meta?
 
-Tier D, #128 of 134 heroes and #31 among mages. In weighted tournament drafts Aurora is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.0%) and wins 44.7%.
+Tier D, #128 of 134 heroes and #31 among mages. In weighted tournament drafts Aurora is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.0%) and wins 45.3%.
 
 What is the best build for Aurora?
 

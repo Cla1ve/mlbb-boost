@@ -1,6 +1,6 @@
 ---
 title: "Valir MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 50.05% win rate, tier A."
+description: "Valir in Mobile Legends: ranked build, skill combos, how to play and who counters Valir. Mage, 50.34% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/valir.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-50.0%
+50.3%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-4.5%
+4.4%
 
 Mythical Glory, 7 days
 
--   [**#13**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#2**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#14**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#3**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#2**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **53.7%**![](/images/ranks/Epic.webp)Epic
 2.  **53.5%**![](/images/ranks/Legend.webp)Legend
-3.  **53.8%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.7%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **53.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Valir[All counters](https://boostmlbb.ru/#draft)
@@ -347,7 +347,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have reduced 
 
 ### Who Valir counters
 
-[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)
+[![](/images/heroes/art/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)[![](/images/heroes/art/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)[![](/images/heroes/art/mathilda.webp)Mathilda](https://boostmlbb.ru/en/heroes/mathilda.html)[![](/images/heroes/art/diggie.webp)Diggie](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ### Best teammates for Valir
 
@@ -404,7 +404,7 @@ Level "Burst Fireball" first and take the ultimate whenever it is available. Str
 
 What is Valir’s win rate right now?
 
-50.05% at Mythical Glory over the last 7 days and 53.52% across all ranks over 30 days, as of 27 December 2026.
+50.34% at Mythical Glory over the last 7 days and 53.51% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Valir play?
 
@@ -412,7 +412,7 @@ Mage, played in the Mid Lane.
 
 Is Valir strong in the current meta?
 
-Tier A, #13 of 134 heroes and #2 among mages. In weighted tournament drafts Valir is picked or banned in 56.5% of them; at Mythical Glory over 7 days the hero is in the draft of 13.5% of matches (banned in 4.5%) and wins 50.0%.
+Tier A, #14 of 134 heroes and #3 among mages. In weighted tournament drafts Valir is picked or banned in 56.2% of them; at Mythical Glory over 7 days the hero is in the draft of 13.5% of matches (banned in 4.4%) and wins 50.3%.
 
 What is the best build for Valir?
 

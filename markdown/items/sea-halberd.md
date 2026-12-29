@@ -55,10 +55,10 @@ Sea Halberd
 
 -   [![](/images/heroes/freya.webp)Фрейя54,7%](https://boostmlbb.ru/heroes/freya.html#build)
 -   [![](/images/heroes/paquito.webp)Пакито54,1%](https://boostmlbb.ru/heroes/paquito.html#build)
--   [![](/images/heroes/masha.webp)Маша60,4%](https://boostmlbb.ru/heroes/masha.html#build)
 -   [![](/images/heroes/lesley.webp)Лесли52,5%](https://boostmlbb.ru/heroes/lesley.html#build)
--   [![](/images/heroes/granger.webp)Грейнджер40,9%](https://boostmlbb.ru/heroes/granger.html#build)
+-   [![](/images/heroes/masha.webp)Маша60,4%](https://boostmlbb.ru/heroes/masha.html#build)
 -   [![](/images/heroes/argus.webp)Аргус63,7%](https://boostmlbb.ru/heroes/argus.html#build)
+-   [![](/images/heroes/granger.webp)Грейнджер40,9%](https://boostmlbb.ru/heroes/granger.html#build)
 -   [![](/images/heroes/arlott.webp)Арлотт53,5%](https://boostmlbb.ru/heroes/arlott.html#build)
 -   [![](/images/heroes/beatrix.webp)Беатрис53,0%](https://boostmlbb.ru/heroes/beatrix.html#build)
 -   [![](/images/heroes/benedetta.webp)Бенедетта52,3%](https://boostmlbb.ru/heroes/benedetta.html#build)
@@ -93,4 +93,4 @@ Sea Halberd
 
 Каким героям собирать предмет «Трезубец»?
 
-Предмет есть в популярных сборках 15 героев в рейтинге, среди них Фрейя, Пакито, Маша, Лесли, Грейнджер и Аргус.
+Предмет есть в популярных сборках 15 героев в рейтинге, среди них Фрейя, Пакито, Лесли, Маша, Аргус и Грейнджер.

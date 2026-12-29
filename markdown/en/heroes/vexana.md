@@ -1,6 +1,6 @@
 ---
 title: "Vexana MLBB guide: build, combos and counters | MLBB Boost"
-description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 40.38% win rate, tier D."
+description: "Vexana in Mobile Legends: ranked build, skill combos, how to play and who counters Vexana. Mage, 41.41% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/vexana.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-40.4%
+41.4%
 
 Pick rate
 
@@ -62,15 +62,15 @@ Mythical Glory, 7 days
 
 1.  **49.5%**![](/images/ranks/Epic.webp)Epic
 2.  **48.7%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Vexana[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
--   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+-   [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 -   [![](/images/heroes/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 -   [![](/images/heroes/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 
@@ -293,7 +293,7 @@ Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.
 
 ### Who counters Vexana
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)
 
 ### Best teammates for Vexana
 
@@ -404,7 +404,7 @@ These are the southern lands blessed by the old gods, where rainstorms come and 
 
 Who counters Vexana in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Odette, Zhask, Chip and Freya.
+Over the last 30 days the toughest opponents are Gloo, Zhask, Odette, Chip and Freya.
 
 How do you play Vexana?
 
@@ -412,7 +412,7 @@ Level "Cursed Blast" first and take the ultimate whenever it is available. Stron
 
 What is Vexana’s win rate right now?
 
-40.38% at Mythical Glory over the last 7 days and 48.99% across all ranks over 30 days, as of 27 December 2026.
+41.41% at Mythical Glory over the last 7 days and 48.97% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Vexana play?
 
@@ -420,7 +420,7 @@ Mage, played in the Mid Lane.
 
 Is Vexana strong in the current meta?
 
-Tier D, #126 of 134 heroes and #30 among mages. In weighted tournament drafts Vexana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.6% of matches (banned in 0.0%) and wins 40.4%.
+Tier D, #126 of 134 heroes and #30 among mages. In weighted tournament drafts Vexana is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.0%) and wins 41.4%.
 
 What is the best build for Vexana?
 

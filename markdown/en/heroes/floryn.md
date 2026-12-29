@@ -1,6 +1,6 @@
 ---
 title: "Floryn MLBB guide: build, combos and counters | MLBB Boost"
-description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 53.92% win rate, tier B."
+description: "Floryn in Mobile Legends: ranked build, skill combos, how to play and who counters Floryn. Support, 54.40% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/floryn.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-53.9%
+54.4%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-54.2%
+54.0%
 
 Mythical Glory, 7 days
 
--   [**#30**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#29**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 1.  **56.5%**![](/images/ranks/Epic.webp)Epic
 2.  **56.4%**![](/images/ranks/Legend.webp)Legend
-3.  **54.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **54.6%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **54.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **54.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **54.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **54.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Floryn[All counters](https://boostmlbb.ru/#draft)
 
@@ -336,7 +336,7 @@ Increased the bonus that Equipment \[Flower of Hope\] grants to teammates.
 
 ### Who Floryn counters
 
-[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Floryn
 
@@ -421,7 +421,7 @@ Level "Sow" first and take the ultimate whenever it is available. Stronger early
 
 What is Floryn’s win rate right now?
 
-53.92% at Mythical Glory over the last 7 days and 55.20% across all ranks over 30 days, as of 27 December 2026.
+54.40% at Mythical Glory over the last 7 days and 55.27% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Floryn play?
 
@@ -429,7 +429,7 @@ Support, played on roam.
 
 Is Floryn strong in the current meta?
 
-Tier B, #30 of 134 heroes and #5 among supports. In weighted tournament drafts Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 72.0% of matches (banned in 54.2%) and wins 53.9%.
+Tier B, #29 of 134 heroes and #5 among supports. In weighted tournament drafts Floryn is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 72.1% of matches (banned in 54.0%) and wins 54.4%.
 
 What is the best build for Floryn?
 

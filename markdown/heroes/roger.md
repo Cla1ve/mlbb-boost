@@ -1,6 +1,6 @@
 ---
 title: "Роджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Роджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Роджера. Боец и стрелок, 40,45% побед, тир D."
+description: "Роджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Роджера. Боец и стрелок, 40,42% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/roger.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-40,5%
+40,4%
 
 Выбор
 
@@ -30,7 +30,7 @@ D
 Мифическая слава, 7 дней
 
 -   [**№117**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№30**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№31**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№20**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
@@ -61,9 +61,9 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **51,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **49,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+1.  **51,6%**![](/images/ranks/Epic.webp)Эпик
+2.  **49,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **49,1%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -73,7 +73,7 @@ D
 -   [![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 -   [![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+-   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### С кем Роджер выигрывает чаще
 
@@ -330,7 +330,7 @@ D
 
 ### Кто контрит Роджера
 
-[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 
 ### Кого контрит Роджер
 
@@ -385,7 +385,7 @@ D
 
 Кто контрит Роджера в MLBB?
 
-За последние 30 дней Роджера чаще всего обыгрывают Харли, Госсен, Сильвана, Сабер и Матильда.
+За последние 30 дней Роджера чаще всего обыгрывают Харли, Госсен, Сильвана, Сабер и Инь.
 
 Как играть за Роджера?
 
@@ -393,7 +393,7 @@ D
 
 Какой процент побед у Роджера сейчас?
 
-40,45% в Мифической славе за последние 7 дней и 48,96% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+40,42% в Мифической славе за последние 7 дней и 49,04% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Роджера?
 
@@ -401,7 +401,7 @@ D
 
 Стоит ли брать Роджера в текущей мете?
 
-Тир D, 117-е место из 134 героев и 37-е среди бойцов. По взвешенной статистике турниров Роджера берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,0%) и выигрывает 40,5%.
+Тир D, 117-е место из 134 героев и 37-е среди бойцов. По взвешенной статистике турниров Роджера берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,0%) и выигрывает 40,4%.
 
 Какая сборка на Роджера лучшая?
 

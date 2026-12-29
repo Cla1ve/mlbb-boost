@@ -52,8 +52,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/xavier.webp)Xavier55.1%](https://boostmlbb.ru/en/heroes/xavier.html#build)
 -   [![](/images/heroes/valir.webp)Valir58.7%](https://boostmlbb.ru/en/heroes/valir.html#build)
--   [![](/images/heroes/lylia.webp)Lylia51.8%](https://boostmlbb.ru/en/heroes/lylia.html#build)
 -   [![](/images/heroes/selena.webp)Selena54.3%](https://boostmlbb.ru/en/heroes/selena.html#build)
+-   [![](/images/heroes/lylia.webp)Lylia51.8%](https://boostmlbb.ru/en/heroes/lylia.html#build)
 -   [![](/images/heroes/lunox.webp)Lunox55.5%](https://boostmlbb.ru/en/heroes/lunox.html#build)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin57.2%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
 -   [![](/images/heroes/valentina.webp)Valentina49.9%](https://boostmlbb.ru/en/heroes/valentina.html#build)
@@ -61,21 +61,21 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/eudora.webp)Eudora55.8%](https://boostmlbb.ru/en/heroes/eudora.html#build)
 -   [![](/images/heroes/dori.webp)Dori51.0%](https://boostmlbb.ru/en/heroes/dori.html#build)
 -   [![](/images/heroes/novaria.webp)Novaria52.8%](https://boostmlbb.ru/en/heroes/novaria.html#build)
--   [![](/images/heroes/yve.webp)Yve53.9%](https://boostmlbb.ru/en/heroes/yve.html#build)
 -   [![](/images/heroes/zetian.webp)Zetian57.5%](https://boostmlbb.ru/en/heroes/zetian.html#build)
+-   [![](/images/heroes/yve.webp)Yve53.9%](https://boostmlbb.ru/en/heroes/yve.html#build)
 -   [![](/images/heroes/pharsa.webp)Pharsa49.9%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
--   [![](/images/heroes/kagura.webp)Kagura55.5%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/gloo.webp)Gloo57.1%](https://boostmlbb.ru/en/heroes/gloo.html#build)
+-   [![](/images/heroes/kagura.webp)Kagura55.5%](https://boostmlbb.ru/en/heroes/kagura.html#build)
 -   [![](/images/heroes/angela.webp)Angela56.1%](https://boostmlbb.ru/en/heroes/angela.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita52.5%](https://boostmlbb.ru/en/heroes/kadita.html#build)
+-   [![](/images/heroes/gusion.webp)Gusion51.3%](https://boostmlbb.ru/en/heroes/gusion.html#build)
 -   [![](/images/heroes/odette.webp)Odette52.6%](https://boostmlbb.ru/en/heroes/odette.html#build)
 -   [![](/images/heroes/cecilion.webp)Cecilion53.7%](https://boostmlbb.ru/en/heroes/cecilion.html#build)
--   [![](/images/heroes/gusion.webp)Gusion51.3%](https://boostmlbb.ru/en/heroes/gusion.html#build)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi49.5%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
 -   [![](/images/heroes/gord.webp)Gord55.0%](https://boostmlbb.ru/en/heroes/gord.html#build)
 -   [![](/images/heroes/cyclops.webp)Cyclops57.7%](https://boostmlbb.ru/en/heroes/cyclops.html#build)
--   [![](/images/heroes/faramis.webp)Faramis58.2%](https://boostmlbb.ru/en/heroes/faramis.html#build)
 -   [![](/images/heroes/zhask.webp)Zhask56.7%](https://boostmlbb.ru/en/heroes/zhask.html#build)
+-   [![](/images/heroes/faramis.webp)Faramis58.2%](https://boostmlbb.ru/en/heroes/faramis.html#build)
 -   [![](/images/heroes/vale.webp)Vale55.0%](https://boostmlbb.ru/en/heroes/vale.html#build)
 -   [![](/images/heroes/vexana.webp)Vexana54.0%](https://boostmlbb.ru/en/heroes/vexana.html#build)
 -   [![](/images/heroes/aurora.webp)Aurora54.3%](https://boostmlbb.ru/en/heroes/aurora.html#build)
@@ -121,4 +121,4 @@ What does Glowing Wand give?
 
 Which heroes build Glowing Wand?
 
-It is in the popular ranked builds of 31 heroes, among them Xavier, Valir, Lylia, Selena, Lunox and Zhuxin.
+It is in the popular ranked builds of 31 heroes, among them Xavier, Valir, Selena, Lylia, Lunox and Zhuxin.

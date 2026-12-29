@@ -1,6 +1,6 @@
 ---
 title: "Gatotkaca MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 46.98% win rate, tier B."
+description: "Gatotkaca in Mobile Legends: ranked build, skill combos, how to play and who counters Gatotkaca. Tank and fighter, 46.44% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/gatotkaca.html
 language: en
 ---
@@ -11,13 +11,13 @@ language: en
 
 # Gatotkaca
 
-B
+C
 
 ![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/fighter.webp)Fighter![](/images/mlbb/filters/exp.webp)EXP Lane![](/images/mlbb/filters/roam.webp)Roam
 
 Win rate
 
-47.0%
+46.4%
 
 Pick rate
 
@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#11**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#10**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#13**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#49**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#12**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#15**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **45.6%**![](/images/ranks/Epic.webp)Epic
-2.  **44.6%**![](/images/ranks/Legend.webp)Legend
+1.  **45.5%**![](/images/ranks/Epic.webp)Epic
+2.  **44.4%**![](/images/ranks/Legend.webp)Legend
 3.  **45.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.1%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -348,7 +348,7 @@ Level "Blast Iron Fist" first and take the ultimate whenever it is available. St
 
 What is Gatotkaca’s win rate right now?
 
-46.98% at Mythical Glory over the last 7 days and 44.87% across all ranks over 30 days, as of 27 December 2026.
+46.44% at Mythical Glory over the last 7 days and 44.82% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Gatotkaca play?
 
@@ -356,7 +356,7 @@ Tank and fighter, played in the EXP Lane or on roam.
 
 Is Gatotkaca strong in the current meta?
 
-Tier B, #42 of 134 heroes and #10 among tanks. In weighted tournament drafts Gatotkaca is picked or banned in 15.5% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.1%) and wins 47.0%.
+Tier C, #49 of 134 heroes and #12 among tanks. In weighted tournament drafts Gatotkaca is picked or banned in 15.1% of them; at Mythical Glory over 7 days the hero is in the draft of 1.3% of matches (banned in 0.1%) and wins 46.4%.
 
 What is the best build for Gatotkaca?
 

@@ -1,6 +1,6 @@
 ---
 title: "Гатоткача MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 46,98% побед, тир B."
+description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 46,44% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
 ---
@@ -11,13 +11,13 @@ language: ru
 
 # Гатоткача
 
-B
+C
 
 ![](/images/mlbb/filters/tank.webp)Танк![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роум
 
 Победы
 
-47,0%
+46,4%
 
 Выбор
 
@@ -29,10 +29,10 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№42**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№10**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№13**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№49**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№12**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№15**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **45,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **44,6%**![](/images/ranks/Legend.webp)Легенда
+1.  **45,5%**![](/images/ranks/Epic.webp)Эпик
+2.  **44,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **45,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **44,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
@@ -348,7 +348,7 @@ B
 
 Какой процент побед у Гатоткачи сейчас?
 
-46,98% в Мифической славе за последние 7 дней и 44,87% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+46,44% в Мифической славе за последние 7 дней и 44,82% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Гатоткачи?
 
@@ -356,7 +356,7 @@ B
 
 Стоит ли брать Гатоткачу в текущей мете?
 
-Тир B, 42-е место из 134 героев и 10-е среди танков. По взвешенной статистике турниров Гатоткачу берут или банят в 15,5% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 47,0%.
+Тир C, 49-е место из 134 героев и 12-е среди танков. По взвешенной статистике турниров Гатоткачу берут или банят в 15,1% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 46,4%.
 
 Какая сборка на Гатоткачу лучшая?
 

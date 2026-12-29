@@ -1,6 +1,6 @@
 ---
 title: "Бальмонд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 34,15% побед, тир D."
+description: "Бальмонд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бальмонда. Боец, 34,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/balmond.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-34,1%
+34,7%
 
 Выбор
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **45,0%**![](/images/ranks/Epic.webp)Эпик
-2.  **44,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,0%**![](/images/ranks/Mythic.webp)Мифик
+2.  **44,7%**![](/images/ranks/Legend.webp)Легенда
+3.  **46,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **46,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **45,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ D
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
 -   [![](/images/heroes/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)
--   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 -   [![](/images/heroes/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+-   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -345,7 +345,7 @@ D
 
 ### Кто контрит Бальмонда
 
-[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)
+[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/fredrinn.webp)Фредрин](https://boostmlbb.ru/heroes/fredrinn.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
 
 ### Кого контрит Бальмонд
 
@@ -424,7 +424,7 @@ D
 
 Кто контрит Бальмонда в MLBB?
 
-За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Бартс, Лукас, Грейнджер и Фредрин.
+За последние 30 дней Бальмонда чаще всего обыгрывают Сабер, Бартс, Лукас, Фредрин и Грейнджер.
 
 Как играть за Бальмонда?
 
@@ -432,7 +432,7 @@ D
 
 Какой процент побед у Бальмонда сейчас?
 
-34,15% в Мифической славе за последние 7 дней и 45,37% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+34,74% в Мифической славе за последние 7 дней и 45,29% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Бальмонда?
 
@@ -440,7 +440,7 @@ D
 
 Стоит ли брать Бальмонда в текущей мете?
 
-Тир D, 134-е место из 134 героев и 44-е среди бойцов. По взвешенной статистике турниров Бальмонда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,1%) и выигрывает 34,1%.
+Тир D, 134-е место из 134 героев и 44-е среди бойцов. По взвешенной статистике турниров Бальмонда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,8% матчей (бан 0,1%) и выигрывает 34,7%.
 
 Какая сборка на Бальмонда лучшая?
 

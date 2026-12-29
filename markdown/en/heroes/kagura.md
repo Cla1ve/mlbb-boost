@@ -1,6 +1,6 @@
 ---
 title: "Kagura MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 52.46% win rate, tier C."
+description: "Kagura in Mobile Legends: ranked build, skill combos, how to play and who counters Kagura. Mage, 52.08% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kagura.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-52.5%
+52.1%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-1.8%
+1.6%
 
 Mythical Glory, 7 days
 
--   [**#66**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#68**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#19**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#17**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.1%**![](/images/ranks/Epic.webp)Epic
-2.  **51.8%**![](/images/ranks/Legend.webp)Legend
+2.  **51.9%**![](/images/ranks/Legend.webp)Legend
 3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **51.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -434,7 +434,7 @@ Level "Seimei Umbrella Open " first and take the ultimate whenever it is availab
 
 What is Kagura’s win rate right now?
 
-52.46% at Mythical Glory over the last 7 days and 51.27% across all ranks over 30 days, as of 27 December 2026.
+52.08% at Mythical Glory over the last 7 days and 51.30% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Kagura play?
 
@@ -442,7 +442,7 @@ Mage, played in the Mid Lane.
 
 Is Kagura strong in the current meta?
 
-Tier C, #66 of 134 heroes and #19 among mages. In weighted tournament drafts Kagura is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 16.9% of matches (banned in 1.8%) and wins 52.5%.
+Tier C, #68 of 134 heroes and #19 among mages. In weighted tournament drafts Kagura is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 16.3% of matches (banned in 1.6%) and wins 52.1%.
 
 What is the best build for Kagura?
 

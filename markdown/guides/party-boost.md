@@ -107,7 +107,7 @@ language: ru
 
 215 ₽
 
-370 ₽
+365 ₽
 
 ![](/images/ranks/Mythic.webp)Мифик
 
@@ -117,7 +117,7 @@ language: ru
 
 155 ₽
 
-265 ₽
+260 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Честь
 
@@ -135,7 +135,7 @@ language: ru
 
 165 ₽
 
-200 ₽
+195 ₽
 
 345 ₽
 
@@ -147,7 +147,7 @@ language: ru
 
 225 ₽
 
-400 ₽
+395 ₽
 
 [Рассчитать свой заказ](https://boostmlbb.ru/order.html?type=party)
 

@@ -1,6 +1,6 @@
 ---
 title: "Valentina MLBB guide: build, combos and counters | MLBB Boost"
-description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 48.82% win rate, tier A."
+description: "Valentina in Mobile Legends: ranked build, skill combos, how to play and who counters Valentina. Mage, 48.23% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/valentina.html
 language: en
 ---
@@ -17,11 +17,11 @@ A
 
 Win rate
 
-48.8%
+48.2%
 
 Pick rate
 
-0.5%
+0.4%
 
 Ban rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#25**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#26**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#7**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **44.7%**![](/images/ranks/Epic.webp)Epic
 2.  **44.4%**![](/images/ranks/Legend.webp)Legend
-3.  **43.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **44.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **43.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **44.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Valentina[All counters](https://boostmlbb.ru/#draft)
@@ -347,7 +347,7 @@ To align with the adjustments to Mage attributes and Mana Cost, we have adjusted
 
 ### Who Valentina counters
 
-[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
+[![](/images/heroes/art/khufra.webp)Khufra](https://boostmlbb.ru/en/heroes/khufra.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/chip.webp)Chip](https://boostmlbb.ru/en/heroes/chip.html)
 
 ### Best teammates for Valentina
 
@@ -432,7 +432,7 @@ Level "Shadow Strike" first and take the ultimate whenever it is available. Stro
 
 What is Valentina’s win rate right now?
 
-48.82% at Mythical Glory over the last 7 days and 44.30% across all ranks over 30 days, as of 27 December 2026.
+48.23% at Mythical Glory over the last 7 days and 44.31% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Valentina play?
 
@@ -440,7 +440,7 @@ Mage, played in the Mid Lane.
 
 Is Valentina strong in the current meta?
 
-Tier A, #25 of 134 heroes and #9 among mages. In weighted tournament drafts Valentina is picked or banned in 34.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.7% of matches (banned in 0.2%) and wins 48.8%.
+Tier A, #26 of 134 heroes and #9 among mages. In weighted tournament drafts Valentina is picked or banned in 34.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.6% of matches (banned in 0.2%) and wins 48.2%.
 
 What is the best build for Valentina?
 

@@ -1,6 +1,6 @@
 ---
 title: "Cici MLBB guide: build, combos and counters | MLBB Boost"
-description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 45.97% win rate, tier D."
+description: "Cici in Mobile Legends: ranked build, skill combos, how to play and who counters Cici. Fighter, 46.42% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/cici.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-46.0%
+46.4%
 
 Pick rate
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 
 1.  **48.8%**![](/images/ranks/Epic.webp)Epic
 2.  **48.2%**![](/images/ranks/Legend.webp)Legend
-3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **48.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.2%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
+4.  **48.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **48.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Cici[All counters](https://boostmlbb.ru/#draft)
 
@@ -500,15 +500,15 @@ Level "Yo-Yo Blitz" first and take the ultimate whenever it is available. Strong
 
 What is Cici’s win rate right now?
 
-45.97% at Mythical Glory over the last 7 days and 48.47% across all ranks over 30 days, as of 27 December 2026.
+46.42% at Mythical Glory over the last 7 days and 48.45% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Cici play?
 
-Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (56%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (57%) of the hero's picks over 60 days.
 
 Is Cici strong in the current meta?
 
-Tier D, #75 of 134 heroes and #21 among fighters. In weighted tournament drafts Cici is picked or banned in 4.4% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.1%) and wins 46.0%.
+Tier D, #75 of 134 heroes and #21 among fighters. In weighted tournament drafts Cici is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.1%) and wins 46.4%.
 
 What is the best build for Cici?
 

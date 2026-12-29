@@ -1,6 +1,6 @@
 ---
 title: "Лучшие маги MLBB: рейтинг на декабрь 2026 | MLBB Boost"
-description: "Рейтинг магов Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Ксавьер, Валир и Эсмеральда."
+description: "Рейтинг магов Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Ксавьер, Эсмеральда и Валир."
 canonical: https://boostmlbb.ru/heroes/best-mage.html
 language: ru
 ---
@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие маги MLBB
 
-33 героя · Обновлено 27 декабря
+33 героя · Обновлено 28 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди магов сейчас лидируют Ксавьер, Валир и Эсмеральда. Ксавьер: 51,5% побед и бан в 10,1% матчей Мифической славы за 7 дней. В списке 33 героя, из них 9 в тире S или A.
+Среди магов сейчас лидируют Ксавьер, Эсмеральда и Валир. Ксавьер: 51,5% побед и бан в 9,9% матчей Мифической славы за 7 дней. В списке 33 героя, из них 9 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -31,11 +31,11 @@ S
 
 Выбор
 
-3,8%
+3,7%
 
 Баны
 
-10,1%
+9,9%
 
 [
 
@@ -71,63 +71,9 @@ S
 
 Вспышка
 
-[![](/images/heroes/art/valir.webp)](https://boostmlbb.ru/heroes/valir.html)
-
-2
-
-### [Валир](https://boostmlbb.ru/heroes/valir.html)
-
-A
-
-Победы
-
-50,0%
-
-Выбор
-
-0,9%
-
-Баны
-
-4,5%
-
-[
-
-![](/images/mlbb/items/3105.webp)
-
-Пылающий жезл
-
-
-
-](https://boostmlbb.ru/items/glowing-wand.html)[
-
-![](/images/mlbb/items/3104.webp)
-
-Жезл снежной королевы
-
-
-
-](https://boostmlbb.ru/items/ice-queen-wand.html)[
-
-![](/images/mlbb/items/2112.webp)
-
-Фонарь желаний
-
-
-
-](https://boostmlbb.ru/items/wishing-lantern.html)
-
-![](/images/mlbb/emblems/20001.webp)
-
-Обычная эмблема
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
 [![](/images/heroes/art/esmeralda.webp)](https://boostmlbb.ru/heroes/esmeralda.html)
 
-3
+2
 
 ### [Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
@@ -135,7 +81,7 @@ A
 
 Победы
 
-47,8%
+47,7%
 
 Выбор
 
@@ -179,6 +125,60 @@ A
 
 Месть
 
+[![](/images/heroes/art/valir.webp)](https://boostmlbb.ru/heroes/valir.html)
+
+3
+
+### [Валир](https://boostmlbb.ru/heroes/valir.html)
+
+A
+
+Победы
+
+50,3%
+
+Выбор
+
+0,9%
+
+Баны
+
+4,4%
+
+[
+
+![](/images/mlbb/items/3105.webp)
+
+Пылающий жезл
+
+
+
+](https://boostmlbb.ru/items/glowing-wand.html)[
+
+![](/images/mlbb/items/3104.webp)
+
+Жезл снежной королевы
+
+
+
+](https://boostmlbb.ru/items/ice-queen-wand.html)[
+
+![](/images/mlbb/items/2112.webp)
+
+Фонарь желаний
+
+
+
+](https://boostmlbb.ru/items/wishing-lantern.html)
+
+![](/images/mlbb/emblems/20001.webp)
+
+Обычная эмблема
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
+
 ## Все маги по рейтингу
 
 Мифическая слава, 7 дней. «Турниры»: взвешенная доля карт на турнирах, где героя взяли или забанили.
@@ -205,67 +205,67 @@ S
 
 51,5%
 
-3,8%
+3,7%
 
-10,1%
+9,9%
 
-61,4%
+58,0%
 
 2
-
-[![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
-
-A
-
-50,0%
-
-0,9%
-
-4,5%
-
-56,5%
-
-3
 
 [![](/images/heroes/esmeralda.webp)Эсмеральда](https://boostmlbb.ru/heroes/esmeralda.html)
 
 A
 
-47,8%
+47,7%
 
 1,0%
 
 2,0%
 
-53,4%
+56,0%
 
-4
+3
 
-[![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
+[![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 
 A
 
-45,7%
+50,3%
 
-0,4%
+0,9%
 
-0,1%
+4,4%
 
-46,3%
+56,2%
 
-5
+4
 
 [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 
 A
 
-52,7%
+52,3%
 
 1,4%
 
-2,2%
+2,1%
 
-42,2%
+43,4%
+
+5
+
+[![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
+
+A
+
+45,6%
+
+0,4%
+
+0,1%
+
+44,5%
 
 6
 
@@ -273,13 +273,13 @@ A
 
 A
 
-52,2%
+52,3%
 
 1,7%
 
 3,4%
 
-32,5%
+35,3%
 
 7
 
@@ -289,11 +289,11 @@ A
 
 53,8%
 
-0,8%
+0,7%
 
-1,4%
+1,2%
 
-34,5%
+35,8%
 
 8
 
@@ -301,13 +301,13 @@ A
 
 A
 
-49,1%
+49,4%
 
 1,1%
 
-3,4%
+3,5%
 
-33,6%
+33,1%
 
 9
 
@@ -315,13 +315,13 @@ A
 
 A
 
-48,8%
+48,2%
 
-0,5%
+0,4%
 
 0,2%
 
-34,1%
+34,2%
 
 10
 
@@ -329,13 +329,13 @@ A
 
 B
 
-48,4%
+48,5%
 
 0,3%
 
 0,1%
 
-22,8%
+22,2%
 
 11
 
@@ -347,9 +347,9 @@ B
 
 0,8%
 
-4,2%
+4,4%
 
-16,0%
+16,8%
 
 12
 
@@ -357,11 +357,11 @@ B
 
 B
 
-50,8%
+50,6%
 
-1,5%
+1,4%
 
-37,2%
+36,8%
 
 —
 
@@ -377,9 +377,23 @@ C
 
 0,3%
 
-11,7%
+12,4%
 
 14
+
+[![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+
+C
+
+44,7%
+
+1,1%
+
+0,4%
+
+11,8%
+
+15
 
 [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
@@ -389,51 +403,37 @@ C
 
 0,6%
 
-0,3%
+0,2%
 
-13,4%
+12,5%
 
-15
+16
 
 [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 C
 
-52,5%
+52,4%
 
 0,4%
 
 0,1%
 
-13,2%
+11,8%
 
-16
+17
 
 [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 C
 
-52,8%
+52,6%
 
 0,2%
 
 0,0%
 
-12,8%
-
-17
-
-[![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
-
-C
-
-44,1%
-
-1,0%
-
-0,3%
-
-9,1%
+12,1%
 
 18
 
@@ -447,7 +447,7 @@ C
 
 0,0%
 
-8,5%
+7,6%
 
 19
 
@@ -455,11 +455,11 @@ C
 
 C
 
-52,5%
+52,1%
 
 1,5%
 
-1,8%
+1,6%
 
 —
 
@@ -483,11 +483,11 @@ D
 
 D
 
-54,9%
+54,6%
 
 0,6%
 
-0,3%
+0,2%
 
 —
 
@@ -497,41 +497,41 @@ D
 
 D
 
-48,5%
+48,6%
 
 0,6%
 
 0,1%
 
-1,3%
+1,1%
 
 23
-
-[![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
-
-D
-
-46,7%
-
-0,1%
-
-0,0%
-
-1,3%
-
-24
 
 [![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 D
 
-48,8%
+49,7%
 
 0,3%
 
 0,1%
 
-0,6%
+0,5%
+
+24
+
+[![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
+
+D
+
+46,3%
+
+0,1%
+
+0,0%
+
+1,1%
 
 25
 
@@ -539,7 +539,7 @@ D
 
 D
 
-50,1%
+50,6%
 
 0,3%
 
@@ -553,7 +553,7 @@ D
 
 D
 
-46,1%
+46,8%
 
 0,3%
 
@@ -563,25 +563,11 @@ D
 
 27
 
-[![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
-
-D
-
-46,8%
-
-0,1%
-
-0,1%
-
-0,1%
-
-28
-
 [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 D
 
-48,3%
+48,9%
 
 0,1%
 
@@ -589,13 +575,27 @@ D
 
 —
 
+28
+
+[![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+
+D
+
+47,8%
+
+0,1%
+
+0,1%
+
+0,1%
+
 29
 
 [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
 D
 
-46,6%
+46,8%
 
 0,1%
 
@@ -609,7 +609,7 @@ D
 
 D
 
-40,4%
+41,4%
 
 0,3%
 
@@ -623,7 +623,7 @@ D
 
 D
 
-44,7%
+45,3%
 
 0,3%
 
@@ -637,7 +637,7 @@ D
 
 D
 
-42,9%
+42,5%
 
 0,1%
 
@@ -651,7 +651,7 @@ D
 
 D
 
-38,7%
+39,0%
 
 0,2%
 
@@ -676,8 +676,8 @@ D
 
 1.  [![](/images/heroes/valir.webp)Валир53,6%](https://boostmlbb.ru/heroes/valir.html)
 2.  [![](/images/heroes/zhask.webp)Заск52,7%](https://boostmlbb.ru/heroes/zhask.html)
-3.  [![](/images/heroes/xavier.webp)Ксавьер52,6%](https://boostmlbb.ru/heroes/xavier.html)
-4.  [![](/images/heroes/bane.webp)Бэйн52,5%](https://boostmlbb.ru/heroes/bane.html)
+3.  [![](/images/heroes/xavier.webp)Ксавьер52,7%](https://boostmlbb.ru/heroes/xavier.html)
+4.  [![](/images/heroes/bane.webp)Бэйн52,6%](https://boostmlbb.ru/heroes/bane.html)
 5.  [![](/images/heroes/gord.webp)Горд52,3%](https://boostmlbb.ru/heroes/gord.html)
 6.  [![](/images/heroes/lunox.webp)Люнокс52,1%](https://boostmlbb.ru/heroes/lunox.html)
 
@@ -687,16 +687,16 @@ D
 
 1.  [![](/images/heroes/lolita.webp)Лолита14 из 33](https://boostmlbb.ru/heroes/lolita.html)
 2.  [![](/images/heroes/phoveus.webp)Фовиус7 из 33](https://boostmlbb.ru/heroes/phoveus.html)
-3.  [![](/images/heroes/chip.webp)Чип6 из 33](https://boostmlbb.ru/heroes/chip.html)
-4.  [![](/images/heroes/odette.webp)Одетта6 из 33](https://boostmlbb.ru/heroes/odette.html)
-5.  [![](/images/heroes/x-borg.webp)Икс.Борг6 из 33](https://boostmlbb.ru/heroes/x-borg.html)
-6.  [![](/images/heroes/alice.webp)Алиса5 из 33](https://boostmlbb.ru/heroes/alice.html)
+3.  [![](/images/heroes/alice.webp)Алиса6 из 33](https://boostmlbb.ru/heroes/alice.html)
+4.  [![](/images/heroes/chip.webp)Чип6 из 33](https://boostmlbb.ru/heroes/chip.html)
+5.  [![](/images/heroes/odette.webp)Одетта6 из 33](https://boostmlbb.ru/heroes/odette.html)
+6.  [![](/images/heroes/x-borg.webp)Икс.Борг6 из 33](https://boostmlbb.ru/heroes/x-borg.html)
 
 ## Частые вопросы
 
 Кто лучший маг в MLBB сейчас?
 
-Ксавьер: тир S, 51,5% побед, бан в 10,1% матчей Мифической славы за 7 дней. Следом идут Валир и Эсмеральда. Данные на 27 декабря 2026 года.
+Ксавьер: тир S, 51,5% побед, бан в 9,9% матчей Мифической славы за 7 дней. Следом идут Эсмеральда и Валир. Данные на 28 декабря 2026 года.
 
 Что выбрать новичку среди магов?
 
@@ -704,11 +704,11 @@ D
 
 Каких магов чаще всего банят?
 
-Дори (37,2%), Ксавьер (10,1%) и Валир (4,5%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Дори (36,8%), Ксавьер (9,9%) и Эйдора (4,4%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько магов в Mobile Legends?
 
-33 из 134 героев на 27 декабря 2026 года. В списке все герои роли «Маг».
+33 из 134 героев на 28 декабря 2026 года. В списке все герои роли «Маг».
 
 Какие предметы чаще всего собирают на магах?
 

@@ -1,6 +1,6 @@
 ---
 title: "Aldous MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 54.20% win rate, tier D."
+description: "Aldous in Mobile Legends: ranked build, skill combos, how to play and who counters Aldous. Fighter, 53.71% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aldous.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-54.2%
+53.7%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-0.3%
+0.4%
 
 Mythical Glory, 7 days
 
--   [**#85**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#25**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#92**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#28**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **53.0%**![](/images/ranks/Epic.webp)Epic
-2.  **52.7%**![](/images/ranks/Legend.webp)Legend
-3.  **53.6%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **52.8%**![](/images/ranks/Legend.webp)Legend
+3.  **53.5%**![](/images/ranks/Mythic.webp)Mythic
+4.  **53.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aldous[All counters](https://boostmlbb.ru/#draft)
@@ -418,7 +418,7 @@ Level "Contract: Soul Steal" first and take the ultimate whenever it is availabl
 
 What is Aldous’s win rate right now?
 
-54.20% at Mythical Glory over the last 7 days and 52.97% across all ranks over 30 days, as of 27 December 2026.
+53.71% at Mythical Glory over the last 7 days and 52.96% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Aldous play?
 
@@ -426,7 +426,7 @@ Fighter, played in the EXP Lane.
 
 Is Aldous strong in the current meta?
 
-Tier D, #85 of 134 heroes and #25 among fighters. In weighted tournament drafts Aldous is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.9% of matches (banned in 0.3%) and wins 54.2%.
+Tier D, #92 of 134 heroes and #28 among fighters. In weighted tournament drafts Aldous is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.9% of matches (banned in 0.4%) and wins 53.7%.
 
 What is the best build for Aldous?
 

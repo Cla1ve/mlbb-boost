@@ -1,6 +1,6 @@
 ---
 title: "Грейнджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 51,12% побед, тир C."
+description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 50,68% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/granger.html
 language: ru
 ---
@@ -17,19 +17,19 @@ C
 
 Победы
 
-51,1%
+50,7%
 
 Выбор
 
-2,5%
+2,4%
 
 Баны
 
-13,7%
+12,3%
 
 Мифическая слава, 7 дней
 
--   [**№52**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№53**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№8**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -61,8 +61,8 @@ C
 
 1.  **42,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **43,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **42,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **42,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **42,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Грейнджера[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ C
 -   [![](/images/heroes/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 -   [![](/images/heroes/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)
 -   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
--   [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+-   [![](/images/heroes/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -331,7 +331,7 @@ C
 
 ### Кто контрит Грейнджера
 
-[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
+[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/diggie.webp)Дигги](https://boostmlbb.ru/heroes/diggie.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/rafaela.webp)Рафаэль](https://boostmlbb.ru/heroes/rafaela.html)
 
 ### Кого контрит Грейнджер
 
@@ -416,7 +416,7 @@ C
 
 Кто контрит Грейнджера в MLBB?
 
-За последние 30 дней Грейнджера чаще всего обыгрывают Карина, Беатрис, Дигги, Натан и Люнокс.
+За последние 30 дней Грейнджера чаще всего обыгрывают Карина, Беатрис, Дигги, Натан и Рафаэль.
 
 Как играть за Грейнджера?
 
@@ -424,7 +424,7 @@ C
 
 Какой процент побед у Грейнджера сейчас?
 
-51,12% в Мифической славе за последние 7 дней и 43,40% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+50,68% в Мифической славе за последние 7 дней и 43,41% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 
@@ -432,7 +432,7 @@ C
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир C, 52-е место из 134 героев и 8-е среди стрелков. По взвешенной статистике турниров Грейнджера берут или банят в 0,7% игр; в Мифической славе за 7 дней герой попадает в драфт 38,2% матчей (бан 13,7%) и выигрывает 51,1%.
+Тир C, 53-е место из 134 героев и 8-е среди стрелков. По взвешенной статистике турниров Грейнджера берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 36,4% матчей (бан 12,3%) и выигрывает 50,7%.
 
 Какая сборка на Грейнджера лучшая?
 

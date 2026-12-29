@@ -1,6 +1,6 @@
 ---
 title: "Бэйн MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 48,81% побед, тир D."
+description: "Бэйн, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бэйна. Боец и маг, 49,73% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/bane.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,8%
+49,7%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№95**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№94**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№23**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№24**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№23**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№29**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -63,7 +63,7 @@ D
 
 1.  **52,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **52,1%**![](/images/ranks/Mythic.webp)Мифик
+3.  **52,3%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -73,7 +73,7 @@ D
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 -   [![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
--   [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+-   [![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -337,11 +337,11 @@ D
 
 ### Кто контрит Бэйна
 
-[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
+[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
 
 ### Кого контрит Бэйн
 
-[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### С кем Бэйн выигрывает чаще
 
@@ -398,7 +398,7 @@ D
 
 Кто контрит Бэйна в MLBB?
 
-За последние 30 дней Бэйна чаще всего обыгрывают Фовиус, Хуфра, Баксий, Одетта и Фарамис.
+За последние 30 дней Бэйна чаще всего обыгрывают Фовиус, Хуфра, Баксий, Одетта и Белерик.
 
 Как играть за Бэйна?
 
@@ -406,7 +406,7 @@ D
 
 Какой процент побед у Бэйна сейчас?
 
-48,81% в Мифической славе за последние 7 дней и 52,24% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+49,73% в Мифической славе за последние 7 дней и 52,29% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Бэйна?
 
@@ -414,7 +414,7 @@ D
 
 Стоит ли брать Бэйна в текущей мете?
 
-Тир D, 95-е место из 134 героев и 29-е среди бойцов. По взвешенной статистике турниров Бэйна берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 2,9% матчей (бан 0,1%) и выигрывает 48,8%.
+Тир D, 94-е место из 134 героев и 29-е среди бойцов. По взвешенной статистике турниров Бэйна берут или банят в 0,5% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,1%) и выигрывает 49,7%.
 
 Какая сборка на Бэйна лучшая?
 

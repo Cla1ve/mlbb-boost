@@ -1,6 +1,6 @@
 ---
 title: "Уранус MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 52,56% побед, тир S."
+description: "Уранус, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Урануса. Танк, 52,20% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/uranus.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-52,6%
+52,2%
 
 Выбор
 
@@ -62,15 +62,15 @@ S
 2.  **51,1%**![](/images/ranks/Legend.webp)Легенда
 3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **49,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **49,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Урануса[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
--   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 -   [![](/images/heroes/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+-   [![](/images/heroes/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -296,7 +296,7 @@ S
 
 ### Кто контрит Урануса
 
-[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)
+[![](/images/heroes/art/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ### Кого контрит Уранус
 
@@ -331,7 +331,7 @@ S
 
 Кто контрит Урануса в MLBB?
 
-За последние 30 дней Урануса чаще всего обыгрывают Гатоткача, Инь, Заск, Аргус и Грейнджер.
+За последние 30 дней Урануса чаще всего обыгрывают Гатоткача, Инь, Заск, Грейнджер и Аргус.
 
 Как играть за Урануса?
 
@@ -339,7 +339,7 @@ S
 
 Какой процент побед у Урануса сейчас?
 
-52,56% в Мифической славе за последние 7 дней и 50,64% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+52,20% в Мифической славе за последние 7 дней и 50,68% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Урануса?
 
@@ -347,7 +347,7 @@ S
 
 Стоит ли брать Урануса в текущей мете?
 
-Тир S, 8-е место из 134 героев и 2-е среди танков. По взвешенной статистике турниров Урануса берут или банят в 78,2% игр; в Мифической славе за 7 дней герой попадает в драфт 6,9% матчей (бан 0,7%) и выигрывает 52,6%.
+Тир S, 8-е место из 134 героев и 2-е среди танков. По взвешенной статистике турниров Урануса берут или банят в 78,7% игр; в Мифической славе за 7 дней герой попадает в драфт 6,7% матчей (бан 0,7%) и выигрывает 52,2%.
 
 Какая сборка на Урануса лучшая?
 

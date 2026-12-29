@@ -1,6 +1,6 @@
 ---
 title: "Lukas MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 51.16% win rate, tier A."
+description: "Lukas in Mobile Legends: ranked build, skill combos, how to play and who counters Lukas. Fighter, 51.54% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lukas.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-51.2%
+51.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-24.7%
+25.0%
 
 Mythical Glory, 7 days
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **52.5%**![](/images/ranks/Epic.webp)Epic
 2.  **52.3%**![](/images/ranks/Legend.webp)Legend
-3.  **51.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **51.1%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **51.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **51.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Lukas[All counters](https://boostmlbb.ru/#draft)
 
@@ -485,7 +485,7 @@ Level "Flash Combo" first and take the ultimate whenever it is available. Even t
 
 What is Lukas’s win rate right now?
 
-51.16% at Mythical Glory over the last 7 days and 51.77% across all ranks over 30 days, as of 27 December 2026.
+51.54% at Mythical Glory over the last 7 days and 51.81% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Lukas play?
 
@@ -493,7 +493,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Lukas strong in the current meta?
 
-Tier A, #12 of 134 heroes and #4 among fighters. In weighted tournament drafts Lukas is picked or banned in 52.2% of them; at Mythical Glory over 7 days the hero is in the draft of 39.2% of matches (banned in 24.7%) and wins 51.2%.
+Tier A, #12 of 134 heroes and #4 among fighters. In weighted tournament drafts Lukas is picked or banned in 49.6% of them; at Mythical Glory over 7 days the hero is in the draft of 39.1% of matches (banned in 25.0%) and wins 51.5%.
 
 What is the best build for Lukas?
 

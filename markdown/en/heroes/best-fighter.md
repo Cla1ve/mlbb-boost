@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB fighters
 
-44 heroes · Updated 27 December
+44 heroes · Updated 28 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Freya, Kalea and Aulus lead the fighters right now. Freya wins 57.4% of Mythical Glory games over 7 days and is banned in 48.3% of them. The list has 44 heroes, 7 of them in tier S or A.
+Freya, Kalea and Aulus lead the fighters right now. Freya wins 57.2% of Mythical Glory games over 7 days and is banned in 45.5% of them. The list has 44 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-57.4%
+57.2%
 
 Pick rate
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-48.3%
+45.5%
 
 [
 
@@ -81,15 +81,15 @@ S
 
 Win rate
 
-57.2%
+56.9%
 
 Pick rate
 
-1.2%
+1.1%
 
 Ban rate
 
-43.5%
+42.0%
 
 [
 
@@ -135,11 +135,11 @@ S
 
 Win rate
 
-54.2%
+54.4%
 
 Pick rate
 
-0.9%
+0.8%
 
 Ban rate
 
@@ -203,13 +203,13 @@ Pro
 
 S
 
-57.4%
+57.2%
 
 1.5%
 
-48.3%
+45.5%
 
-99.5%
+99.6%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 S
 
-57.2%
+56.9%
 
-1.2%
+1.1%
 
-43.5%
+42.0%
 
-100.0%
+99.3%
 
 3
 
@@ -231,13 +231,13 @@ S
 
 S
 
-54.2%
+54.4%
 
-0.9%
+0.8%
 
 4.5%
 
-84.1%
+85.2%
 
 4
 
@@ -245,13 +245,13 @@ S
 
 A
 
-51.2%
+51.5%
 
 1.4%
 
-24.7%
+25.0%
 
-52.2%
+49.6%
 
 5
 
@@ -259,13 +259,13 @@ A
 
 A
 
-49.8%
+50.1%
 
 0.5%
 
 0.5%
 
-42.4%
+46.3%
 
 6
 
@@ -273,13 +273,13 @@ A
 
 A
 
-48.8%
+49.0%
 
 1.3%
 
-1.9%
+2.0%
 
-40.3%
+43.0%
 
 7
 
@@ -287,13 +287,13 @@ A
 
 A
 
-49.9%
+49.8%
 
 2.2%
 
-3.8%
+4.0%
 
-26.3%
+28.5%
 
 8
 
@@ -305,9 +305,9 @@ B
 
 1.3%
 
-2.2%
+2.3%
 
-27.4%
+30.9%
 
 9
 
@@ -315,13 +315,13 @@ B
 
 B
 
-49.6%
+49.5%
 
 0.4%
 
-0.9%
+0.8%
 
-28.3%
+25.1%
 
 10
 
@@ -329,69 +329,69 @@ B
 
 B
 
-49.5%
+49.7%
 
 0.4%
 
-10.2%
+9.7%
 
-15.4%
+13.6%
 
 11
-
-[![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
-
-B
-
-47.0%
-
-0.1%
-
-0.1%
-
-15.5%
-
-12
 
 [![](/images/heroes/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 C
 
-48.7%
+48.8%
 
 1.0%
 
-0.8%
+0.7%
 
-13.6%
+14.0%
 
-13
+12
 
 [![](/images/heroes/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 C
 
-46.2%
+46.3%
 
 1.1%
 
-6.1%
+6.5%
 
 11.3%
 
-14
+13
 
 [![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 C
 
-54.1%
+54.4%
 
 1.2%
 
-3.8%
+3.5%
 
-6.8%
+7.4%
+
+14
+
+[![](/images/heroes/gatotkaca.webp)Gatotkaca](https://boostmlbb.ru/en/heroes/gatotkaca.html)
+
+C
+
+46.4%
+
+0.1%
+
+0.1%
+
+15.1%
 
 15
 
@@ -399,41 +399,41 @@ C
 
 C
 
-55.9%
+56.0%
 
 1.2%
 
-15.7%
+17.4%
 
 —
 
 16
 
-[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
-
-C
-
-51.3%
-
-0.9%
-
-1.3%
-
-8.5%
-
-17
-
 [![](/images/heroes/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)
 
 C
 
-51.1%
+51.4%
 
 2.2%
 
-10.2%
+10.9%
+
+0.8%
+
+17
+
+[![](/images/heroes/arlott.webp)Arlott](https://boostmlbb.ru/en/heroes/arlott.html)
+
+C
+
+50.9%
 
 0.9%
+
+1.2%
+
+8.3%
 
 18
 
@@ -441,13 +441,13 @@ C
 
 C
 
-45.8%
+45.4%
 
 0.7%
 
 0.5%
 
-10.5%
+11.3%
 
 19
 
@@ -455,13 +455,13 @@ C
 
 C
 
-49.4%
+49.5%
 
 0.6%
 
 0.2%
 
-4.9%
+4.3%
 
 20
 
@@ -469,13 +469,13 @@ C
 
 D
 
-52.0%
+51.8%
 
 0.7%
 
-0.7%
+0.6%
 
-3.1%
+3.5%
 
 21
 
@@ -483,13 +483,13 @@ D
 
 D
 
-46.0%
+46.4%
 
 0.3%
 
 0.1%
 
-4.4%
+3.9%
 
 22
 
@@ -497,55 +497,55 @@ D
 
 D
 
-46.5%
+46.4%
 
 0.8%
 
 0.2%
 
-3.4%
+3.0%
 
 23
-
-[![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
-
-D
-
-47.7%
-
-0.4%
-
-0.2%
-
-1.0%
-
-24
 
 [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
 
 D
 
-48.5%
+49.0%
 
-0.5%
+0.6%
 
-1.7%
+1.8%
 
 —
 
-25
+24
 
-[![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
+[![](/images/heroes/dyrroth.webp)Dyrroth](https://boostmlbb.ru/en/heroes/dyrroth.html)
 
 D
 
-54.2%
+48.0%
 
-0.5%
+0.4%
 
-0.3%
+0.2%
 
-—
+0.9%
+
+25
+
+[![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+
+D
+
+40.5%
+
+0.1%
+
+0.2%
+
+2.3%
 
 26
 
@@ -553,13 +553,13 @@ D
 
 D
 
-46.3%
+46.4%
 
 0.2%
 
 0.2%
 
-1.3%
+1.2%
 
 27
 
@@ -573,21 +573,21 @@ D
 
 0.1%
 
-1.1%
+0.9%
 
 28
 
-[![](/images/heroes/hilda.webp)Hilda](https://boostmlbb.ru/en/heroes/hilda.html)
+[![](/images/heroes/aldous.webp)Aldous](https://boostmlbb.ru/en/heroes/aldous.html)
 
 D
 
-40.2%
+53.7%
 
-0.1%
+0.5%
 
-0.2%
+0.4%
 
-1.8%
+—
 
 29
 
@@ -595,13 +595,13 @@ D
 
 D
 
-48.8%
+49.7%
 
 0.3%
 
 0.1%
 
-0.6%
+0.5%
 
 30
 
@@ -623,7 +623,7 @@ D
 
 D
 
-48.8%
+49.2%
 
 0.3%
 
@@ -637,13 +637,13 @@ D
 
 D
 
-45.5%
+45.6%
 
 0.1%
 
 0.0%
 
-0.8%
+0.7%
 
 33
 
@@ -651,7 +651,7 @@ D
 
 D
 
-45.6%
+45.8%
 
 0.2%
 
@@ -661,11 +661,11 @@ D
 
 34
 
-[![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+[![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
 
 D
 
-46.5%
+48.0%
 
 0.2%
 
@@ -675,11 +675,11 @@ D
 
 35
 
-[![](/images/heroes/jawhead.webp)Jawhead](https://boostmlbb.ru/en/heroes/jawhead.html)
+[![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
 
 D
 
-47.3%
+46.8%
 
 0.2%
 
@@ -693,9 +693,9 @@ D
 
 D
 
-45.7%
+45.8%
 
-0.3%
+0.4%
 
 0.3%
 
@@ -707,7 +707,7 @@ D
 
 D
 
-40.5%
+40.4%
 
 0.1%
 
@@ -721,7 +721,7 @@ D
 
 D
 
-44.2%
+43.7%
 
 0.2%
 
@@ -735,11 +735,11 @@ D
 
 D
 
-41.8%
+42.2%
 
 0.7%
 
-18.7%
+20.3%
 
 —
 
@@ -749,7 +749,7 @@ D
 
 D
 
-43.9%
+43.7%
 
 0.3%
 
@@ -763,7 +763,7 @@ D
 
 D
 
-38.4%
+38.7%
 
 0.1%
 
@@ -791,9 +791,9 @@ D
 
 D
 
-40.4%
+40.8%
 
-0.2%
+0.3%
 
 0.2%
 
@@ -805,7 +805,7 @@ D
 
 D
 
-34.1%
+34.7%
 
 0.1%
 
@@ -828,12 +828,12 @@ The three core items of every hero’s most common build. Spell: Flicker on 18 a
 
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
-1.  [![](/images/heroes/argus.webp)Argus57.7%](https://boostmlbb.ru/en/heroes/argus.html)
-2.  [![](/images/heroes/masha.webp)Masha55.1%](https://boostmlbb.ru/en/heroes/masha.html)
+1.  [![](/images/heroes/argus.webp)Argus57.8%](https://boostmlbb.ru/en/heroes/argus.html)
+2.  [![](/images/heroes/masha.webp)Masha55.0%](https://boostmlbb.ru/en/heroes/masha.html)
 3.  [![](/images/heroes/minsitthar.webp)Minsitthar53.2%](https://boostmlbb.ru/en/heroes/minsitthar.html)
-4.  [![](/images/heroes/aulus.webp)Aulus53.1%](https://boostmlbb.ru/en/heroes/aulus.html)
+4.  [![](/images/heroes/aulus.webp)Aulus53.2%](https://boostmlbb.ru/en/heroes/aulus.html)
 5.  [![](/images/heroes/aldous.webp)Aldous53.1%](https://boostmlbb.ru/en/heroes/aldous.html)
-6.  [![](/images/heroes/sun.webp)Sun53.0%](https://boostmlbb.ru/en/heroes/sun.html)
+6.  [![](/images/heroes/sun.webp)Sun52.8%](https://boostmlbb.ru/en/heroes/sun.html)
 
 ## Who beats fighters
 
@@ -850,7 +850,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best fighter in MLBB right now?
 
-Freya: tier S, 57.4% win rate, banned in 48.3% of Mythical Glory games over 7 days. Kalea and Aulus follow. Data as of 27 December 2026.
+Freya: tier S, 57.2% win rate, banned in 45.5% of Mythical Glory games over 7 days. Kalea and Aulus follow. Data as of 28 December 2026.
 
 Which of the fighters should a beginner pick?
 
@@ -858,11 +858,11 @@ Hilda, Alpha and Zilong are the easiest to play: their difficulty on the in-game
 
 Which fighters get banned most?
 
-Freya (48.3%), Kalea (43.5%) and Lukas (24.7%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Freya (45.5%), Kalea (42.0%) and Lukas (25.0%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many fighters are there in Mobile Legends?
 
-44 of 134 heroes as of 27 December 2026. The list has every hero with the Fighter role.
+44 of 134 heroes as of 28 December 2026. The list has every hero with the Fighter role.
 
 Which items do fighters build most often?
 

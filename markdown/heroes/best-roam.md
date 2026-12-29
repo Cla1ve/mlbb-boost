@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие роумеры MLBB
 
-35 героев · Обновлено 27 декабря
+35 героев · Обновлено 28 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди роумеров сейчас лидируют Марсель, Калеа и Белерик. Марсель: 49,2% побед и бан в 83,0% матчей Мифической славы за 7 дней. В списке 35 героев, из них 6 в тире S или A.
+Среди роумеров сейчас лидируют Марсель, Калеа и Белерик. Марсель: 49,8% побед и бан в 83,4% матчей Мифической славы за 7 дней. В списке 35 героев, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,7 +27,7 @@ S
 
 Победы
 
-49,2%
+49,8%
 
 Выбор
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-83,0%
+83,4%
 
 [
 
@@ -81,15 +81,15 @@ S
 
 Победы
 
-57,2%
+56,9%
 
 Выбор
 
-1,2%
+1,1%
 
 Баны
 
-43,5%
+42,0%
 
 [
 
@@ -135,7 +135,7 @@ S
 
 Победы
 
-45,7%
+46,1%
 
 Выбор
 
@@ -143,7 +143,7 @@ S
 
 Баны
 
-31,2%
+32,7%
 
 [
 
@@ -203,13 +203,13 @@ S
 
 S
 
-49,2%
+49,8%
 
 0,4%
 
-83,0%
+83,4%
 
-95,4%
+96,0%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 S
 
-57,2%
+56,9%
 
-1,2%
+1,1%
 
-43,5%
+42,0%
 
-100,0%
+99,3%
 
 3
 
@@ -231,13 +231,13 @@ S
 
 S
 
-45,7%
+46,1%
 
 1,5%
 
-31,2%
+32,7%
 
-66,6%
+66,5%
 
 4
 
@@ -245,13 +245,13 @@ S
 
 S
 
-48,0%
+48,1%
 
-1,6%
+1,5%
 
-41,2%
+41,4%
 
-61,3%
+60,4%
 
 5
 
@@ -259,13 +259,13 @@ S
 
 S
 
-52,1%
+51,7%
 
 0,8%
 
-6,1%
+5,7%
 
-72,6%
+69,9%
 
 6
 
@@ -273,13 +273,13 @@ S
 
 A
 
-54,2%
+54,5%
 
 1,6%
 
-25,4%
+24,9%
 
-21,6%
+20,6%
 
 7
 
@@ -287,11 +287,11 @@ A
 
 B
 
-53,9%
+54,4%
 
 1,8%
 
-54,2%
+54,0%
 
 —
 
@@ -301,11 +301,11 @@ B
 
 B
 
-59,4%
+60,0%
 
 0,5%
 
-57,2%
+56,2%
 
 0,1%
 
@@ -315,13 +315,13 @@ B
 
 B
 
-48,4%
+48,0%
 
-0,6%
+0,5%
 
-2,4%
+2,3%
 
-24,7%
+24,0%
 
 10
 
@@ -329,83 +329,83 @@ B
 
 B
 
-53,7%
+53,8%
 
 1,4%
 
-9,1%
-
-17,2%
-
-11
-
-[![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
-
-B
-
-49,5%
-
-0,4%
-
-10,2%
+8,9%
 
 15,4%
 
-12
+11
 
 [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
 B
 
-52,6%
+52,8%
 
 0,7%
 
-42,5%
+41,7%
 
-2,9%
+2,6%
 
-13
+12
 
-[![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+[![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
 B
 
-47,0%
+49,7%
 
-0,1%
+0,4%
 
-0,1%
+9,7%
 
-15,5%
+13,6%
 
-14
+13
 
 [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
 C
 
-54,3%
+54,6%
 
 1,4%
 
-18,2%
+18,3%
 
-4,3%
+3,9%
 
-15
+14
 
 [![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 C
 
-46,2%
+46,3%
 
 1,1%
 
-6,1%
+6,5%
 
 11,3%
+
+15
+
+[![](/images/heroes/gatotkaca.webp)Гатоткача](https://boostmlbb.ru/heroes/gatotkaca.html)
+
+C
+
+46,4%
+
+0,1%
+
+0,1%
+
+15,1%
 
 16
 
@@ -413,13 +413,13 @@ C
 
 C
 
-56,9%
+57,0%
 
 1,0%
 
-17,1%
+17,8%
 
-0,4%
+0,3%
 
 17
 
@@ -427,13 +427,13 @@ C
 
 C
 
-45,8%
+45,4%
 
 0,7%
 
 0,5%
 
-10,5%
+11,3%
 
 18
 
@@ -441,115 +441,115 @@ C
 
 C
 
-46,1%
+46,6%
 
 0,9%
 
-25,1%
+27,4%
 
 0,0%
 
 19
 
-[![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
-
-C
-
-59,0%
-
-0,2%
-
-2,9%
-
-2,0%
-
-20
-
 [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 
 C
 
-49,6%
+49,3%
 
 0,6%
 
-4,9%
+5,3%
 
-10,3%
+10,5%
 
-21
+20
 
-[![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+[![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 
-D
+C
 
-50,8%
+58,2%
 
 0,2%
 
-0,1%
+2,5%
 
-5,2%
+3,1%
 
-22
+21
 
 [![](/images/heroes/angela.webp)Ангела](https://boostmlbb.ru/heroes/angela.html)
 
 D
 
-44,1%
+44,4%
 
 2,2%
 
-20,1%
+20,5%
 
 0,1%
 
+22
+
+[![](/images/heroes/baxia.webp)Баксий](https://boostmlbb.ru/heroes/baxia.html)
+
+D
+
+51,5%
+
+0,2%
+
+0,1%
+
+5,3%
+
 23
-
-[![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
-
-D
-
-52,7%
-
-0,4%
-
-3,1%
-
-—
-
-24
-
-[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
-
-D
-
-46,3%
-
-0,2%
-
-0,2%
-
-1,3%
-
-25
 
 [![](/images/heroes/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)
 
 D
 
-40,2%
+40,5%
 
 0,1%
 
 0,2%
 
-1,8%
+2,3%
+
+24
+
+[![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+
+D
+
+51,9%
+
+0,4%
+
+2,6%
+
+—
+
+25
+
+[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+
+D
+
+46,4%
+
+0,2%
+
+0,2%
+
+1,2%
 
 26
 
-[![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+[![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
 
 D
 
@@ -559,9 +559,23 @@ D
 
 0,0%
 
-0,8%
+0,7%
 
 27
+
+[![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
+
+D
+
+45,7%
+
+0,1%
+
+0,0%
+
+0,7%
+
+28
 
 [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
@@ -575,27 +589,13 @@ D
 
 —
 
-28
-
-[![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
-
-D
-
-45,5%
-
-0,1%
-
-0,0%
-
-0,8%
-
 29
 
 [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
 D
 
-49,1%
+48,2%
 
 0,3%
 
@@ -605,53 +605,39 @@ D
 
 30
 
-[![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
+[![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 
 D
 
-47,4%
+48,0%
 
 0,2%
 
-0,2%
+0,1%
 
 —
 
 31
 
-[![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
+[![](/images/heroes/akai.webp)Акай](https://boostmlbb.ru/heroes/akai.html)
 
 D
 
-47,3%
+47,0%
 
 0,2%
 
-0,1%
+0,2%
 
 —
 
 32
 
-[![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
-
-D
-
-43,9%
-
-0,6%
-
-0,8%
-
-3,1%
-
-33
-
 [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
 D
 
-46,8%
+47,8%
 
 0,1%
 
@@ -659,19 +645,33 @@ D
 
 0,1%
 
-34
+33
 
 [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 D
 
-53,9%
+54,1%
 
 0,1%
 
 0,3%
 
 —
+
+34
+
+[![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
+
+D
+
+43,5%
+
+0,7%
+
+0,8%
+
+2,8%
 
 35
 
@@ -679,13 +679,13 @@ D
 
 D
 
-39,4%
+39,2%
 
 0,3%
 
-0,7%
+0,8%
 
-1,2%
+1,7%
 
 ## Что собирают чаще всего
 
@@ -702,12 +702,12 @@ D
 
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
-1.  [![](/images/heroes/khufra.webp)Хуфра56,5%](https://boostmlbb.ru/heroes/khufra.html)
-2.  [![](/images/heroes/masha.webp)Маша55,1%](https://boostmlbb.ru/heroes/masha.html)
+1.  [![](/images/heroes/khufra.webp)Хуфра56,6%](https://boostmlbb.ru/heroes/khufra.html)
+2.  [![](/images/heroes/masha.webp)Маша55,0%](https://boostmlbb.ru/heroes/masha.html)
 3.  [![](/images/heroes/minotaur.webp)Минотавр55,0%](https://boostmlbb.ru/heroes/minotaur.html)
-4.  [![](/images/heroes/rafaela.webp)Рафаэль54,8%](https://boostmlbb.ru/heroes/rafaela.html)
+4.  [![](/images/heroes/rafaela.webp)Рафаэль54,9%](https://boostmlbb.ru/heroes/rafaela.html)
 5.  [![](/images/heroes/gloo.webp)Глу52,3%](https://boostmlbb.ru/heroes/gloo.html)
-6.  [![](/images/heroes/natalia.webp)Наталья51,6%](https://boostmlbb.ru/heroes/natalia.html)
+6.  [![](/images/heroes/natalia.webp)Наталья51,5%](https://boostmlbb.ru/heroes/natalia.html)
 
 ## Кто обыгрывает роумеров
 
@@ -724,7 +724,7 @@ D
 
 Кто лучший роумер в MLBB сейчас?
 
-Марсель: тир S, 49,2% побед, бан в 83,0% матчей Мифической славы за 7 дней. Следом идут Калеа и Белерик. Данные на 27 декабря 2026 года.
+Марсель: тир S, 49,8% побед, бан в 83,4% матчей Мифической славы за 7 дней. Следом идут Калеа и Белерик. Данные на 28 декабря 2026 года.
 
 Что выбрать новичку среди роумеров?
 
@@ -732,11 +732,11 @@ D
 
 Каких роумеров чаще всего банят?
 
-Марсель (83,0%), Дигги (57,2%) и Флорин (54,2%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Марсель (83,4%), Дигги (56,2%) и Флорин (54,0%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько роумеров в Mobile Legends?
 
-35 из 134 героев на 27 декабря 2026 года. В списке все, кто играет роум по данным игры.
+35 из 134 героев на 28 декабря 2026 года. В списке все, кто играет роум по данным игры.
 
 Какие предметы чаще всего собирают на роумерах?
 

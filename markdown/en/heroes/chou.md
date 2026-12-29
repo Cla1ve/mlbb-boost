@@ -1,6 +1,6 @@
 ---
 title: "Chou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 45.84% win rate, tier C."
+description: "Chou in Mobile Legends: ranked build, skill combos, how to play and who counters Chou. Fighter, 45.39% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/chou.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-45.8%
+45.4%
 
 Pick rate
 
@@ -61,7 +61,7 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **45.2%**![](/images/ranks/Epic.webp)Epic
-2.  **45.1%**![](/images/ranks/Legend.webp)Legend
+2.  **45.2%**![](/images/ranks/Legend.webp)Legend
 3.  **44.8%**![](/images/ranks/Mythic.webp)Mythic
 4.  **44.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **44.5%**![](/images/ranks/Mythical_Glory.webp)Glory
@@ -393,15 +393,15 @@ Level "Jeet Kune Do" first and take the ultimate whenever it is available. Stron
 
 What is Chou’s win rate right now?
 
-45.84% at Mythical Glory over the last 7 days and 44.89% across all ranks over 30 days, as of 27 December 2026.
+45.39% at Mythical Glory over the last 7 days and 44.91% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Chou play?
 
-Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (57%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (58%) of the hero's picks over 60 days.
 
 Is Chou strong in the current meta?
 
-Tier C, #58 of 134 heroes and #18 among fighters. In weighted tournament drafts Chou is picked or banned in 10.5% of them; at Mythical Glory over 7 days the hero is in the draft of 7.4% of matches (banned in 0.5%) and wins 45.8%.
+Tier C, #58 of 134 heroes and #18 among fighters. In weighted tournament drafts Chou is picked or banned in 11.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 0.5%) and wins 45.4%.
 
 What is the best build for Chou?
 

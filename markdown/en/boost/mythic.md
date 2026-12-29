@@ -33,7 +33,7 @@ Total**7,750 ₽**
 
 **about 6 h**median Mythic order
 
-**1,469**reviews on Telegram
+**1,474**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -61,7 +61,7 @@ Party
 
 215 ₽
 
-370 ₽
+365 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
@@ -71,7 +71,7 @@ Party
 
 155 ₽
 
-265 ₽
+260 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
@@ -89,7 +89,7 @@ Party
 
 165 ₽
 
-200 ₽
+195 ₽
 
 345 ₽
 
@@ -101,7 +101,7 @@ Party
 
 225 ₽
 
-400 ₽
+395 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=standard)
 
@@ -140,6 +140,58 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+М
+
+Booster
+
+Мутант990
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Role
+
+Start![](/images/ranks/Mythic.webp)Мифик, 4⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 12⭐
+
+буст отличный, бустер учёл все пожелания и выполнил их на высшем уровне. спасибо ему большое
+
+Time1ч 48м после оплаты
+
+29 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2526)
+
+Я
+
+Booster
+
+Ясик
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 35⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
+
+Всё чётко сделал.
+
+Time9ч 26м после оплаты
+
+28 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2524)
+
 E
 
 Booster
@@ -170,58 +222,6 @@ Time1д 8ч 10м после оплаты
 
 [Open review](https://t.me/Cla1ve_boost/2521)
 
-V
-
-Booster
-
-VenomSkie.
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythic.webp)Мифик, 11⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
-
-Беру уже 2 раз буст. Все быстро и качественно! Спасибо
-
-Time1д 3ч 38м после оплаты
-
-27 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2518)
-
-V
-
-Booster
-
-VenomSkie.
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 30⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
-
-надёжный как швейцарские часы 100/100
-
-Time4ч 10м после оплаты
-
-27 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2517)
-
 ## Price your route
 
 Your rank now, the goal and the format — the total appears at once.
@@ -232,7 +232,7 @@ Your rank now, the goal and the format — the total appears at once.
 
 How much is a boost from Mythical Glory to Immortal?
 
-That is 50 Glory stars: 7,750 ₽ for an account boost, 10,000 ₽ on a hero and 17,250 ₽ in a party at the base rate. The calculator shows the total with your discount.
+That is 50 Glory stars: 7,750 ₽ for an account boost, 9,750 ₽ on a hero and 17,250 ₽ in a party at the base rate. The calculator shows the total with your discount.
 
 How long does a Mythic boost take?
 

@@ -1,6 +1,6 @@
 ---
 title: "Benedetta MLBB guide: build, combos and counters | MLBB Boost"
-description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 52.01% win rate, tier D."
+description: "Benedetta in Mobile Legends: ranked build, skill combos, how to play and who counters Benedetta. Fighter and assassin, 51.81% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/benedetta.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-52.0%
+51.8%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-0.7%
+0.6%
 
 Mythical Glory, 7 days
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.5%**![](/images/ranks/Epic.webp)Epic
+1.  **53.6%**![](/images/ranks/Epic.webp)Epic
 2.  **52.2%**![](/images/ranks/Legend.webp)Legend
-3.  **51.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **51.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Benedetta[All counters](https://boostmlbb.ru/#draft)
@@ -416,7 +416,7 @@ Level "Phantom Slash" first and take the ultimate whenever it is available. Stro
 
 What is Benedetta’s win rate right now?
 
-52.01% at Mythical Glory over the last 7 days and 52.09% across all ranks over 30 days, as of 27 December 2026.
+51.81% at Mythical Glory over the last 7 days and 52.10% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Benedetta play?
 
@@ -424,7 +424,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Benedetta strong in the current meta?
 
-Tier D, #71 of 134 heroes and #20 among fighters. In weighted tournament drafts Benedetta is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.1% of matches (banned in 0.7%) and wins 52.0%.
+Tier D, #71 of 134 heroes and #20 among fighters. In weighted tournament drafts Benedetta is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 7.7% of matches (banned in 0.6%) and wins 51.8%.
 
 What is the best build for Benedetta?
 

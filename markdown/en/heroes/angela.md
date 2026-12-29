@@ -1,6 +1,6 @@
 ---
 title: "Angela MLBB guide: build, combos and counters | MLBB Boost"
-description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 44.06% win rate, tier D."
+description: "Angela in Mobile Legends: ranked build, skill combos, how to play and who counters Angela. Support, 44.44% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/angela.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-44.1%
+44.4%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-20.1%
+20.5%
 
 Mythical Glory, 7 days
 
--   [**#73**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#22**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#69**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#21**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **51.4%**![](/images/ranks/Epic.webp)Epic
 2.  **50.2%**![](/images/ranks/Legend.webp)Legend
-3.  **49.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **49.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Angela[All counters](https://boostmlbb.ru/#draft)
@@ -406,7 +406,7 @@ Level "Puppet-on-a-String" first and take the ultimate whenever it is available.
 
 What is Angela’s win rate right now?
 
-44.06% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 27 December 2026.
+44.44% at Mythical Glory over the last 7 days and 50.00% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Angela play?
 
@@ -414,7 +414,7 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier D, #73 of 134 heroes and #12 among supports. In weighted tournament drafts Angela is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 42.1% of matches (banned in 20.1%) and wins 44.1%.
+Tier D, #69 of 134 heroes and #12 among supports. In weighted tournament drafts Angela is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 42.8% of matches (banned in 20.5%) and wins 44.4%.
 
 What is the best build for Angela?
 

@@ -1,6 +1,6 @@
 ---
 title: "Ланселот MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 44,91% побед, тир C."
+description: "Ланселот, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ланселота. Убийца, 44,53% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/lancelot.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-44,9%
+44,5%
 
 Выбор
 
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№59**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№60**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№13**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№13**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -62,8 +62,8 @@ C
 
 1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **46,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **44,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **43,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **44,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **43,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **42,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ланселота[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/joy.webp)Джой](https://boostmlbb.ru/heroes/joy.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Ланселота
 
@@ -385,7 +385,7 @@ C
 
 Какой процент побед у Ланселота сейчас?
 
-44,91% в Мифической славе за последние 7 дней и 45,46% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+44,53% в Мифической славе за последние 7 дней и 45,56% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Ланселота?
 
@@ -393,7 +393,7 @@ C
 
 Стоит ли брать Ланселота в текущей мете?
 
-Тир C, 59-е место из 134 героев и 13-е среди убийц. По взвешенной статистике турниров Ланселота берут или банят в 10,6% игр; в Мифической славе за 7 дней герой попадает в драфт 8,7% матчей (бан 1,4%) и выигрывает 44,9%.
+Тир C, 60-е место из 134 героев и 13-е среди убийц. По взвешенной статистике турниров Ланселота берут или банят в 10,1% игр; в Мифической славе за 7 дней герой попадает в драфт 8,8% матчей (бан 1,4%) и выигрывает 44,5%.
 
 Какая сборка на Ланселота лучшая?
 

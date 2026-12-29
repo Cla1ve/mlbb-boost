@@ -1,6 +1,6 @@
 ---
 title: "Martis MLBB guide: build, combos and counters | MLBB Boost"
-description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 43.52% win rate, tier D."
+description: "Martis in Mobile Legends: ranked build, skill combos, how to play and who counters Martis. Fighter, 43.45% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/martis.html
 language: en
 ---
@@ -372,7 +372,7 @@ Level "Asura Aura" first and take the ultimate whenever it is available. Even th
 
 What is Martis’s win rate right now?
 
-43.52% at Mythical Glory over the last 7 days and 47.00% across all ranks over 30 days, as of 27 December 2026.
+43.45% at Mythical Glory over the last 7 days and 46.99% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Martis play?
 
@@ -380,7 +380,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Martis strong in the current meta?
 
-Tier D, #131 of 134 heroes and #42 among fighters. In weighted tournament drafts Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.1%) and wins 43.5%.
+Tier D, #131 of 134 heroes and #42 among fighters. In weighted tournament drafts Martis is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.8% of matches (banned in 0.1%) and wins 43.5%.
 
 What is the best build for Martis?
 

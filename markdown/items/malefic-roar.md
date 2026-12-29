@@ -52,8 +52,8 @@ Malefic Roar
 -   [![](/images/heroes/aulus.webp)Аулус51,1%](https://boostmlbb.ru/heroes/aulus.html#build)
 -   [![](/images/heroes/fanny.webp)Фанни52,6%](https://boostmlbb.ru/heroes/fanny.html#build)
 -   [![](/images/heroes/paquito.webp)Пакито55,8%](https://boostmlbb.ru/heroes/paquito.html#build)
--   [![](/images/heroes/nolan.webp)Нолан50,9%](https://boostmlbb.ru/heroes/nolan.html#build)
 -   [![](/images/heroes/badang.webp)Баданг56,2%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/nolan.webp)Нолан50,9%](https://boostmlbb.ru/heroes/nolan.html#build)
 -   [![](/images/heroes/granger.webp)Грейнджер47,2%](https://boostmlbb.ru/heroes/granger.html#build)
 -   [![](/images/heroes/arlott.webp)Арлотт53,5%](https://boostmlbb.ru/heroes/arlott.html#build)
 -   [![](/images/heroes/chou.webp)Чу48,2%](https://boostmlbb.ru/heroes/chou.html#build)
@@ -89,4 +89,4 @@ Malefic Roar
 
 Каким героям собирать предмет «Злобный рык»?
 
-Предмет есть в популярных сборках 15 героев в рейтинге, среди них Аулус, Фанни, Пакито, Нолан, Баданг и Грейнджер.
+Предмет есть в популярных сборках 15 героев в рейтинге, среди них Аулус, Фанни, Пакито, Баданг, Нолан и Грейнджер.

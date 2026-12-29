@@ -1,6 +1,6 @@
 ---
 title: "Xavier MLBB guide: build, combos and counters | MLBB Boost"
-description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 51.50% win rate, tier S."
+description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 51.53% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/xavier.html
 language: en
 ---
@@ -21,11 +21,11 @@ Win rate
 
 Pick rate
 
-3.8%
+3.7%
 
 Ban rate
 
-10.1%
+9.9%
 
 Mythical Glory, 7 days
 
@@ -60,10 +60,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **51.9%**![](/images/ranks/Epic.webp)Epic
-2.  **53.3%**![](/images/ranks/Legend.webp)Legend
-3.  **52.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+1.  **51.8%**![](/images/ranks/Epic.webp)Epic
+2.  **53.2%**![](/images/ranks/Legend.webp)Legend
+3.  **52.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Xavier[All counters](https://boostmlbb.ru/#draft)
@@ -431,7 +431,7 @@ Level "Infinite Extension" first and take the ultimate whenever it is available.
 
 What is Xavier’s win rate right now?
 
-51.50% at Mythical Glory over the last 7 days and 52.60% across all ranks over 30 days, as of 27 December 2026.
+51.53% at Mythical Glory over the last 7 days and 52.59% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Xavier play?
 
@@ -439,7 +439,7 @@ Mage, played in the Mid Lane.
 
 Is Xavier strong in the current meta?
 
-Tier S, #10 of 134 heroes and #1 among mages. In weighted tournament drafts Xavier is picked or banned in 61.4% of them; at Mythical Glory over 7 days the hero is in the draft of 47.7% of matches (banned in 10.1%) and wins 51.5%.
+Tier S, #10 of 134 heroes and #1 among mages. In weighted tournament drafts Xavier is picked or banned in 58.0% of them; at Mythical Glory over 7 days the hero is in the draft of 47.3% of matches (banned in 9.9%) and wins 51.5%.
 
 What is the best build for Xavier?
 

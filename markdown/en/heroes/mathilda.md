@@ -1,6 +1,6 @@
 ---
 title: "Mathilda MLBB guide: build, combos and counters | MLBB Boost"
-description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 48.42% win rate, tier B."
+description: "Mathilda in Mobile Legends: ranked build, skill combos, how to play and who counters Mathilda. Assassin and support, 48.02% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/mathilda.html
 language: en
 ---
@@ -17,15 +17,15 @@ B
 
 Win rate
 
-48.4%
+48.0%
 
 Pick rate
 
-0.6%
+0.5%
 
 Ban rate
 
-2.4%
+2.3%
 
 Mythical Glory, 7 days
 
@@ -63,8 +63,8 @@ Mythical Glory, 7 days
 1.  **47.9%**![](/images/ranks/Epic.webp)Epic
 2.  **47.5%**![](/images/ranks/Legend.webp)Legend
 3.  **46.5%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.3%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **44.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+4.  **46.4%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **44.8%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Mathilda[All counters](https://boostmlbb.ru/#draft)
 
@@ -342,7 +342,7 @@ Boosted the hero's mid-to-late game damage and optimized skill mana costs.
 
 ### Who Mathilda counters
 
-[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)[![](/images/heroes/art/roger.webp)Roger](https://boostmlbb.ru/en/heroes/roger.html)
+[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)[![](/images/heroes/art/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/edith.webp)Edith](https://boostmlbb.ru/en/heroes/edith.html)
 
 ### Best teammates for Mathilda
 
@@ -413,7 +413,7 @@ Level "Soul Bloom" first and take the ultimate whenever it is available. Stronge
 
 What is Mathilda’s win rate right now?
 
-48.42% at Mythical Glory over the last 7 days and 46.27% across all ranks over 30 days, as of 27 December 2026.
+48.02% at Mythical Glory over the last 7 days and 46.35% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Mathilda play?
 
@@ -421,7 +421,7 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier B, #33 of 134 heroes and #7 among assassins. In weighted tournament drafts Mathilda is picked or banned in 24.7% of them; at Mythical Glory over 7 days the hero is in the draft of 7.9% of matches (banned in 2.4%) and wins 48.4%.
+Tier B, #33 of 134 heroes and #7 among assassins. In weighted tournament drafts Mathilda is picked or banned in 24.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 2.3%) and wins 48.0%.
 
 What is the best build for Mathilda?
 

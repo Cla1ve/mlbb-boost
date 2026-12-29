@@ -1,6 +1,6 @@
 ---
 title: "Brody MLBB guide: build, combos and counters | MLBB Boost"
-description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 47.83% win rate, tier B."
+description: "Brody in Mobile Legends: ranked build, skill combos, how to play and who counters Brody. Marksman, 48.10% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/brody.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-47.8%
+48.1%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#36**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#35**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#5**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -453,7 +453,7 @@ Level "Abyss Impact" first and take the ultimate whenever it is available. Stron
 
 What is Brody’s win rate right now?
 
-47.83% at Mythical Glory over the last 7 days and 50.37% across all ranks over 30 days, as of 27 December 2026.
+48.10% at Mythical Glory over the last 7 days and 50.38% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Brody play?
 
@@ -461,7 +461,7 @@ Marksman, played in the Gold Lane.
 
 Is Brody strong in the current meta?
 
-Tier B, #36 of 134 heroes and #5 among marksmen. In weighted tournament drafts Brody is picked or banned in 19.2% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.3%) and wins 47.8%.
+Tier B, #35 of 134 heroes and #5 among marksmen. In weighted tournament drafts Brody is picked or banned in 19.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.3%) and wins 48.1%.
 
 What is the best build for Brody?
 

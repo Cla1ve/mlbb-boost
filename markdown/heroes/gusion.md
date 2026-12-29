@@ -1,6 +1,6 @@
 ---
 title: "Госсен MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 49,36% побед, тир D."
+description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 49,04% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gusion.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,4%
+49,0%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№81**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№18**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№19**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№21**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№78**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№17**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№18**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№19**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -64,15 +64,15 @@ D
 1.  **48,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,6%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Госсена[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
--   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### С кем Госсен выигрывает чаще
@@ -331,7 +331,7 @@ D
 
 ### Кто контрит Госсена
 
-[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 
 ### Кого контрит Госсен
 
@@ -410,7 +410,7 @@ D
 
 Кто контрит Госсена в MLBB?
 
-За последние 30 дней Госсена чаще всего обыгрывают Эймон, Валир, Ив, Наталья и Икс.Борг.
+За последние 30 дней Госсена чаще всего обыгрывают Эймон, Валир, Наталья, Ив и Икс.Борг.
 
 Как играть за Госсена?
 
@@ -418,7 +418,7 @@ D
 
 Какой процент побед у Госсена сейчас?
 
-49,36% в Мифической славе за последние 7 дней и 48,61% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+49,04% в Мифической славе за последние 7 дней и 48,60% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Госсена?
 
@@ -426,7 +426,7 @@ D
 
 Стоит ли брать Госсена в текущей мете?
 
-Тир D, 81-е место из 134 героев и 19-е среди убийц. По взвешенной статистике турниров Госсена берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,8% матчей (бан 0,8%) и выигрывает 49,4%.
+Тир D, 78-е место из 134 героев и 18-е среди убийц. По взвешенной статистике турниров Госсена берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 0,8%) и выигрывает 49,0%.
 
 Какая сборка на Госсена лучшая?
 

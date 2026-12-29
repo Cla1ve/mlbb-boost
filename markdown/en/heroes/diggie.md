@@ -1,6 +1,6 @@
 ---
 title: "Diggie MLBB guide: build, combos and counters | MLBB Boost"
-description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 59.42% win rate, tier B."
+description: "Diggie in Mobile Legends: ranked build, skill combos, how to play and who counters Diggie. Support, 60.03% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/diggie.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-59.4%
+60.0%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-57.2%
+56.2%
 
 Mythical Glory, 7 days
 
@@ -59,10 +59,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **53.3%**![](/images/ranks/Epic.webp)Epic
+1.  **53.2%**![](/images/ranks/Epic.webp)Epic
 2.  **56.4%**![](/images/ranks/Legend.webp)Legend
-3.  **54.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **55.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **55.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **55.6%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **56.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Diggie[All counters](https://boostmlbb.ru/#draft)
@@ -341,7 +341,7 @@ Level "Auto Alarm Bomb" first and take the ultimate whenever it is available. St
 
 What is Diggie’s win rate right now?
 
-59.42% at Mythical Glory over the last 7 days and 55.56% across all ranks over 30 days, as of 27 December 2026.
+60.03% at Mythical Glory over the last 7 days and 55.59% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Diggie play?
 
@@ -349,7 +349,7 @@ Support, played on roam.
 
 Is Diggie strong in the current meta?
 
-Tier B, #31 of 134 heroes and #6 among supports. In weighted tournament drafts Diggie is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 61.8% of matches (banned in 57.2%) and wins 59.4%.
+Tier B, #31 of 134 heroes and #6 among supports. In weighted tournament drafts Diggie is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 60.9% of matches (banned in 56.2%) and wins 60.0%.
 
 What is the best build for Diggie?
 

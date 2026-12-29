@@ -1,6 +1,6 @@
 ---
 title: "Zhuxin MLBB guide: build, combos and counters | MLBB Boost"
-description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 53.76% win rate, tier A."
+description: "Zhuxin in Mobile Legends: ranked build, skill combos, how to play and who counters Zhuxin. Mage, 53.83% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/zhuxin.html
 language: en
 ---
@@ -21,11 +21,11 @@ Win rate
 
 Pick rate
 
-0.8%
+0.7%
 
 Ban rate
 
-1.4%
+1.2%
 
 Mythical Glory, 7 days
 
@@ -62,9 +62,9 @@ Mythical Glory, 7 days
 
 1.  **50.0%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
-3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.1%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **49.8%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **49.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **49.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Zhuxin[All counters](https://boostmlbb.ru/#draft)
 
@@ -436,7 +436,7 @@ Level "Lantern Flare" first and take the ultimate whenever it is available. Stro
 
 What is Zhuxin’s win rate right now?
 
-53.76% at Mythical Glory over the last 7 days and 50.02% across all ranks over 30 days, as of 27 December 2026.
+53.83% at Mythical Glory over the last 7 days and 50.05% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Zhuxin play?
 
@@ -444,7 +444,7 @@ Mage, played in the Mid Lane.
 
 Is Zhuxin strong in the current meta?
 
-Tier A, #23 of 134 heroes and #7 among mages. In weighted tournament drafts Zhuxin is picked or banned in 34.5% of them; at Mythical Glory over 7 days the hero is in the draft of 9.1% of matches (banned in 1.4%) and wins 53.8%.
+Tier A, #23 of 134 heroes and #7 among mages. In weighted tournament drafts Zhuxin is picked or banned in 35.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.5% of matches (banned in 1.2%) and wins 53.8%.
 
 What is the best build for Zhuxin?
 

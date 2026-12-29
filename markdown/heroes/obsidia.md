@@ -1,6 +1,6 @@
 ---
 title: "Обсидия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 42,73% побед, тир D."
+description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 43,01% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/obsidia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-42,7%
+43,0%
 
 Выбор
 
@@ -25,12 +25,12 @@ D
 
 Баны
 
-13,7%
+14,5%
 
 Мифическая слава, 7 дней
 
--   [**№97**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№18**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№88**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,9 +60,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **51,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Обсидию[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ D
 -   [![](/images/heroes/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)
 -   [![](/images/heroes/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)
 -   [![](/images/heroes/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)
--   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+-   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -402,7 +402,7 @@ D
 
 ### Кто контрит Обсидию
 
-[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
+[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 
 ### Кого контрит Обсидия
 
@@ -485,7 +485,7 @@ D
 
 Кто контрит Обсидию в MLBB?
 
-За последние 30 дней Обсидию чаще всего обыгрывают Хелкарт, Бенедетта, Инь, Алдос и Наталья.
+За последние 30 дней Обсидию чаще всего обыгрывают Хелкарт, Бенедетта, Инь, Алдос и Чан'Э.
 
 Как играть за Обсидию?
 
@@ -493,7 +493,7 @@ D
 
 Какой процент побед у Обсидии сейчас?
 
-42,73% в Мифической славе за последние 7 дней и 52,10% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+43,01% в Мифической славе за последние 7 дней и 52,04% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Обсидии?
 
@@ -501,7 +501,7 @@ D
 
 Стоит ли брать Обсидию в текущей мете?
 
-Тир D, 97-е место из 134 героев и 18-е среди стрелков. По взвешенной статистике турниров Обсидию берут или банят в 2,1% игр; в Мифической славе за 7 дней герой попадает в драфт 28,3% матчей (бан 13,7%) и выигрывает 42,7%.
+Тир D, 88-е место из 134 героев и 16-е среди стрелков. По взвешенной статистике турниров Обсидию берут или банят в 1,8% игр; в Мифической славе за 7 дней герой попадает в драфт 29,5% матчей (бан 14,5%) и выигрывает 43,0%.
 
 Какая сборка на Обсидию лучшая?
 

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T09:56:26.359Z",
+  "checkedAt": "2026-12-29T09:43:53.785Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -139,7 +139,7 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 370,
+          "price": 365,
           "unit": "win"
         },
         {
@@ -170,7 +170,7 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 265,
+          "price": 260,
           "unit": "star"
         },
         {
@@ -226,7 +226,7 @@
         {
           "type": "hero",
           "type_name": "На герое",
-          "price": 200,
+          "price": 195,
           "unit": "star"
         },
         {
@@ -263,7 +263,7 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 400,
+          "price": 395,
           "unit": "star"
         },
         {
@@ -315,11 +315,50 @@
     }
   ],
   "reviewStats": {
-    "count": 1469,
+    "count": 1474,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2573,
+      "rating": 5,
+      "text": "буст отличный, бустер учёл все пожелания и выполнил их на высшем уровне. спасибо ему большое",
+      "messageLink": "https://t.me/Cla1ve_boost/2526",
+      "boostType": "role",
+      "rankFrom": "Мифик, 4⭐",
+      "rankTo": "Мифик, 12⭐",
+      "hero": null,
+      "duration": "1ч 48м после оплаты",
+      "booster": "Мутант990",
+      "published": "2026-12-29"
+    },
+    {
+      "id": 2571,
+      "rating": 5,
+      "text": "Спасибо за буст",
+      "messageLink": "https://t.me/Cla1ve_boost/2525",
+      "boostType": "hero",
+      "rankFrom": "Мифик, 20⭐",
+      "rankTo": "Мифическая честь, 30⭐",
+      "hero": "Мия",
+      "duration": "5ч 6м после оплаты",
+      "booster": "Entropy",
+      "published": "2026-12-29"
+    },
+    {
+      "id": 2570,
+      "rating": 5,
+      "text": "Всё чётко сделал.",
+      "messageLink": "https://t.me/Cla1ve_boost/2524",
+      "boostType": "standard",
+      "rankFrom": "Мифическая честь, 35⭐",
+      "rankTo": "Мифическая слава, 50⭐",
+      "hero": null,
+      "duration": "9ч 26м после оплаты",
+      "booster": "Ясик",
+      "published": "2026-12-28"
+    },
     {
       "id": 2567,
       "rating": 5,
@@ -1060,45 +1099,6 @@
       "duration": "2ч 22м после оплаты",
       "booster": "RasEgo",
       "published": "2026-12-19"
-    },
-    {
-      "id": 2470,
-      "rating": 5,
-      "text": "Все прошло отлично 👍🏻",
-      "messageLink": "https://t.me/Cla1ve_boost/2426",
-      "boostType": "hero",
-      "rankFrom": "Мифик, 8⭐",
-      "rankTo": "Мифическая честь, 25⭐",
-      "hero": "Сан",
-      "duration": "11ч 6м после оплаты",
-      "booster": "Whoopty",
-      "published": "2026-12-18"
-    },
-    {
-      "id": 2469,
-      "rating": 5,
-      "text": "спасибо просто огромное, все супер",
-      "messageLink": "https://t.me/Cla1ve_boost/2425",
-      "boostType": "standard",
-      "rankFrom": "Мифик, 0⭐",
-      "rankTo": "Мифик, 6⭐",
-      "hero": null,
-      "duration": "1ч 18м после оплаты",
-      "booster": "Терпение",
-      "published": "2026-12-18"
-    },
-    {
-      "id": 2468,
-      "rating": 5,
-      "text": "просто киса такая зая милая очень помогла мне еще 1000% обращусь к ней",
-      "messageLink": "https://t.me/Cla1ve_boost/2424",
-      "boostType": "standard",
-      "rankFrom": "Эпик I, 1⭐",
-      "rankTo": "Легенда V, 1⭐",
-      "hero": null,
-      "duration": "1ч 37м после оплаты",
-      "booster": "Elleana",
-      "published": "2026-12-18"
     }
   ]
 }

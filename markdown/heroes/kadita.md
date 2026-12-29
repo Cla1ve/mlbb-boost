@@ -1,6 +1,6 @@
 ---
 title: "Кадита MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Кадита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кадиту. Убийца и маг, 52,16% побед, тир D."
+description: "Кадита, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Кадиту. Убийца и маг, 52,19% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/kadita.html
 language: ru
 ---
@@ -63,7 +63,7 @@ D
 
 1.  **50,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -340,6 +340,10 @@ D
 
 [![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
+### Кого контрит Кадита
+
+[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
+
 ### С кем Кадита выигрывает чаще
 
 Прибавка к проценту побед, когда этот герой в команде, 30 дней.
@@ -445,7 +449,7 @@ D
 
 Какой процент побед у Кадиты сейчас?
 
-52,16% в Мифической славе за последние 7 дней и 51,02% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+52,19% в Мифической славе за последние 7 дней и 51,03% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Кадиты?
 

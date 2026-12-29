@@ -1,6 +1,6 @@
 ---
 title: "Aulus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 54.17% win rate, tier S."
+description: "Aulus in Mobile Legends: ranked build, skill combos, how to play and who counters Aulus. Fighter, 54.39% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/aulus.html
 language: en
 ---
@@ -17,11 +17,11 @@ S
 
 Win rate
 
-54.2%
+54.4%
 
 Pick rate
 
-0.9%
+0.8%
 
 Ban rate
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **52.3%**![](/images/ranks/Epic.webp)Epic
 2.  **53.2%**![](/images/ranks/Legend.webp)Legend
 3.  **53.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **53.3%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **53.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **53.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Aulus[All counters](https://boostmlbb.ru/#draft)
@@ -71,8 +71,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)
 -   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
--   [![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
 -   [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+-   [![](/images/heroes/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -437,7 +437,7 @@ A sustained Fighter who weaves Basic Attacks between skills. In this revamp desi
 
 ### Who counters Aulus
 
-[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
+[![](/images/heroes/art/gloo.webp)Gloo](https://boostmlbb.ru/en/heroes/gloo.html)[![](/images/heroes/art/minsitthar.webp)Minsitthar](https://boostmlbb.ru/en/heroes/minsitthar.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ### Best teammates for Aulus
 
@@ -500,7 +500,7 @@ On the road, Brody asked for my name. I thumped my chest and answered with a roa
 
 Who counters Aulus in MLBB?
 
-Over the last 30 days the toughest opponents are Gloo, Minsitthar, Natalia, Ruby and Saber.
+Over the last 30 days the toughest opponents are Gloo, Minsitthar, Natalia, Saber and Ruby.
 
 How do you play Aulus?
 
@@ -508,7 +508,7 @@ Level "The Power of Axe" first and take the ultimate whenever it is available. S
 
 What is Aulus’s win rate right now?
 
-54.17% at Mythical Glory over the last 7 days and 53.26% across all ranks over 30 days, as of 27 December 2026.
+54.39% at Mythical Glory over the last 7 days and 53.26% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Aulus play?
 
@@ -516,7 +516,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Aulus strong in the current meta?
 
-Tier S, #6 of 134 heroes and #3 among fighters. In weighted tournament drafts Aulus is picked or banned in 84.1% of them; at Mythical Glory over 7 days the hero is in the draft of 13.4% of matches (banned in 4.5%) and wins 54.2%.
+Tier S, #6 of 134 heroes and #3 among fighters. In weighted tournament drafts Aulus is picked or banned in 85.2% of them; at Mythical Glory over 7 days the hero is in the draft of 13.0% of matches (banned in 4.5%) and wins 54.4%.
 
 What is the best build for Aulus?
 

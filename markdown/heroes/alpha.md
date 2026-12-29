@@ -1,6 +1,6 @@
 ---
 title: "Альфа MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 38,41% побед, тир D."
+description: "Альфа, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Альфу. Боец, 38,72% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alpha.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-38,4%
+38,7%
 
 Выбор
 
@@ -61,8 +61,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
+2.  **47,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -341,7 +341,7 @@ D
 
 ### Кого контрит Альфа
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
+[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/kaja.webp)Кайя](https://boostmlbb.ru/heroes/kaja.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/benedetta.webp)Бенедетта](https://boostmlbb.ru/heroes/benedetta.html)[![](/images/heroes/art/wanwan.webp)Ванван](https://boostmlbb.ru/heroes/wanwan.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
 
 ### С кем Альфа выигрывает чаще
 
@@ -432,7 +432,7 @@ D
 
 Какой процент побед у Альфы сейчас?
 
-38,41% в Мифической славе за последние 7 дней и 47,96% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+38,72% в Мифической славе за последние 7 дней и 47,90% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Альфы?
 
@@ -440,7 +440,7 @@ D
 
 Стоит ли брать Альфу в текущей мете?
 
-Тир D, 129-е место из 134 героев и 41-е среди бойцов. По взвешенной статистике турниров Альфу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,0%) и выигрывает 38,4%.
+Тир D, 129-е место из 134 героев и 41-е среди бойцов. По взвешенной статистике турниров Альфу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,4% матчей (бан 0,0%) и выигрывает 38,7%.
 
 Какая сборка на Альфу лучшая?
 

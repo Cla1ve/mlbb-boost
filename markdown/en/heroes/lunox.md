@@ -1,6 +1,6 @@
 ---
 title: "Lunox MLBB guide: build, combos and counters | MLBB Boost"
-description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 52.24% win rate, tier A."
+description: "Lunox in Mobile Legends: ranked build, skill combos, how to play and who counters Lunox. Mage, 52.29% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/lunox.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-52.2%
+52.3%
 
 Pick rate
 
@@ -368,7 +368,7 @@ Adjusted the hero to align with Mage Attributes adjustments.
 
 ### Who Lunox counters
 
-[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/guinevere.webp)Guinevere](https://boostmlbb.ru/en/heroes/guinevere.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)
+[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/argus.webp)Argus](https://boostmlbb.ru/en/heroes/argus.html)[![](/images/heroes/art/ruby.webp)Ruby](https://boostmlbb.ru/en/heroes/ruby.html)
 
 ### Best teammates for Lunox
 
@@ -413,15 +413,15 @@ Level "Starlight Pulse" first and take the ultimate whenever it is available. St
 
 What is Lunox’s win rate right now?
 
-52.24% at Mythical Glory over the last 7 days and 52.13% across all ranks over 30 days, as of 27 December 2026.
+52.29% at Mythical Glory over the last 7 days and 52.14% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Lunox play?
 
-Mage, played in the Mid Lane. In professional games the hero also goes in the jungle (45%) of the hero's picks over 60 days.
+Mage, played in the Mid Lane. In professional games the hero also goes in the jungle (42%) of the hero's picks over 60 days.
 
 Is Lunox strong in the current meta?
 
-Tier A, #22 of 134 heroes and #6 among mages. In weighted tournament drafts Lunox is picked or banned in 32.5% of them; at Mythical Glory over 7 days the hero is in the draft of 20.3% of matches (banned in 3.4%) and wins 52.2%.
+Tier A, #22 of 134 heroes and #6 among mages. In weighted tournament drafts Lunox is picked or banned in 35.3% of them; at Mythical Glory over 7 days the hero is in the draft of 20.0% of matches (banned in 3.4%) and wins 52.3%.
 
 What is the best build for Lunox?
 

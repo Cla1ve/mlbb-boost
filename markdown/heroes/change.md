@@ -1,6 +1,6 @@
 ---
 title: "Чан'Э MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 42,92% побед, тир D."
+description: "Чан'Э, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чан'Э. Маг, 42,45% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/change.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-42,9%
+42,5%
 
 Выбор
 
@@ -61,9 +61,9 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **49,1%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **48,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чан'Э[Все контрпики](https://boostmlbb.ru/#draft)
@@ -358,7 +358,7 @@ D
 
 ### Кого контрит Чан'Э
 
-[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/obsidia.webp)Обсидия](https://boostmlbb.ru/heroes/obsidia.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### С кем Чан'Э выигрывает чаще
 
@@ -407,7 +407,7 @@ D
 
 Какой процент побед у Чан'Э сейчас?
 
-42,92% в Мифической славе за последние 7 дней и 47,87% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+42,45% в Мифической славе за последние 7 дней и 47,85% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Чан'Э?
 
@@ -415,7 +415,7 @@ D
 
 Стоит ли брать Чан'Э в текущей мете?
 
-Тир D, 130-е место из 134 героев и 32-е среди магов. По взвешенной статистике турниров Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,0%) и выигрывает 42,9%.
+Тир D, 130-е место из 134 героев и 32-е среди магов. По взвешенной статистике турниров Чан'Э берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,5% матчей (бан 0,0%) и выигрывает 42,5%.
 
 Какая сборка на Чан'Э лучшая?
 

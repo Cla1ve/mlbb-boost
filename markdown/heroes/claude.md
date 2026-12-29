@@ -1,6 +1,6 @@
 ---
 title: "Клауд MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 46,03% побед, тир B."
+description: "Клауд, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Клауда. Стрелок, 45,97% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/claude.html
 language: ru
 ---
@@ -62,7 +62,7 @@ B
 1.  **49,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **48,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Клауда[Все контрпики](https://boostmlbb.ru/#draft)
@@ -71,7 +71,7 @@ B
 -   [![](/images/heroes/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 -   [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 -   [![](/images/heroes/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)
--   [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+-   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -319,7 +319,7 @@ B
 
 ### Кто контрит Клауда
 
-[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/balmond.webp)Бальмонд](https://boostmlbb.ru/heroes/balmond.html)[![](/images/heroes/art/lapu-lapu.webp)Лапу-Лапу](https://boostmlbb.ru/heroes/lapu-lapu.html)
 
 ### Кого контрит Клауд
 
@@ -386,7 +386,7 @@ B
 
 Кто контрит Клауда в MLBB?
 
-За последние 30 дней Клауда чаще всего обыгрывают Лолита, Иксия, Чан'Э, Бальмонд и Джонсон.
+За последние 30 дней Клауда чаще всего обыгрывают Лолита, Иксия, Чан'Э, Бальмонд и Лапу-Лапу.
 
 Как играть за Клауда?
 
@@ -394,7 +394,7 @@ B
 
 Какой процент побед у Клауда сейчас?
 
-46,03% в Мифической славе за последние 7 дней и 48,60% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+45,97% в Мифической славе за последние 7 дней и 48,62% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Клауда?
 
@@ -402,7 +402,7 @@ B
 
 Стоит ли брать Клауда в текущей мете?
 
-Тир B, 32-е место из 134 героев и 4-е среди стрелков. По взвешенной статистике турниров Клауда берут или банят в 23,5% игр; в Мифической славе за 7 дней герой попадает в драфт 6,8% матчей (бан 0,0%) и выигрывает 46,0%.
+Тир B, 32-е место из 134 героев и 4-е среди стрелков. По взвешенной статистике турниров Клауда берут или банят в 22,9% игр; в Мифической славе за 7 дней герой попадает в драфт 6,9% матчей (бан 0,0%) и выигрывает 46,0%.
 
 Какая сборка на Клауда лучшая?
 

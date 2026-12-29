@@ -1,6 +1,6 @@
 ---
 title: "Алукард MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 48,79% побед, тир D."
+description: "Алукард, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алукарда. Боец и убийца, 49,24% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/alucard.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,8%
+49,2%
 
 Выбор
 
@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№101**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№27**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№99**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№26**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№31**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№23**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -70,8 +70,8 @@ D
 ### Кто контрит Алукарда[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)
--   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)
+-   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 -   [![](/images/heroes/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
@@ -333,7 +333,7 @@ D
 
 ### Кто контрит Алукарда
 
-[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
+[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harith.webp)Харит](https://boostmlbb.ru/heroes/harith.html)
 
 ### Кого контрит Алукард
 
@@ -388,7 +388,7 @@ D
 
 Кто контрит Алукарда в MLBB?
 
-За последние 30 дней Алукарда чаще всего обыгрывают Матильда, Наталья, Сан, Сабер и Харит.
+За последние 30 дней Алукарда чаще всего обыгрывают Матильда, Сан, Наталья, Сабер и Харит.
 
 Как играть за Алукарда?
 
@@ -396,7 +396,7 @@ D
 
 Какой процент побед у Алукарда сейчас?
 
-48,79% в Мифической славе за последние 7 дней и 49,47% на всех рангах за 30 дней, данные на 27 декабря 2026 года.
+49,24% в Мифической славе за последние 7 дней и 49,47% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
 
 Какая роль и линия у Алукарда?
 
@@ -404,7 +404,7 @@ D
 
 Стоит ли брать Алукарда в текущей мете?
 
-Тир D, 101-е место из 134 героев и 31-е среди бойцов. По взвешенной статистике турниров Алукарда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,1%) и выигрывает 48,8%.
+Тир D, 99-е место из 134 героев и 31-е среди бойцов. По взвешенной статистике турниров Алукарда берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,5% матчей (бан 0,1%) и выигрывает 49,2%.
 
 Какая сборка на Алукарда лучшая?
 

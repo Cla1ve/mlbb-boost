@@ -49,8 +49,8 @@ Windtalker
 -   [![](/images/heroes/melissa.webp)Мелисса63,0%](https://boostmlbb.ru/heroes/melissa.html#build)
 -   [![](/images/heroes/argus.webp)Аргус63,7%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа56,0%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
--   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/natan.webp)Натан55,9%](https://boostmlbb.ru/heroes/natan.html#build)
+-   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,3%](https://boostmlbb.ru/heroes/irithel.html#build)
 -   [![](/images/heroes/roger.webp)Роджер55,7%](https://boostmlbb.ru/heroes/roger.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван54,5%](https://boostmlbb.ru/heroes/wanwan.html#build)
@@ -83,4 +83,4 @@ Windtalker
 
 Каким героям собирать предмет «Говорящий с ветром»?
 
-Предмет есть в популярных сборках 12 героев в рейтинге, среди них Мелисса, Аргус, Пополь и Купа, Мия, Натан и Иритель.
+Предмет есть в популярных сборках 12 героев в рейтинге, среди них Мелисса, Аргус, Пополь и Купа, Натан, Мия и Иритель.

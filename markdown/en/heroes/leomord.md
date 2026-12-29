@@ -1,6 +1,6 @@
 ---
 title: "Leomord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 47.88% win rate, tier D."
+description: "Leomord in Mobile Legends: ranked build, skill combos, how to play and who counters Leomord. Fighter, 47.94% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/leomord.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#89**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#90**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#21**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#27**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 1.  **50.7%**![](/images/ranks/Epic.webp)Epic
 2.  **50.5%**![](/images/ranks/Legend.webp)Legend
 3.  **49.7%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.0%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Leomord[All counters](https://boostmlbb.ru/#draft)
@@ -474,7 +474,7 @@ Level "Momentum" first and take the ultimate whenever it is available. Stronger 
 
 What is Leomord’s win rate right now?
 
-47.88% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 27 December 2026.
+47.94% at Mythical Glory over the last 7 days and 50.26% across all ranks over 30 days, as of 28 December 2026.
 
 What role and lane does Leomord play?
 
@@ -482,7 +482,7 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier D, #89 of 134 heroes and #27 among fighters. In weighted tournament drafts Leomord is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.1%) and wins 47.9%.
+Tier D, #90 of 134 heroes and #27 among fighters. In weighted tournament drafts Leomord is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 0.1%) and wins 47.9%.
 
 What is the best build for Leomord?
 
