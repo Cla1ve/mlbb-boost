@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB mid laners
 
-31 heroes · Updated 28 December
+31 heroes · Updated 30 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Xavier, Valir and Selena lead the mid laners right now. Xavier wins 51.5% of Mythical Glory games over 7 days and is banned in 9.9% of them. The list has 31 heroes, 7 of them in tier S or A.
+Xavier, Valir and Selena lead the mid laners right now. Xavier wins 51.6% of Mythical Glory games over 7 days and is banned in 9.8% of them. The list has 31 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-51.5%
+51.6%
 
 Pick rate
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-9.9%
+9.8%
 
 [
 
@@ -81,7 +81,7 @@ A
 
 Win rate
 
-50.3%
+50.5%
 
 Pick rate
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-4.4%
+4.3%
 
 [
 
@@ -135,7 +135,7 @@ A
 
 Win rate
 
-52.3%
+52.0%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-2.1%
+1.9%
 
 [
 
@@ -203,13 +203,13 @@ Pro
 
 S
 
-51.5%
+51.6%
 
 3.7%
 
-9.9%
+9.8%
 
-58.0%
+57.3%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 A
 
-50.3%
+50.5%
 
 0.9%
 
-4.4%
+4.3%
 
-56.2%
+54.9%
 
 3
 
@@ -231,41 +231,41 @@ A
 
 A
 
-52.3%
+52.0%
 
 1.4%
 
-2.1%
+1.9%
 
-43.4%
+44.0%
 
 4
-
-[![](/images/heroes/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)
-
-A
-
-45.6%
-
-0.4%
-
-0.1%
-
-44.5%
-
-5
 
 [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
 A
 
-52.3%
+52.2%
 
-1.7%
+1.6%
 
 3.4%
 
-35.3%
+37.1%
+
+5
+
+[![](/images/heroes/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)
+
+A
+
+45.3%
+
+0.4%
+
+0.1%
+
+43.8%
 
 6
 
@@ -277,9 +277,9 @@ A
 
 0.7%
 
-1.2%
+1.1%
 
-35.8%
+35.0%
 
 7
 
@@ -287,7 +287,7 @@ A
 
 A
 
-48.2%
+47.7%
 
 0.4%
 
@@ -297,31 +297,31 @@ A
 
 8
 
-[![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
-
-B
-
-53.8%
-
-1.4%
-
-8.9%
-
-15.4%
-
-9
-
 [![](/images/heroes/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)
 
 B
 
-49.1%
+49.3%
 
 0.8%
 
-4.4%
+4.7%
 
-16.8%
+18.9%
+
+9
+
+[![](/images/heroes/rafaela.webp)Rafaela](https://boostmlbb.ru/en/heroes/rafaela.html)
+
+B
+
+54.0%
+
+1.3%
+
+8.8%
+
+14.6%
 
 10
 
@@ -329,13 +329,13 @@ B
 
 B
 
-52.8%
+52.9%
 
 0.7%
 
-41.7%
+40.9%
 
-2.6%
+2.4%
 
 11
 
@@ -343,15 +343,29 @@ B
 
 B
 
-50.6%
+50.5%
 
-1.4%
+1.3%
 
-36.8%
+36.4%
 
 —
 
 12
+
+[![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
+
+C
+
+45.1%
+
+1.1%
+
+0.4%
+
+13.6%
+
+13
 
 [![](/images/heroes/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
 
@@ -363,21 +377,7 @@ C
 
 0.3%
 
-12.4%
-
-13
-
-[![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
-
-C
-
-44.7%
-
-1.1%
-
-0.4%
-
-11.8%
+12.9%
 
 14
 
@@ -385,13 +385,13 @@ C
 
 C
 
-48.3%
+48.1%
 
 0.6%
 
 0.2%
 
-12.5%
+11.8%
 
 15
 
@@ -399,13 +399,13 @@ C
 
 C
 
-52.6%
+52.5%
 
 0.2%
 
 0.0%
 
-12.1%
+12.0%
 
 16
 
@@ -413,13 +413,13 @@ C
 
 C
 
-49.8%
+49.3%
 
 0.2%
 
 0.0%
 
-7.6%
+7.8%
 
 17
 
@@ -427,11 +427,11 @@ C
 
 C
 
-52.1%
+51.9%
+
+1.4%
 
 1.5%
-
-1.6%
 
 —
 
@@ -441,7 +441,7 @@ C
 
 D
 
-52.2%
+52.3%
 
 1.4%
 
@@ -455,7 +455,7 @@ D
 
 D
 
-49.0%
+48.8%
 
 0.9%
 
@@ -465,25 +465,11 @@ D
 
 20
 
-[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
-
-D
-
-54.6%
-
-0.6%
-
-0.2%
-
-—
-
-21
-
 [![](/images/heroes/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)
 
 D
 
-48.6%
+48.9%
 
 0.6%
 
@@ -491,13 +477,27 @@ D
 
 1.1%
 
+21
+
+[![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
+
+D
+
+54.3%
+
+0.6%
+
+0.2%
+
+—
+
 22
 
 [![](/images/heroes/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 D
 
-46.3%
+46.1%
 
 0.1%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-50.6%
+51.0%
 
 0.3%
 
@@ -525,7 +525,7 @@ D
 
 D
 
-46.8%
+47.1%
 
 0.3%
 
@@ -535,13 +535,13 @@ D
 
 25
 
-[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
+[![](/images/heroes/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)
 
 D
 
-48.9%
+46.1%
 
-0.1%
+0.3%
 
 0.0%
 
@@ -553,7 +553,7 @@ D
 
 D
 
-47.8%
+48.1%
 
 0.1%
 
@@ -563,11 +563,11 @@ D
 
 27
 
-[![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
+[![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 
 D
 
-46.8%
+49.3%
 
 0.1%
 
@@ -577,13 +577,13 @@ D
 
 28
 
-[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
+[![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
 D
 
-41.4%
+46.9%
 
-0.3%
+0.1%
 
 0.0%
 
@@ -591,11 +591,11 @@ D
 
 29
 
-[![](/images/heroes/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)
+[![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
 
 D
 
-45.3%
+42.4%
 
 0.3%
 
@@ -609,9 +609,9 @@ D
 
 D
 
-42.5%
+42.8%
 
-0.1%
+0.2%
 
 0.0%
 
@@ -623,7 +623,7 @@ D
 
 D
 
-39.0%
+39.4%
 
 0.2%
 
@@ -648,8 +648,8 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 1.  [![](/images/heroes/rafaela.webp)Rafaela54.9%](https://boostmlbb.ru/en/heroes/rafaela.html)
 2.  [![](/images/heroes/valir.webp)Valir53.6%](https://boostmlbb.ru/en/heroes/valir.html)
-3.  [![](/images/heroes/zhask.webp)Zhask52.7%](https://boostmlbb.ru/en/heroes/zhask.html)
-4.  [![](/images/heroes/xavier.webp)Xavier52.7%](https://boostmlbb.ru/en/heroes/xavier.html)
+3.  [![](/images/heroes/xavier.webp)Xavier52.7%](https://boostmlbb.ru/en/heroes/xavier.html)
+4.  [![](/images/heroes/zhask.webp)Zhask52.7%](https://boostmlbb.ru/en/heroes/zhask.html)
 5.  [![](/images/heroes/gord.webp)Gord52.3%](https://boostmlbb.ru/en/heroes/gord.html)
 6.  [![](/images/heroes/lunox.webp)Lunox52.1%](https://boostmlbb.ru/en/heroes/lunox.html)
 
@@ -659,8 +659,8 @@ How many heroes of this list it beats, by official counters.
 
 1.  [![](/images/heroes/lolita.webp)Lolita12 of 31](https://boostmlbb.ru/en/heroes/lolita.html)
 2.  [![](/images/heroes/alice.webp)Alice7 of 31](https://boostmlbb.ru/en/heroes/alice.html)
-3.  [![](/images/heroes/x-borg.webp)X.Borg7 of 31](https://boostmlbb.ru/en/heroes/x-borg.html)
-4.  [![](/images/heroes/natalia.webp)Natalia6 of 31](https://boostmlbb.ru/en/heroes/natalia.html)
+3.  [![](/images/heroes/natalia.webp)Natalia6 of 31](https://boostmlbb.ru/en/heroes/natalia.html)
+4.  [![](/images/heroes/x-borg.webp)X.Borg6 of 31](https://boostmlbb.ru/en/heroes/x-borg.html)
 5.  [![](/images/heroes/chip.webp)Chip5 of 31](https://boostmlbb.ru/en/heroes/chip.html)
 6.  [![](/images/heroes/odette.webp)Odette5 of 31](https://boostmlbb.ru/en/heroes/odette.html)
 
@@ -668,7 +668,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best mid laner in MLBB right now?
 
-Xavier: tier S, 51.5% win rate, banned in 9.9% of Mythical Glory games over 7 days. Valir and Selena follow. Data as of 28 December 2026.
+Xavier: tier S, 51.6% win rate, banned in 9.8% of Mythical Glory games over 7 days. Valir and Selena follow. Data as of 30 December 2026.
 
 Which of the mid laners should a beginner pick?
 
@@ -676,11 +676,11 @@ Dori, Zetian and Vale are the easiest to play: their difficulty on the in-game h
 
 Which mid laners get banned most?
 
-Estes (41.7%), Dori (36.8%) and Xavier (9.9%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Estes (40.9%), Dori (36.4%) and Xavier (9.8%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mid laners are there in Mobile Legends?
 
-31 of 134 heroes as of 28 December 2026. The list has every hero that plays the mid lane, according to the game.
+31 of 134 heroes as of 30 December 2026. The list has every hero that plays the mid lane, according to the game.
 
 Which items do mid laners build most often?
 

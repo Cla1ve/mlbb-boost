@@ -1,6 +1,6 @@
 ---
 title: "Khufra MLBB guide: build, combos and counters | MLBB Boost"
-description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 54.58% win rate, tier C."
+description: "Khufra in Mobile Legends: ranked build, skill combos, how to play and who counters Khufra. Tank, 54.76% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/khufra.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-54.6%
+54.8%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-18.3%
+18.5%
 
 Mythical Glory, 7 days
 
--   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#44**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#13**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -60,11 +60,11 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **55.9%**![](/images/ranks/Epic.webp)Epic
+1.  **55.8%**![](/images/ranks/Epic.webp)Epic
 2.  **56.8%**![](/images/ranks/Legend.webp)Legend
-3.  **56.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **56.0%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **55.3%**![](/images/ranks/Mythical_Glory.webp)Glory
+3.  **56.4%**![](/images/ranks/Mythic.webp)Mythic
+4.  **56.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+5.  **55.4%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Khufra[All counters](https://boostmlbb.ru/#draft)
 
@@ -386,7 +386,7 @@ Level "Bouncing Ball" first and take the ultimate whenever it is available. Stro
 
 What is Khufra’s win rate right now?
 
-54.58% at Mythical Glory over the last 7 days and 56.00% across all ranks over 30 days, as of 28 December 2026.
+54.76% at Mythical Glory over the last 7 days and 56.04% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Khufra play?
 
@@ -394,7 +394,7 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #42 of 134 heroes and #10 among tanks. In weighted tournament drafts Khufra is picked or banned in 3.9% of them; at Mythical Glory over 7 days the hero is in the draft of 32.0% of matches (banned in 18.3%) and wins 54.6%.
+Tier C, #44 of 134 heroes and #10 among tanks. In weighted tournament drafts Khufra is picked or banned in 3.6% of them; at Mythical Glory over 7 days the hero is in the draft of 32.2% of matches (banned in 18.5%) and wins 54.8%.
 
 What is the best build for Khufra?
 

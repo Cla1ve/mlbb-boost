@@ -58,9 +58,9 @@ Thunder Belt
 -   [![](/images/heroes/kaja.webp)Кайя54,2%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/hilda.webp)Хильда56,8%](https://boostmlbb.ru/heroes/hilda.html#build)
 -   [![](/images/heroes/grock.webp)Грок50,5%](https://boostmlbb.ru/heroes/grock.html#build)
+-   [![](/images/heroes/hylos.webp)Хилос54,2%](https://boostmlbb.ru/heroes/hylos.html#build)
 -   [![](/images/heroes/aldous.webp)Алдос57,2%](https://boostmlbb.ru/heroes/aldous.html#build)
 -   [![](/images/heroes/khaleed.webp)Халид55,4%](https://boostmlbb.ru/heroes/khaleed.html#build)
--   [![](/images/heroes/hylos.webp)Хилос54,2%](https://boostmlbb.ru/heroes/hylos.html#build)
 -   [![](/images/heroes/hanzo.webp)Ханзо51,0%](https://boostmlbb.ru/heroes/hanzo.html#build)
 
 ## История

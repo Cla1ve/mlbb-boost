@@ -1,6 +1,6 @@
 ---
 title: "Gusion MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 49.04% win rate, tier D."
+description: "Gusion in Mobile Legends: ranked build, skill combos, how to play and who counters Gusion. Assassin, 48.82% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gusion.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-49.0%
+48.8%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#78**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#79**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#18**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#19**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
@@ -44,8 +44,8 @@ Mythical Glory, 7 days
 2.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
 3.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 4.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-5.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-6.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
+5.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
 
 ![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20020.webp)Retribution
 
@@ -84,58 +84,20 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)
 
 ## Gusion build
 
-Build 1burstBuild 2burstBuild 3early gameBuild 4standard
+### Jungle · durability
 
-### Jungle · burst
-
-11,850 gold · from a previous patch
+12,190 gold · patch 2.2.38a
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
 3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-### Mid · burst
-
-12,040 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
 
 #### Emblem and talents
 
@@ -150,78 +112,6 @@ Assassin
 -   ![](/images/mlbb/talents/1221.webp)
 
     Weapons Master
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20070.webp)
-
-Petrify
-
-### Jungle · early game
-
-11,440 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-### Jungle · standard
-
-12,040 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20005.webp)
-
-Assassin
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Fatal
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Master Assassin
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -418,7 +308,7 @@ Level "Shadowblade Slaughter" first and take the ultimate whenever it is availab
 
 What is Gusion’s win rate right now?
 
-49.04% at Mythical Glory over the last 7 days and 48.60% across all ranks over 30 days, as of 28 December 2026.
+48.82% at Mythical Glory over the last 7 days and 48.58% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Gusion play?
 
@@ -426,8 +316,8 @@ Assassin, played in the Mid Lane or in the jungle.
 
 Is Gusion strong in the current meta?
 
-Tier D, #78 of 134 heroes and #18 among assassins. In weighted tournament drafts Gusion is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 9.9% of matches (banned in 0.8%) and wins 49.0%.
+Tier D, #79 of 134 heroes and #18 among assassins. In weighted tournament drafts Gusion is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.0% of matches (banned in 0.8%) and wins 48.8%.
 
 What is the best build for Gusion?
 
-A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Lightning Truncheon and Winter Crown, the Assassin emblem with Rupture, Seasoned Hunter and Impure Rage and Retribution. Ranked players who build Genius Wand, Sky Piercer and Holy Crystal first win 55.16% of matches.
+A full build: Arcane Boots, Genius Wand, Holy Crystal, Divine Glaive, Wishing Lantern and Lightning Truncheon, the Assassin emblem with Rupture, Weapons Master and Lethal Ignition and Retribution. Ranked players who build Genius Wand, Sky Piercer and Holy Crystal first win 55.16% of matches.

@@ -1,6 +1,6 @@
 ---
 title: "Xavier MLBB guide: build, combos and counters | MLBB Boost"
-description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 51.53% win rate, tier S."
+description: "Xavier in Mobile Legends: ranked build, skill combos, how to play and who counters Xavier. Mage, 51.56% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/xavier.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-51.5%
+51.6%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-9.9%
+9.8%
 
 Mythical Glory, 7 days
 
@@ -39,12 +39,12 @@ Mythical Glory, 7 days
 
 ### Xavier build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-3.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-4.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+4.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 
 ![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **51.8%**![](/images/ranks/Epic.webp)Epic
 2.  **53.2%**![](/images/ranks/Legend.webp)Legend
-3.  **52.1%**![](/images/ranks/Mythic.webp)Mythic
-4.  **51.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Xavier[All counters](https://boostmlbb.ru/#draft)
@@ -80,22 +80,20 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
+[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Xavier build
 
-Build 1poke, cooldownBuild 2burstBuild 3anti burst
+### Mid · sustain
 
-### Mid · poke, cooldown
+11,900 gold · patch 2.2.38a
 
-12,060 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+3.  [_3_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
+5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
+6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
 
 #### Emblem and talents
 
@@ -107,49 +105,13 @@ Mage
 
     Rupture
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Bargain Hunter
+    Weapons Master
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### Mid · burst
-
-12,060 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
+    Lethal Ignition
 
 
 #### Battle spell
@@ -157,42 +119,6 @@ Mage
 ![](/images/mlbb/spells/20100.webp)
 
 Flicker
-
-### Mid · anti burst
-
-10,820 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-4.  [_4_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20080.webp)
-
-Purify
 
 ## How to play Xavier
 
@@ -431,7 +357,7 @@ Level "Infinite Extension" first and take the ultimate whenever it is available.
 
 What is Xavier’s win rate right now?
 
-51.53% at Mythical Glory over the last 7 days and 52.59% across all ranks over 30 days, as of 28 December 2026.
+51.56% at Mythical Glory over the last 7 days and 52.59% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Xavier play?
 
@@ -439,11 +365,11 @@ Mage, played in the Mid Lane.
 
 Is Xavier strong in the current meta?
 
-Tier S, #10 of 134 heroes and #1 among mages. In weighted tournament drafts Xavier is picked or banned in 58.0% of them; at Mythical Glory over 7 days the hero is in the draft of 47.3% of matches (banned in 9.9%) and wins 51.5%.
+Tier S, #10 of 134 heroes and #1 among mages. In weighted tournament drafts Xavier is picked or banned in 57.3% of them; at Mythical Glory over 7 days the hero is in the draft of 47.2% of matches (banned in 9.8%) and wins 51.6%.
 
 What is the best build for Xavier?
 
-A full build: Magic Boots, Enchanted Talisman, Glowing Wand, Wishing Lantern, Divine Glaive and Holy Crystal, the Mage emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Glowing Wand, Enchanted Talisman and Wishing Lantern first win 55.14% of matches.
+A full build: Arcane Boots, Lightning Truncheon, Divine Glaive, Glowing Wand, Holy Crystal and Winter Crown, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Glowing Wand, Enchanted Talisman and Wishing Lantern first win 55.14% of matches.
 
 When was Xavier last changed?
 

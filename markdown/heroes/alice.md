@@ -1,6 +1,6 @@
 ---
 title: "Алиса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Алиса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алису. Танк и маг, 49,35% побед, тир A."
+description: "Алиса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Алису. Танк и маг, 49,76% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/alice.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-49,4%
+49,8%
 
 Выбор
 
@@ -25,12 +25,12 @@ A
 
 Баны
 
-3,5%
+3,6%
 
 Мифическая слава, 7 дней
 
 -   [**№25**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№6**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№7**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№8**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№7**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
@@ -63,16 +63,16 @@ A
 
 1.  **51,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Алису[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)
 -   [![](/images/heroes/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)
--   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)
+-   [![](/images/heroes/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)
 -   [![](/images/heroes/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -341,7 +341,7 @@ A
 
 ### Кто контрит Алису
 
-[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
+[![](/images/heroes/art/gloo.webp)Глу](https://boostmlbb.ru/heroes/gloo.html)[![](/images/heroes/art/tigreal.webp)Тигрил](https://boostmlbb.ru/heroes/tigreal.html)[![](/images/heroes/art/barats.webp)Бартс](https://boostmlbb.ru/heroes/barats.html)[![](/images/heroes/art/chip.webp)Чип](https://boostmlbb.ru/heroes/chip.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)
 
 ### Кого контрит Алиса
 
@@ -414,7 +414,7 @@ A
 
 Кто контрит Алису в MLBB?
 
-За последние 30 дней Алису чаще всего обыгрывают Глу, Тигрил, Чип, Бартс и Фовиус.
+За последние 30 дней Алису чаще всего обыгрывают Глу, Тигрил, Бартс, Чип и Фовиус.
 
 Как играть за Алису?
 
@@ -422,7 +422,7 @@ A
 
 Какой процент побед у Алисы сейчас?
 
-49,35% в Мифической славе за последние 7 дней и 50,37% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+49,76% в Мифической славе за последние 7 дней и 50,40% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Алисы?
 
@@ -430,7 +430,7 @@ A
 
 Стоит ли брать Алису в текущей мете?
 
-Тир A, 25-е место из 134 героев и 7-е среди танков. По взвешенной статистике турниров Алису берут или банят в 33,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,1% матчей (бан 3,5%) и выигрывает 49,4%.
+Тир A, 25-е место из 134 героев и 7-е среди танков. По взвешенной статистике турниров Алису берут или банят в 33,1% игр; в Мифической славе за 7 дней герой попадает в драфт 14,1% матчей (бан 3,6%) и выигрывает 49,8%.
 
 Какая сборка на Алису лучшая?
 

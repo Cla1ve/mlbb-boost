@@ -1,6 +1,6 @@
 ---
 title: "Claude MLBB guide: build, combos and counters | MLBB Boost"
-description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 45.97% win rate, tier B."
+description: "Claude in Mobile Legends: ranked build, skill combos, how to play and who counters Claude. Marksman, 45.91% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/claude.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-46.0%
+45.9%
 
 Pick rate
 
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 2.  **49.0%**![](/images/ranks/Legend.webp)Legend
 3.  **48.2%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.0%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **47.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Claude[All counters](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Melissa](https://boostmlbb.ru/en/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## Claude build
 
@@ -394,7 +394,7 @@ Level "Art of Thievery" first and take the ultimate whenever it is available. St
 
 What is Claude’s win rate right now?
 
-45.97% at Mythical Glory over the last 7 days and 48.62% across all ranks over 30 days, as of 28 December 2026.
+45.91% at Mythical Glory over the last 7 days and 48.62% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Claude play?
 
@@ -402,7 +402,7 @@ Marksman, played in the Gold Lane.
 
 Is Claude strong in the current meta?
 
-Tier B, #32 of 134 heroes and #4 among marksmen. In weighted tournament drafts Claude is picked or banned in 22.9% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 0.0%) and wins 46.0%.
+Tier B, #32 of 134 heroes and #4 among marksmen. In weighted tournament drafts Claude is picked or banned in 22.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.0%) and wins 45.9%.
 
 What is the best build for Claude?
 

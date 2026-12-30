@@ -1,6 +1,6 @@
 ---
 title: "Suyou MLBB guide: build, combos and counters | MLBB Boost"
-description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.76% win rate, tier A."
+description: "Suyou in Mobile Legends: ranked build, skill combos, how to play and who counters Suyou. Fighter and assassin, 49.62% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/suyou.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-49.8%
+49.6%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-4.0%
+4.2%
 
 Mythical Glory, 7 days
 
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **52.0%**![](/images/ranks/Epic.webp)Epic
-2.  **51.2%**![](/images/ranks/Legend.webp)Legend
-3.  **49.9%**![](/images/ranks/Mythic.webp)Mythic
+2.  **51.3%**![](/images/ranks/Legend.webp)Legend
+3.  **50.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **49.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -417,7 +417,7 @@ Level "Soul Sever" first and take the ultimate whenever it is available. Stronge
 
 What is Suyou’s win rate right now?
 
-49.76% at Mythical Glory over the last 7 days and 50.19% across all ranks over 30 days, as of 28 December 2026.
+49.62% at Mythical Glory over the last 7 days and 50.25% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Suyou play?
 
@@ -425,7 +425,7 @@ Fighter and assassin, played in the jungle.
 
 Is Suyou strong in the current meta?
 
-Tier A, #24 of 134 heroes and #7 among fighters. In weighted tournament drafts Suyou is picked or banned in 28.5% of them; at Mythical Glory over 7 days the hero is in the draft of 26.1% of matches (banned in 4.0%) and wins 49.8%.
+Tier A, #24 of 134 heroes and #7 among fighters. In weighted tournament drafts Suyou is picked or banned in 27.5% of them; at Mythical Glory over 7 days the hero is in the draft of 26.2% of matches (banned in 4.2%) and wins 49.6%.
 
 What is the best build for Suyou?
 

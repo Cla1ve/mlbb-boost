@@ -1,6 +1,6 @@
 ---
 title: "Kalea MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 56.91% win rate, tier S."
+description: "Kalea in Mobile Legends: ranked build, skill combos, how to play and who counters Kalea. Fighter and support, 56.52% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/kalea.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-56.9%
+56.5%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-42.0%
+40.4%
 
 Mythical Glory, 7 days
 
@@ -40,13 +40,13 @@ Mythical Glory, 7 days
 ### Kalea build[All builds](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-4.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+2.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
+3.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
+4.  [![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
 5.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+6.  [![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
 
-![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20100.webp)Flicker
+![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20050.webp)Revitalize
 
 ### Attributes
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **49.8%**![](/images/ranks/Epic.webp)Epic
-2.  **50.9%**![](/images/ranks/Legend.webp)Legend
-3.  **51.0%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **50.8%**![](/images/ranks/Legend.webp)Legend
+3.  **51.1%**![](/images/ranks/Mythic.webp)Mythic
+4.  **51.0%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kalea[All counters](https://boostmlbb.ru/#draft)
@@ -84,132 +84,22 @@ Mythical Glory, 7 days
 
 ## Kalea build
 
-Build 1Encourage, sustainBuild 2Conceal, pick-offBuild 3durabilityBuild 4durability, utility
+### Roam · utility
 
-### Roam · Encourage, sustain
-
-11,240 gold · from a previous patch
+10,690 gold · patch 2.2.38a
 
 1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Pull Yourself Together
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### Roam · Conceal, pick-off
-
-10,860 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-4.  [_4_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-5.  [_5_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Pull Yourself Together
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### EXP · durability
-
-10,870 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2301.webp)Warrior Boots](https://boostmlbb.ru/en/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)War Axe](https://boostmlbb.ru/en/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/2212.webp)Thunder Belt](https://boostmlbb.ru/en/items/thunder-belt.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Firmness
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Festival of Blood
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20190.webp)
-
-Vengeance
-
-### Roam · durability, utility
-
-10,660 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+2.  [_2_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 3.  [_3_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3109.webp)Fleeting Time](https://boostmlbb.ru/en/items/fleeting-time.html)
-6.  [_6_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
+4.  [_4_![](/images/mlbb/items/3112.webp)Flask of the Oasis](https://boostmlbb.ru/en/items/flask-of-the-oasis.html)
+5.  [_5_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+6.  [_6_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20008.webp)
+![](/images/mlbb/emblems/20003.webp)
 
-Support
+Tank
 
 -   ![](/images/mlbb/talents/311.webp)
 
@@ -219,9 +109,9 @@ Support
 
     Pull Yourself Together
 
--   ![](/images/mlbb/talents/831.webp)
+-   ![](/images/mlbb/talents/331.webp)
 
-    Focusing Mark
+    Concussive Blast
 
 
 #### Battle spell
@@ -382,7 +272,7 @@ Slightly reduced the cast frequency of her control and mobility skills, and adju
 
 ### Who Kalea counters
 
-[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)[![](/images/heroes/art/tigreal.webp)Tigreal](https://boostmlbb.ru/en/heroes/tigreal.html)
+[![](/images/heroes/art/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)[![](/images/heroes/art/miya.webp)Miya](https://boostmlbb.ru/en/heroes/miya.html)
 
 ### Best teammates for Kalea
 
@@ -467,7 +357,7 @@ Level "Tidal Strike" first and take the ultimate whenever it is available. Stron
 
 What is Kalea’s win rate right now?
 
-56.91% at Mythical Glory over the last 7 days and 51.42% across all ranks over 30 days, as of 28 December 2026.
+56.52% at Mythical Glory over the last 7 days and 51.39% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Kalea play?
 
@@ -475,11 +365,11 @@ Fighter and support, played on roam.
 
 Is Kalea strong in the current meta?
 
-Tier S, #3 of 134 heroes and #2 among fighters. In weighted tournament drafts Kalea is picked or banned in 99.3% of them; at Mythical Glory over 7 days the hero is in the draft of 53.0% of matches (banned in 42.0%) and wins 56.9%.
+Tier S, #3 of 134 heroes and #2 among fighters. In weighted tournament drafts Kalea is picked or banned in 99.4% of them; at Mythical Glory over 7 days the hero is in the draft of 50.9% of matches (banned in 40.4%) and wins 56.5%.
 
 What is the best build for Kalea?
 
-A full build: Rapid Boots, Dominance Ice, Fleeting Time, Oracle, Chastise Pauldron and Guardian Helmet, the Tank emblem with Vitality, Pull Yourself Together and Concussive Blast and Flicker. Ranked players who build Oracle, Flask of the Oasis and Guardian Helmet first win 54.38% of matches.
+A full build: Rapid Boots, Oracle, Dominance Ice, Flask of the Oasis, Chastise Pauldron and Athena's Shield, the Tank emblem with Vitality, Pull Yourself Together and Concussive Blast and Revitalize. Ranked players who build Oracle, Flask of the Oasis and Guardian Helmet first win 54.38% of matches.
 
 When was Kalea last changed?
 

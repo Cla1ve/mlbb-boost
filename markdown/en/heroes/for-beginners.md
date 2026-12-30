@@ -9,7 +9,7 @@ language: en
 
 # Best MLBB heroes for beginners
 
-31 heroes · Updated 28 December
+31 heroes · Updated 30 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
@@ -31,7 +31,7 @@ Win, Epic
 
 Win, Legend
 
-58.8%
+58.6%
 
 Difficulty
 
@@ -131,7 +131,7 @@ Flicker
 
 ### [Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
-A
+B
 
 Win, Epic
 
@@ -185,16 +185,16 @@ Win rate in Epic and Legend over 30 days.
 
 ### ![](/images/mlbb/filters/tank.webp)Easy tanks
 
-1.  [![](/images/heroes/minotaur.webp)Minotaur55.4%](https://boostmlbb.ru/en/heroes/minotaur.html)
+1.  [![](/images/heroes/minotaur.webp)Minotaur55.5%](https://boostmlbb.ru/en/heroes/minotaur.html)
 2.  [![](/images/heroes/masha.webp)Masha54.8%](https://boostmlbb.ru/en/heroes/masha.html)
-3.  [![](/images/heroes/carmilla.webp)Carmilla53.9%](https://boostmlbb.ru/en/heroes/carmilla.html)
+3.  [![](/images/heroes/carmilla.webp)Carmilla54.0%](https://boostmlbb.ru/en/heroes/carmilla.html)
 4.  [![](/images/heroes/belerick.webp)Belerick52.9%](https://boostmlbb.ru/en/heroes/belerick.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Easy fighters
 
 1.  [![](/images/heroes/masha.webp)Masha54.8%](https://boostmlbb.ru/en/heroes/masha.html)
 2.  [![](/images/heroes/minsitthar.webp)Minsitthar53.9%](https://boostmlbb.ru/en/heroes/minsitthar.html)
-3.  [![](/images/heroes/aulus.webp)Aulus52.8%](https://boostmlbb.ru/en/heroes/aulus.html)
+3.  [![](/images/heroes/aulus.webp)Aulus52.7%](https://boostmlbb.ru/en/heroes/aulus.html)
 4.  [![](/images/heroes/lukas.webp)Lukas52.4%](https://boostmlbb.ru/en/heroes/lukas.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Easy assassins
@@ -218,10 +218,10 @@ Win rate in Epic and Legend over 30 days.
 
 ### ![](/images/mlbb/filters/support.webp)Easy supports
 
-1.  [![](/images/heroes/marcel.webp)Marcel58.6%](https://boostmlbb.ru/en/heroes/marcel.html)
+1.  [![](/images/heroes/marcel.webp)Marcel58.5%](https://boostmlbb.ru/en/heroes/marcel.html)
 2.  [![](/images/heroes/floryn.webp)Floryn56.4%](https://boostmlbb.ru/en/heroes/floryn.html)
-3.  [![](/images/heroes/minotaur.webp)Minotaur55.4%](https://boostmlbb.ru/en/heroes/minotaur.html)
-4.  [![](/images/heroes/diggie.webp)Diggie54.8%](https://boostmlbb.ru/en/heroes/diggie.html)
+3.  [![](/images/heroes/minotaur.webp)Minotaur55.5%](https://boostmlbb.ru/en/heroes/minotaur.html)
+4.  [![](/images/heroes/diggie.webp)Diggie54.7%](https://boostmlbb.ru/en/heroes/diggie.html)
 
 ## Easy and strong heroes
 
@@ -247,7 +247,7 @@ support
 
 58.5%
 
-58.8%
+58.6%
 
 0.3%
 
@@ -283,7 +283,7 @@ tank, fighter
 
 54.8%
 
-54.9%
+54.8%
 
 0.3%
 
@@ -295,7 +295,7 @@ support
 
 53.2%
 
-56.4%
+56.3%
 
 0.2%
 
@@ -319,7 +319,7 @@ tank, support
 
 54.8%
 
-53.1%
+53.2%
 
 1.3%
 
@@ -331,7 +331,7 @@ fighter
 
 54.3%
 
-53.4%
+53.5%
 
 0.6%
 
@@ -355,7 +355,7 @@ tank
 
 54.1%
 
-51.8%
+51.7%
 
 1.6%
 
@@ -395,6 +395,18 @@ fighter
 
 0.7%
 
+[![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
+
+fighter
+
+30
+
+52.9%
+
+51.8%
+
+0.9%
+
 [![](/images/heroes/hanabi.webp)Hanabi](https://boostmlbb.ru/en/heroes/hanabi.html)
 
 marksman
@@ -407,25 +419,13 @@ marksman
 
 2.4%
 
-[![](/images/heroes/silvanna.webp)Silvanna](https://boostmlbb.ru/en/heroes/silvanna.html)
-
-fighter
-
-30
-
-52.8%
-
-51.7%
-
-1.0%
-
 [![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
 
 support
 
 30
 
-52.3%
+52.4%
 
 51.7%
 
@@ -463,7 +463,7 @@ mage
 
 52.6%
 
-50.9%
+51.0%
 
 1.5%
 
@@ -499,7 +499,7 @@ fighter
 
 50.7%
 
-50.5%
+50.4%
 
 0.2%
 
@@ -509,9 +509,9 @@ tank, fighter
 
 10
 
-51.5%
+51.6%
 
-49.5%
+49.4%
 
 0.6%
 
@@ -535,7 +535,7 @@ fighter
 
 50.0%
 
-50.3%
+50.4%
 
 1.3%
 

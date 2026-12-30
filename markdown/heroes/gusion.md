@@ -1,6 +1,6 @@
 ---
 title: "Госсен MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 49,04% побед, тир D."
+description: "Госсен, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Госсена. Убийца, 48,82% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/gusion.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,0%
+48,8%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№78**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№79**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№17**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№18**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 -   [**№19**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
@@ -44,8 +44,8 @@ D
 2.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
 3.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 4.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-5.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-6.  [![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
+5.  [![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
 
 ![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
 
@@ -84,58 +84,20 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
 
 ## Сборка на Госсена
 
-Сборка 1взрывной уронСборка 2взрывной уронСборка 3ранний темпСборка 4стандарт
+### Лес · живучесть
 
-### Лес · взрывной урон
-
-11 850 золота · из прошлого патча
+12 190 золота · патч 2.2.38a
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
 2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
 3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
 4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-6.  [_6_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
-
-### Мид · взрывной урон
-
-12 040 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
 
 #### Эмблема и таланты
 
@@ -150,78 +112,6 @@ D
 -   ![](/images/mlbb/talents/1221.webp)
 
     Мастер оружий
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20070.webp)
-
-Оцепенение
-
-### Лес · ранний темп
-
-11 440 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
-
-### Лес · стандарт
-
-12 040 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
-3.  [_3_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Фатальность
-
--   ![](/images/mlbb/talents/521.webp)
-
-    Мастер-убийца
 
 -   ![](/images/mlbb/talents/631.webp)
 
@@ -418,7 +308,7 @@ D
 
 Какой процент побед у Госсена сейчас?
 
-49,04% в Мифической славе за последние 7 дней и 48,60% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+48,82% в Мифической славе за последние 7 дней и 48,58% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Госсена?
 
@@ -426,8 +316,8 @@ D
 
 Стоит ли брать Госсена в текущей мете?
 
-Тир D, 78-е место из 134 героев и 18-е среди убийц. По взвешенной статистике турниров Госсена берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 9,9% матчей (бан 0,8%) и выигрывает 49,0%.
+Тир D, 79-е место из 134 героев и 18-е среди убийц. По взвешенной статистике турниров Госсена берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 10,0% матчей (бан 0,8%) и выигрывает 48,8%.
 
 Какая сборка на Госсена лучшая?
 
-Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Жезл молний» и «Зимняя корона»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Нечестивая ярость»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Пронзающий небеса» и «Священный кристалл» выигрывают 55,16% матчей.
+Полная сборка: «Сапоги заклинателя», «Палочка гения», «Священный кристалл», «Божественный меч», «Фонарь желаний» и «Жезл молний»; эмблема убийцы с талантами «Разрыв», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Палочка гения», «Пронзающий небеса» и «Священный кристалл» выигрывают 55,16% матчей.

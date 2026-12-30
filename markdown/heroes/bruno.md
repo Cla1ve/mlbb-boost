@@ -1,6 +1,6 @@
 ---
 title: "Бруно MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 56,79% побед, тир S."
+description: "Бруно, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Бруно. Стрелок, 57,01% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/bruno.html
 language: ru
 ---
@@ -17,15 +17,15 @@ S
 
 Победы
 
-56,8%
+57,0%
 
 Выбор
 
-2,9%
+2,8%
 
 Баны
 
-20,0%
+19,6%
 
 Мифическая слава, 7 дней
 
@@ -61,9 +61,9 @@ S
 
 1.  **54,3%**![](/images/ranks/Epic.webp)Эпик
 2.  **56,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **55,6%**![](/images/ranks/Mythic.webp)Мифик
-4.  **55,2%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **55,1%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **55,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **55,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **55,2%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Бруно[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ S
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 
 ## Сборка на Бруно
 
@@ -407,7 +407,7 @@ S
 
 Какой процент побед у Бруно сейчас?
 
-56,79% в Мифической славе за последние 7 дней и 55,43% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+57,01% в Мифической славе за последние 7 дней и 55,48% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Бруно?
 
@@ -415,7 +415,7 @@ S
 
 Стоит ли брать Бруно в текущей мете?
 
-Тир S, 5-е место из 134 героев и 1-е среди стрелков. По взвешенной статистике турниров Бруно берут или банят в 81,3% игр; в Мифической славе за 7 дней герой попадает в драфт 48,6% матчей (бан 20,0%) и выигрывает 56,8%.
+Тир S, 5-е место из 134 героев и 1-е среди стрелков. По взвешенной статистике турниров Бруно берут или банят в 82,4% игр; в Мифической славе за 7 дней герой попадает в драфт 47,7% матчей (бан 19,6%) и выигрывает 57,0%.
 
 Какая сборка на Бруно лучшая?
 

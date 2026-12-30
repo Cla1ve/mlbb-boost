@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1474 Reviews
+1478 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1474 published reviews with screenshots
+1478 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,93 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1474 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1478 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+L
+
+Booster
+
+Loid
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythic.webp)Мифик, 19⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+бог и начальник
+
+Time2ч 55м после оплаты
+
+29 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2530)
+
+F
+
+Booster
+
+Frrreak
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 100⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 110⭐
+
+Все четко, благодарен
+
+HeroСан
+
+Time12ч 13м после оплаты
+
+[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
+
+29 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2529)
+
+B
+
+Booster
+
+boonis
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythic.webp)Мифик, 24⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 35⭐
+
+Спасибо за быстрый и качественный буст , буду обращаться ещё)
+
+HeroМия
+
+Time9ч 51м после оплаты
+
+[Calculate · Miya](https://boostmlbb.ru/en/order.html?type=hero&hero=miya&hn=Miya)
+
+29 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2528)
 
 М
 
@@ -1626,89 +1712,3 @@ Time18ч 22м после оплаты
 19 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2431)
-
-М
-
-Booster
-
-Мутант990
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Legend.webp)Легенда V, 2⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Быстро, четко, советую У ребят сильная фулка, сделают быстро
-
-HeroБенечка
-
-Time12ч 6м после оплаты
-
-[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
-
-19 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2430)
-
-K
-
-Booster
-
-Koldunishkawkwk
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Epic.webp)Эпик II, 1⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Лучший бустер, с эпика до мифа меньше чем за 12 часов, без поражений 80% мвп. Рекомендую!
-
-Heroкерри
-
-Time11ч 5м после оплаты
-
-[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
-
-19 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2429)
-
-R
-
-Booster
-
-RasEgo
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Epic.webp)Эпик I, 1⭐
-
-Target![](/images/ranks/Legend.webp)Легенда V, 1⭐
-
-все быстро четко
-
-Time2ч 22м после оплаты
-
-19 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2428)

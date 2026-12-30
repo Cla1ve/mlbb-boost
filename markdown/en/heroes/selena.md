@@ -1,6 +1,6 @@
 ---
 title: "Selena MLBB guide: build, combos and counters | MLBB Boost"
-description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 52.30% win rate, tier A."
+description: "Selena in Mobile Legends: ranked build, skill combos, how to play and who counters Selena. Assassin and mage, 51.96% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/selena.html
 language: en
 ---
@@ -17,7 +17,7 @@ A
 
 Win rate
 
-52.3%
+52.0%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-2.1%
+1.9%
 
 Mythical Glory, 7 days
 
@@ -41,10 +41,10 @@ Mythical Glory, 7 days
 ### Selena build[All builds](https://boostmlbb.ru/#build)
 
 1.  [![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-3.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-4.  [![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+2.  [![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
+3.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+4.  [![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+5.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
 6.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 
 ![](/images/mlbb/emblems/20006.webp)Mage![](/images/mlbb/spells/20100.webp)Flicker
@@ -63,7 +63,7 @@ Mythical Glory, 7 days
 
 1.  **50.6%**![](/images/ranks/Epic.webp)Epic
 2.  **50.1%**![](/images/ranks/Legend.webp)Legend
-3.  **49.2%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.3%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **48.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -72,8 +72,8 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)
 -   [![](/images/heroes/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
 -   [![](/images/heroes/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)
--   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+-   [![](/images/heroes/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -85,126 +85,16 @@ Mythical Glory, 7 days
 
 ## Selena build
 
-Build 1burst, pick-offBuild 2durability, controlBuild 3Encourage, pick-offBuild 4damage
+### Mid · burst, hybrid
 
-### Mid · burst, pick-off
-
-12,240 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-3.  [_3_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### Mid · durability, control
-
-10,970 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-4.  [_4_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/2107.webp)Winter Crown](https://boostmlbb.ru/en/items/winter-crown.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### Roam · Encourage, pick-off
-
-12,160 gold · from a previous patch
+12,160 gold · patch 2.2.38a
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
 2.  [_2_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
-3.  [_3_![](/images/mlbb/items/3110.webp)Lightning Truncheon](https://boostmlbb.ru/en/items/lightning-truncheon.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Inspire
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Wilderness Blessing
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### Mid · damage
-
-11,410 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-3.  [_3_![](/images/mlbb/items/3106.webp)Starlium Scythe](https://boostmlbb.ru/en/items/starlium-scythe.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+3.  [_3_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
+4.  [_4_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
+5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
 
 #### Emblem and talents
 
@@ -338,7 +228,7 @@ Adjusted the hero to align with Mage Mana Cost adjustments.
 
 ### Who counters Selena
 
-[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
+[![](/images/heroes/art/benedetta.webp)Benedetta](https://boostmlbb.ru/en/heroes/benedetta.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yin.webp)Yin](https://boostmlbb.ru/en/heroes/yin.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ### Who Selena counters
 
@@ -377,7 +267,7 @@ The God of Darkness then spoke: "This dark elf is special. A great power dwells 
 
 Who counters Selena in MLBB?
 
-Over the last 30 days the toughest opponents are Benedetta, X.Borg, Yin, Ixia and Helcurt.
+Over the last 30 days the toughest opponents are Benedetta, X.Borg, Yin, Helcurt and Ixia.
 
 How do you play Selena?
 
@@ -385,7 +275,7 @@ Level "Abyssal Trap" first and take the ultimate whenever it is available. Even 
 
 What is Selena’s win rate right now?
 
-52.30% at Mythical Glory over the last 7 days and 49.37% across all ranks over 30 days, as of 28 December 2026.
+51.96% at Mythical Glory over the last 7 days and 49.42% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Selena play?
 
@@ -393,11 +283,11 @@ Assassin and mage, played in the Mid Lane.
 
 Is Selena strong in the current meta?
 
-Tier A, #18 of 134 heroes and #3 among assassins. In weighted tournament drafts Selena is picked or banned in 43.4% of them; at Mythical Glory over 7 days the hero is in the draft of 16.1% of matches (banned in 2.1%) and wins 52.3%.
+Tier A, #18 of 134 heroes and #3 among assassins. In weighted tournament drafts Selena is picked or banned in 44.0% of them; at Mythical Glory over 7 days the hero is in the draft of 15.8% of matches (banned in 1.9%) and wins 52.0%.
 
 What is the best build for Selena?
 
-A full build: Magic Boots, Lightning Truncheon, Wishing Lantern, Glowing Wand, Divine Glaive and Holy Crystal, the Mage emblem with Inspire, Wilderness Blessing and Lethal Ignition and Flicker. Ranked players who build Starlium Scythe, Lightning Truncheon and Divine Glaive first win 56.60% of matches.
+A full build: Magic Boots, Starlium Scythe, Divine Glaive, Blood Wings, Wishing Lantern and Holy Crystal, the Mage emblem with Rupture, Weapons Master and Lethal Ignition and Flicker. Ranked players who build Starlium Scythe, Lightning Truncheon and Divine Glaive first win 56.60% of matches.
 
 When was Selena last changed?
 

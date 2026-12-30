@@ -56,9 +56,9 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/kaja.webp)Kaja54.2%](https://boostmlbb.ru/en/heroes/kaja.html#build)
 -   [![](/images/heroes/hilda.webp)Hilda56.8%](https://boostmlbb.ru/en/heroes/hilda.html#build)
 -   [![](/images/heroes/grock.webp)Grock50.5%](https://boostmlbb.ru/en/heroes/grock.html#build)
+-   [![](/images/heroes/hylos.webp)Hylos54.2%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/aldous.webp)Aldous57.2%](https://boostmlbb.ru/en/heroes/aldous.html#build)
 -   [![](/images/heroes/khaleed.webp)Khaleed55.4%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
--   [![](/images/heroes/hylos.webp)Hylos54.2%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo51.0%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 
 ## Story

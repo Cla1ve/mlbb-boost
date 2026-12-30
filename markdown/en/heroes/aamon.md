@@ -1,6 +1,6 @@
 ---
 title: "Aamon MLBB guide: build, combos and counters | MLBB Boost"
-description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 53.12% win rate, tier D."
+description: "Aamon in Mobile Legends: ranked build, skill combos, how to play and who counters Aamon. Assassin, 52.74% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/aamon.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-53.1%
+52.7%
 
 Pick rate
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#93**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#22**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#20**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#95**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#23**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#21**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More assassins on this lane
 
-[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
+[![](/images/heroes/art/hirara.webp)Hirara](https://boostmlbb.ru/en/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Fanny](https://boostmlbb.ru/en/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Harley](https://boostmlbb.ru/en/heroes/harley.html)[![](/images/heroes/art/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)[![](/images/heroes/art/yi-sun-shin.webp)Yi Sun-shin](https://boostmlbb.ru/en/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Lancelot](https://boostmlbb.ru/en/heroes/lancelot.html)[![](/images/heroes/art/ling.webp)Ling](https://boostmlbb.ru/en/heroes/ling.html)
 
 ## Aamon build
 
@@ -399,7 +399,7 @@ Level "Soul Shards" first and take the ultimate whenever it is available. Strong
 
 What is Aamon’s win rate right now?
 
-53.12% at Mythical Glory over the last 7 days and 48.78% across all ranks over 30 days, as of 28 December 2026.
+52.74% at Mythical Glory over the last 7 days and 48.77% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Aamon play?
 
@@ -407,7 +407,7 @@ Assassin, played in the jungle.
 
 Is Aamon strong in the current meta?
 
-Tier D, #93 of 134 heroes and #20 among assassins. In weighted tournament drafts Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.5% of matches (banned in 0.4%) and wins 53.1%.
+Tier D, #95 of 134 heroes and #21 among assassins. In weighted tournament drafts Aamon is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.4%) and wins 52.7%.
 
 What is the best build for Aamon?
 

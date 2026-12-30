@@ -1,6 +1,6 @@
 ---
 title: "Argus MLBB guide: build, combos and counters | MLBB Boost"
-description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 55.96% win rate, tier C."
+description: "Argus in Mobile Legends: ranked build, skill combos, how to play and who counters Argus. Fighter, 56.31% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/argus.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-56.0%
+56.3%
 
 Pick rate
 
@@ -25,12 +25,12 @@ Pick rate
 
 Ban rate
 
-17.4%
+19.6%
 
 Mythical Glory, 7 days
 
--   [**#52**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#15**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#47**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#13**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -38,11 +38,11 @@ Mythical Glory, 7 days
 
 ### Argus build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-4.  [![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
-5.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+1.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+2.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+3.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
 6.  [![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 ![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20070.webp)Petrify
@@ -60,8 +60,8 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **56.7%**![](/images/ranks/Epic.webp)Epic
-2.  **57.8%**![](/images/ranks/Legend.webp)Legend
-3.  **57.9%**![](/images/ranks/Mythic.webp)Mythic
+2.  **57.9%**![](/images/ranks/Legend.webp)Legend
+3.  **58.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **57.3%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **57.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -79,21 +79,21 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
 
 ## Argus build
 
-Build 1crit, pushBuild 2critBuild 3burst, controlBuild 4Teamfights
+Build 1late gameBuild 2standardBuild 3burst, crit
 
-### EXP · crit, push
+### EXP · late game
 
-11,120 gold · from a previous patch
+11,120 gold · patch 2.2.38a
 
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
-5.  [_5_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+1.  [_1_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+2.  [_2_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+5.  [_5_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
 6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
@@ -121,16 +121,16 @@ Marksman
 
 Petrify
 
-### EXP · crit
+### EXP · standard
 
-11,270 gold · from a previous patch
+12,580 gold · patch 2.2.38a
 
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+1.  [_1_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
 5.  [_5_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Malefic Roar](https://boostmlbb.ru/en/items/malefic-roar.html)
 
 #### Emblem and talents
 
@@ -142,9 +142,9 @@ Marksman
 
     Fatal
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/521.webp)
 
-    Bargain Hunter
+    Master Assassin
 
 -   ![](/images/mlbb/talents/133.webp)
 
@@ -157,26 +157,26 @@ Marksman
 
 Petrify
 
-### EXP · burst, control
+### Gold · burst, crit
 
-10,980 gold · from a previous patch
+13,400 gold · patch 2.2.38a
 
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
-4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
+1.  [_1_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+2.  [_2_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+4.  [_4_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3013.webp)Sea Halberd](https://boostmlbb.ru/en/items/sea-halberd.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20007.webp)
+![](/images/mlbb/emblems/20012.webp)
 
-Fighter
+Marksman
 
--   ![](/images/mlbb/talents/711.webp)
+-   ![](/images/mlbb/talents/1211.webp)
 
-    Firmness
+    Fatal
 
 -   ![](/images/mlbb/talents/1221.webp)
 
@@ -185,42 +185,6 @@ Fighter
 -   ![](/images/mlbb/talents/133.webp)
 
     War Cry
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### Teamfights
-
-11,170 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
-4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-5.  [_5_![](/images/mlbb/items/3208.webp)Brute Force Breastplate](https://boostmlbb.ru/en/items/brute-force-breastplate.html)
-6.  [_6_![](/images/mlbb/items/3205.webp)Athena's Shield](https://boostmlbb.ru/en/items/athenas-shield.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
 
 
 #### Battle spell
@@ -509,7 +473,7 @@ Level "Meteoric Sword" first and take the ultimate whenever it is available. Str
 
 What is Argus’s win rate right now?
 
-55.96% at Mythical Glory over the last 7 days and 57.38% across all ranks over 30 days, as of 28 December 2026.
+56.31% at Mythical Glory over the last 7 days and 57.43% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Argus play?
 
@@ -517,11 +481,11 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #52 of 134 heroes and #15 among fighters. In weighted tournament drafts Argus is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 29.4% of matches (banned in 17.4%) and wins 56.0%.
+Tier C, #47 of 134 heroes and #13 among fighters. In weighted tournament drafts Argus is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 31.8% of matches (banned in 19.6%) and wins 56.3%.
 
 What is the best build for Argus?
 
-A full build: Rapid Boots, Corrosion Scythe, Windtalker, Haas's Claws, Berserker's Fury and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe, Sea Halberd and Demon Hunter Sword first win 63.69% of matches.
+A full build: Windtalker, Rapid Boots, Corrosion Scythe, Berserker's Fury, Haas's Claws and Malefic Roar, the Marksman emblem with Fatal, Bargain Hunter and War Cry and Petrify. Ranked players who build Windtalker, Corrosion Scythe, Sea Halberd and Demon Hunter Sword first win 63.69% of matches.
 
 When was Argus last changed?
 

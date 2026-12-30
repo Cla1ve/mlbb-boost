@@ -1,6 +1,6 @@
 ---
 title: "Аврора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 45,25% побед, тир D."
+description: "Аврора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Аврору. Маг, 46,13% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/aurora.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,3%
+46,1%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№128**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№31**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№29**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№105**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№27**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№25**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -39,12 +39,12 @@ D
 
 ### Сборка на Аврору[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-3.  [![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-4.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
 5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
+6.  [![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 ![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20100.webp)Вспышка
 
@@ -80,130 +80,20 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Аврору
 
-Сборка 1взрывной уронСборка 2против взрывного уронаСборка 3контрольСборка 4стандарт
-
-### Мид · взрывной урон
-
-12 090 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-4.  [_4_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Мид · против взрывного урона
-
-11 750 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/2107.webp)Зимняя корона](https://boostmlbb.ru/items/winter-crown.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/821.webp)
-
-    Второе дыхание
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)
-
-Очищение
-
-### Мид · контроль
-
-12 090 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/3110.webp)Жезл молний](https://boostmlbb.ru/items/lightning-truncheon.html)
-3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20006.webp)
-
-Эмблема мага
-
--   ![](/images/mlbb/talents/611.webp)
-
-    Вдохновение
-
--   ![](/images/mlbb/talents/121.webp)
-
-    Благословение природы
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Нечестивая ярость
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
 ### Мид · стандарт
 
-12 090 золота · из прошлого патча
+10 910 золота · патч 2.2.38a
 
 1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-3.  [_3_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Священный кристалл](https://boostmlbb.ru/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/2112.webp)Фонарь желаний](https://boostmlbb.ru/items/wishing-lantern.html)
-6.  [_6_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+2.  [_2_![](/images/mlbb/items/2106.webp)Зачарованный талисман](https://boostmlbb.ru/items/enchanted-talisman.html)
+3.  [_3_![](/images/mlbb/items/3109.webp)Мимолетное время](https://boostmlbb.ru/items/fleeting-time.html)
+4.  [_4_![](/images/mlbb/items/3111.webp)Палочка гения](https://boostmlbb.ru/items/genius-wand.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3108.webp)Кровавые крылья](https://boostmlbb.ru/items/blood-wings.html)
 
 #### Эмблема и таланты
 
@@ -211,17 +101,17 @@ D
 
 Эмблема мага
 
--   ![](/images/mlbb/talents/111.webp)
+-   ![](/images/mlbb/talents/611.webp)
 
-    Трепет
+    Вдохновение
 
 -   ![](/images/mlbb/talents/1221.webp)
 
     Мастер оружий
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/631.webp)
 
-    Нечестивая ярость
+    Смертельное воспламенение
 
 
 #### Заклинание
@@ -519,7 +409,7 @@ D
 
 Какой процент побед у Авроры сейчас?
 
-45,25% в Мифической славе за последние 7 дней и 48,53% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+46,13% в Мифической славе за последние 7 дней и 48,53% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Авроры?
 
@@ -527,11 +417,11 @@ D
 
 Стоит ли брать Аврору в текущей мете?
 
-Тир D, 128-е место из 134 героев и 31-е среди магов. По взвешенной статистике турниров Аврору берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,0%) и выигрывает 45,3%.
+Тир D, 105-е место из 134 героев и 27-е среди магов. По взвешенной статистике турниров Аврору берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,0%) и выигрывает 46,1%.
 
 Какая сборка на Аврору лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Пылающий жезл», «Жезл молний», «Кровавые крылья», «Божественный меч» и «Священный кристалл»; эмблема мага с талантами «Вдохновение», «Благословение природы» и «Нечестивая ярость»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Кровавые крылья» и «Божественный меч» выигрывают 54,34% матчей.
+Полная сборка: «Сапоги заклинателя», «Зачарованный талисман», «Мимолетное время», «Палочка гения», «Божественный меч» и «Кровавые крылья»; эмблема мага с талантами «Вдохновение», «Мастер оружий» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Пылающий жезл», «Кровавые крылья» и «Божественный меч» выигрывают 54,34% матчей.
 
 Когда последний раз меняли Аврору?
 

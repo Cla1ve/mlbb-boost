@@ -1,6 +1,6 @@
 ---
 title: "Гатоткача MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 46,44% побед, тир C."
+description: "Гатоткача, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Гатоткачу. Танк и боец, 46,49% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/gatotkaca.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-46,4%
+46,5%
 
 Выбор
 
@@ -25,14 +25,14 @@ C
 
 Баны
 
-0,1%
+0,0%
 
 Мифическая слава, 7 дней
 
--   [**№49**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№51**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№15**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№12**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№15**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№16**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -40,14 +40,14 @@ C
 
 ### Сборка на Гатоткачу[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+1.  [![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
-![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20190.webp)Месть
+![](/images/mlbb/emblems/20006.webp)Эмблема мага![](/images/mlbb/spells/20190.webp)Месть
 
 ### Характеристики
 
@@ -62,9 +62,9 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **45,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **44,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **45,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **44,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **44,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **45,1%**![](/images/ranks/Mythic.webp)Мифик
+4.  **44,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **44,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Гатоткачу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -72,8 +72,8 @@ C
 -   [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 -   [![](/images/heroes/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
--   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 -   [![](/images/heroes/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
+-   [![](/images/heroes/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -85,90 +85,16 @@ C
 
 ## Сборка на Гатоткачу
 
-Сборка 1живучестьСборка 2живучестьСборка 3гибрид
+### Опыт · урон
 
-### Опыт · живучесть
+10 320 золота · патч 2.2.38a
 
-10 700 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-4.  [_4_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-5.  [_5_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/711.webp)
-
-    Прочность
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Отвага
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20190.webp)
-
-Месть
-
-### Роум · живучесть
-
-11 000 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Господство льда](https://boostmlbb.ru/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/3203.webp)Древняя кираса](https://boostmlbb.ru/items/antique-cuirass.html)
-4.  [_4_![](/images/mlbb/items/3210.webp)Сияющая броня](https://boostmlbb.ru/items/radiant-armor.html)
-5.  [_5_![](/images/mlbb/items/3212.webp)Наплечник наказания](https://boostmlbb.ru/items/chastise-pauldron.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20003.webp)
-
-Эмблема танка
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Живучесть
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Ударная волна
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20050.webp)
-
-Исцеление
-
-### Опыт · гибрид
-
-10 800 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2212.webp)Штормовой пояс](https://boostmlbb.ru/items/thunder-belt.html)
-3.  [_3_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Пылающий жезл](https://boostmlbb.ru/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
+1.  [_1_![](/images/mlbb/items/2304.webp)Сапоги заклинателя](https://boostmlbb.ru/items/arcane-boots.html)
+2.  [_2_![](/images/mlbb/items/3103.webp)Концентрированная энергия](https://boostmlbb.ru/items/concentrated-energy.html)
+3.  [_3_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+4.  [_4_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+5.  [_5_![](/images/mlbb/items/3101.webp)Божественный меч](https://boostmlbb.ru/items/divine-glaive.html)
+6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
 
 #### Эмблема и таланты
 
@@ -176,24 +102,24 @@ C
 
 Эмблема мага
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/111.webp)
 
-    Разрыв
+    Трепет
 
--   ![](/images/mlbb/talents/321.webp)
+-   ![](/images/mlbb/talents/621.webp)
 
-    Стойкость
+    Охотник за скидками
 
--   ![](/images/mlbb/talents/631.webp)
+-   ![](/images/mlbb/talents/131.webp)
 
-    Смертельное воспламенение
+    Нечестивая ярость
 
 
 #### Заклинание
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20190.webp)
 
-Вспышка
+Месть
 
 ## Как играть за Гатоткачу
 
@@ -303,7 +229,7 @@ C
 
 ### Кто контрит Гатоткачу
 
-[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)
+[![](/images/heroes/art/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)[![](/images/heroes/art/miya.webp)Мия](https://boostmlbb.ru/heroes/miya.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)
 
 ### Кого контрит Гатоткача
 
@@ -340,7 +266,7 @@ C
 
 Кто контрит Гатоткачу в MLBB?
 
-За последние 30 дней Гатоткачу чаще всего обыгрывают Одетта, Мия, Сабер, Алукард и Фрейя.
+За последние 30 дней Гатоткачу чаще всего обыгрывают Одетта, Мия, Сабер, Фрейя и Алукард.
 
 Как играть за Гатоткачу?
 
@@ -348,7 +274,7 @@ C
 
 Какой процент побед у Гатоткачи сейчас?
 
-46,44% в Мифической славе за последние 7 дней и 44,82% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+46,49% в Мифической славе за последние 7 дней и 44,79% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Гатоткачи?
 
@@ -356,11 +282,11 @@ C
 
 Стоит ли брать Гатоткачу в текущей мете?
 
-Тир C, 49-е место из 134 героев и 12-е среди танков. По взвешенной статистике турниров Гатоткачу берут или банят в 15,1% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 46,4%.
+Тир C, 51-е место из 134 героев и 12-е среди танков. По взвешенной статистике турниров Гатоткачу берут или банят в 14,2% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,0%) и выигрывает 46,5%.
 
 Какая сборка на Гатоткачу лучшая?
 
-Полная сборка: «Прочные сапоги», «Штормовой пояс», «Господство льда», «Оракул», «Древняя кираса» и «Бессмертие»; эмблема бойца с талантами «Прочность», «Кровавое пиршество» и «Отвага»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Крылья королевы» выигрывают 56,38% матчей.
+Полная сборка: «Сапоги заклинателя», «Концентрированная энергия», «Крылья королевы», «Пронзающий небеса», «Божественный меч» и «Оракул»; эмблема мага с талантами «Трепет», «Охотник за скидками» и «Нечестивая ярость»; заклинание «Месть». В рейтинге с ключевыми предметами «Штормовой пояс», «Господство льда» и «Крылья королевы» выигрывают 56,38% матчей.
 
 Когда последний раз меняли Гатоткачу?
 

@@ -1,6 +1,6 @@
 ---
 title: "Balmond MLBB guide: build, combos and counters | MLBB Boost"
-description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 34.74% win rate, tier D."
+description: "Balmond in Mobile Legends: ranked build, skill combos, how to play and who counters Balmond. Fighter, 35.25% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/balmond.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-34.7%
+35.3%
 
 Pick rate
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **45.0%**![](/images/ranks/Epic.webp)Epic
-2.  **44.7%**![](/images/ranks/Legend.webp)Legend
-3.  **46.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.2%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **44.6%**![](/images/ranks/Legend.webp)Legend
+3.  **46.7%**![](/images/ranks/Mythic.webp)Mythic
+4.  **46.1%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.3%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Balmond[All counters](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More fighters on this lane
 
-[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Yu Zhong](https://boostmlbb.ru/en/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Freya](https://boostmlbb.ru/en/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Aulus](https://boostmlbb.ru/en/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Lukas](https://boostmlbb.ru/en/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Suyou](https://boostmlbb.ru/en/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Phoveus](https://boostmlbb.ru/en/heroes/phoveus.html)[![](/images/heroes/art/badang.webp)Badang](https://boostmlbb.ru/en/heroes/badang.html)
 
 ## Balmond build
 
@@ -432,7 +432,7 @@ Level "Cyclone Sweep" first and take the ultimate whenever it is available. Stro
 
 What is Balmond’s win rate right now?
 
-34.74% at Mythical Glory over the last 7 days and 45.29% across all ranks over 30 days, as of 28 December 2026.
+35.25% at Mythical Glory over the last 7 days and 45.22% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Balmond play?
 
@@ -440,7 +440,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Balmond strong in the current meta?
 
-Tier D, #134 of 134 heroes and #44 among fighters. In weighted tournament drafts Balmond is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.8% of matches (banned in 0.1%) and wins 34.7%.
+Tier D, #134 of 134 heroes and #44 among fighters. In weighted tournament drafts Balmond is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.9% of matches (banned in 0.1%) and wins 35.3%.
 
 What is the best build for Balmond?
 

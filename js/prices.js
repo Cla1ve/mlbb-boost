@@ -21,7 +21,7 @@ let lastDataStatusMode = 'fallback';
 let lastDataStatusTimestamp = null;
 let lastRenderedPrices = null;
 
-// Последний проверенный fallback с API на 2026-12-29.
+// Последний проверенный fallback с API на 2026-12-30.
 // Он нужен для первого визита, если API временно недоступен и localStorage ещё пуст.
 const LAST_KNOWN_PRICES = [
   {
@@ -155,7 +155,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "hero",
         "type_name": "На герое",
-        "price": 215,
+        "price": 210,
         "unit": "win"
       },
       {
@@ -167,7 +167,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "role",
         "type_name": "На роли",
-        "price": 195,
+        "price": 190,
         "unit": "win"
       },
       {
@@ -186,7 +186,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "hero",
         "type_name": "На герое",
-        "price": 155,
+        "price": 150,
         "unit": "star"
       },
       {
@@ -223,7 +223,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 290,
+        "price": 285,
         "unit": "star"
       },
       {
@@ -235,7 +235,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "standard",
         "type_name": "Стандарт",
-        "price": 135,
+        "price": 130,
         "unit": "star"
       }
     ],
@@ -254,7 +254,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "party",
         "type_name": "В пати",
-        "price": 345,
+        "price": 340,
         "unit": "star"
       },
       {
@@ -266,7 +266,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "standard",
         "type_name": "Стандарт",
-        "price": 155,
+        "price": 150,
         "unit": "star"
       }
     ],
@@ -279,7 +279,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "hero",
         "type_name": "На герое",
-        "price": 225,
+        "price": 220,
         "unit": "star"
       },
       {
@@ -297,7 +297,7 @@ const LAST_KNOWN_PRICES = [
       {
         "type": "standard",
         "type_name": "Стандарт",
-        "price": 175,
+        "price": 170,
         "unit": "star"
       }
     ],

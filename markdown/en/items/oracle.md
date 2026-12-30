@@ -59,8 +59,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/lapu-lapu.webp)Lapu-Lapu58.5%](https://boostmlbb.ru/en/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/hilda.webp)Hilda56.8%](https://boostmlbb.ru/en/heroes/hilda.html#build)
 -   [![](/images/heroes/khaleed.webp)Khaleed55.3%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
--   [![](/images/heroes/terizla.webp)Terizla57.2%](https://boostmlbb.ru/en/heroes/terizla.html#build)
 -   [![](/images/heroes/thamuz.webp)Thamuz55.3%](https://boostmlbb.ru/en/heroes/thamuz.html#build)
+-   [![](/images/heroes/terizla.webp)Terizla57.2%](https://boostmlbb.ru/en/heroes/terizla.html#build)
 -   [![](/images/heroes/alpha.webp)Alpha54.9%](https://boostmlbb.ru/en/heroes/alpha.html#build)
 -   [![](/images/heroes/balmond.webp)Balmond50.3%](https://boostmlbb.ru/en/heroes/balmond.html#build)
 

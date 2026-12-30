@@ -1,6 +1,6 @@
 ---
 title: "Хирара MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хирара, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хирару. Убийца, 46,88% побед, тир S."
+description: "Хирара, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хирару. Убийца, 47,08% побед, тир S."
 canonical: https://boostmlbb.ru/heroes/hirara.html
 language: ru
 ---
@@ -17,7 +17,7 @@ S
 
 Победы
 
-46,9%
+47,1%
 
 Выбор
 
@@ -25,7 +25,7 @@ S
 
 Баны
 
-72,1%
+73,5%
 
 Мифическая слава, 7 дней
 
@@ -62,7 +62,7 @@ S
 
 1.  **53,4%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,4%**![](/images/ranks/Mythic.webp)Мифик
+3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -80,7 +80,7 @@ S
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Хирару
 
@@ -398,7 +398,7 @@ S
 
 Какой процент побед у Хирары сейчас?
 
-46,88% в Мифической славе за последние 7 дней и 51,62% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+47,08% в Мифической славе за последние 7 дней и 51,69% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Хирары?
 
@@ -406,7 +406,7 @@ S
 
 Стоит ли брать Хирару в текущей мете?
 
-Тир S, 4-е место из 134 героев и 1-е среди убийц. По взвешенной статистике турниров Хирару берут или банят в 85,6% игр; в Мифической славе за 7 дней герой попадает в драфт 86,2% матчей (бан 72,1%) и выигрывает 46,9%.
+Тир S, 4-е место из 134 героев и 1-е среди убийц. По взвешенной статистике турниров Хирару берут или банят в 85,8% игр; в Мифической славе за 7 дней герой попадает в драфт 87,3% матчей (бан 73,5%) и выигрывает 47,1%.
 
 Какая сборка на Хирару лучшая?
 

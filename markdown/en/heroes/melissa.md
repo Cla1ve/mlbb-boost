@@ -1,6 +1,6 @@
 ---
 title: "Melissa MLBB guide: build, combos and counters | MLBB Boost"
-description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 56.49% win rate, tier A."
+description: "Melissa in Mobile Legends: ranked build, skill combos, how to play and who counters Melissa. Marksman, 56.34% win rate, tier A."
 canonical: https://boostmlbb.ru/en/heroes/melissa.html
 language: en
 ---
@@ -17,15 +17,15 @@ A
 
 Win rate
 
-56.5%
+56.3%
 
 Pick rate
 
-0.7%
+0.6%
 
 Ban rate
 
-0.6%
+0.5%
 
 Mythical Glory, 7 days
 
@@ -38,14 +38,14 @@ Mythical Glory, 7 days
 
 ### Melissa build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
-2.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
-4.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+1.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+2.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
 5.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-6.  [![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+6.  [![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 
-![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20030.webp)Inspire
+![](/images/mlbb/emblems/20012.webp)Marksman![](/images/mlbb/spells/20100.webp)Flicker
 
 ### Attributes
 
@@ -61,8 +61,8 @@ Mythical Glory, 7 days
 
 1.  **52.6%**![](/images/ranks/Epic.webp)Epic
 2.  **53.1%**![](/images/ranks/Legend.webp)Legend
-3.  **51.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.1%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **51.6%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.2%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.1%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Melissa[All counters](https://boostmlbb.ru/#draft)
@@ -79,64 +79,26 @@ Mythical Glory, 7 days
 
 ### More marksmen on this lane
 
-[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
+[![](/images/heroes/art/bruno.webp)Bruno](https://boostmlbb.ru/en/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Clint](https://boostmlbb.ru/en/heroes/clint.html)[![](/images/heroes/art/claude.webp)Claude](https://boostmlbb.ru/en/heroes/claude.html)[![](/images/heroes/art/brody.webp)Brody](https://boostmlbb.ru/en/heroes/brody.html)[![](/images/heroes/art/granger.webp)Granger](https://boostmlbb.ru/en/heroes/granger.html)[![](/images/heroes/art/moskov.webp)Moskov](https://boostmlbb.ru/en/heroes/moskov.html)[![](/images/heroes/art/beatrix.webp)Beatrix](https://boostmlbb.ru/en/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Ixia](https://boostmlbb.ru/en/heroes/ixia.html)
 
 ## Melissa build
 
-Build 1crit, pokeBuild 2standardBuild 3anti burst
+### Gold · late game
 
-### Gold · crit, poke
+11,760 gold · patch 2.2.38a
 
-11,180 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2305.webp)Swift Boots](https://boostmlbb.ru/en/items/swift-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
+1.  [_1_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
 5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3005.webp)Windtalker](https://boostmlbb.ru/en/items/windtalker.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
 
 #### Emblem and talents
 
 ![](/images/mlbb/emblems/20012.webp)
 
 Marksman
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Fatal
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/1231.webp)
-
-    Weakness Finder
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20030.webp)
-
-Inspire
-
-### Gold · standard
-
-11,100 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Corrosion Scythe](https://boostmlbb.ru/en/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2006.webp)Demon Hunter Sword](https://boostmlbb.ru/en/items/demon-hunter-sword.html)
-4.  [_4_![](/images/mlbb/items/2009.webp)Golden Staff](https://boostmlbb.ru/en/items/golden-staff.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20007.webp)
-
-Fighter
 
 -   ![](/images/mlbb/talents/112.webp)
 
@@ -153,45 +115,9 @@ Fighter
 
 #### Battle spell
 
-![](/images/mlbb/spells/20080.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Purify
-
-### Gold · anti burst
-
-11,400 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3002.webp)Haas's Claws](https://boostmlbb.ru/en/items/haas-claws.html)
-3.  [_3_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
-4.  [_4_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Rose Gold Meteor](https://boostmlbb.ru/en/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20012.webp)
-
-Marksman
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Fatal
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/1231.webp)
-
-    Weakness Finder
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20080.webp)
-
-Purify
+Flicker
 
 ## How to play Melissa
 
@@ -462,7 +388,7 @@ Level "Falling!" first and take the ultimate whenever it is available. Even thro
 
 What is Melissa’s win rate right now?
 
-56.49% at Mythical Glory over the last 7 days and 52.47% across all ranks over 30 days, as of 28 December 2026.
+56.34% at Mythical Glory over the last 7 days and 52.53% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Melissa play?
 
@@ -470,11 +396,11 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier A, #15 of 134 heroes and #2 among marksmen. In weighted tournament drafts Melissa is picked or banned in 49.4% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 0.6%) and wins 56.5%.
+Tier A, #15 of 134 heroes and #2 among marksmen. In weighted tournament drafts Melissa is picked or banned in 49.8% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 0.5%) and wins 56.3%.
 
 What is the best build for Melissa?
 
-A full build: Swift Boots, Corrosion Scythe, Haas's Claws, Berserker's Fury, Malefic Gun and Windtalker, the Marksman emblem with Fatal, Bargain Hunter and Weakness Finder and Inspire. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 63.02% of matches.
+A full build: Windtalker, Sky Piercer, Corrosion Scythe, Demon Hunter Sword, Malefic Gun and Rose Gold Meteor, the Marksman emblem with Swift, Bargain Hunter and Weakness Finder and Flicker. Ranked players who build Corrosion Scythe, Windtalker, Haas's Claws and Berserker's Fury first win 63.02% of matches.
 
 When was Melissa last changed?
 

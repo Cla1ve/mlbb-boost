@@ -1,6 +1,6 @@
 ---
 title: "Линг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 49,68% побед, тир D."
+description: "Линг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Линга. Убийца, 49,77% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/ling.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-49,7%
+49,8%
 
 Выбор
 
@@ -25,11 +25,11 @@ D
 
 Баны
 
-0,7%
+0,8%
 
 Мифическая слава, 7 дней
 
--   [**№73**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№72**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№16**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№16**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Линга
 
@@ -393,7 +393,7 @@ D
 
 Какой процент побед у Линга сейчас?
 
-49,68% в Мифической славе за последние 7 дней и 52,90% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+49,77% в Мифической славе за последние 7 дней и 52,94% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Линга?
 
@@ -401,7 +401,7 @@ D
 
 Стоит ли брать Линга в текущей мете?
 
-Тир D, 73-е место из 134 героев и 16-е среди убийц. По взвешенной статистике турниров Линга берут или банят в 2,1% игр; в Мифической славе за 7 дней герой попадает в драфт 10,5% матчей (бан 0,7%) и выигрывает 49,7%.
+Тир D, 72-е место из 134 героев и 16-е среди убийц. По взвешенной статистике турниров Линга берут или банят в 1,9% игр; в Мифической славе за 7 дней герой попадает в драфт 10,9% матчей (бан 0,8%) и выигрывает 49,8%.
 
 Какая сборка на Линга лучшая?
 

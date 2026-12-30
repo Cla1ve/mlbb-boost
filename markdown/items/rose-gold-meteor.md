@@ -56,8 +56,8 @@ Rose Gold Meteor
 -   [![](/images/heroes/lukas.webp)Лукас62,1%](https://boostmlbb.ru/heroes/lukas.html#build)
 -   [![](/images/heroes/dyrroth.webp)Дариус57,3%](https://boostmlbb.ru/heroes/dyrroth.html#build)
 -   [![](/images/heroes/bane.webp)Бэйн58,0%](https://boostmlbb.ru/heroes/bane.html#build)
--   [![](/images/heroes/roger.webp)Роджер55,7%](https://boostmlbb.ru/heroes/roger.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван60,8%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Роджер55,7%](https://boostmlbb.ru/heroes/roger.html#build)
 -   [![](/images/heroes/zilong.webp)Зилонг50,5%](https://boostmlbb.ru/heroes/zilong.html#build)
 
 ## Изменения в патчах
@@ -102,4 +102,4 @@ Rose Gold Meteor
 
 Каким героям собирать предмет «Золотой метеор»?
 
-Предмет есть в популярных сборках 7 героев в рейтинге, среди них Аулус, Лукас, Дариус, Бэйн, Роджер и Ванван.
+Предмет есть в популярных сборках 7 героев в рейтинге, среди них Аулус, Лукас, Дариус, Бэйн, Ванван и Роджер.

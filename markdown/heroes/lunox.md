@@ -1,6 +1,6 @@
 ---
 title: "Люнокс MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 52,29% побед, тир A."
+description: "Люнокс, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Люнокс. Маг, 52,24% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/lunox.html
 language: ru
 ---
@@ -17,11 +17,11 @@ A
 
 Победы
 
-52,3%
+52,2%
 
 Выбор
 
-1,7%
+1,6%
 
 Баны
 
@@ -29,10 +29,10 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№22**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№20**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№4**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№6**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№5**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№5**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№4**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -63,7 +63,7 @@ A
 
 1.  **52,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **52,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,8%**![](/images/ranks/Mythic.webp)Мифик
+3.  **51,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **52,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -81,7 +81,7 @@ A
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
 ## Сборка на Люнокс
 
@@ -413,15 +413,15 @@ A
 
 Какой процент побед у Люнокс сейчас?
 
-52,29% в Мифической славе за последние 7 дней и 52,14% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+52,24% в Мифической славе за последние 7 дней и 52,15% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Люнокс?
 
-Маг, играет на средней линии. В турнирах героя ставят ещё и в лесу (42%) — доля от всех выходов героя за 60 дней.
+Маг, играет на средней линии. В турнирах героя ставят ещё и в лесу (41%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Люнокс в текущей мете?
 
-Тир A, 22-е место из 134 героев и 6-е среди магов. По взвешенной статистике турниров Люнокс берут или банят в 35,3% игр; в Мифической славе за 7 дней герой попадает в драфт 20,0% матчей (бан 3,4%) и выигрывает 52,3%.
+Тир A, 20-е место из 134 героев и 5-е среди магов. По взвешенной статистике турниров Люнокс берут или банят в 37,1% игр; в Мифической славе за 7 дней герой попадает в драфт 19,8% матчей (бан 3,4%) и выигрывает 52,2%.
 
 Какая сборка на Люнокс лучшая?
 

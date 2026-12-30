@@ -1,6 +1,6 @@
 ---
 title: "Сан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 42,22% побед, тир D."
+description: "Сан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сана. Боец, 42,45% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/sun.html
 language: ru
 ---
@@ -17,21 +17,21 @@ D
 
 Победы
 
-42,2%
+42,5%
 
 Выбор
 
-0,7%
+0,8%
 
 Баны
 
-20,3%
+21,7%
 
 Мифическая слава, 7 дней
 
--   [**№123**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№32**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№39**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№114**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№31**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№37**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,17 +61,17 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **53,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **51,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **53,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **53,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **51,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **53,4%**![](/images/ranks/Mythic.webp)Мифик
+4.  **53,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сана[Все контрпики](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)
 -   [![](/images/heroes/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)
--   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
+-   [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 -   [![](/images/heroes/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
@@ -80,7 +80,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
 
 ## Сборка на Сана
 
@@ -387,11 +387,11 @@ D
 
 ### Кто контрит Сана
 
-[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
+[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/karrie.webp)Кэрри](https://boostmlbb.ru/heroes/karrie.html)
 
 ### Кого контрит Сан
 
-[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
+[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)[![](/images/heroes/art/aldous.webp)Алдос](https://boostmlbb.ru/heroes/aldous.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)[![](/images/heroes/art/alucard.webp)Алукард](https://boostmlbb.ru/heroes/alucard.html)[![](/images/heroes/art/ruby.webp)Руби](https://boostmlbb.ru/heroes/ruby.html)
 
 ### С кем Сан выигрывает чаще
 
@@ -492,7 +492,7 @@ D
 
 Кто контрит Сана в MLBB?
 
-За последние 30 дней Сана чаще всего обыгрывают Кусака, Лейла, Харли, Сабер и Кэрри.
+За последние 30 дней Сана чаще всего обыгрывают Кусака, Лейла, Сабер, Харли и Кэрри.
 
 Как играть за Сана?
 
@@ -500,7 +500,7 @@ D
 
 Какой процент побед у Сана сейчас?
 
-42,22% в Мифической славе за последние 7 дней и 52,87% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+42,45% в Мифической славе за последние 7 дней и 52,80% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Сана?
 
@@ -508,7 +508,7 @@ D
 
 Стоит ли брать Сана в текущей мете?
 
-Тир D, 123-е место из 134 героев и 39-е среди бойцов. По взвешенной статистике турниров Сана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 27,6% матчей (бан 20,3%) и выигрывает 42,2%.
+Тир D, 114-е место из 134 героев и 37-е среди бойцов. По взвешенной статистике турниров Сана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 29,4% матчей (бан 21,7%) и выигрывает 42,5%.
 
 Какая сборка на Сана лучшая?
 

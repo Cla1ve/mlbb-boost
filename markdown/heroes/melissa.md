@@ -1,6 +1,6 @@
 ---
 title: "Мелисса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 56,49% побед, тир A."
+description: "Мелисса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Мелиссу. Стрелок, 56,34% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/melissa.html
 language: ru
 ---
@@ -17,15 +17,15 @@ A
 
 Победы
 
-56,5%
+56,3%
 
 Выбор
 
-0,7%
+0,6%
 
 Баны
 
-0,6%
+0,5%
 
 Мифическая слава, 7 дней
 
@@ -38,14 +38,14 @@ A
 
 ### Сборка на Мелиссу[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
-2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
-4.  [![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+1.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+2.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+4.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 5.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
-![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20030.webp)Вдохновение
+![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -61,8 +61,8 @@ A
 
 1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,1%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **51,6%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,2%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **52,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Мелиссу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -79,64 +79,26 @@ A
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 
 ## Сборка на Мелиссу
 
-Сборка 1крит, урон издалекаСборка 2стандартСборка 3против взрывного урона
+### Золото · поздняя игра
 
-### Золото · крит, урон издалека
+11 760 золота · патч 2.2.38a
 
-11 180 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
-4.  [_4_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
+1.  [_1_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+2.  [_2_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+3.  [_3_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3005.webp)Говорящий с ветром](https://boostmlbb.ru/items/windtalker.html)
+6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 
 #### Эмблема и таланты
 
 ![](/images/mlbb/emblems/20012.webp)
 
 Эмблема стрелка
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Фатальность
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/1231.webp)
-
-    Точно в цель
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20030.webp)
-
-Вдохновение
-
-### Золото · стандарт
-
-11 100 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
 
 -   ![](/images/mlbb/talents/112.webp)
 
@@ -153,45 +115,9 @@ A
 
 #### Заклинание
 
-![](/images/mlbb/spells/20080.webp)
+![](/images/mlbb/spells/20100.webp)
 
-Очищение
-
-### Золото · против взрывного урона
-
-11 400 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3002.webp)Когти Хааса](https://boostmlbb.ru/items/haas-claws.html)
-3.  [_3_![](/images/mlbb/items/3003.webp)Ярость берсерка](https://boostmlbb.ru/items/berserkers-fury.html)
-4.  [_4_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20012.webp)
-
-Эмблема стрелка
-
--   ![](/images/mlbb/talents/1211.webp)
-
-    Фатальность
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/1231.webp)
-
-    Точно в цель
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20080.webp)
-
-Очищение
+Вспышка
 
 ## Как играть за Мелиссу
 
@@ -462,7 +388,7 @@ A
 
 Какой процент побед у Мелиссы сейчас?
 
-56,49% в Мифической славе за последние 7 дней и 52,47% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+56,34% в Мифической славе за последние 7 дней и 52,53% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Мелиссы?
 
@@ -470,11 +396,11 @@ A
 
 Стоит ли брать Мелиссу в текущей мете?
 
-Тир A, 15-е место из 134 героев и 2-е среди стрелков. По взвешенной статистике турниров Мелиссу берут или банят в 49,4% игр; в Мифической славе за 7 дней герой попадает в драфт 7,3% матчей (бан 0,6%) и выигрывает 56,5%.
+Тир A, 15-е место из 134 героев и 2-е среди стрелков. По взвешенной статистике турниров Мелиссу берут или банят в 49,8% игр; в Мифической славе за 7 дней герой попадает в драфт 6,9% матчей (бан 0,5%) и выигрывает 56,3%.
 
 Какая сборка на Мелиссу лучшая?
 
-Полная сборка: «Сапоги спешки», «Коса коррозии», «Когти Хааса», «Ярость берсерка», «Губительный пулемет» и «Говорящий с ветром»; эмблема стрелка с талантами «Фатальность», «Охотник за скидками» и «Точно в цель»; заклинание «Вдохновение». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 63,02% матчей.
+Полная сборка: «Говорящий с ветром», «Пронзающий небеса», «Коса коррозии», «Меч охотника на демонов», «Губительный пулемет» и «Золотой метеор»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Точно в цель»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Говорящий с ветром», «Когти Хааса» и «Ярость берсерка» выигрывают 63,02% матчей.
 
 Когда последний раз меняли Мелиссу?
 

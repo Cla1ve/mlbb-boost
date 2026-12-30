@@ -1,6 +1,6 @@
 ---
 title: "Gord MLBB guide: build, combos and counters | MLBB Boost"
-description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 50.62% win rate, tier D."
+description: "Gord in Mobile Legends: ranked build, skill combos, how to play and who counters Gord. Mage, 51.05% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/gord.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-50.6%
+51.0%
 
 Pick rate
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Gord build
 
@@ -395,7 +395,7 @@ Level "Mystic Injunction" first and take the ultimate whenever it is available. 
 
 What is Gord’s win rate right now?
 
-50.62% at Mythical Glory over the last 7 days and 52.04% across all ranks over 30 days, as of 28 December 2026.
+51.05% at Mythical Glory over the last 7 days and 52.04% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Gord play?
 
@@ -403,7 +403,7 @@ Mage, played in the Mid Lane.
 
 Is Gord strong in the current meta?
 
-Tier D, #102 of 134 heroes and #25 among mages. In weighted tournament drafts Gord is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.9% of matches (banned in 0.0%) and wins 50.6%.
+Tier D, #102 of 134 heroes and #25 among mages. In weighted tournament drafts Gord is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.0%) and wins 51.0%.
 
 What is the best build for Gord?
 

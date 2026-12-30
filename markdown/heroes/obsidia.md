@@ -1,6 +1,6 @@
 ---
 title: "Обсидия MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 43,01% побед, тир D."
+description: "Обсидия, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Обсидию. Стрелок, 43,43% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/obsidia.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-43,0%
+43,4%
 
 Выбор
 
@@ -25,12 +25,12 @@ D
 
 Баны
 
-14,5%
+15,2%
 
 Мифическая слава, 7 дней
 
--   [**№88**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№78**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№14**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ D
 
 1.  **52,8%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,2%**![](/images/ranks/Mythic.webp)Мифик
-4.  **52,8%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **52,5%**![](/images/ranks/Mythical_Glory.webp)Слава
+3.  **51,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **52,5%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **52,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Обсидию[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ## Сборка на Обсидию
 
@@ -493,7 +493,7 @@ D
 
 Какой процент побед у Обсидии сейчас?
 
-43,01% в Мифической славе за последние 7 дней и 52,04% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+43,43% в Мифической славе за последние 7 дней и 51,97% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Обсидии?
 
@@ -501,7 +501,7 @@ D
 
 Стоит ли брать Обсидию в текущей мете?
 
-Тир D, 88-е место из 134 героев и 16-е среди стрелков. По взвешенной статистике турниров Обсидию берут или банят в 1,8% игр; в Мифической славе за 7 дней герой попадает в драфт 29,5% матчей (бан 14,5%) и выигрывает 43,0%.
+Тир D, 78-е место из 134 героев и 14-е среди стрелков. По взвешенной статистике турниров Обсидию берут или банят в 2,4% игр; в Мифической славе за 7 дней герой попадает в драфт 30,5% матчей (бан 15,2%) и выигрывает 43,4%.
 
 Какая сборка на Обсидию лучшая?
 

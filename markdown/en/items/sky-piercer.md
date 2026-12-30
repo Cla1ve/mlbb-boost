@@ -43,13 +43,13 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/hirara.webp)Hirara59.0%](https://boostmlbb.ru/en/heroes/hirara.html#build)
 -   [![](/images/heroes/fanny.webp)Fanny52.6%](https://boostmlbb.ru/en/heroes/fanny.html#build)
--   [![](/images/heroes/clint.webp)Clint56.7%](https://boostmlbb.ru/en/heroes/clint.html#build)
 -   [![](/images/heroes/lunox.webp)Lunox55.5%](https://boostmlbb.ru/en/heroes/lunox.html#build)
+-   [![](/images/heroes/clint.webp)Clint56.7%](https://boostmlbb.ru/en/heroes/clint.html#build)
 -   [![](/images/heroes/suyou.webp)Suyou56.8%](https://boostmlbb.ru/en/heroes/suyou.html#build)
 -   [![](/images/heroes/paquito.webp)Paquito55.8%](https://boostmlbb.ru/en/heroes/paquito.html#build)
 -   [![](/images/heroes/brody.webp)Brody55.9%](https://boostmlbb.ru/en/heroes/brody.html#build)
--   [![](/images/heroes/harley.webp)Harley43.1%](https://boostmlbb.ru/en/heroes/harley.html#build)
 -   [![](/images/heroes/eudora.webp)Eudora55.5%](https://boostmlbb.ru/en/heroes/eudora.html#build)
+-   [![](/images/heroes/harley.webp)Harley43.1%](https://boostmlbb.ru/en/heroes/harley.html#build)
 -   [![](/images/heroes/novaria.webp)Novaria53.1%](https://boostmlbb.ru/en/heroes/novaria.html#build)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca52.9%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/kimmy.webp)Kimmy54.8%](https://boostmlbb.ru/en/heroes/kimmy.html#build)
@@ -60,18 +60,18 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin56.5%](https://boostmlbb.ru/en/heroes/yi-sun-shin.html#build)
 -   [![](/images/heroes/kadita.webp)Kadita51.2%](https://boostmlbb.ru/en/heroes/kadita.html#build)
 -   [![](/images/heroes/ixia.webp)Ixia53.0%](https://boostmlbb.ru/en/heroes/ixia.html#build)
--   [![](/images/heroes/gusion.webp)Gusion55.2%](https://boostmlbb.ru/en/heroes/gusion.html#build)
 -   [![](/images/heroes/obsidia.webp)Obsidia55.9%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
+-   [![](/images/heroes/gusion.webp)Gusion55.2%](https://boostmlbb.ru/en/heroes/gusion.html#build)
+-   [![](/images/heroes/karina.webp)Karina55.8%](https://boostmlbb.ru/en/heroes/karina.html#build)
 -   [![](/images/heroes/aamon.webp)Aamon53.3%](https://boostmlbb.ru/en/heroes/aamon.html#build)
 -   [![](/images/heroes/bane.webp)Bane54.4%](https://boostmlbb.ru/en/heroes/bane.html#build)
 -   [![](/images/heroes/luo-yi.webp)Luo Yi49.5%](https://boostmlbb.ru/en/heroes/luo-yi.html#build)
--   [![](/images/heroes/karina.webp)Karina55.8%](https://boostmlbb.ru/en/heroes/karina.html#build)
 -   [![](/images/heroes/gord.webp)Gord55.0%](https://boostmlbb.ru/en/heroes/gord.html#build)
--   [![](/images/heroes/zhask.webp)Zhask56.7%](https://boostmlbb.ru/en/heroes/zhask.html#build)
 -   [![](/images/heroes/hayabusa.webp)Hayabusa56.2%](https://boostmlbb.ru/en/heroes/hayabusa.html#build)
+-   [![](/images/heroes/wanwan.webp)Wanwan54.5%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/zhask.webp)Zhask56.7%](https://boostmlbb.ru/en/heroes/zhask.html#build)
 -   [![](/images/heroes/roger.webp)Roger55.7%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/x-borg.webp)X.Borg54.9%](https://boostmlbb.ru/en/heroes/x-borg.html#build)
--   [![](/images/heroes/wanwan.webp)Wanwan54.5%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo51.0%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 -   [![](/images/heroes/alpha.webp)Alpha52.5%](https://boostmlbb.ru/en/heroes/alpha.html#build)
 -   [![](/images/heroes/change.webp)Chang'e52.1%](https://boostmlbb.ru/en/heroes/change.html#build)
@@ -102,4 +102,4 @@ What does Sky Piercer give?
 
 Which heroes build Sky Piercer?
 
-It is in the popular ranked builds of 36 heroes, among them Hirara, Fanny, Clint, Lunox, Suyou and Paquito.
+It is in the popular ranked builds of 36 heroes, among them Hirara, Fanny, Lunox, Clint, Suyou and Paquito.

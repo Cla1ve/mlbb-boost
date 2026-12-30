@@ -1,6 +1,6 @@
 ---
 title: "Грейнджер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 50,68% побед, тир C."
+description: "Грейнджер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Грейнджера. Стрелок, 50,33% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/granger.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-50,7%
+50,3%
 
 Выбор
 
@@ -25,11 +25,11 @@ C
 
 Баны
 
-12,3%
+11,1%
 
 Мифическая слава, 7 дней
 
--   [**№53**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№55**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№8**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **42,5%**![](/images/ranks/Epic.webp)Эпик
-2.  **43,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **42,7%**![](/images/ranks/Mythic.webp)Мифик
-4.  **42,9%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **44,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **43,5%**![](/images/ranks/Legend.webp)Легенда
+3.  **42,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **43,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **44,3%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Грейнджера[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ C
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/ixia.webp)Иксия](https://boostmlbb.ru/heroes/ixia.html)
 
 ## Сборка на Грейнджера
 
@@ -424,7 +424,7 @@ C
 
 Какой процент побед у Грейнджера сейчас?
 
-50,68% в Мифической славе за последние 7 дней и 43,41% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+50,33% в Мифической славе за последние 7 дней и 43,41% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Грейнджера?
 
@@ -432,7 +432,7 @@ C
 
 Стоит ли брать Грейнджера в текущей мете?
 
-Тир C, 53-е место из 134 героев и 8-е среди стрелков. По взвешенной статистике турниров Грейнджера берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 36,4% матчей (бан 12,3%) и выигрывает 50,7%.
+Тир C, 55-е место из 134 героев и 8-е среди стрелков. По взвешенной статистике турниров Грейнджера берут или банят в 0,6% игр; в Мифической славе за 7 дней герой попадает в драфт 34,8% матчей (бан 11,1%) и выигрывает 50,3%.
 
 Какая сборка на Грейнджера лучшая?
 

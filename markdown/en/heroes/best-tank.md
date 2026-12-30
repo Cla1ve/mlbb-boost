@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB tanks
 
-25 heroes · Updated 28 December
+25 heroes · Updated 30 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Belerick, Uranus and Carmilla lead the tanks right now. Belerick wins 46.1% of Mythical Glory games over 7 days and is banned in 32.7% of them. The list has 25 heroes, 8 of them in tier S or A.
+Belerick, Uranus and Carmilla lead the tanks right now. Belerick wins 46.2% of Mythical Glory games over 7 days and is banned in 34.1% of them. The list has 25 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -27,7 +27,7 @@ S
 
 Win rate
 
-46.1%
+46.2%
 
 Pick rate
 
@@ -35,7 +35,7 @@ Pick rate
 
 Ban rate
 
-32.7%
+34.1%
 
 [
 
@@ -81,7 +81,7 @@ S
 
 Win rate
 
-52.2%
+51.9%
 
 Pick rate
 
@@ -89,7 +89,7 @@ Pick rate
 
 Ban rate
 
-0.7%
+0.6%
 
 [
 
@@ -135,7 +135,7 @@ S
 
 Win rate
 
-48.1%
+48.0%
 
 Pick rate
 
@@ -143,7 +143,7 @@ Pick rate
 
 Ban rate
 
-41.4%
+41.5%
 
 [
 
@@ -203,13 +203,13 @@ Pro
 
 S
 
-46.1%
+46.2%
 
 1.5%
 
-32.7%
+34.1%
 
-66.5%
+65.8%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 S
 
-52.2%
+51.9%
 
 0.6%
 
-0.7%
+0.6%
 
-78.7%
+79.9%
 
 3
 
@@ -231,13 +231,13 @@ S
 
 S
 
-48.1%
+48.0%
 
 1.5%
 
-41.4%
+41.5%
 
-60.4%
+60.1%
 
 4
 
@@ -245,13 +245,13 @@ S
 
 S
 
-51.7%
+50.9%
 
-0.8%
+0.7%
 
-5.7%
+5.4%
 
-69.9%
+70.3%
 
 5
 
@@ -259,13 +259,13 @@ S
 
 A
 
-47.7%
+47.5%
 
 1.0%
 
 2.0%
 
-56.0%
+56.6%
 
 6
 
@@ -273,13 +273,13 @@ A
 
 A
 
-50.1%
+50.3%
 
 0.5%
 
 0.5%
 
-46.3%
+46.1%
 
 7
 
@@ -287,11 +287,11 @@ A
 
 A
 
-49.4%
+49.8%
 
 1.1%
 
-3.5%
+3.6%
 
 33.1%
 
@@ -299,15 +299,15 @@ A
 
 [![](/images/heroes/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
-A
+B
 
-54.5%
+54.7%
 
 1.6%
 
-24.9%
+24.5%
 
-20.6%
+21.3%
 
 9
 
@@ -315,13 +315,13 @@ A
 
 B
 
-49.7%
+50.1%
 
 0.4%
 
-9.7%
+9.2%
 
-13.6%
+12.7%
 
 10
 
@@ -329,13 +329,13 @@ B
 
 C
 
-54.6%
+54.8%
 
 1.4%
 
-18.3%
+18.5%
 
-3.9%
+3.6%
 
 11
 
@@ -343,13 +343,13 @@ C
 
 C
 
-54.4%
+54.5%
 
-1.2%
+1.1%
 
-3.5%
+3.3%
 
-7.4%
+7.6%
 
 12
 
@@ -357,13 +357,13 @@ C
 
 C
 
-46.4%
+46.5%
 
 0.1%
 
-0.1%
+0.0%
 
-15.1%
+14.2%
 
 13
 
@@ -371,13 +371,13 @@ C
 
 C
 
-49.3%
+49.0%
 
 0.6%
 
-5.3%
+5.7%
 
-10.5%
+9.9%
 
 14
 
@@ -385,13 +385,13 @@ C
 
 C
 
-58.2%
+57.6%
 
-0.2%
+0.1%
 
-2.5%
+2.1%
 
-3.1%
+2.9%
 
 15
 
@@ -405,7 +405,7 @@ D
 
 0.1%
 
-5.3%
+5.0%
 
 16
 
@@ -413,13 +413,13 @@ D
 
 D
 
-49.9%
+50.3%
 
 0.2%
 
 0.1%
 
-5.1%
+4.8%
 
 17
 
@@ -427,41 +427,41 @@ D
 
 D
 
-40.5%
+40.7%
 
 0.1%
 
 0.2%
 
-2.3%
+2.8%
 
 18
-
-[![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
-
-D
-
-51.9%
-
-0.4%
-
-2.6%
-
-—
-
-19
 
 [![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
 
 D
 
-46.4%
+46.2%
 
 0.2%
 
 0.2%
 
-1.2%
+1.1%
+
+19
+
+[![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
+
+D
+
+50.7%
+
+0.4%
+
+2.3%
+
+—
 
 20
 
@@ -469,13 +469,13 @@ D
 
 D
 
-45.7%
+45.4%
 
 0.1%
 
 0.0%
 
-0.7%
+1.3%
 
 21
 
@@ -483,7 +483,7 @@ D
 
 D
 
-45.8%
+46.4%
 
 0.2%
 
@@ -497,7 +497,7 @@ D
 
 D
 
-47.0%
+46.9%
 
 0.2%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-54.1%
+53.5%
 
 0.1%
 
@@ -525,13 +525,13 @@ D
 
 D
 
-43.5%
+43.3%
 
 0.7%
 
-0.8%
+0.9%
 
-2.8%
+3.3%
 
 25
 
@@ -539,13 +539,13 @@ D
 
 D
 
-39.2%
+39.1%
 
 0.3%
 
 0.8%
 
-1.7%
+1.6%
 
 ## What they build most
 
@@ -563,28 +563,28 @@ The three core items of every hero’s most common build. Spell: Flicker on 9 an
 Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30% of Mythical Glory games.
 
 1.  [![](/images/heroes/khufra.webp)Khufra56.6%](https://boostmlbb.ru/en/heroes/khufra.html)
-2.  [![](/images/heroes/masha.webp)Masha55.0%](https://boostmlbb.ru/en/heroes/masha.html)
-3.  [![](/images/heroes/minotaur.webp)Minotaur55.0%](https://boostmlbb.ru/en/heroes/minotaur.html)
+2.  [![](/images/heroes/minotaur.webp)Minotaur55.0%](https://boostmlbb.ru/en/heroes/minotaur.html)
+3.  [![](/images/heroes/masha.webp)Masha54.9%](https://boostmlbb.ru/en/heroes/masha.html)
 4.  [![](/images/heroes/edith.webp)Edith53.4%](https://boostmlbb.ru/en/heroes/edith.html)
-5.  [![](/images/heroes/gloo.webp)Gloo52.3%](https://boostmlbb.ru/en/heroes/gloo.html)
+5.  [![](/images/heroes/gloo.webp)Gloo52.1%](https://boostmlbb.ru/en/heroes/gloo.html)
 6.  [![](/images/heroes/fredrinn.webp)Fredrinn51.6%](https://boostmlbb.ru/en/heroes/fredrinn.html)
 
 ## Who beats tanks
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/silvanna.webp)Silvanna7 of 25](https://boostmlbb.ru/en/heroes/silvanna.html)
-2.  [![](/images/heroes/alucard.webp)Alucard6 of 25](https://boostmlbb.ru/en/heroes/alucard.html)
-3.  [![](/images/heroes/johnson.webp)Johnson6 of 25](https://boostmlbb.ru/en/heroes/johnson.html)
-4.  [![](/images/heroes/saber.webp)Saber6 of 25](https://boostmlbb.ru/en/heroes/saber.html)
+1.  [![](/images/heroes/alucard.webp)Alucard6 of 25](https://boostmlbb.ru/en/heroes/alucard.html)
+2.  [![](/images/heroes/silvanna.webp)Silvanna6 of 25](https://boostmlbb.ru/en/heroes/silvanna.html)
+3.  [![](/images/heroes/johnson.webp)Johnson5 of 25](https://boostmlbb.ru/en/heroes/johnson.html)
+4.  [![](/images/heroes/lolita.webp)Lolita5 of 25](https://boostmlbb.ru/en/heroes/lolita.html)
 5.  [![](/images/heroes/phoveus.webp)Phoveus5 of 25](https://boostmlbb.ru/en/heroes/phoveus.html)
-6.  [![](/images/heroes/layla.webp)Layla4 of 25](https://boostmlbb.ru/en/heroes/layla.html)
+6.  [![](/images/heroes/saber.webp)Saber5 of 25](https://boostmlbb.ru/en/heroes/saber.html)
 
 ## Frequently asked questions
 
 Who is the best tank in MLBB right now?
 
-Belerick: tier S, 46.1% win rate, banned in 32.7% of Mythical Glory games over 7 days. Uranus and Carmilla follow. Data as of 28 December 2026.
+Belerick: tier S, 46.2% win rate, banned in 34.1% of Mythical Glory games over 7 days. Uranus and Carmilla follow. Data as of 30 December 2026.
 
 Which of the tanks should a beginner pick?
 
@@ -592,11 +592,11 @@ Belerick, Carmilla and Hilda are the easiest to play: their difficulty on the in
 
 Which tanks get banned most?
 
-Carmilla (41.4%), Belerick (32.7%) and Minotaur (24.9%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Carmilla (41.5%), Belerick (34.1%) and Minotaur (24.5%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many tanks are there in Mobile Legends?
 
-25 of 134 heroes as of 28 December 2026. The list has every hero with the Tank role.
+25 of 134 heroes as of 30 December 2026. The list has every hero with the Tank role.
 
 Which items do tanks build most often?
 

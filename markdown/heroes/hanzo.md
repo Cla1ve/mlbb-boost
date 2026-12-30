@@ -1,6 +1,6 @@
 ---
 title: "Ханзо MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 44,63% побед, тир D."
+description: "Ханзо, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Ханзо. Убийца, 44,89% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hanzo.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-44,6%
+44,9%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№124**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№125**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№33**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№27**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -62,8 +62,8 @@ D
 
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **49,8%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,8%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,7%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,7%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Ханзо[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ## Сборка на Ханзо
 
@@ -464,7 +464,7 @@ D
 
 Какой процент побед у Ханзо сейчас?
 
-44,63% в Мифической славе за последние 7 дней и 49,72% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+44,89% в Мифической славе за последние 7 дней и 49,71% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Ханзо?
 
@@ -472,7 +472,7 @@ D
 
 Стоит ли брать Ханзо в текущей мете?
 
-Тир D, 124-е место из 134 героев и 27-е среди убийц. По взвешенной статистике турниров Ханзо берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,5%) и выигрывает 44,6%.
+Тир D, 125-е место из 134 героев и 27-е среди убийц. По взвешенной статистике турниров Ханзо берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,5%) и выигрывает 44,9%.
 
 Какая сборка на Ханзо лучшая?
 

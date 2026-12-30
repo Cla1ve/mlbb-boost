@@ -1,6 +1,6 @@
 ---
 title: "Харли MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,46% побед, тир B."
+description: "Харли, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Харли. Убийца и маг, 48,38% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/harley.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-48,5%
+48,4%
 
 Выбор
 
@@ -29,10 +29,10 @@ B
 
 Мифическая слава, 7 дней
 
--   [**№36**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№38**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№9**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№10**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№8**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№11**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№9**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,7 +61,7 @@ B
 
 ### Победы по рангам, 30 дней
 
-1.  **47,1%**![](/images/ranks/Epic.webp)Эпик
+1.  **47,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **47,4%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
@@ -81,7 +81,7 @@ B
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ## Сборка на Харли
 
@@ -320,7 +320,7 @@ B
 
 ### Кого контрит Харли
 
-[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+[![](/images/heroes/art/sun.webp)Сан](https://boostmlbb.ru/heroes/sun.html)[![](/images/heroes/art/hilda.webp)Хильда](https://boostmlbb.ru/heroes/hilda.html)[![](/images/heroes/art/popol-and-kupa.webp)Пополь и Купа](https://boostmlbb.ru/heroes/popol-and-kupa.html)[![](/images/heroes/art/roger.webp)Роджер](https://boostmlbb.ru/heroes/roger.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
 
 ### С кем Харли выигрывает чаще
 
@@ -427,7 +427,7 @@ B
 
 Какой процент побед у Харли сейчас?
 
-48,46% в Мифической славе за последние 7 дней и 47,72% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+48,38% в Мифической славе за последние 7 дней и 47,70% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Харли?
 
@@ -435,7 +435,7 @@ B
 
 Стоит ли брать Харли в текущей мете?
 
-Тир B, 36-е место из 134 героев и 8-е среди убийц. По взвешенной статистике турниров Харли берут или банят в 22,2% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,1%) и выигрывает 48,5%.
+Тир B, 38-е место из 134 героев и 9-е среди убийц. По взвешенной статистике турниров Харли берут или банят в 21,6% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,1%) и выигрывает 48,4%.
 
 Какая сборка на Харли лучшая?
 

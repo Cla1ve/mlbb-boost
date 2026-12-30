@@ -1,6 +1,6 @@
 ---
 title: "Carmilla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 48.06% win rate, tier S."
+description: "Carmilla in Mobile Legends: ranked build, skill combos, how to play and who counters Carmilla. Tank and support, 48.03% win rate, tier S."
 canonical: https://boostmlbb.ru/en/heroes/carmilla.html
 language: en
 ---
@@ -17,7 +17,7 @@ S
 
 Win rate
 
-48.1%
+48.0%
 
 Pick rate
 
@@ -25,7 +25,7 @@ Pick rate
 
 Ban rate
 
-41.4%
+41.5%
 
 Mythical Glory, 7 days
 
@@ -61,9 +61,9 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **54.8%**![](/images/ranks/Epic.webp)Epic
-2.  **53.1%**![](/images/ranks/Legend.webp)Legend
-3.  **52.4%**![](/images/ranks/Mythic.webp)Mythic
-4.  **52.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+2.  **53.2%**![](/images/ranks/Legend.webp)Legend
+3.  **52.3%**![](/images/ranks/Mythic.webp)Mythic
+4.  **52.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **52.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Carmilla[All counters](https://boostmlbb.ru/#draft)
@@ -389,7 +389,7 @@ Level "Crimson Flower" first and take the ultimate whenever it is available. Str
 
 What is Carmilla’s win rate right now?
 
-48.06% at Mythical Glory over the last 7 days and 52.99% across all ranks over 30 days, as of 28 December 2026.
+48.03% at Mythical Glory over the last 7 days and 52.99% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Carmilla play?
 
@@ -397,7 +397,7 @@ Tank and support, played on roam. In professional games the hero also goes in th
 
 Is Carmilla strong in the current meta?
 
-Tier S, #9 of 134 heroes and #3 among tanks. In weighted tournament drafts Carmilla is picked or banned in 60.4% of them; at Mythical Glory over 7 days the hero is in the draft of 56.8% of matches (banned in 41.4%) and wins 48.1%.
+Tier S, #9 of 134 heroes and #3 among tanks. In weighted tournament drafts Carmilla is picked or banned in 60.1% of them; at Mythical Glory over 7 days the hero is in the draft of 56.8% of matches (banned in 41.5%) and wins 48.0%.
 
 What is the best build for Carmilla?
 

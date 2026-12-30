@@ -1,6 +1,6 @@
 ---
 title: "Москов MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 49,18% побед, тир C."
+description: "Москов, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Москова. Стрелок, 49,46% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/moskov.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-49,2%
+49,5%
 
 Выбор
 
@@ -29,8 +29,8 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№64**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№11**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№59**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№9**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -38,14 +38,14 @@ C
 
 ### Сборка на Москова[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-4.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+3.  [![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 5.  [![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
-![](/images/mlbb/emblems/20012.webp)Эмблема стрелка![](/images/mlbb/spells/20100.webp)Вспышка
+![](/images/mlbb/emblems/20007.webp)Эмблема бойца![](/images/mlbb/spells/20080.webp)Очищение
 
 ### Характеристики
 
@@ -59,10 +59,10 @@ C
 
 ### Победы по рангам, 30 дней
 
-1.  **48,7%**![](/images/ranks/Epic.webp)Эпик
+1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,0%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **50,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,1%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,9%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Москова[Все контрпики](https://boostmlbb.ru/#draft)
@@ -83,88 +83,14 @@ C
 
 ## Сборка на Москова
 
-Сборка 1стандартСборка 2живучестьСборка 3контрольСборка 4стандарт
+### Золото · вампиризм
 
-### Золото · стандарт
+11 190 золота · патч 2.2.38a
 
-11 100 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
+1.  [_1_![](/images/mlbb/items/2305.webp)Сапоги спешки](https://boostmlbb.ru/items/swift-boots.html)
 2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20012.webp)
-
-Эмблема стрелка
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Золото · живучесть
-
-11 060 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
-5.  [_5_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
-6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20012.webp)
-
-Эмблема стрелка
-
--   ![](/images/mlbb/talents/112.webp)
-
-    Проворность
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Охотник за скидками
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20030.webp)
-
-Вдохновение
-
-### Золото · контроль
-
-11 190 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-4.  [_4_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
+4.  [_4_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
 5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Бессмертие](https://boostmlbb.ru/items/immortality.html)
 
@@ -192,42 +118,6 @@ C
 ![](/images/mlbb/spells/20080.webp)
 
 Очищение
-
-### Золото · стандарт
-
-11 100 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2301.webp)Сапоги воина](https://boostmlbb.ru/items/warrior-boots.html)
-2.  [_2_![](/images/mlbb/items/2008.webp)Коса коррозии](https://boostmlbb.ru/items/corrosion-scythe.html)
-3.  [_3_![](/images/mlbb/items/2009.webp)Золотой посох](https://boostmlbb.ru/items/golden-staff.html)
-4.  [_4_![](/images/mlbb/items/2006.webp)Меч охотника на демонов](https://boostmlbb.ru/items/demon-hunter-sword.html)
-5.  [_5_![](/images/mlbb/items/3015.webp)Губительный пулемет](https://boostmlbb.ru/items/malefic-gun.html)
-6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Трепет
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Стойкость
-
--   ![](/images/mlbb/talents/132.webp)
-
-    Квантовый заряд
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20060.webp)
-
-Эгида
 
 ## Как играть за Москова
 
@@ -428,7 +318,7 @@ C
 
 Какой процент побед у Москова сейчас?
 
-49,18% в Мифической славе за последние 7 дней и 50,31% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+49,46% в Мифической славе за последние 7 дней и 50,31% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Москова?
 
@@ -436,11 +326,11 @@ C
 
 Стоит ли брать Москова в текущей мете?
 
-Тир C, 64-е место из 134 героев и 11-е среди стрелков. По взвешенной статистике турниров Москова берут или банят в 4,5% игр; в Мифической славе за 7 дней герой попадает в драфт 10,6% матчей (бан 0,1%) и выигрывает 49,2%.
+Тир C, 59-е место из 134 героев и 9-е среди стрелков. По взвешенной статистике турниров Москова берут или банят в 7,3% игр; в Мифической славе за 7 дней герой попадает в драфт 10,6% матчей (бан 0,1%) и выигрывает 49,5%.
 
 Какая сборка на Москова лучшая?
 
-Полная сборка: «Прочные сапоги», «Коса коррозии», «Меч охотника на демонов», «Золотой посох», «Губительный пулемет» и «Золотой метеор»; эмблема стрелка с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Коса коррозии», «Золотой посох» и «Меч охотника на демонов» выигрывают 56,86% матчей.
+Полная сборка: «Сапоги спешки», «Коса коррозии», «Золотой посох», «Меч охотника на демонов», «Губительный пулемет» и «Бессмертие»; эмблема бойца с талантами «Проворность», «Охотник за скидками» и «Квантовый заряд»; заклинание «Очищение». В рейтинге с ключевыми предметами «Коса коррозии», «Золотой посох» и «Меч охотника на демонов» выигрывают 56,86% матчей.
 
 Когда последний раз меняли Москова?
 

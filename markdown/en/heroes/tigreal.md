@@ -1,6 +1,6 @@
 ---
 title: "Tigreal MLBB guide: build, combos and counters | MLBB Boost"
-description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 43.50% win rate, tier D."
+description: "Tigreal in Mobile Legends: ranked build, skill combos, how to play and who counters Tigreal. Tank, 43.34% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/tigreal.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-43.5%
+43.3%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-0.8%
+0.9%
 
 Mythical Glory, 7 days
 
--   [**#118**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#121**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#24**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#34**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -59,9 +59,9 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.0%**![](/images/ranks/Epic.webp)Epic
+1.  **46.1%**![](/images/ranks/Epic.webp)Epic
 2.  **44.0%**![](/images/ranks/Legend.webp)Legend
-3.  **44.7%**![](/images/ranks/Mythic.webp)Mythic
+3.  **44.6%**![](/images/ranks/Mythic.webp)Mythic
 4.  **45.5%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.2%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -71,7 +71,7 @@ Mythical Glory, 7 days
 -   [![](/images/heroes/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)
 -   [![](/images/heroes/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)
 -   [![](/images/heroes/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)
--   [![](/images/heroes/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
+-   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### Patch changes[Full history](https://boostmlbb.ru/#patches)
 
@@ -310,7 +310,7 @@ Slightly increased the hero's ability to secure kills and Ultimate damage.
 
 ### Who counters Tigreal
 
-[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/kalea.webp)Kalea](https://boostmlbb.ru/en/heroes/kalea.html)
+[![](/images/heroes/art/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)[![](/images/heroes/art/franco.webp)Franco](https://boostmlbb.ru/en/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Zilong](https://boostmlbb.ru/en/heroes/zilong.html)[![](/images/heroes/art/alucard.webp)Alucard](https://boostmlbb.ru/en/heroes/alucard.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
 
 ### Who Tigreal counters
 
@@ -361,7 +361,7 @@ After that, Tigreal returned to Moniyan, returned to the Knights of Light, and b
 
 Who counters Tigreal in MLBB?
 
-Over the last 30 days the toughest opponents are Estes, Franco, Zilong, Alucard and Kalea.
+Over the last 30 days the toughest opponents are Estes, Franco, Zilong, Alucard and Lolita.
 
 How do you play Tigreal?
 
@@ -369,7 +369,7 @@ Level "Attack Wave" first and take the ultimate whenever it is available. Strong
 
 What is Tigreal’s win rate right now?
 
-43.50% at Mythical Glory over the last 7 days and 45.08% across all ranks over 30 days, as of 28 December 2026.
+43.34% at Mythical Glory over the last 7 days and 45.06% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Tigreal play?
 
@@ -377,7 +377,7 @@ Tank, played on roam.
 
 Is Tigreal strong in the current meta?
 
-Tier D, #118 of 134 heroes and #24 among tanks. In weighted tournament drafts Tigreal is picked or banned in 2.8% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 0.8%) and wins 43.5%.
+Tier D, #121 of 134 heroes and #24 among tanks. In weighted tournament drafts Tigreal is picked or banned in 3.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.6% of matches (banned in 0.9%) and wins 43.3%.
 
 What is the best build for Tigreal?
 

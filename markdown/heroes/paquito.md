@@ -1,6 +1,6 @@
 ---
 title: "Пакито MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 49,33% побед, тир B."
+description: "Пакито, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Пакито. Боец и убийца, 49,41% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/paquito.html
 language: ru
 ---
@@ -11,13 +11,13 @@ language: ru
 
 # Пакито
 
-B
+A
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/assassin.webp)Убийца![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/jungle.webp)Лес![](/images/mlbb/filters/gold.webp)Линия золотав турнирах
 
 Победы
 
-49,3%
+49,4%
 
 Выбор
 
@@ -25,12 +25,12 @@ B
 
 Баны
 
-2,3%
+2,4%
 
 Мифическая слава, 7 дней
 
--   [**№28**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№7**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№26**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№6**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№8**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№6**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -40,14 +40,14 @@ B
 
 ### Сборка на Пакито[Все сборки](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+1.  [![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+2.  [![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 3.  [![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-4.  [![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-5.  [![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+4.  [![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+5.  [![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+6.  [![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
-![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20020.webp)Возмездие
+![](/images/mlbb/emblems/20005.webp)Эмблема убийцы![](/images/mlbb/spells/20100.webp)Вспышка
 
 ### Характеристики
 
@@ -63,7 +63,7 @@ B
 
 1.  **50,0%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,6%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,8%**![](/images/ranks/Mythic.webp)Мифик
+3.  **49,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **50,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -81,93 +81,19 @@ B
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/suyou.webp)Су Ё](https://boostmlbb.ru/heroes/suyou.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Пакито
 
-Сборка 1стандартСборка 2вампиризмСборка 3взрывной урон, ловляСборка 4вампиризм
+### Опыт · стандарт
 
-### Лес · стандарт
+11 880 золота · патч 2.2.38a
 
-10 570 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+1.  [_1_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+2.  [_2_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
 3.  [_3_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-4.  [_4_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Опытный охотник
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20020.webp)
-
-Возмездие
-
-### Опыт · вампиризм
-
-11 210 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-4.  [_4_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-5.  [_5_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-6.  [_6_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20007.webp)
-
-Эмблема бойца
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Опыт · взрывной урон, ловля
-
-11 250 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Сапоги-скороходы](https://boostmlbb.ru/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-3.  [_3_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-4.  [_4_![](/images/mlbb/items/3007.webp)Клинок семи морей](https://boostmlbb.ru/items/blade-of-the-heptaseas.html)
-5.  [_5_![](/images/mlbb/items/2014.webp)Пронзающий небеса](https://boostmlbb.ru/items/sky-piercer.html)
+4.  [_4_![](/images/mlbb/items/3013.webp)Трезубец](https://boostmlbb.ru/items/sea-halberd.html)
+5.  [_5_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
 6.  [_6_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
 
 #### Эмблема и таланты
@@ -187,42 +113,6 @@ B
 -   ![](/images/mlbb/talents/631.webp)
 
     Смертельное воспламенение
-
-
-#### Заклинание
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
-### Опыт · вампиризм
-
-11 910 золота · из прошлого патча
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Прочные сапоги](https://boostmlbb.ru/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-3.  [_3_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
-4.  [_4_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3204.webp)Оракул](https://boostmlbb.ru/items/oracle.html)
-
-#### Эмблема и таланты
-
-![](/images/mlbb/emblems/20005.webp)
-
-Эмблема убийцы
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Разрыв
-
--   ![](/images/mlbb/talents/721.webp)
-
-    Кровавое пиршество
-
--   ![](/images/mlbb/talents/531.webp)
-
-    Убийственный пир
 
 
 #### Заклинание
@@ -457,19 +347,19 @@ B
 
 Какой процент побед у Пакито сейчас?
 
-49,33% в Мифической славе за последние 7 дней и 50,19% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+49,41% в Мифической славе за последние 7 дней и 50,21% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Пакито?
 
-Боец и убийца, играет на линии опыта или в лесу. В турнирах героя ставят ещё и на линии золота (35%) — доля от всех выходов героя за 60 дней.
+Боец и убийца, играет на линии опыта или в лесу. В турнирах героя ставят ещё и на линии золота (34%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Пакито в текущей мете?
 
-Тир B, 28-е место из 134 героев и 8-е среди бойцов. По взвешенной статистике турниров Пакито берут или банят в 30,9% игр; в Мифической славе за 7 дней герой попадает в драфт 15,3% матчей (бан 2,3%) и выигрывает 49,3%.
+Тир A, 26-е место из 134 героев и 8-е среди бойцов. По взвешенной статистике турниров Пакито берут или банят в 31,8% игр; в Мифической славе за 7 дней герой попадает в драфт 15,5% матчей (бан 2,4%) и выигрывает 49,4%.
 
 Какая сборка на Пакито лучшая?
 
-Полная сборка: «Сапоги-скороходы», «Удар охотника», «Злобный рык», «Пронзающий небеса», «Крылья королевы» и «Золотой метеор»; эмблема убийцы с талантами «Разрыв», «Опытный охотник» и «Смертельное воспламенение»; заклинание «Возмездие». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 55,81% матчей.
+Полная сборка: «Удар охотника», «Сапоги-скороходы», «Злобный рык», «Трезубец», «Золотой метеор» и «Клинок отчаяния»; эмблема убийцы с талантами «Разрыв», «Мастер-убийца» и «Смертельное воспламенение»; заклинание «Вспышка». В рейтинге с ключевыми предметами «Удар охотника», «Пронзающий небеса» и «Злобный рык» выигрывают 55,81% матчей.
 
 Когда последний раз меняли Пакито?
 

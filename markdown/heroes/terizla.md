@@ -1,6 +1,6 @@
 ---
 title: "Тэризла MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 45,78% побед, тир D."
+description: "Тэризла, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Тэризлу. Танк и боец, 46,40% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/terizla.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,8%
+46,4%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№107**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№33**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№109**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№34**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№21**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ D
 
 1.  **51,9%**![](/images/ranks/Epic.webp)Эпик
 2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,9%**![](/images/ranks/Mythic.webp)Мифик
-4.  **50,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **50,8%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Тэризлу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -303,7 +303,7 @@ D
 
 ### Кого контрит Тэризла
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
 ### С кем Тэризла выигрывает чаще
 
@@ -390,7 +390,7 @@ D
 
 Какой процент побед у Тэризлы сейчас?
 
-45,78% в Мифической славе за последние 7 дней и 50,92% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+46,40% в Мифической славе за последние 7 дней и 50,93% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Тэризлы?
 
@@ -398,7 +398,7 @@ D
 
 Стоит ли брать Тэризлу в текущей мете?
 
-Тир D, 107-е место из 134 героев и 21-е среди танков. По взвешенной статистике турниров Тэризлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,3% матчей (бан 0,0%) и выигрывает 45,8%.
+Тир D, 109-е место из 134 героев и 21-е среди танков. По взвешенной статистике турниров Тэризлу берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,4% матчей (бан 0,0%) и выигрывает 46,4%.
 
 Какая сборка на Тэризлу лучшая?
 

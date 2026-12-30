@@ -1,6 +1,6 @@
 ---
 title: "Нолан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 46,83% побед, тир C."
+description: "Нолан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Нолана. Убийца, 46,71% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/nolan.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-46,8%
+46,7%
 
 Выбор
 
@@ -25,13 +25,13 @@ C
 
 Баны
 
-12,4%
+12,3%
 
 Мифическая слава, 7 дней
 
--   [**№46**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№10**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№10**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№50**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№12**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№11**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,10 +61,10 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **47,4%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,3%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,5%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **50,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **47,2%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,0%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **50,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Нолана[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)[![](/images/heroes/art/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
 ## Сборка на Нолана
 
@@ -460,7 +460,7 @@ C
 
 Какой процент побед у Нолана сейчас?
 
-46,83% в Мифической славе за последние 7 дней и 48,81% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+46,71% в Мифической славе за последние 7 дней и 48,70% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Нолана?
 
@@ -468,7 +468,7 @@ C
 
 Стоит ли брать Нолана в текущей мете?
 
-Тир C, 46-е место из 134 героев и 10-е среди убийц. По взвешенной статистике турниров Нолана берут или банят в 8,4% игр; в Мифической славе за 7 дней герой попадает в драфт 24,7% матчей (бан 12,4%) и выигрывает 46,8%.
+Тир C, 50-е место из 134 героев и 11-е среди убийц. По взвешенной статистике турниров Нолана берут или банят в 7,9% игр; в Мифической славе за 7 дней герой попадает в драфт 24,4% матчей (бан 12,3%) и выигрывает 46,7%.
 
 Какая сборка на Нолана лучшая?
 

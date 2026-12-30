@@ -1,6 +1,6 @@
 ---
 title: "Terizla MLBB guide: build, combos and counters | MLBB Boost"
-description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 45.78% win rate, tier D."
+description: "Terizla in Mobile Legends: ranked build, skill combos, how to play and who counters Terizla. Tank and fighter, 46.40% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/terizla.html
 language: en
 ---
@@ -17,7 +17,7 @@ D
 
 Win rate
 
-45.8%
+46.4%
 
 Pick rate
 
@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#107**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#33**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#109**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#34**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#21**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -62,8 +62,8 @@ Mythical Glory, 7 days
 
 1.  **51.9%**![](/images/ranks/Epic.webp)Epic
 2.  **51.0%**![](/images/ranks/Legend.webp)Legend
-3.  **50.9%**![](/images/ranks/Mythic.webp)Mythic
-4.  **50.9%**![](/images/ranks/Mythical_Honor.webp)Honor
+3.  **50.8%**![](/images/ranks/Mythic.webp)Mythic
+4.  **50.8%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.0%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Terizla[All counters](https://boostmlbb.ru/#draft)
@@ -303,7 +303,7 @@ We've removed Terizla's Mana system, making his skills free to cast. This aims t
 
 ### Who Terizla counters
 
-[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)
+[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
 ### Best teammates for Terizla
 
@@ -390,7 +390,7 @@ Level "Execution Strike" first and take the ultimate whenever it is available. S
 
 What is Terizla’s win rate right now?
 
-45.78% at Mythical Glory over the last 7 days and 50.92% across all ranks over 30 days, as of 28 December 2026.
+46.40% at Mythical Glory over the last 7 days and 50.93% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Terizla play?
 
@@ -398,7 +398,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Terizla strong in the current meta?
 
-Tier D, #107 of 134 heroes and #21 among tanks. In weighted tournament drafts Terizla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.3% of matches (banned in 0.0%) and wins 45.8%.
+Tier D, #109 of 134 heroes and #21 among tanks. In weighted tournament drafts Terizla is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.4% of matches (banned in 0.0%) and wins 46.4%.
 
 What is the best build for Terizla?
 

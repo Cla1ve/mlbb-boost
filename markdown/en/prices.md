@@ -79,9 +79,9 @@ In party 185 ₽/⭐
 
 Standard165 ₽/win
 
-Role195 ₽/win
+Role190 ₽/win
 
-On hero215 ₽/win
+On hero210 ₽/win
 
 In party365 ₽/win
 
@@ -95,7 +95,7 @@ Standard 120 ₽/⭐
 
 Role 140 ₽/⭐
 
-On hero 155 ₽/⭐
+On hero 150 ₽/⭐
 
 In party 260 ₽/⭐
 
@@ -105,13 +105,13 @@ In party 260 ₽/⭐
 
 ### Mythic Honor
 
-Standard 135 ₽/⭐
+Standard 130 ₽/⭐
 
 Role 145 ₽/⭐
 
 On hero 160 ₽/⭐
 
-In party 290 ₽/⭐
+In party 285 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=honor&fs=25)
 
@@ -119,13 +119,13 @@ In party 290 ₽/⭐
 
 ### Mythic Glory
 
-Standard 155 ₽/⭐
+Standard 150 ₽/⭐
 
 Role 165 ₽/⭐
 
 On hero 195 ₽/⭐
 
-In party 345 ₽/⭐
+In party 340 ₽/⭐
 
 [Calculate order](https://boostmlbb.ru/en/order.html?type=standard&from=glory&fs=50)
 
@@ -133,11 +133,11 @@ In party 345 ₽/⭐
 
 ### Mythic Immortal
 
-Standard 175 ₽/⭐
+Standard 170 ₽/⭐
 
 Role 185 ₽/⭐
 
-On hero 225 ₽/⭐
+On hero 220 ₽/⭐
 
 In party 395 ₽/⭐
 

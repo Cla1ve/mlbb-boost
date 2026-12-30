@@ -1,6 +1,6 @@
 ---
 title: "Chip MLBB guide: build, combos and counters | MLBB Boost"
-description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 58.24% win rate, tier C."
+description: "Chip in Mobile Legends: ranked build, skill combos, how to play and who counters Chip. Tank and support, 57.61% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/chip.html
 language: en
 ---
@@ -17,21 +17,21 @@ C
 
 Win rate
 
-58.2%
+57.6%
 
 Pick rate
 
-0.2%
+0.1%
 
 Ban rate
 
-2.5%
+2.1%
 
 Mythical Glory, 7 days
 
--   [**#67**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#69**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#20**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#21**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -61,15 +61,15 @@ Mythical Glory, 7 days
 ### Win rate by rank, 30 days
 
 1.  **46.8%**![](/images/ranks/Epic.webp)Epic
-2.  **47.6%**![](/images/ranks/Legend.webp)Legend
+2.  **47.5%**![](/images/ranks/Legend.webp)Legend
 3.  **48.0%**![](/images/ranks/Mythic.webp)Mythic
 4.  **48.4%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **48.6%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **48.7%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Chip[All counters](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
 -   [![](/images/heroes/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)
 -   [![](/images/heroes/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)
 -   [![](/images/heroes/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
@@ -299,7 +299,7 @@ Increased the hero's survivability to adapt to the Roaming hero attribute adjust
 
 ### Who counters Chip
 
-[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
+[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)[![](/images/heroes/art/helcurt.webp)Helcurt](https://boostmlbb.ru/en/heroes/helcurt.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/floryn.webp)Floryn](https://boostmlbb.ru/en/heroes/floryn.html)
 
 ### Who Chip counters
 
@@ -374,7 +374,7 @@ Although it will only reply that it's off duty.
 
 Who counters Chip in MLBB?
 
-Over the last 30 days the toughest opponents are Selena, Lolita, Helcurt, Valentina and Floryn.
+Over the last 30 days the toughest opponents are Lolita, Selena, Helcurt, Valentina and Floryn.
 
 How do you play Chip?
 
@@ -382,7 +382,7 @@ Level "Shortcut" first and take the ultimate whenever it is available. Even thro
 
 What is Chip’s win rate right now?
 
-58.24% at Mythical Glory over the last 7 days and 47.98% across all ranks over 30 days, as of 28 December 2026.
+57.61% at Mythical Glory over the last 7 days and 47.97% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Chip play?
 
@@ -390,7 +390,7 @@ Tank and support, played on roam.
 
 Is Chip strong in the current meta?
 
-Tier C, #67 of 134 heroes and #14 among tanks. In weighted tournament drafts Chip is picked or banned in 3.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 2.5%) and wins 58.2%.
+Tier C, #69 of 134 heroes and #14 among tanks. In weighted tournament drafts Chip is picked or banned in 2.9% of them; at Mythical Glory over 7 days the hero is in the draft of 3.7% of matches (banned in 2.1%) and wins 57.6%.
 
 What is the best build for Chip?
 

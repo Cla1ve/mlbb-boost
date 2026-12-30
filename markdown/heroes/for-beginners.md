@@ -9,7 +9,7 @@ language: ru
 
 # Лучшие герои для новичков в MLBB
 
-31 герой · Обновлено 28 декабря
+31 герой · Обновлено 30 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
@@ -31,7 +31,7 @@ S
 
 Победы, Легенда
 
-58,8%
+58,6%
 
 Сложность
 
@@ -131,7 +131,7 @@ B
 
 ### [Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
-A
+B
 
 Победы, Эпик
 
@@ -185,16 +185,16 @@ A
 
 ### ![](/images/mlbb/filters/tank.webp)Простые танки
 
-1.  [![](/images/heroes/minotaur.webp)Минотавр55,4%](https://boostmlbb.ru/heroes/minotaur.html)
+1.  [![](/images/heroes/minotaur.webp)Минотавр55,5%](https://boostmlbb.ru/heroes/minotaur.html)
 2.  [![](/images/heroes/masha.webp)Маша54,8%](https://boostmlbb.ru/heroes/masha.html)
-3.  [![](/images/heroes/carmilla.webp)Кармилла53,9%](https://boostmlbb.ru/heroes/carmilla.html)
+3.  [![](/images/heroes/carmilla.webp)Кармилла54,0%](https://boostmlbb.ru/heroes/carmilla.html)
 4.  [![](/images/heroes/belerick.webp)Белерик52,9%](https://boostmlbb.ru/heroes/belerick.html)
 
 ### ![](/images/mlbb/filters/fighter.webp)Простые бойцы
 
 1.  [![](/images/heroes/masha.webp)Маша54,8%](https://boostmlbb.ru/heroes/masha.html)
 2.  [![](/images/heroes/minsitthar.webp)Минситтар53,9%](https://boostmlbb.ru/heroes/minsitthar.html)
-3.  [![](/images/heroes/aulus.webp)Аулус52,8%](https://boostmlbb.ru/heroes/aulus.html)
+3.  [![](/images/heroes/aulus.webp)Аулус52,7%](https://boostmlbb.ru/heroes/aulus.html)
 4.  [![](/images/heroes/lukas.webp)Лукас52,4%](https://boostmlbb.ru/heroes/lukas.html)
 
 ### ![](/images/mlbb/filters/assassin.webp)Простые убийцы
@@ -218,10 +218,10 @@ A
 
 ### ![](/images/mlbb/filters/support.webp)Простые герои поддержки
 
-1.  [![](/images/heroes/marcel.webp)Марсель58,6%](https://boostmlbb.ru/heroes/marcel.html)
+1.  [![](/images/heroes/marcel.webp)Марсель58,5%](https://boostmlbb.ru/heroes/marcel.html)
 2.  [![](/images/heroes/floryn.webp)Флорин56,4%](https://boostmlbb.ru/heroes/floryn.html)
-3.  [![](/images/heroes/minotaur.webp)Минотавр55,4%](https://boostmlbb.ru/heroes/minotaur.html)
-4.  [![](/images/heroes/diggie.webp)Дигги54,8%](https://boostmlbb.ru/heroes/diggie.html)
+3.  [![](/images/heroes/minotaur.webp)Минотавр55,5%](https://boostmlbb.ru/heroes/minotaur.html)
+4.  [![](/images/heroes/diggie.webp)Дигги54,7%](https://boostmlbb.ru/heroes/diggie.html)
 
 ## Простые и сильные герои
 
@@ -247,7 +247,7 @@ A
 
 58,5%
 
-58,8%
+58,6%
 
 0,3%
 
@@ -283,7 +283,7 @@ A
 
 54,8%
 
-54,9%
+54,8%
 
 0,3%
 
@@ -295,7 +295,7 @@ A
 
 53,2%
 
-56,4%
+56,3%
 
 0,2%
 
@@ -319,7 +319,7 @@ A
 
 54,8%
 
-53,1%
+53,2%
 
 1,3%
 
@@ -331,7 +331,7 @@ A
 
 54,3%
 
-53,4%
+53,5%
 
 0,6%
 
@@ -355,7 +355,7 @@ A
 
 54,1%
 
-51,8%
+51,7%
 
 1,6%
 
@@ -395,6 +395,18 @@ A
 
 0,7%
 
+[![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
+
+боец
+
+30
+
+52,9%
+
+51,8%
+
+0,9%
+
 [![](/images/heroes/hanabi.webp)Ханаби](https://boostmlbb.ru/heroes/hanabi.html)
 
 стрелок
@@ -407,25 +419,13 @@ A
 
 2,4%
 
-[![](/images/heroes/silvanna.webp)Сильвана](https://boostmlbb.ru/heroes/silvanna.html)
-
-боец
-
-30
-
-52,8%
-
-51,7%
-
-1,0%
-
 [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
 поддержка
 
 30
 
-52,3%
+52,4%
 
 51,7%
 
@@ -463,7 +463,7 @@ A
 
 52,6%
 
-50,9%
+51,0%
 
 1,5%
 
@@ -499,7 +499,7 @@ A
 
 50,7%
 
-50,5%
+50,4%
 
 0,2%
 
@@ -509,9 +509,9 @@ A
 
 10
 
-51,5%
+51,6%
 
-49,5%
+49,4%
 
 0,6%
 
@@ -535,7 +535,7 @@ A
 
 50,0%
 
-50,3%
+50,4%
 
 1,3%
 

@@ -53,8 +53,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/clint.webp)Clint52.2%](https://boostmlbb.ru/en/heroes/clint.html#build)
 -   [![](/images/heroes/saber.webp)Saber59.7%](https://boostmlbb.ru/en/heroes/saber.html#build)
 -   [![](/images/heroes/chou.webp)Chou50.6%](https://boostmlbb.ru/en/heroes/chou.html#build)
--   [![](/images/heroes/lancelot.webp)Lancelot51.0%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 -   [![](/images/heroes/yi-sun-shin.webp)Yi Sun-shin56.5%](https://boostmlbb.ru/en/heroes/yi-sun-shin.html#build)
+-   [![](/images/heroes/lancelot.webp)Lancelot51.0%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
 -   [![](/images/heroes/ruby.webp)Ruby61.1%](https://boostmlbb.ru/en/heroes/ruby.html#build)
 -   [![](/images/heroes/ling.webp)Ling58.9%](https://boostmlbb.ru/en/heroes/ling.html#build)
 -   [![](/images/heroes/leomord.webp)Leomord56.0%](https://boostmlbb.ru/en/heroes/leomord.html#build)
@@ -87,4 +87,4 @@ What does Endless Battle give?
 
 Which heroes build Endless Battle?
 
-It is in the popular ranked builds of 13 heroes, among them Freya, Clint, Saber, Chou, Lancelot and Yi Sun-shin.
+It is in the popular ranked builds of 13 heroes, among them Freya, Clint, Saber, Chou, Yi Sun-shin and Lancelot.

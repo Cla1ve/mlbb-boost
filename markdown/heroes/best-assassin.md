@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие убийцы MLBB
 
-29 героев · Обновлено 28 декабря
+29 героев · Обновлено 30 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди убийц сейчас лидируют Хирара, Фанни и Селена. Хирара: 46,9% побед и бан в 72,1% матчей Мифической славы за 7 дней. В списке 29 героев, из них 5 в тире S или A.
+Среди убийц сейчас лидируют Хирара, Фанни и Селена. Хирара: 47,1% побед и бан в 73,5% матчей Мифической славы за 7 дней. В списке 29 героев, из них 6 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,7 +27,7 @@ S
 
 Победы
 
-46,9%
+47,1%
 
 Выбор
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-72,1%
+73,5%
 
 [
 
@@ -81,15 +81,15 @@ A
 
 Победы
 
-51,5%
+50,4%
 
 Выбор
 
-1,0%
+0,9%
 
 Баны
 
-6,1%
+5,5%
 
 [
 
@@ -135,7 +135,7 @@ A
 
 Победы
 
-52,3%
+52,0%
 
 Выбор
 
@@ -143,7 +143,7 @@ A
 
 Баны
 
-2,1%
+1,9%
 
 [
 
@@ -203,13 +203,13 @@ A
 
 S
 
-46,9%
+47,1%
 
 1,4%
 
-72,1%
+73,5%
 
-85,6%
+85,8%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 A
 
-51,5%
+50,4%
 
-1,0%
+0,9%
 
-6,1%
+5,5%
 
-52,0%
+53,4%
 
 3
 
@@ -231,13 +231,13 @@ A
 
 A
 
-52,3%
+52,0%
 
 1,4%
 
-2,1%
+1,9%
 
-43,4%
+44,0%
 
 4
 
@@ -245,13 +245,13 @@ A
 
 A
 
-49,0%
+49,1%
 
 1,3%
 
-2,0%
+2,1%
 
-43,0%
+42,5%
 
 5
 
@@ -259,27 +259,27 @@ A
 
 A
 
-49,8%
+49,6%
 
 2,2%
 
-4,0%
+4,2%
 
-28,5%
+27,5%
 
 6
 
 [![](/images/heroes/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)
 
-B
+A
 
-49,3%
+49,4%
 
 1,3%
 
-2,3%
+2,4%
 
-30,9%
+31,8%
 
 7
 
@@ -287,69 +287,69 @@ B
 
 B
 
-48,0%
+47,9%
 
 0,5%
 
-2,3%
+2,2%
 
-24,0%
+23,3%
 
 8
-
-[![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
-
-B
-
-48,5%
-
-0,3%
-
-0,1%
-
-22,2%
-
-9
 
 [![](/images/heroes/lesley.webp)Лесли](https://boostmlbb.ru/heroes/lesley.html)
 
 B
 
-48,1%
+48,0%
 
-1,3%
+1,4%
 
-4,3%
+4,4%
 
-16,6%
+16,9%
+
+9
+
+[![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
+
+B
+
+48,4%
+
+0,3%
+
+0,1%
+
+21,6%
 
 10
-
-[![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
-
-C
-
-46,8%
-
-1,2%
-
-12,4%
-
-8,4%
-
-11
 
 [![](/images/heroes/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)
 
 C
 
-57,0%
+57,2%
 
 1,0%
 
-17,8%
+18,6%
 
 0,3%
+
+11
+
+[![](/images/heroes/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)
+
+C
+
+46,7%
+
+1,2%
+
+12,3%
+
+7,9%
 
 12
 
@@ -363,35 +363,35 @@ C
 
 1,2%
 
-8,3%
+7,8%
 
 13
-
-[![](/images/heroes/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
-
-C
-
-44,5%
-
-0,7%
-
-1,4%
-
-10,1%
-
-14
 
 [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
 
 C
 
-50,7%
+50,6%
 
 1,7%
 
-2,1%
+2,0%
 
-2,8%
+2,6%
+
+14
+
+[![](/images/heroes/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
+
+C
+
+44,3%
+
+0,8%
+
+1,3%
+
+9,5%
 
 15
 
@@ -399,13 +399,13 @@ C
 
 D
 
-51,8%
+51,6%
 
 0,7%
 
 0,6%
 
-3,5%
+3,3%
 
 16
 
@@ -413,13 +413,13 @@ D
 
 D
 
-49,7%
+49,8%
 
 1,0%
 
-0,7%
+0,8%
 
-2,1%
+1,9%
 
 17
 
@@ -427,7 +427,7 @@ D
 
 D
 
-52,2%
+52,3%
 
 1,4%
 
@@ -441,7 +441,7 @@ D
 
 D
 
-49,0%
+48,8%
 
 0,9%
 
@@ -455,39 +455,39 @@ D
 
 D
 
-50,8%
+50,9%
 
 0,6%
 
 1,2%
 
-0,7%
+0,6%
 
 20
-
-[![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
-
-D
-
-53,1%
-
-0,5%
-
-0,4%
-
-—
-
-21
 
 [![](/images/heroes/karina.webp)Карина](https://boostmlbb.ru/heroes/karina.html)
 
 D
 
-45,6%
+45,8%
 
 0,6%
 
-5,3%
+5,5%
+
+—
+
+21
+
+[![](/images/heroes/aamon.webp)Эймон](https://boostmlbb.ru/heroes/aamon.html)
+
+D
+
+52,7%
+
+0,5%
+
+0,4%
 
 —
 
@@ -497,7 +497,7 @@ D
 
 D
 
-48,6%
+48,2%
 
 0,4%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-49,2%
+49,6%
 
 0,3%
 
@@ -525,7 +525,7 @@ D
 
 D
 
-54,6%
+54,2%
 
 0,2%
 
@@ -539,7 +539,7 @@ D
 
 D
 
-48,2%
+47,7%
 
 0,3%
 
@@ -553,13 +553,13 @@ D
 
 D
 
-45,2%
+45,4%
 
 0,4%
 
 0,1%
 
-1,2%
+1,1%
 
 27
 
@@ -567,7 +567,7 @@ D
 
 D
 
-44,6%
+44,9%
 
 0,3%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-43,7%
+43,6%
 
 0,3%
 
@@ -595,7 +595,7 @@ D
 
 D
 
-40,8%
+41,3%
 
 0,3%
 
@@ -622,7 +622,7 @@ D
 2.  [![](/images/heroes/benedetta.webp)Бенедетта51,9%](https://boostmlbb.ru/heroes/benedetta.html)
 3.  [![](/images/heroes/natalia.webp)Наталья51,5%](https://boostmlbb.ru/heroes/natalia.html)
 4.  [![](/images/heroes/saber.webp)Сабер51,1%](https://boostmlbb.ru/heroes/saber.html)
-5.  [![](/images/heroes/kadita.webp)Кадита51,0%](https://boostmlbb.ru/heroes/kadita.html)
+5.  [![](/images/heroes/kadita.webp)Кадита51,1%](https://boostmlbb.ru/heroes/kadita.html)
 6.  [![](/images/heroes/joy.webp)Джой50,9%](https://boostmlbb.ru/heroes/joy.html)
 
 ## Кто обыгрывает убийц
@@ -640,7 +640,7 @@ D
 
 Кто лучший убийца в MLBB сейчас?
 
-Хирара: тир S, 46,9% побед, бан в 72,1% матчей Мифической славы за 7 дней. Следом идут Фанни и Селена. Данные на 28 декабря 2026 года.
+Хирара: тир S, 47,1% побед, бан в 73,5% матчей Мифической славы за 7 дней. Следом идут Фанни и Селена. Данные на 30 декабря 2026 года.
 
 Что выбрать новичку среди убийц?
 
@@ -648,11 +648,11 @@ D
 
 Каких убийц чаще всего банят?
 
-Хирара (72,1%), Сабер (17,8%) и Нолан (12,4%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Хирара (73,5%), Сабер (18,6%) и Нолан (12,3%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько убийц в Mobile Legends?
 
-29 из 134 героев на 28 декабря 2026 года. В списке все герои роли «Убийца».
+29 из 134 героев на 30 декабря 2026 года. В списке все герои роли «Убийца».
 
 Какие предметы чаще всего собирают на убийцах?
 

@@ -1,6 +1,6 @@
 ---
 title: "Чичи MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 46,42% побед, тир D."
+description: "Чичи, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чичи. Боец, 46,58% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/cici.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-46,4%
+46,6%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№75**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№21**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№77**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№22**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -60,8 +60,8 @@ D
 ### Победы по рангам, 30 дней
 
 1.  **48,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **48,2%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,0%**![](/images/ranks/Mythic.webp)Мифик
+2.  **48,1%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,9%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,8%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -79,7 +79,7 @@ D
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Чичи
 
@@ -500,15 +500,15 @@ D
 
 Какой процент побед у Чичи сейчас?
 
-46,42% в Мифической славе за последние 7 дней и 48,45% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+46,58% в Мифической славе за последние 7 дней и 48,43% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Чичи?
 
-Боец, играет на линии опыта. В турнирах героя ставят ещё и на линии золота (57%) — доля от всех выходов героя за 60 дней.
+Боец, играет на линии опыта. В турнирах героя ставят ещё и на линии золота (56%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Чичи в текущей мете?
 
-Тир D, 75-е место из 134 героев и 21-е среди бойцов. По взвешенной статистике турниров Чичи берут или банят в 3,9% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,1%) и выигрывает 46,4%.
+Тир D, 77-е место из 134 героев и 22-е среди бойцов. По взвешенной статистике турниров Чичи берут или банят в 3,6% игр; в Мифической славе за 7 дней герой попадает в драфт 3,1% матчей (бан 0,1%) и выигрывает 46,6%.
 
 Какая сборка на Чичи лучшая?
 

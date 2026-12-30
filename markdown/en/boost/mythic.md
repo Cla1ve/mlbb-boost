@@ -27,13 +27,13 @@ Immortal 100⭐
 
 34 of 50⭐ · 21W 4L
 
-Total**7,750 ₽**
+Total**7,500 ₽**
 
 **2,289**orders completed
 
 **about 6 h**median Mythic order
 
-**1,474**reviews on Telegram
+**1,478**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -57,9 +57,9 @@ Party
 
 165 ₽
 
-195 ₽
+190 ₽
 
-215 ₽
+210 ₽
 
 365 ₽
 
@@ -69,37 +69,37 @@ Party
 
 140 ₽
 
-155 ₽
+150 ₽
 
 260 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
-135 ₽
+130 ₽
 
 145 ₽
 
 160 ₽
 
-290 ₽
+285 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
-155 ₽
+150 ₽
 
 165 ₽
 
 195 ₽
 
-345 ₽
+340 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Immortal
 
-175 ₽
+170 ₽
 
 185 ₽
 
-225 ₽
+220 ₽
 
 395 ₽
 
@@ -109,7 +109,7 @@ Party
 
 Account boost prices; time is the median of completed orders on that stretch.
 
-[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Legend V → Mythic25 stars · Check duration**from 2,375 ₽**](https://boostmlbb.ru/en/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Mythic 10⭐ → Honor 25⭐15 stars · Check duration**from 1,800 ₽**](https://boostmlbb.ru/en/order.html?type=standard&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Honor 25⭐ → Glory 50⭐25 stars · Check duration**from 3,375 ₽**](https://boostmlbb.ru/en/order.html?type=standard&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Glory 50⭐ → Immortal 100⭐50 stars · Check duration**from 7,750 ₽**](https://boostmlbb.ru/en/order.html?type=standard&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Immortal 100⭐ → Immortal 150⭐50 stars · Check duration**from 8,750 ₽**](https://boostmlbb.ru/en/order.html?type=standard&from=immortal&fs=100&to=immortal&ts=150)
+[![](/images/ranks/Legend.webp)![](/images/ranks/Mythic.webp)Legend V → Mythic25 stars · Check duration**from 2,375 ₽**](https://boostmlbb.ru/en/order.html?type=standard&from=legend-5&fs=1&to=mythic&ts=0)[![](/images/ranks/Mythic.webp)![](/images/ranks/Mythical_Honor.webp)Mythic 10⭐ → Honor 25⭐15 stars · Check duration**from 1,800 ₽**](https://boostmlbb.ru/en/order.html?type=standard&from=mythic&fs=10&to=honor&ts=25)[![](/images/ranks/Mythical_Honor.webp)![](/images/ranks/Mythical_Glory.webp)Honor 25⭐ → Glory 50⭐25 stars · Check duration**from 3,250 ₽**](https://boostmlbb.ru/en/order.html?type=standard&from=honor&fs=25&to=glory&ts=50)[![](/images/ranks/Mythical_Glory.webp)![](/images/ranks/Mythical_Immortal.webp)Glory 50⭐ → Immortal 100⭐50 stars · Check duration**from 7,500 ₽**](https://boostmlbb.ru/en/order.html?type=standard&from=glory&fs=50&to=immortal&ts=100)[![](/images/ranks/Mythical_Immortal.webp)![](/images/ranks/Mythical_Immortal.webp)Immortal 100⭐ → Immortal 150⭐50 stars · Check duration**from 8,500 ₽**](https://boostmlbb.ru/en/order.html?type=standard&from=immortal&fs=100&to=immortal&ts=150)
 
 ## Which format to choose
 
@@ -140,11 +140,11 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-М
+L
 
 Booster
 
-Мутант990
+Loid
 
 Verified booster
 
@@ -152,19 +152,49 @@ Verified booster
 
 Client rating
 
-Role
+Standard
 
-Start![](/images/ranks/Mythic.webp)Мифик, 4⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 19⭐
 
-Target![](/images/ranks/Mythic.webp)Мифик, 12⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
 
-буст отличный, бустер учёл все пожелания и выполнил их на высшем уровне. спасибо ему большое
+бог и начальник
 
-Time1ч 48м после оплаты
+Time2ч 55м после оплаты
 
 29 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2526)
+[Open review](https://t.me/Cla1ve_boost/2530)
+
+F
+
+Booster
+
+Frrreak
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+On a hero
+
+Start![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 100⭐
+
+Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 110⭐
+
+Все четко, благодарен
+
+HeroСан
+
+Time12ч 13м после оплаты
+
+[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
+
+29 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2529)
 
 Я
 
@@ -192,36 +222,6 @@ Time9ч 26м после оплаты
 
 [Open review](https://t.me/Cla1ve_boost/2524)
 
-E
-
-Booster
-
-Entropy
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 67⭐
-
-Target![](/images/ranks/Mythical_Immortal.webp)Мифический бессмертный, 100⭐
-
-Благодарю за работу, все круто
-
-HeroСан
-
-Time1д 8ч 10м после оплаты
-
-[Calculate · Sun](https://boostmlbb.ru/en/order.html?type=hero&hero=sun&hn=Sun)
-
-28 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2521)
-
 ## Price your route
 
 Your rank now, the goal and the format — the total appears at once.
@@ -232,7 +232,7 @@ Your rank now, the goal and the format — the total appears at once.
 
 How much is a boost from Mythical Glory to Immortal?
 
-That is 50 Glory stars: 7,750 ₽ for an account boost, 9,750 ₽ on a hero and 17,250 ₽ in a party at the base rate. The calculator shows the total with your discount.
+That is 50 Glory stars: 7,500 ₽ for an account boost, 9,750 ₽ on a hero and 17,000 ₽ in a party at the base rate. The calculator shows the total with your discount.
 
 How long does a Mythic boost take?
 

@@ -1,6 +1,6 @@
 ---
 title: "Хелкарт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хелкарт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хелкарта. Убийца, 48,21% побед, тир D."
+description: "Хелкарт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хелкарта. Убийца, 47,74% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/helcurt.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-48,2%
+47,7%
 
 Выбор
 
@@ -61,10 +61,10 @@ D
 
 ### Победы по рангам, 30 дней
 
-1.  **47,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **46,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **48,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+1.  **47,3%**![](/images/ranks/Epic.webp)Эпик
+2.  **46,8%**![](/images/ranks/Legend.webp)Легенда
+3.  **48,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **47,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **46,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хелкарта[Все контрпики](https://boostmlbb.ru/#draft)
@@ -84,7 +84,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)
 
 ## Сборка на Хелкарта
 
@@ -425,7 +425,7 @@ D
 
 Какой процент побед у Хелкарта сейчас?
 
-48,21% в Мифической славе за последние 7 дней и 47,18% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+47,74% в Мифической славе за последние 7 дней и 47,16% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Хелкарта?
 
@@ -433,7 +433,7 @@ D
 
 Стоит ли брать Хелкарта в текущей мете?
 
-Тир D, 106-е место из 134 героев и 25-е среди убийц. По взвешенной статистике турниров Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,6%) и выигрывает 48,2%.
+Тир D, 106-е место из 134 героев и 25-е среди убийц. По взвешенной статистике турниров Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,6%) и выигрывает 47,7%.
 
 Какая сборка на Хелкарта лучшая?
 

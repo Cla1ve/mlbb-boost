@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие танки MLBB
 
-25 героев · Обновлено 28 декабря
+25 героев · Обновлено 30 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди танков сейчас лидируют Белерик, Уранус и Кармилла. Белерик: 46,1% побед и бан в 32,7% матчей Мифической славы за 7 дней. В списке 25 героев, из них 8 в тире S или A.
+Среди танков сейчас лидируют Белерик, Уранус и Кармилла. Белерик: 46,2% побед и бан в 34,1% матчей Мифической славы за 7 дней. В списке 25 героев, из них 7 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,7 +27,7 @@ S
 
 Победы
 
-46,1%
+46,2%
 
 Выбор
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-32,7%
+34,1%
 
 [
 
@@ -81,7 +81,7 @@ S
 
 Победы
 
-52,2%
+51,9%
 
 Выбор
 
@@ -89,7 +89,7 @@ S
 
 Баны
 
-0,7%
+0,6%
 
 [
 
@@ -135,7 +135,7 @@ S
 
 Победы
 
-48,1%
+48,0%
 
 Выбор
 
@@ -143,7 +143,7 @@ S
 
 Баны
 
-41,4%
+41,5%
 
 [
 
@@ -203,13 +203,13 @@ S
 
 S
 
-46,1%
+46,2%
 
 1,5%
 
-32,7%
+34,1%
 
-66,5%
+65,8%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 S
 
-52,2%
+51,9%
 
 0,6%
 
-0,7%
+0,6%
 
-78,7%
+79,9%
 
 3
 
@@ -231,13 +231,13 @@ S
 
 S
 
-48,1%
+48,0%
 
 1,5%
 
-41,4%
+41,5%
 
-60,4%
+60,1%
 
 4
 
@@ -245,13 +245,13 @@ S
 
 S
 
-51,7%
+50,9%
 
-0,8%
+0,7%
 
-5,7%
+5,4%
 
-69,9%
+70,3%
 
 5
 
@@ -259,13 +259,13 @@ S
 
 A
 
-47,7%
+47,5%
 
 1,0%
 
 2,0%
 
-56,0%
+56,6%
 
 6
 
@@ -273,13 +273,13 @@ A
 
 A
 
-50,1%
+50,3%
 
 0,5%
 
 0,5%
 
-46,3%
+46,1%
 
 7
 
@@ -287,11 +287,11 @@ A
 
 A
 
-49,4%
+49,8%
 
 1,1%
 
-3,5%
+3,6%
 
 33,1%
 
@@ -299,15 +299,15 @@ A
 
 [![](/images/heroes/minotaur.webp)Минотавр](https://boostmlbb.ru/heroes/minotaur.html)
 
-A
+B
 
-54,5%
+54,7%
 
 1,6%
 
-24,9%
+24,5%
 
-20,6%
+21,3%
 
 9
 
@@ -315,13 +315,13 @@ A
 
 B
 
-49,7%
+50,1%
 
 0,4%
 
-9,7%
+9,2%
 
-13,6%
+12,7%
 
 10
 
@@ -329,13 +329,13 @@ B
 
 C
 
-54,6%
+54,8%
 
 1,4%
 
-18,3%
+18,5%
 
-3,9%
+3,6%
 
 11
 
@@ -343,13 +343,13 @@ C
 
 C
 
-54,4%
+54,5%
 
-1,2%
+1,1%
 
-3,5%
+3,3%
 
-7,4%
+7,6%
 
 12
 
@@ -357,13 +357,13 @@ C
 
 C
 
-46,4%
+46,5%
 
 0,1%
 
-0,1%
+0,0%
 
-15,1%
+14,2%
 
 13
 
@@ -371,13 +371,13 @@ C
 
 C
 
-49,3%
+49,0%
 
 0,6%
 
-5,3%
+5,7%
 
-10,5%
+9,9%
 
 14
 
@@ -385,13 +385,13 @@ C
 
 C
 
-58,2%
+57,6%
 
-0,2%
+0,1%
 
-2,5%
+2,1%
 
-3,1%
+2,9%
 
 15
 
@@ -405,7 +405,7 @@ D
 
 0,1%
 
-5,3%
+5,0%
 
 16
 
@@ -413,13 +413,13 @@ D
 
 D
 
-49,9%
+50,3%
 
 0,2%
 
 0,1%
 
-5,1%
+4,8%
 
 17
 
@@ -427,41 +427,41 @@ D
 
 D
 
-40,5%
+40,7%
 
 0,1%
 
 0,2%
 
-2,3%
+2,8%
 
 18
-
-[![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
-
-D
-
-51,9%
-
-0,4%
-
-2,6%
-
-—
-
-19
 
 [![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
 
 D
 
-46,4%
+46,2%
 
 0,2%
 
 0,2%
 
-1,2%
+1,1%
+
+19
+
+[![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
+
+D
+
+50,7%
+
+0,4%
+
+2,3%
+
+—
 
 20
 
@@ -469,13 +469,13 @@ D
 
 D
 
-45,7%
+45,4%
 
 0,1%
 
 0,0%
 
-0,7%
+1,3%
 
 21
 
@@ -483,7 +483,7 @@ D
 
 D
 
-45,8%
+46,4%
 
 0,2%
 
@@ -497,7 +497,7 @@ D
 
 D
 
-47,0%
+46,9%
 
 0,2%
 
@@ -511,7 +511,7 @@ D
 
 D
 
-54,1%
+53,5%
 
 0,1%
 
@@ -525,13 +525,13 @@ D
 
 D
 
-43,5%
+43,3%
 
 0,7%
 
-0,8%
+0,9%
 
-2,8%
+3,3%
 
 25
 
@@ -539,13 +539,13 @@ D
 
 D
 
-39,2%
+39,1%
 
 0,3%
 
 0,8%
 
-1,7%
+1,6%
 
 ## Что собирают чаще всего
 
@@ -563,28 +563,28 @@ D
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
 1.  [![](/images/heroes/khufra.webp)Хуфра56,6%](https://boostmlbb.ru/heroes/khufra.html)
-2.  [![](/images/heroes/masha.webp)Маша55,0%](https://boostmlbb.ru/heroes/masha.html)
-3.  [![](/images/heroes/minotaur.webp)Минотавр55,0%](https://boostmlbb.ru/heroes/minotaur.html)
+2.  [![](/images/heroes/minotaur.webp)Минотавр55,0%](https://boostmlbb.ru/heroes/minotaur.html)
+3.  [![](/images/heroes/masha.webp)Маша54,9%](https://boostmlbb.ru/heroes/masha.html)
 4.  [![](/images/heroes/edith.webp)Эдит53,4%](https://boostmlbb.ru/heroes/edith.html)
-5.  [![](/images/heroes/gloo.webp)Глу52,3%](https://boostmlbb.ru/heroes/gloo.html)
+5.  [![](/images/heroes/gloo.webp)Глу52,1%](https://boostmlbb.ru/heroes/gloo.html)
 6.  [![](/images/heroes/fredrinn.webp)Фредрин51,6%](https://boostmlbb.ru/heroes/fredrinn.html)
 
 ## Кто обыгрывает танков
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/silvanna.webp)Сильвана7 из 25](https://boostmlbb.ru/heroes/silvanna.html)
-2.  [![](/images/heroes/alucard.webp)Алукард6 из 25](https://boostmlbb.ru/heroes/alucard.html)
-3.  [![](/images/heroes/johnson.webp)Джонсон6 из 25](https://boostmlbb.ru/heroes/johnson.html)
-4.  [![](/images/heroes/saber.webp)Сабер6 из 25](https://boostmlbb.ru/heroes/saber.html)
+1.  [![](/images/heroes/alucard.webp)Алукард6 из 25](https://boostmlbb.ru/heroes/alucard.html)
+2.  [![](/images/heroes/silvanna.webp)Сильвана6 из 25](https://boostmlbb.ru/heroes/silvanna.html)
+3.  [![](/images/heroes/johnson.webp)Джонсон5 из 25](https://boostmlbb.ru/heroes/johnson.html)
+4.  [![](/images/heroes/lolita.webp)Лолита5 из 25](https://boostmlbb.ru/heroes/lolita.html)
 5.  [![](/images/heroes/phoveus.webp)Фовиус5 из 25](https://boostmlbb.ru/heroes/phoveus.html)
-6.  [![](/images/heroes/layla.webp)Лейла4 из 25](https://boostmlbb.ru/heroes/layla.html)
+6.  [![](/images/heroes/saber.webp)Сабер5 из 25](https://boostmlbb.ru/heroes/saber.html)
 
 ## Частые вопросы
 
 Кто лучший танк в MLBB сейчас?
 
-Белерик: тир S, 46,1% побед, бан в 32,7% матчей Мифической славы за 7 дней. Следом идут Уранус и Кармилла. Данные на 28 декабря 2026 года.
+Белерик: тир S, 46,2% побед, бан в 34,1% матчей Мифической славы за 7 дней. Следом идут Уранус и Кармилла. Данные на 30 декабря 2026 года.
 
 Что выбрать новичку среди танков?
 
@@ -592,11 +592,11 @@ D
 
 Каких танков чаще всего банят?
 
-Кармилла (41,4%), Белерик (32,7%) и Минотавр (24,9%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Кармилла (41,5%), Белерик (34,1%) и Минотавр (24,5%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько танков в Mobile Legends?
 
-25 из 134 героев на 28 декабря 2026 года. В списке все герои роли «Танк».
+25 из 134 героев на 30 декабря 2026 года. В списке все герои роли «Танк».
 
 Какие предметы чаще всего собирают на танках?
 

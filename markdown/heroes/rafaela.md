@@ -1,6 +1,6 @@
 ---
 title: "Рафаэль MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 53,78% побед, тир B."
+description: "Рафаэль, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Рафаэль. Поддержка, 54,02% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/rafaela.html
 language: ru
 ---
@@ -17,21 +17,21 @@ B
 
 Победы
 
-53,8%
+54,0%
 
 Выбор
 
-1,4%
+1,3%
 
 Баны
 
-8,9%
+8,8%
 
 Мифическая слава, 7 дней
 
--   [**№34**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№37**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№10**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
--   [**№8**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№9**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -71,8 +71,8 @@ B
 -   [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 -   [![](/images/heroes/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)
 -   [![](/images/heroes/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)
--   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 -   [![](/images/heroes/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+-   [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -327,7 +327,7 @@ B
 
 ### Кто контрит Рафаэль
 
-[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)
+[![](/images/heroes/art/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/marcel.webp)Марсель](https://boostmlbb.ru/heroes/marcel.html)[![](/images/heroes/art/alice.webp)Алиса](https://boostmlbb.ru/heroes/alice.html)[![](/images/heroes/art/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
 
 ### Кого контрит Рафаэль
 
@@ -406,7 +406,7 @@ B
 
 Кто контрит Рафаэль в MLBB?
 
-За последние 30 дней Рафаэль чаще всего обыгрывают Наталья, Валир, Марсель, Хилос и Алиса.
+За последние 30 дней Рафаэль чаще всего обыгрывают Наталья, Валир, Марсель, Алиса и Хилос.
 
 Как играть за Рафаэль?
 
@@ -414,15 +414,15 @@ B
 
 Какой процент побед у Рафаэль сейчас?
 
-53,78% в Мифической славе за последние 7 дней и 54,62% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+54,02% в Мифической славе за последние 7 дней и 54,66% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Рафаэль?
 
-Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (42%) — доля от всех выходов героя за 60 дней.
+Поддержка, играет в роуме. В турнирах героя ставят ещё и на средней линии (37%) — доля от всех выходов героя за 60 дней.
 
 Стоит ли брать Рафаэль в текущей мете?
 
-Тир B, 34-е место из 134 героев и 8-е среди героев поддержки. По взвешенной статистике турниров Рафаэль берут или банят в 15,4% игр; в Мифической славе за 7 дней герой попадает в драфт 22,7% матчей (бан 8,9%) и выигрывает 53,8%.
+Тир B, 37-е место из 134 героев и 8-е среди героев поддержки. По взвешенной статистике турниров Рафаэль берут или банят в 14,6% игр; в Мифической славе за 7 дней герой попадает в драфт 22,2% матчей (бан 8,8%) и выигрывает 54,0%.
 
 Какая сборка на Рафаэль лучшая?
 

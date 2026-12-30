@@ -47,8 +47,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/carmilla.webp)Carmilla56.6%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/atlas.webp)Atlas55.2%](https://boostmlbb.ru/en/heroes/atlas.html#build)
--   [![](/images/heroes/phoveus.webp)Phoveus56.3%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
 -   [![](/images/heroes/diggie.webp)Diggie59.4%](https://boostmlbb.ru/en/heroes/diggie.html#build)
+-   [![](/images/heroes/phoveus.webp)Phoveus56.3%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
 -   [![](/images/heroes/badang.webp)Badang55.4%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/chip.webp)Chip51.8%](https://boostmlbb.ru/en/heroes/chip.html#build)
 -   [![](/images/heroes/baxia.webp)Baxia50.0%](https://boostmlbb.ru/en/heroes/baxia.html#build)
@@ -88,4 +88,4 @@ What does Antique Cuirass give?
 
 Which heroes build Antique Cuirass?
 
-It is in the popular ranked builds of 8 heroes, among them Carmilla, Atlas, Phoveus, Diggie, Badang and Chip.
+It is in the popular ranked builds of 8 heroes, among them Carmilla, Atlas, Diggie, Phoveus, Badang and Chip.

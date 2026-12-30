@@ -1,6 +1,6 @@
 ---
 title: "Kimmy MLBB guide: build, combos and counters | MLBB Boost"
-description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 48.28% win rate, tier C."
+description: "Kimmy in Mobile Legends: ranked build, skill combos, how to play and who counters Kimmy. Mage and marksman, 48.12% win rate, tier C."
 canonical: https://boostmlbb.ru/en/heroes/kimmy.html
 language: en
 ---
@@ -17,7 +17,7 @@ C
 
 Win rate
 
-48.3%
+48.1%
 
 Pick rate
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#51**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#52**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#15**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 -   [**#14**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
@@ -64,7 +64,7 @@ Mythical Glory, 7 days
 1.  **48.1%**![](/images/ranks/Epic.webp)Epic
 2.  **47.8%**![](/images/ranks/Legend.webp)Legend
 3.  **47.2%**![](/images/ranks/Mythic.webp)Mythic
-4.  **47.8%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **47.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **47.9%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Kimmy[All counters](https://boostmlbb.ru/#draft)
@@ -81,7 +81,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 ## Kimmy build
 
@@ -367,7 +367,7 @@ Level "Starlium Beam" first and take the ultimate whenever it is available. Stro
 
 What is Kimmy’s win rate right now?
 
-48.28% at Mythical Glory over the last 7 days and 47.84% across all ranks over 30 days, as of 28 December 2026.
+48.12% at Mythical Glory over the last 7 days and 47.81% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Kimmy play?
 
@@ -375,7 +375,7 @@ Mage and marksman, played in the Gold Lane or in the Mid Lane.
 
 Is Kimmy strong in the current meta?
 
-Tier C, #51 of 134 heroes and #15 among mages. In weighted tournament drafts Kimmy is picked or banned in 12.5% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 0.2%) and wins 48.3%.
+Tier C, #52 of 134 heroes and #15 among mages. In weighted tournament drafts Kimmy is picked or banned in 11.8% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.2%) and wins 48.1%.
 
 What is the best build for Kimmy?
 

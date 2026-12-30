@@ -1,6 +1,6 @@
 ---
 title: "Иритель MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Иритель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иритель. Стрелок, 47,17% побед, тир D."
+description: "Иритель, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Иритель. Стрелок, 47,63% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/irithel.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,2%
+47,6%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№103**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№19**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№99**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№18**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ## Сборка на Иритель
 
@@ -402,7 +402,7 @@ D
 
 Какой процент побед у Иритель сейчас?
 
-47,17% в Мифической славе за последние 7 дней и 53,01% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+47,63% в Мифической славе за последние 7 дней и 53,01% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Иритель?
 
@@ -410,7 +410,7 @@ D
 
 Стоит ли брать Иритель в текущей мете?
 
-Тир D, 103-е место из 134 героев и 19-е среди стрелков. По взвешенной статистике турниров Иритель берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,3% матчей (бан 0,0%) и выигрывает 47,2%.
+Тир D, 99-е место из 134 героев и 18-е среди стрелков. По взвешенной статистике турниров Иритель берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,4% матчей (бан 0,0%) и выигрывает 47,6%.
 
 Какая сборка на Иритель лучшая?
 

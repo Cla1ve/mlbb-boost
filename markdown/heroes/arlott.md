@@ -1,6 +1,6 @@
 ---
 title: "Арлотт MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 50,90% побед, тир C."
+description: "Арлотт, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Арлотта. Боец и убийца, 50,86% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/arlott.html
 language: ru
 ---
@@ -29,7 +29,7 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№57**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№58**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№17**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№12**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -62,7 +62,7 @@ C
 
 1.  **48,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,5%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,7%**![](/images/ranks/Mythic.webp)Мифик
+3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
 4.  **47,5%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **47,8%**![](/images/ranks/Mythical_Glory.webp)Слава
 
@@ -71,8 +71,8 @@ C
 -   [![](/images/heroes/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)
 -   [![](/images/heroes/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)
 -   [![](/images/heroes/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)
--   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 -   [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+-   [![](/images/heroes/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### Изменения в патчах[Вся история](https://boostmlbb.ru/#patches)
 
@@ -80,7 +80,7 @@ C
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)
 
 ## Сборка на Арлотта
 
@@ -338,11 +338,11 @@ C
 
 ### Кто контрит Арлотта
 
-[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
+[![](/images/heroes/art/x-borg.webp)Икс.Борг](https://boostmlbb.ru/heroes/x-borg.html)[![](/images/heroes/art/natan.webp)Натан](https://boostmlbb.ru/heroes/natan.html)[![](/images/heroes/art/cici.webp)Чичи](https://boostmlbb.ru/heroes/cici.html)[![](/images/heroes/art/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)
 
 ### Кого контрит Арлотт
 
-[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/jawhead.webp)Кусака](https://boostmlbb.ru/heroes/jawhead.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 ### С кем Арлотт выигрывает чаще
 
@@ -443,7 +443,7 @@ C
 
 Кто контрит Арлотта в MLBB?
 
-За последние 30 дней Арлотта чаще всего обыгрывают Икс.Борг, Натан, Чичи, Чжусинь и Хуфра.
+За последние 30 дней Арлотта чаще всего обыгрывают Икс.Борг, Натан, Чичи, Хуфра и Чжусинь.
 
 Как играть за Арлотта?
 
@@ -451,7 +451,7 @@ C
 
 Какой процент побед у Арлотта сейчас?
 
-50,90% в Мифической славе за последние 7 дней и 48,10% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+50,86% в Мифической славе за последние 7 дней и 48,14% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Арлотта?
 
@@ -459,7 +459,7 @@ C
 
 Стоит ли брать Арлотта в текущей мете?
 
-Тир C, 57-е место из 134 героев и 17-е среди бойцов. По взвешенной статистике турниров Арлотта берут или банят в 8,3% игр; в Мифической славе за 7 дней герой попадает в драфт 10,4% матчей (бан 1,2%) и выигрывает 50,9%.
+Тир C, 58-е место из 134 героев и 17-е среди бойцов. По взвешенной статистике турниров Арлотта берут или банят в 7,8% игр; в Мифической славе за 7 дней герой попадает в драфт 10,2% матчей (бан 1,2%) и выигрывает 50,9%.
 
 Какая сборка на Арлотта лучшая?
 

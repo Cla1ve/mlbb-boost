@@ -48,9 +48,9 @@ Blood Wings
 -   [![](/images/heroes/mathilda.webp)Матильда54,8%](https://boostmlbb.ru/heroes/mathilda.html#build)
 -   [![](/images/heroes/eudora.webp)Эйдора55,8%](https://boostmlbb.ru/heroes/eudora.html#build)
 -   [![](/images/heroes/pharsa.webp)Фаша52,3%](https://boostmlbb.ru/heroes/pharsa.html#build)
+-   [![](/images/heroes/aurora.webp)Аврора54,3%](https://boostmlbb.ru/heroes/aurora.html#build)
 -   [![](/images/heroes/faramis.webp)Фарамис58,2%](https://boostmlbb.ru/heroes/faramis.html#build)
 -   [![](/images/heroes/vale.webp)Вэйл53,3%](https://boostmlbb.ru/heroes/vale.html#build)
--   [![](/images/heroes/aurora.webp)Аврора54,3%](https://boostmlbb.ru/heroes/aurora.html#build)
 -   [![](/images/heroes/nana.webp)Нана51,0%](https://boostmlbb.ru/heroes/nana.html#build)
 
 ## История
@@ -77,4 +77,4 @@ Blood Wings
 
 Каким героям собирать предмет «Кровавые крылья»?
 
-Предмет есть в популярных сборках 8 героев в рейтинге, среди них Валентина, Матильда, Эйдора, Фаша, Фарамис и Вэйл.
+Предмет есть в популярных сборках 8 героев в рейтинге, среди них Валентина, Матильда, Эйдора, Фаша, Аврора и Фарамис.

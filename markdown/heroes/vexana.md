@@ -1,6 +1,6 @@
 ---
 title: "Вексана MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Вексана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вексану. Маг, 41,41% побед, тир D."
+description: "Вексана, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Вексану. Маг, 42,36% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/vexana.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-41,4%
+42,4%
 
 Выбор
 
@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№126**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№30**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№28**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№127**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№31**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№29**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -62,8 +62,8 @@ D
 
 1.  **49,5%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,7%**![](/images/ranks/Legend.webp)Легенда
-3.  **49,3%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,1%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **49,2%**![](/images/ranks/Mythic.webp)Мифик
+4.  **49,0%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,5%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Вексану[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ D
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Вексану
 
@@ -412,7 +412,7 @@ D
 
 Какой процент побед у Вексаны сейчас?
 
-41,41% в Мифической славе за последние 7 дней и 48,97% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+42,36% в Мифической славе за последние 7 дней и 48,96% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Вексаны?
 
@@ -420,7 +420,7 @@ D
 
 Стоит ли брать Вексану в текущей мете?
 
-Тир D, 126-е место из 134 героев и 30-е среди магов. По взвешенной статистике турниров Вексану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 2,8% матчей (бан 0,0%) и выигрывает 41,4%.
+Тир D, 127-е место из 134 героев и 31-е среди магов. По взвешенной статистике турниров Вексану берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,0% матчей (бан 0,0%) и выигрывает 42,4%.
 
 Какая сборка на Вексану лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Натан MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 47,15% побед, тир D."
+description: "Натан, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Натана. Стрелок, 47,64% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/natan.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-47,1%
+47,6%
 
 Выбор
 
@@ -29,8 +29,8 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№83**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№15**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№84**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ D
 
 1.  **54,6%**![](/images/ranks/Epic.webp)Эпик
 2.  **53,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,3%**![](/images/ranks/Mythic.webp)Мифик
+3.  **51,4%**![](/images/ranks/Mythic.webp)Мифик
 4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **51,2%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **51,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Натана[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -79,7 +79,7 @@ D
 
 ### Другие стрелки этой линии
 
-[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)
+[![](/images/heroes/art/bruno.webp)Бруно](https://boostmlbb.ru/heroes/bruno.html)[![](/images/heroes/art/melissa.webp)Мелисса](https://boostmlbb.ru/heroes/melissa.html)[![](/images/heroes/art/clint.webp)Клинт](https://boostmlbb.ru/heroes/clint.html)[![](/images/heroes/art/claude.webp)Клауд](https://boostmlbb.ru/heroes/claude.html)[![](/images/heroes/art/brody.webp)Броуди](https://boostmlbb.ru/heroes/brody.html)[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/moskov.webp)Москов](https://boostmlbb.ru/heroes/moskov.html)[![](/images/heroes/art/beatrix.webp)Беатрис](https://boostmlbb.ru/heroes/beatrix.html)
 
 ## Сборка на Натана
 
@@ -425,7 +425,7 @@ D
 
 Какой процент побед у Натана сейчас?
 
-47,15% в Мифической славе за последние 7 дней и 52,77% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+47,64% в Мифической славе за последние 7 дней и 52,80% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Натана?
 
@@ -433,7 +433,7 @@ D
 
 Стоит ли брать Натана в текущей мете?
 
-Тир D, 83-е место из 134 героев и 15-е среди стрелков. По взвешенной статистике турниров Натана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,5% матчей (бан 0,4%) и выигрывает 47,1%.
+Тир D, 84-е место из 134 героев и 16-е среди стрелков. По взвешенной статистике турниров Натана берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 8,4% матчей (бан 0,4%) и выигрывает 47,6%.
 
 Какая сборка на Натана лучшая?
 

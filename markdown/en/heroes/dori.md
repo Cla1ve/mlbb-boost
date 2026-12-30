@@ -1,6 +1,6 @@
 ---
 title: "Dori MLBB guide: build, combos and counters | MLBB Boost"
-description: "Dori in Mobile Legends: ranked build, skill combos, how to play and who counters Dori. Mage, 50.63% win rate, tier B."
+description: "Dori in Mobile Legends: ranked build, skill combos, how to play and who counters Dori. Mage, 50.55% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/dori.html
 language: en
 ---
@@ -17,15 +17,15 @@ B
 
 Win rate
 
-50.6%
+50.5%
 
 Pick rate
 
-1.4%
+1.3%
 
 Ban rate
 
-36.8%
+36.4%
 
 Mythical Glory, 7 days
 
@@ -60,17 +60,17 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **44.8%**![](/images/ranks/Epic.webp)Epic
+1.  **44.9%**![](/images/ranks/Epic.webp)Epic
 2.  **48.4%**![](/images/ranks/Legend.webp)Legend
-3.  **49.0%**![](/images/ranks/Mythic.webp)Mythic
+3.  **49.1%**![](/images/ranks/Mythic.webp)Mythic
 4.  **49.9%**![](/images/ranks/Mythical_Honor.webp)Honor
-5.  **50.7%**![](/images/ranks/Mythical_Glory.webp)Glory
+5.  **50.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Dori[All counters](https://boostmlbb.ru/#draft)
 
 -   [![](/images/heroes/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)
--   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)
+-   [![](/images/heroes/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)
 -   [![](/images/heroes/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)
 -   [![](/images/heroes/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Eudora](https://boostmlbb.ru/en/heroes/eudora.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Dori build
 
@@ -336,7 +336,7 @@ Dori, Shepherd of Smiles, is a Mage and Nature Spirit, the cheerful floor captai
 
 ### Who counters Dori
 
-[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
+[![](/images/heroes/art/masha.webp)Masha](https://boostmlbb.ru/en/heroes/masha.html)[![](/images/heroes/art/lolita.webp)Lolita](https://boostmlbb.ru/en/heroes/lolita.html)[![](/images/heroes/art/natalia.webp)Natalia](https://boostmlbb.ru/en/heroes/natalia.html)[![](/images/heroes/art/sun.webp)Sun](https://boostmlbb.ru/en/heroes/sun.html)[![](/images/heroes/art/obsidia.webp)Obsidia](https://boostmlbb.ru/en/heroes/obsidia.html)
 
 ### Best teammates for Dori
 
@@ -357,7 +357,7 @@ The stage manager who waves her banner to protect her troupe and the smiles on e
 
 Who counters Dori in MLBB?
 
-Over the last 30 days the toughest opponents are Masha, Natalia, Lolita, Sun and Obsidia.
+Over the last 30 days the toughest opponents are Masha, Lolita, Natalia, Sun and Obsidia.
 
 How do you play Dori?
 
@@ -365,7 +365,7 @@ Level "Banner Twirl" first and take the ultimate whenever it is available. Stron
 
 What is Dori’s win rate right now?
 
-50.63% at Mythical Glory over the last 7 days and 47.22% across all ranks over 30 days, as of 28 December 2026.
+50.55% at Mythical Glory over the last 7 days and 47.30% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Dori play?
 
@@ -373,7 +373,7 @@ Mage, played in the Mid Lane.
 
 Is Dori strong in the current meta?
 
-Tier B, #41 of 134 heroes and #12 among mages. In weighted tournament drafts Dori is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 50.8% of matches (banned in 36.8%) and wins 50.6%.
+Tier B, #41 of 134 heroes and #12 among mages. In weighted tournament drafts Dori is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 49.8% of matches (banned in 36.4%) and wins 50.5%.
 
 What is the best build for Dori?
 

@@ -72,9 +72,9 @@ Party
 
 165 ₽
 
-195 ₽
+190 ₽
 
-215 ₽
+210 ₽
 
 365 ₽
 
@@ -94,11 +94,11 @@ From Legend V it is 25 stars to Mythic. Prices for them and for stars after plac
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-М
+L
 
 Booster
 
-Мутант990
+Loid
 
 Verified booster
 
@@ -106,19 +106,19 @@ Verified booster
 
 Client rating
 
-Role
+Standard
 
-Start![](/images/ranks/Mythic.webp)Мифик, 4⭐
+Start![](/images/ranks/Mythic.webp)Мифик, 19⭐
 
-Target![](/images/ranks/Mythic.webp)Мифик, 12⭐
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
 
-буст отличный, бустер учёл все пожелания и выполнил их на высшем уровне. спасибо ему большое
+бог и начальник
 
-Time1ч 48м после оплаты
+Time2ч 55м после оплаты
 
 29 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2526)
+[Open review](https://t.me/Cla1ve_boost/2530)
 
 H
 

@@ -61,8 +61,8 @@ Oracle
 -   [![](/images/heroes/lapu-lapu.webp)Лапу-Лапу58,5%](https://boostmlbb.ru/heroes/lapu-lapu.html#build)
 -   [![](/images/heroes/hilda.webp)Хильда56,8%](https://boostmlbb.ru/heroes/hilda.html#build)
 -   [![](/images/heroes/khaleed.webp)Халид55,3%](https://boostmlbb.ru/heroes/khaleed.html#build)
--   [![](/images/heroes/terizla.webp)Тэризла57,2%](https://boostmlbb.ru/heroes/terizla.html#build)
 -   [![](/images/heroes/thamuz.webp)Тамуз55,3%](https://boostmlbb.ru/heroes/thamuz.html#build)
+-   [![](/images/heroes/terizla.webp)Тэризла57,2%](https://boostmlbb.ru/heroes/terizla.html#build)
 -   [![](/images/heroes/alpha.webp)Альфа54,9%](https://boostmlbb.ru/heroes/alpha.html#build)
 -   [![](/images/heroes/balmond.webp)Бальмонд50,3%](https://boostmlbb.ru/heroes/balmond.html#build)
 

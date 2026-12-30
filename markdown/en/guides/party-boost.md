@@ -103,9 +103,9 @@ Party
 
 165 ₽
 
-195 ₽
+190 ₽
 
-215 ₽
+210 ₽
 
 365 ₽
 
@@ -115,37 +115,37 @@ Party
 
 140 ₽
 
-155 ₽
+150 ₽
 
 260 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
-135 ₽
+130 ₽
 
 145 ₽
 
 160 ₽
 
-290 ₽
+285 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
-155 ₽
+150 ₽
 
 165 ₽
 
 195 ₽
 
-345 ₽
+340 ₽
 
 ![](/images/ranks/Mythical_Immortal.webp)Immortal
 
-175 ₽
+170 ₽
 
 185 ₽
 
-225 ₽
+220 ₽
 
 395 ₽
 

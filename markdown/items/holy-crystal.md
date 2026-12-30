@@ -55,10 +55,10 @@ Holy Crystal
 -   [![](/images/heroes/gusion.webp)Госсен55,2%](https://boostmlbb.ru/heroes/gusion.html#build)
 -   [![](/images/heroes/joy.webp)Джой57,6%](https://boostmlbb.ru/heroes/joy.html#build)
 -   [![](/images/heroes/odette.webp)Одетта53,7%](https://boostmlbb.ru/heroes/odette.html#build)
--   [![](/images/heroes/aamon.webp)Эймон53,3%](https://boostmlbb.ru/heroes/aamon.html#build)
 -   [![](/images/heroes/karina.webp)Карина55,8%](https://boostmlbb.ru/heroes/karina.html#build)
--   [![](/images/heroes/zhask.webp)Заск56,7%](https://boostmlbb.ru/heroes/zhask.html#build)
+-   [![](/images/heroes/aamon.webp)Эймон53,3%](https://boostmlbb.ru/heroes/aamon.html#build)
 -   [![](/images/heroes/faramis.webp)Фарамис56,4%](https://boostmlbb.ru/heroes/faramis.html#build)
+-   [![](/images/heroes/zhask.webp)Заск56,7%](https://boostmlbb.ru/heroes/zhask.html#build)
 -   [![](/images/heroes/change.webp)Чан'Э55,7%](https://boostmlbb.ru/heroes/change.html#build)
 
 ## Изменения в патчах

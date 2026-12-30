@@ -1,6 +1,6 @@
 ---
 title: "Хаябуса MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 45,18% побед, тир D."
+description: "Хаябуса, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Хаябусу. Убийца, 45,43% побед, тир D."
 canonical: https://boostmlbb.ru/heroes/hayabusa.html
 language: ru
 ---
@@ -17,7 +17,7 @@ D
 
 Победы
 
-45,2%
+45,4%
 
 Выбор
 
@@ -29,7 +29,7 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№113**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№112**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№30**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№26**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
@@ -62,8 +62,8 @@ D
 
 1.  **48,2%**![](/images/ranks/Epic.webp)Эпик
 2.  **48,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **47,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **48,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **47,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **47,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **48,0%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Хаябусу[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ D
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/saber.webp)Сабер](https://boostmlbb.ru/heroes/saber.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ## Сборка на Хаябусу
 
@@ -455,7 +455,7 @@ D
 
 Какой процент побед у Хаябусы сейчас?
 
-45,18% в Мифической славе за последние 7 дней и 48,14% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+45,43% в Мифической славе за последние 7 дней и 48,15% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Хаябусы?
 
@@ -463,7 +463,7 @@ D
 
 Стоит ли брать Хаябусу в текущей мете?
 
-Тир D, 113-е место из 134 героев и 26-е среди убийц. По взвешенной статистике турниров Хаябусу берут или банят в 1,2% игр; в Мифической славе за 7 дней герой попадает в драфт 4,3% матчей (бан 0,1%) и выигрывает 45,2%.
+Тир D, 112-е место из 134 героев и 26-е среди убийц. По взвешенной статистике турниров Хаябусу берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,5% матчей (бан 0,1%) и выигрывает 45,4%.
 
 Какая сборка на Хаябусу лучшая?
 

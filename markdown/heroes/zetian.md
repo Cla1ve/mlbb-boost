@@ -1,6 +1,6 @@
 ---
 title: "Цзэтянь MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 44,72% побед, тир C."
+description: "Цзэтянь, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Цзэтянь. Маг, 45,06% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/zetian.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-44,7%
+45,1%
 
 Выбор
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№47**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№14**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№13**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№42**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№13**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№12**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,9 +61,9 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **52,6%**![](/images/ranks/Epic.webp)Эпик
-2.  **50,9%**![](/images/ranks/Legend.webp)Легенда
-3.  **50,5%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,0%**![](/images/ranks/Mythical_Honor.webp)Честь
+2.  **51,0%**![](/images/ranks/Legend.webp)Легенда
+3.  **50,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **50,9%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **50,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Цзэтянь[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ C
 
 ### Другие маги этой линии
 
-[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
+[![](/images/heroes/art/xavier.webp)Ксавьер](https://boostmlbb.ru/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Валир](https://boostmlbb.ru/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Чжусинь](https://boostmlbb.ru/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)[![](/images/heroes/art/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 ## Сборка на Цзэтянь
 
@@ -449,7 +449,7 @@ C
 
 Какой процент побед у Цзэтянь сейчас?
 
-44,72% в Мифической славе за последние 7 дней и 50,93% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+45,06% в Мифической славе за последние 7 дней и 50,93% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Цзэтянь?
 
@@ -457,7 +457,7 @@ C
 
 Стоит ли брать Цзэтянь в текущей мете?
 
-Тир C, 47-е место из 134 героев и 14-е среди магов. По взвешенной статистике турниров Цзэтянь берут или банят в 11,8% игр; в Мифической славе за 7 дней герой попадает в драфт 11,1% матчей (бан 0,4%) и выигрывает 44,7%.
+Тир C, 42-е место из 134 героев и 13-е среди магов. По взвешенной статистике турниров Цзэтянь берут или банят в 13,6% игр; в Мифической славе за 7 дней герой попадает в драфт 11,6% матчей (бан 0,4%) и выигрывает 45,1%.
 
 Какая сборка на Цзэтянь лучшая?
 

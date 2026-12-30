@@ -1,6 +1,6 @@
 ---
 title: "Baxia MLBB guide: build, combos and counters | MLBB Boost"
-description: "Baxia in Mobile Legends: ranked build, skill combos, how to play and who counters Baxia. Tank, 51.48% win rate, tier D."
+description: "Baxia in Mobile Legends: ranked build, skill combos, how to play and who counters Baxia. Tank, 51.51% win rate, tier D."
 canonical: https://boostmlbb.ru/en/heroes/baxia.html
 language: en
 ---
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#70**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#71**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#15**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#15**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#22**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
@@ -61,10 +61,10 @@ Mythical Glory, 7 days
 
 ### Win rate by rank, 30 days
 
-1.  **46.5%**![](/images/ranks/Epic.webp)Epic
+1.  **46.6%**![](/images/ranks/Epic.webp)Epic
 2.  **46.5%**![](/images/ranks/Legend.webp)Legend
 3.  **46.3%**![](/images/ranks/Mythic.webp)Mythic
-4.  **46.6%**![](/images/ranks/Mythical_Honor.webp)Honor
+4.  **46.7%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **45.6%**![](/images/ranks/Mythical_Glory.webp)Glory
 
 ### Who counters Baxia[All counters](https://boostmlbb.ru/#draft)
@@ -332,7 +332,7 @@ Reduced Baxia's damage output and jungling speed.
 
 ### Who Baxia counters
 
-[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/popol-and-kupa.webp)Popol and Kupa](https://boostmlbb.ru/en/heroes/popol-and-kupa.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
+[![](/images/heroes/art/karrie.webp)Karrie](https://boostmlbb.ru/en/heroes/karrie.html)[![](/images/heroes/art/kaja.webp)Kaja](https://boostmlbb.ru/en/heroes/kaja.html)[![](/images/heroes/art/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)[![](/images/heroes/art/x-borg.webp)X.Borg](https://boostmlbb.ru/en/heroes/x-borg.html)[![](/images/heroes/art/bane.webp)Bane](https://boostmlbb.ru/en/heroes/bane.html)[![](/images/heroes/art/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
 ### Best teammates for Baxia
 
@@ -377,7 +377,7 @@ Level "Shield of Spirit" first and take the ultimate whenever it is available. E
 
 What is Baxia’s win rate right now?
 
-51.48% at Mythical Glory over the last 7 days and 46.22% across all ranks over 30 days, as of 28 December 2026.
+51.51% at Mythical Glory over the last 7 days and 46.29% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Baxia play?
 
@@ -385,7 +385,7 @@ Tank, played in the jungle or on roam.
 
 Is Baxia strong in the current meta?
 
-Tier D, #70 of 134 heroes and #15 among tanks. In weighted tournament drafts Baxia is picked or banned in 5.3% of them; at Mythical Glory over 7 days the hero is in the draft of 1.8% of matches (banned in 0.1%) and wins 51.5%.
+Tier D, #71 of 134 heroes and #15 among tanks. In weighted tournament drafts Baxia is picked or banned in 5.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 51.5%.
 
 What is the best build for Baxia?
 

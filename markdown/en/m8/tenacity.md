@@ -1,6 +1,6 @@
 ---
 title: "Tenacity MLBB: roster, M8 matches and results | MLBB Boost"
-description: "Tenacity at M8, the Mobile Legends world championship: roster (Songjinwoo, Water, Lordguyz, Genolrez, Gunnz), match schedule and results, most picked heroes by lane."
+description: "Tenacity at M8, the Mobile Legends world championship: roster (Songjinwoo, Water, Lordguyz, Gunnz, J4zBin), match schedule and results, most picked heroes by lane."
 canonical: https://boostmlbb.ru/en/m8/tenacity.html
 language: en
 ---
@@ -31,9 +31,7 @@ M8 matches
 
     Songjinwoo
 
-    Watchakon Soisangwan · Thailand
-
-    Joined March 2026
+    Thailand
 
     [![Sora](/images/heroes/sora.webp)](https://boostmlbb.ru/en/heroes/sora.html "Sora: 2")[![Alice](/images/heroes/alice.webp)](https://boostmlbb.ru/en/heroes/alice.html "Alice: 1")[![Arlott](/images/heroes/arlott.webp)](https://boostmlbb.ru/en/heroes/arlott.html "Arlott: 1")
 
@@ -41,47 +39,31 @@ M8 matches
 
     Water
 
-    Sitthidet Inthanouvong · Laos
-
-    Joined March 2026
-
     [![Lancelot](/images/heroes/lancelot.webp)](https://boostmlbb.ru/en/heroes/lancelot.html "Lancelot: 1")[![Hirara](/images/heroes/hirara.webp)](https://boostmlbb.ru/en/heroes/hirara.html "Hirara: 1")[![Lukas](/images/heroes/lukas.webp)](https://boostmlbb.ru/en/heroes/lukas.html "Lukas: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Mid
 
     Lordguyz
 
-    Theetat Hongsopa · Thailand
-
-    Joined May 2026
+    Thailand
 
     [![Selena](/images/heroes/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html "Selena: 2")[![Xavier](/images/heroes/xavier.webp)](https://boostmlbb.ru/en/heroes/xavier.html "Xavier: 1")[![Rafaela](/images/heroes/rafaela.webp)](https://boostmlbb.ru/en/heroes/rafaela.html "Rafaela: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Gold Lane
 
-    Genolrez
-
-    Thailand
-
-    Joined March 2026
-
--   ![](/images/mlbb/filters/gold.webp)Gold Lane
-
     Gunnz
-
-    Gunanek Jantain · Thailand
-
-    Joined August 2026
 
 -   ![](/images/mlbb/filters/roam.webp)Roam
 
-    J4ZBIN
-
-    Sengathit Phounsavat · Laos
-
-    Joined August 2026
+    J4zBin
 
     [![Atlas](/images/heroes/atlas.webp)](https://boostmlbb.ru/en/heroes/atlas.html "Atlas: 1")[![Gatotkaca](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca: 1")[![Minotaur](/images/heroes/minotaur.webp)](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur: 1")
+
+-   ![](/images/mlbb/filters/gold.webp)Gold Lane (sub)
+
+    Genolrez
+
+    Thailand
 
 
 ## M8 matches
@@ -160,13 +142,13 @@ Lordguyz
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
-Genolrez, Gunnz
+Gunnz, Genolrez
 
 [![](/images/heroes/bruno.webp)Bruno2](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/melissa.webp)Melissa1](https://boostmlbb.ru/en/heroes/melissa.html "Melissa")[![](/images/heroes/clint.webp)Clint1](https://boostmlbb.ru/en/heroes/clint.html "Clint")
 
 ![](/images/mlbb/filters/roam.webp)Roam
 
-J4ZBIN
+J4zBin
 
 [![](/images/heroes/atlas.webp)Atlas1](https://boostmlbb.ru/en/heroes/atlas.html "Atlas")[![](/images/heroes/gatotkaca.webp)Gatotkaca1](https://boostmlbb.ru/en/heroes/gatotkaca.html "Gatotkaca")[![](/images/heroes/minotaur.webp)Minotaur1](https://boostmlbb.ru/en/heroes/minotaur.html "Minotaur")[![](/images/heroes/novaria.webp)Novaria1](https://boostmlbb.ru/en/heroes/novaria.html "Novaria")
 
@@ -232,7 +214,7 @@ $6,000
 
 Who plays for Tenacity in MLBB?
 
-Songjinwoo (exp lane), Water (jungle), Lordguyz (mid), Genolrez (gold lane), Gunnz (gold lane), J4ZBIN (roam).
+Songjinwoo (exp lane), Water (jungle), Lordguyz (mid), Gunnz (gold lane), J4zBin (roam), Genolrez (gold lane).
 
 When does Tenacity play at M8?
 

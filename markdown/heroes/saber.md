@@ -1,6 +1,6 @@
 ---
 title: "Сабер MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 56,95% побед, тир C."
+description: "Сабер, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сабера. Убийца, 57,17% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/saber.html
 language: ru
 ---
@@ -17,7 +17,7 @@ C
 
 Победы
 
-57,0%
+57,2%
 
 Выбор
 
@@ -25,14 +25,14 @@ C
 
 Баны
 
-17,8%
+18,6%
 
 Мифическая слава, 7 дней
 
--   [**№50**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№12**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№11**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№16**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№48**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№10**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№15**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -63,8 +63,8 @@ C
 
 1.  **48,7%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **51,8%**![](/images/ranks/Mythic.webp)Мифик
-4.  **51,2%**![](/images/ranks/Mythical_Honor.webp)Честь
+3.  **51,9%**![](/images/ranks/Mythic.webp)Мифик
+4.  **51,3%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **53,4%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сабера[Все контрпики](https://boostmlbb.ru/#draft)
@@ -81,7 +81,7 @@ C
 
 ### Другие убийцы этой линии
 
-[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
+[![](/images/heroes/art/hirara.webp)Хирара](https://boostmlbb.ru/heroes/hirara.html)[![](/images/heroes/art/fanny.webp)Фанни](https://boostmlbb.ru/heroes/fanny.html)[![](/images/heroes/art/mathilda.webp)Матильда](https://boostmlbb.ru/heroes/mathilda.html)[![](/images/heroes/art/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)[![](/images/heroes/art/nolan.webp)Нолан](https://boostmlbb.ru/heroes/nolan.html)[![](/images/heroes/art/yi-sun-shin.webp)Ли Сун-Син](https://boostmlbb.ru/heroes/yi-sun-shin.html)[![](/images/heroes/art/lancelot.webp)Ланселот](https://boostmlbb.ru/heroes/lancelot.html)[![](/images/heroes/art/ling.webp)Линг](https://boostmlbb.ru/heroes/ling.html)
 
 ## Сборка на Сабера
 
@@ -417,7 +417,7 @@ C
 
 Какой процент побед у Сабера сейчас?
 
-56,95% в Мифической славе за последние 7 дней и 50,79% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+57,17% в Мифической славе за последние 7 дней и 50,76% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Сабера?
 
@@ -425,7 +425,7 @@ C
 
 Стоит ли брать Сабера в текущей мете?
 
-Тир C, 50-е место из 134 героев и 11-е среди убийц. По взвешенной статистике турниров Сабера берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 27,9% матчей (бан 17,8%) и выигрывает 57,0%.
+Тир C, 48-е место из 134 героев и 10-е среди убийц. По взвешенной статистике турниров Сабера берут или банят в 0,3% игр; в Мифической славе за 7 дней герой попадает в драфт 28,7% матчей (бан 18,6%) и выигрывает 57,2%.
 
 Какая сборка на Сабера лучшая?
 

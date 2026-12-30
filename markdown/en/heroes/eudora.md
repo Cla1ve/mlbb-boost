@@ -1,6 +1,6 @@
 ---
 title: "Eudora MLBB guide: build, combos and counters | MLBB Boost"
-description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 49.15% win rate, tier B."
+description: "Eudora in Mobile Legends: ranked build, skill combos, how to play and who counters Eudora. Mage, 49.34% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/eudora.html
 language: en
 ---
@@ -17,7 +17,7 @@ B
 
 Win rate
 
-49.1%
+49.3%
 
 Pick rate
 
@@ -25,13 +25,13 @@ Pick rate
 
 Ban rate
 
-4.4%
+4.7%
 
 Mythical Glory, 7 days
 
--   [**#38**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#11**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#9**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#35**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#8**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -62,7 +62,7 @@ Mythical Glory, 7 days
 
 1.  **50.3%**![](/images/ranks/Epic.webp)Epic
 2.  **49.6%**![](/images/ranks/Legend.webp)Legend
-3.  **50.6%**![](/images/ranks/Mythic.webp)Mythic
+3.  **50.5%**![](/images/ranks/Mythic.webp)Mythic
 4.  **50.4%**![](/images/ranks/Mythical_Honor.webp)Honor
 5.  **50.5%**![](/images/ranks/Mythical_Glory.webp)Glory
 
@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More mages on this lane
 
-[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
+[![](/images/heroes/art/xavier.webp)Xavier](https://boostmlbb.ru/en/heroes/xavier.html)[![](/images/heroes/art/valir.webp)Valir](https://boostmlbb.ru/en/heroes/valir.html)[![](/images/heroes/art/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)[![](/images/heroes/art/lylia.webp)Lylia](https://boostmlbb.ru/en/heroes/lylia.html)[![](/images/heroes/art/zhuxin.webp)Zhuxin](https://boostmlbb.ru/en/heroes/zhuxin.html)[![](/images/heroes/art/valentina.webp)Valentina](https://boostmlbb.ru/en/heroes/valentina.html)[![](/images/heroes/art/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)[![](/images/heroes/art/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
 ## Eudora build
 
@@ -463,7 +463,7 @@ Level "Forked Lightning" first and take the ultimate whenever it is available. E
 
 What is Eudora’s win rate right now?
 
-49.15% at Mythical Glory over the last 7 days and 50.19% across all ranks over 30 days, as of 28 December 2026.
+49.34% at Mythical Glory over the last 7 days and 50.18% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Eudora play?
 
@@ -471,7 +471,7 @@ Mage, played in the Mid Lane.
 
 Is Eudora strong in the current meta?
 
-Tier B, #38 of 134 heroes and #11 among mages. In weighted tournament drafts Eudora is picked or banned in 16.8% of them; at Mythical Glory over 7 days the hero is in the draft of 12.7% of matches (banned in 4.4%) and wins 49.1%.
+Tier B, #35 of 134 heroes and #10 among mages. In weighted tournament drafts Eudora is picked or banned in 18.9% of them; at Mythical Glory over 7 days the hero is in the draft of 13.1% of matches (banned in 4.7%) and wins 49.3%.
 
 What is the best build for Eudora?
 

@@ -54,8 +54,8 @@ Haas's Claws
 -   [![](/images/heroes/ling.webp)Линг58,9%](https://boostmlbb.ru/heroes/ling.html#build)
 -   [![](/images/heroes/miya.webp)Мия56,0%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/irithel.webp)Иритель58,3%](https://boostmlbb.ru/heroes/irithel.html#build)
--   [![](/images/heroes/roger.webp)Роджер56,5%](https://boostmlbb.ru/heroes/roger.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван60,8%](https://boostmlbb.ru/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Роджер56,5%](https://boostmlbb.ru/heroes/roger.html#build)
 -   [![](/images/heroes/layla.webp)Лейла53,8%](https://boostmlbb.ru/heroes/layla.html#build)
 -   [![](/images/heroes/zilong.webp)Зилонг52,5%](https://boostmlbb.ru/heroes/zilong.html#build)
 

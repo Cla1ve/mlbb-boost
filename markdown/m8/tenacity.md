@@ -1,6 +1,6 @@
 ---
 title: "Tenacity MLBB: состав, матчи на M8 и результаты | MLBB Boost"
-description: "Tenacity на M8 по Mobile Legends: состав (Songjinwoo, Water, Lordguyz, Genolrez, Gunnz), расписание и результаты матчей, любимые герои по линиям."
+description: "Tenacity на M8 по Mobile Legends: состав (Songjinwoo, Water, Lordguyz, Gunnz, J4zBin), расписание и результаты матчей, любимые герои по линиям."
 canonical: https://boostmlbb.ru/m8/tenacity.html
 language: ru
 ---
@@ -31,9 +31,7 @@ MCT SEA, 5-е место
 
     Songjinwoo
 
-    Watchakon Soisangwan · Таиланд
-
-    В команде с марта 2026
+    Таиланд
 
     [![Сора](/images/heroes/sora.webp)](https://boostmlbb.ru/heroes/sora.html "Сора: 2")[![Алиса](/images/heroes/alice.webp)](https://boostmlbb.ru/heroes/alice.html "Алиса: 1")[![Арлотт](/images/heroes/arlott.webp)](https://boostmlbb.ru/heroes/arlott.html "Арлотт: 1")
 
@@ -41,47 +39,31 @@ MCT SEA, 5-е место
 
     Water
 
-    Sitthidet Inthanouvong · Лаос
-
-    В команде с марта 2026
-
     [![Ланселот](/images/heroes/lancelot.webp)](https://boostmlbb.ru/heroes/lancelot.html "Ланселот: 1")[![Хирара](/images/heroes/hirara.webp)](https://boostmlbb.ru/heroes/hirara.html "Хирара: 1")[![Лукас](/images/heroes/lukas.webp)](https://boostmlbb.ru/heroes/lukas.html "Лукас: 1")
 
 -   ![](/images/mlbb/filters/mid.webp)Мид
 
     Lordguyz
 
-    Theetat Hongsopa · Таиланд
-
-    В команде с мая 2026
+    Таиланд
 
     [![Селена](/images/heroes/selena.webp)](https://boostmlbb.ru/heroes/selena.html "Селена: 2")[![Ксавьер](/images/heroes/xavier.webp)](https://boostmlbb.ru/heroes/xavier.html "Ксавьер: 1")[![Рафаэль](/images/heroes/rafaela.webp)](https://boostmlbb.ru/heroes/rafaela.html "Рафаэль: 1")
 
 -   ![](/images/mlbb/filters/gold.webp)Линия золота
 
-    Genolrez
-
-    Таиланд
-
-    В команде с марта 2026
-
--   ![](/images/mlbb/filters/gold.webp)Линия золота
-
     Gunnz
-
-    Gunanek Jantain · Таиланд
-
-    В команде с августа 2026
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
-    J4ZBIN
-
-    Sengathit Phounsavat · Лаос
-
-    В команде с августа 2026
+    J4zBin
 
     [![Атлас](/images/heroes/atlas.webp)](https://boostmlbb.ru/heroes/atlas.html "Атлас: 1")[![Гатоткача](/images/heroes/gatotkaca.webp)](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача: 1")[![Минотавр](/images/heroes/minotaur.webp)](https://boostmlbb.ru/heroes/minotaur.html "Минотавр: 1")
+
+-   ![](/images/mlbb/filters/gold.webp)Линия золота (запасной)
+
+    Genolrez
+
+    Таиланд
 
 
 ## Матчи на M8
@@ -160,13 +142,13 @@ Lordguyz
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
-Genolrez, Gunnz
+Gunnz, Genolrez
 
 [![](/images/heroes/bruno.webp)Бруно2](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/melissa.webp)Мелисса1](https://boostmlbb.ru/heroes/melissa.html "Мелисса")[![](/images/heroes/clint.webp)Клинт1](https://boostmlbb.ru/heroes/clint.html "Клинт")
 
 ![](/images/mlbb/filters/roam.webp)Роум
 
-J4ZBIN
+J4zBin
 
 [![](/images/heroes/atlas.webp)Атлас1](https://boostmlbb.ru/heroes/atlas.html "Атлас")[![](/images/heroes/gatotkaca.webp)Гатоткача1](https://boostmlbb.ru/heroes/gatotkaca.html "Гатоткача")[![](/images/heroes/minotaur.webp)Минотавр1](https://boostmlbb.ru/heroes/minotaur.html "Минотавр")[![](/images/heroes/novaria.webp)Новария1](https://boostmlbb.ru/heroes/novaria.html "Новария")
 
@@ -232,7 +214,7 @@ $6,000
 
 Кто играет в Tenacity по MLBB?
 
-Songjinwoo (линия опыта), Water (лес), Lordguyz (мид), Genolrez (линия золота), Gunnz (линия золота), J4ZBIN (роум).
+Songjinwoo (линия опыта), Water (лес), Lordguyz (мид), Gunnz (линия золота), J4zBin (роум), Genolrez (линия золота).
 
 Когда Tenacity играет на M8?
 

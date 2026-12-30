@@ -55,13 +55,13 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/claude.webp)Claude54.5%](https://boostmlbb.ru/en/heroes/claude.html#build)
 -   [![](/images/heroes/badang.webp)Badang56.2%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/moskov.webp)Moskov56.9%](https://boostmlbb.ru/en/heroes/moskov.html#build)
+-   [![](/images/heroes/obsidia.webp)Obsidia54.1%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Popol and Kupa54.5%](https://boostmlbb.ru/en/heroes/popol-and-kupa.html#build)
 -   [![](/images/heroes/minsitthar.webp)Minsitthar60.0%](https://boostmlbb.ru/en/heroes/minsitthar.html#build)
--   [![](/images/heroes/obsidia.webp)Obsidia54.1%](https://boostmlbb.ru/en/heroes/obsidia.html#build)
 -   [![](/images/heroes/miya.webp)Miya55.3%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/hanabi.webp)Hanabi57.9%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
--   [![](/images/heroes/karrie.webp)Karrie55.8%](https://boostmlbb.ru/en/heroes/karrie.html#build)
 -   [![](/images/heroes/sun.webp)Sun55.3%](https://boostmlbb.ru/en/heroes/sun.html#build)
+-   [![](/images/heroes/karrie.webp)Karrie55.8%](https://boostmlbb.ru/en/heroes/karrie.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo57.6%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 
 ## Story
@@ -88,4 +88,4 @@ What does Golden Staff give?
 
 Which heroes build Golden Staff?
 
-It is in the popular ranked builds of 13 heroes, among them Freya, Melissa, Claude, Badang, Moskov and Popol and Kupa.
+It is in the popular ranked builds of 13 heroes, among them Freya, Melissa, Claude, Badang, Moskov and Obsidia.

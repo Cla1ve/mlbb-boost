@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие маги MLBB
 
-33 героя · Обновлено 28 декабря
+33 героя · Обновлено 30 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди магов сейчас лидируют Ксавьер, Эсмеральда и Валир. Ксавьер: 51,5% побед и бан в 9,9% матчей Мифической славы за 7 дней. В списке 33 героя, из них 9 в тире S или A.
+Среди магов сейчас лидируют Ксавьер, Эсмеральда и Валир. Ксавьер: 51,6% побед и бан в 9,8% матчей Мифической славы за 7 дней. В списке 33 героя, из них 9 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -27,7 +27,7 @@ S
 
 Победы
 
-51,5%
+51,6%
 
 Выбор
 
@@ -35,7 +35,7 @@ S
 
 Баны
 
-9,9%
+9,8%
 
 [
 
@@ -81,7 +81,7 @@ A
 
 Победы
 
-47,7%
+47,5%
 
 Выбор
 
@@ -135,7 +135,7 @@ A
 
 Победы
 
-50,3%
+50,5%
 
 Выбор
 
@@ -143,7 +143,7 @@ A
 
 Баны
 
-4,4%
+4,3%
 
 [
 
@@ -203,13 +203,13 @@ A
 
 S
 
-51,5%
+51,6%
 
 3,7%
 
-9,9%
+9,8%
 
-58,0%
+57,3%
 
 2
 
@@ -217,13 +217,13 @@ S
 
 A
 
-47,7%
+47,5%
 
 1,0%
 
 2,0%
 
-56,0%
+56,6%
 
 3
 
@@ -231,13 +231,13 @@ A
 
 A
 
-50,3%
+50,5%
 
 0,9%
 
-4,4%
+4,3%
 
-56,2%
+54,9%
 
 4
 
@@ -245,41 +245,41 @@ A
 
 A
 
-52,3%
+52,0%
 
 1,4%
 
-2,1%
+1,9%
 
-43,4%
+44,0%
 
 5
-
-[![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
-
-A
-
-45,6%
-
-0,4%
-
-0,1%
-
-44,5%
-
-6
 
 [![](/images/heroes/lunox.webp)Люнокс](https://boostmlbb.ru/heroes/lunox.html)
 
 A
 
-52,3%
+52,2%
 
-1,7%
+1,6%
 
 3,4%
 
-35,3%
+37,1%
+
+6
+
+[![](/images/heroes/lylia.webp)Лилия](https://boostmlbb.ru/heroes/lylia.html)
+
+A
+
+45,3%
+
+0,4%
+
+0,1%
+
+43,8%
 
 7
 
@@ -291,9 +291,9 @@ A
 
 0,7%
 
-1,2%
+1,1%
 
-35,8%
+35,0%
 
 8
 
@@ -301,11 +301,11 @@ A
 
 A
 
-49,4%
+49,8%
 
 1,1%
 
-3,5%
+3,6%
 
 33,1%
 
@@ -315,7 +315,7 @@ A
 
 A
 
-48,2%
+47,7%
 
 0,4%
 
@@ -325,31 +325,31 @@ A
 
 10
 
+[![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
+
+B
+
+49,3%
+
+0,8%
+
+4,7%
+
+18,9%
+
+11
+
 [![](/images/heroes/harley.webp)Харли](https://boostmlbb.ru/heroes/harley.html)
 
 B
 
-48,5%
+48,4%
 
 0,3%
 
 0,1%
 
-22,2%
-
-11
-
-[![](/images/heroes/eudora.webp)Эйдора](https://boostmlbb.ru/heroes/eudora.html)
-
-B
-
-49,1%
-
-0,8%
-
-4,4%
-
-16,8%
+21,6%
 
 12
 
@@ -357,15 +357,29 @@ B
 
 B
 
-50,6%
+50,5%
 
-1,4%
+1,3%
 
-36,8%
+36,4%
 
 —
 
 13
+
+[![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
+
+C
+
+45,1%
+
+1,1%
+
+0,4%
+
+13,6%
+
+14
 
 [![](/images/heroes/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
 
@@ -377,21 +391,7 @@ C
 
 0,3%
 
-12,4%
-
-14
-
-[![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
-
-C
-
-44,7%
-
-1,1%
-
-0,4%
-
-11,8%
+12,9%
 
 15
 
@@ -399,13 +399,13 @@ C
 
 C
 
-48,3%
+48,1%
 
 0,6%
 
 0,2%
 
-12,5%
+11,8%
 
 16
 
@@ -413,13 +413,13 @@ C
 
 C
 
-52,4%
+52,2%
 
 0,4%
 
 0,1%
 
-11,8%
+11,7%
 
 17
 
@@ -427,13 +427,13 @@ C
 
 C
 
-52,6%
+52,5%
 
 0,2%
 
 0,0%
 
-12,1%
+12,0%
 
 18
 
@@ -441,13 +441,13 @@ C
 
 C
 
-49,8%
+49,3%
 
 0,2%
 
 0,0%
 
-7,6%
+7,8%
 
 19
 
@@ -455,11 +455,11 @@ C
 
 C
 
-52,1%
+51,9%
+
+1,4%
 
 1,5%
-
-1,6%
 
 —
 
@@ -469,7 +469,7 @@ C
 
 D
 
-52,2%
+52,3%
 
 1,4%
 
@@ -479,25 +479,11 @@ D
 
 21
 
-[![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
-
-D
-
-54,6%
-
-0,6%
-
-0,2%
-
-—
-
-22
-
 [![](/images/heroes/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)
 
 D
 
-48,6%
+48,9%
 
 0,6%
 
@@ -505,13 +491,27 @@ D
 
 1,1%
 
+22
+
+[![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
+
+D
+
+54,3%
+
+0,6%
+
+0,2%
+
+—
+
 23
 
 [![](/images/heroes/bane.webp)Бэйн](https://boostmlbb.ru/heroes/bane.html)
 
 D
 
-49,7%
+50,3%
 
 0,3%
 
@@ -525,7 +525,7 @@ D
 
 D
 
-46,3%
+46,1%
 
 0,1%
 
@@ -539,7 +539,7 @@ D
 
 D
 
-50,6%
+51,0%
 
 0,3%
 
@@ -553,7 +553,7 @@ D
 
 D
 
-46,8%
+47,1%
 
 0,3%
 
@@ -563,13 +563,13 @@ D
 
 27
 
-[![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
+[![](/images/heroes/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)
 
 D
 
-48,9%
+46,1%
 
-0,1%
+0,3%
 
 0,0%
 
@@ -581,7 +581,7 @@ D
 
 D
 
-47,8%
+48,1%
 
 0,1%
 
@@ -591,11 +591,11 @@ D
 
 29
 
-[![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
+[![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
 D
 
-46,8%
+49,3%
 
 0,1%
 
@@ -605,13 +605,13 @@ D
 
 30
 
-[![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
+[![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
 D
 
-41,4%
+46,9%
 
-0,3%
+0,1%
 
 0,0%
 
@@ -619,11 +619,11 @@ D
 
 31
 
-[![](/images/heroes/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)
+[![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
 
 D
 
-45,3%
+42,4%
 
 0,3%
 
@@ -637,9 +637,9 @@ D
 
 D
 
-42,5%
+42,8%
 
-0,1%
+0,2%
 
 0,0%
 
@@ -651,7 +651,7 @@ D
 
 D
 
-39,0%
+39,4%
 
 0,2%
 
@@ -675,9 +675,9 @@ D
 Победы в Легенде и Мифике за 30 дней. Только герои, которых банят реже чем в 30% матчей Мифической славы.
 
 1.  [![](/images/heroes/valir.webp)Валир53,6%](https://boostmlbb.ru/heroes/valir.html)
-2.  [![](/images/heroes/zhask.webp)Заск52,7%](https://boostmlbb.ru/heroes/zhask.html)
-3.  [![](/images/heroes/xavier.webp)Ксавьер52,7%](https://boostmlbb.ru/heroes/xavier.html)
-4.  [![](/images/heroes/bane.webp)Бэйн52,6%](https://boostmlbb.ru/heroes/bane.html)
+2.  [![](/images/heroes/xavier.webp)Ксавьер52,7%](https://boostmlbb.ru/heroes/xavier.html)
+3.  [![](/images/heroes/bane.webp)Бэйн52,7%](https://boostmlbb.ru/heroes/bane.html)
+4.  [![](/images/heroes/zhask.webp)Заск52,7%](https://boostmlbb.ru/heroes/zhask.html)
 5.  [![](/images/heroes/gord.webp)Горд52,3%](https://boostmlbb.ru/heroes/gord.html)
 6.  [![](/images/heroes/lunox.webp)Люнокс52,1%](https://boostmlbb.ru/heroes/lunox.html)
 
@@ -686,17 +686,17 @@ D
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
 1.  [![](/images/heroes/lolita.webp)Лолита14 из 33](https://boostmlbb.ru/heroes/lolita.html)
-2.  [![](/images/heroes/phoveus.webp)Фовиус7 из 33](https://boostmlbb.ru/heroes/phoveus.html)
-3.  [![](/images/heroes/alice.webp)Алиса6 из 33](https://boostmlbb.ru/heroes/alice.html)
-4.  [![](/images/heroes/chip.webp)Чип6 из 33](https://boostmlbb.ru/heroes/chip.html)
-5.  [![](/images/heroes/odette.webp)Одетта6 из 33](https://boostmlbb.ru/heroes/odette.html)
-6.  [![](/images/heroes/x-borg.webp)Икс.Борг6 из 33](https://boostmlbb.ru/heroes/x-borg.html)
+2.  [![](/images/heroes/alice.webp)Алиса6 из 33](https://boostmlbb.ru/heroes/alice.html)
+3.  [![](/images/heroes/chip.webp)Чип6 из 33](https://boostmlbb.ru/heroes/chip.html)
+4.  [![](/images/heroes/odette.webp)Одетта6 из 33](https://boostmlbb.ru/heroes/odette.html)
+5.  [![](/images/heroes/phoveus.webp)Фовиус6 из 33](https://boostmlbb.ru/heroes/phoveus.html)
+6.  [![](/images/heroes/barats.webp)Бартс5 из 33](https://boostmlbb.ru/heroes/barats.html)
 
 ## Частые вопросы
 
 Кто лучший маг в MLBB сейчас?
 
-Ксавьер: тир S, 51,5% побед, бан в 9,9% матчей Мифической славы за 7 дней. Следом идут Эсмеральда и Валир. Данные на 28 декабря 2026 года.
+Ксавьер: тир S, 51,6% побед, бан в 9,8% матчей Мифической славы за 7 дней. Следом идут Эсмеральда и Валир. Данные на 30 декабря 2026 года.
 
 Что выбрать новичку среди магов?
 
@@ -704,11 +704,11 @@ D
 
 Каких магов чаще всего банят?
 
-Дори (36,8%), Ксавьер (9,9%) и Эйдора (4,4%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Дори (36,4%), Ксавьер (9,8%) и Эйдора (4,7%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько магов в Mobile Legends?
 
-33 из 134 героев на 28 декабря 2026 года. В списке все герои роли «Маг».
+33 из 134 героев на 30 декабря 2026 года. В списке все герои роли «Маг».
 
 Какие предметы чаще всего собирают на магах?
 

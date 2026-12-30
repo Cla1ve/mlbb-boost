@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:48:54Z",
+ "updated": "2026-12-30T09:35:56Z",
  "source": "Liquipedia Mobile Legends (CC BY-SA)",
  "teams": {
   "bigetron by vitality": {
@@ -6477,25 +6477,41 @@
      "nick": "Songjinwoo",
      "page": "Songjinwoo",
      "country": "TH",
-     "name": "Watchakon Soisangwan",
+     "name": "",
      "position": "EXP Lane",
-     "joined": "2026-03-30"
+     "joined": ""
     },
     {
      "nick": "Water",
      "page": "Water",
-     "country": "LA",
-     "name": "Sitthidet Inthanouvong",
+     "country": "",
+     "name": "",
      "position": "Jungler",
-     "joined": "2026-03-30"
+     "joined": ""
     },
     {
      "nick": "Lordguyz",
      "page": "Lordguyz",
      "country": "TH",
-     "name": "Theetat Hongsopa",
+     "name": "",
      "position": "Middle",
-     "joined": "2026-05-07"
+     "joined": ""
+    },
+    {
+     "nick": "Gunnz",
+     "page": "Gunnz",
+     "country": "",
+     "name": "",
+     "position": "Gold Lane",
+     "joined": ""
+    },
+    {
+     "nick": "J4zBin",
+     "page": "J4zBin",
+     "country": "",
+     "name": "",
+     "position": "Roamer",
+     "joined": ""
     },
     {
      "nick": "Genolrez",
@@ -6503,23 +6519,8 @@
      "country": "TH",
      "name": "",
      "position": "Gold Lane",
-     "joined": "2026-03-30"
-    },
-    {
-     "nick": "Gunnz",
-     "page": "Gunnz",
-     "country": "TH",
-     "name": "Gunanek Jantain",
-     "position": "Gold Lane",
-     "joined": "2026-08-12"
-    },
-    {
-     "nick": "J4ZBIN",
-     "page": "J4ZBIN",
-     "country": "LA",
-     "name": "Sengathit Phounsavat",
-     "position": "Roamer",
-     "joined": "2026-08-12"
+     "joined": "",
+     "sub": true
     }
    ],
    "achievements": [
@@ -6556,6 +6557,7 @@
      "prize": "$6,000"
     }
    ],
+   "rosterFrom": "MCT/2026/Southeast_Asia",
    "qualifier": {
     "games": 7,
     "wins": 4,

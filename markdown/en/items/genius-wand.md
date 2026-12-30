@@ -46,8 +46,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/lunox.webp)Lunox54.3%](https://boostmlbb.ru/en/heroes/lunox.html#build)
 -   [![](/images/heroes/mathilda.webp)Mathilda53.7%](https://boostmlbb.ru/en/heroes/mathilda.html#build)
--   [![](/images/heroes/harley.webp)Harley48.0%](https://boostmlbb.ru/en/heroes/harley.html#build)
 -   [![](/images/heroes/eudora.webp)Eudora55.8%](https://boostmlbb.ru/en/heroes/eudora.html#build)
+-   [![](/images/heroes/harley.webp)Harley48.0%](https://boostmlbb.ru/en/heroes/harley.html#build)
 -   [![](/images/heroes/dori.webp)Dori51.3%](https://boostmlbb.ru/en/heroes/dori.html#build)
 -   [![](/images/heroes/pharsa.webp)Pharsa49.9%](https://boostmlbb.ru/en/heroes/pharsa.html#build)
 -   [![](/images/heroes/kagura.webp)Kagura55.6%](https://boostmlbb.ru/en/heroes/kagura.html#build)
@@ -85,4 +85,4 @@ What does Genius Wand give?
 
 Which heroes build Genius Wand?
 
-It is in the popular ranked builds of 16 heroes, among them Lunox, Mathilda, Harley, Eudora, Dori and Pharsa.
+It is in the popular ranked builds of 16 heroes, among them Lunox, Mathilda, Eudora, Harley, Dori and Pharsa.

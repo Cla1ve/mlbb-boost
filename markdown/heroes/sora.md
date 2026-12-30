@@ -1,6 +1,6 @@
 ---
 title: "Сора MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 48,99% побед, тир A."
+description: "Сора, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Сору. Боец и убийца, 49,14% побед, тир A."
 canonical: https://boostmlbb.ru/heroes/sora.html
 language: ru
 ---
@@ -17,7 +17,7 @@ A
 
 Победы
 
-49,0%
+49,1%
 
 Выбор
 
@@ -25,7 +25,7 @@ A
 
 Баны
 
-2,0%
+2,1%
 
 Мифическая слава, 7 дней
 
@@ -63,7 +63,7 @@ A
 1.  **50,1%**![](/images/ranks/Epic.webp)Эпик
 2.  **50,0%**![](/images/ranks/Legend.webp)Легенда
 3.  **49,4%**![](/images/ranks/Mythic.webp)Мифик
-4.  **49,3%**![](/images/ranks/Mythical_Honor.webp)Честь
+4.  **49,4%**![](/images/ranks/Mythical_Honor.webp)Честь
 5.  **49,6%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Сору[Все контрпики](https://boostmlbb.ru/#draft)
@@ -80,7 +80,7 @@ A
 
 ### Другие бойцы этой линии
 
-[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
+[![](/images/heroes/art/freya.webp)Фрейя](https://boostmlbb.ru/heroes/freya.html)[![](/images/heroes/art/aulus.webp)Аулус](https://boostmlbb.ru/heroes/aulus.html)[![](/images/heroes/art/lukas.webp)Лукас](https://boostmlbb.ru/heroes/lukas.html)[![](/images/heroes/art/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)[![](/images/heroes/art/phoveus.webp)Фовиус](https://boostmlbb.ru/heroes/phoveus.html)[![](/images/heroes/art/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)[![](/images/heroes/art/yu-zhong.webp)Чонг](https://boostmlbb.ru/heroes/yu-zhong.html)[![](/images/heroes/art/argus.webp)Аргус](https://boostmlbb.ru/heroes/argus.html)
 
 ## Сборка на Сору
 
@@ -480,7 +480,7 @@ A
 
 Какой процент побед у Соры сейчас?
 
-48,99% в Мифической славе за последние 7 дней и 49,76% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+49,14% в Мифической славе за последние 7 дней и 49,77% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Соры?
 
@@ -488,7 +488,7 @@ A
 
 Стоит ли брать Сору в текущей мете?
 
-Тир A, 19-е место из 134 героев и 6-е среди бойцов. По взвешенной статистике турниров Сору берут или банят в 43,0% игр; в Мифической славе за 7 дней герой попадает в драфт 14,9% матчей (бан 2,0%) и выигрывает 49,0%.
+Тир A, 19-е место из 134 героев и 6-е среди бойцов. По взвешенной статистике турниров Сору берут или банят в 42,5% игр; в Мифической славе за 7 дней герой попадает в драфт 14,9% матчей (бан 2,1%) и выигрывает 49,1%.
 
 Какая сборка на Сору лучшая?
 

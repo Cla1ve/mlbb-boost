@@ -1,6 +1,6 @@
 ---
 title: "Minotaur MLBB guide: build, combos and counters | MLBB Boost"
-description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 54.47% win rate, tier A."
+description: "Minotaur in Mobile Legends: ranked build, skill combos, how to play and who counters Minotaur. Tank and support, 54.74% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/minotaur.html
 language: en
 ---
@@ -11,13 +11,13 @@ language: en
 
 # Minotaur
 
-A
+B
 
 ![](/images/mlbb/filters/tank.webp)Tank![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
 
 Win rate
 
-54.5%
+54.7%
 
 Pick rate
 
@@ -25,11 +25,11 @@ Pick rate
 
 Ban rate
 
-24.9%
+24.5%
 
 Mythical Glory, 7 days
 
--   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#28**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#8**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#6**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -427,7 +427,7 @@ Level "Despair Stomp" first and take the ultimate whenever it is available. Stro
 
 What is Minotaur’s win rate right now?
 
-54.47% at Mythical Glory over the last 7 days and 54.70% across all ranks over 30 days, as of 28 December 2026.
+54.74% at Mythical Glory over the last 7 days and 54.74% across all ranks over 30 days, as of 30 December 2026.
 
 What role and lane does Minotaur play?
 
@@ -435,7 +435,7 @@ Tank and support, played on roam.
 
 Is Minotaur strong in the current meta?
 
-Tier A, #27 of 134 heroes and #8 among tanks. In weighted tournament drafts Minotaur is picked or banned in 20.6% of them; at Mythical Glory over 7 days the hero is in the draft of 41.0% of matches (banned in 24.9%) and wins 54.5%.
+Tier B, #28 of 134 heroes and #8 among tanks. In weighted tournament drafts Minotaur is picked or banned in 21.3% of them; at Mythical Glory over 7 days the hero is in the draft of 40.4% of matches (banned in 24.5%) and wins 54.7%.
 
 What is the best build for Minotaur?
 

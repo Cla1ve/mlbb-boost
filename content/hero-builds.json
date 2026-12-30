@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-30",
  "source": "https://mlbbhub.com/builds",
  "heroes": {
   "aamon": {
@@ -1514,6 +1514,89 @@
   "argus": {
    "builds": [
     {
+     "id": "cfe624ee-9fe3-427f-a067-c8e289a75fc6",
+     "title": "Mid game and late game argus",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11120,
+     "items": [
+      "windtalker",
+      "rapid-boots",
+      "corrosion-scythe",
+      "berserkers-fury",
+      "haass-claws",
+      "malefic-roar"
+     ],
+     "core": [],
+     "emblem": "marksman",
+     "talents": [
+      "fatal",
+      "bargain-hunter",
+      "war-cry"
+     ],
+     "spell": "petrify",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-30"
+    },
+    {
+     "id": "5d044fe5-3a44-4f39-bb79-85668f873351",
+     "title": "revengeance",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 12580,
+     "items": [
+      "windtalker",
+      "corrosion-scythe",
+      "berserkers-fury",
+      "haass-claws",
+      "demon-hunter-sword",
+      "malefic-roar"
+     ],
+     "core": [
+      "corrosion-scythe"
+     ],
+     "emblem": "marksman",
+     "talents": [
+      "fatal",
+      "master-assassin",
+      "war-cry"
+     ],
+     "spell": "petrify",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-29"
+    },
+    {
+     "id": "a562727e-411a-418d-83a7-eb72988c3a32",
+     "title": "Argus dengan burst critikal tanpa sepatu",
+     "lane": "Gold Lane",
+     "source": "community",
+     "official": false,
+     "cost": 13400,
+     "items": [
+      "corrosion-scythe",
+      "windtalker",
+      "berserkers-fury",
+      "haass-claws",
+      "blade-of-despair",
+      "sea-halberd"
+     ],
+     "core": [],
+     "emblem": "marksman",
+     "talents": [
+      "fatal",
+      "weapon-master",
+      "war-cry"
+     ],
+     "spell": "petrify",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-28"
+    },
+    {
      "id": "072b3e83-d777-4818-8da6-1d5cf374eb76",
      "title": "Split-Push Crit Pressure",
      "lane": "EXP",
@@ -2598,6 +2681,33 @@
   "aurora": {
    "builds": [
     {
+     "id": "2137c851-9b31-4224-b650-684240faf96a",
+     "title": "CD build",
+     "lane": "Mid Lane",
+     "source": "community",
+     "official": false,
+     "cost": 10910,
+     "items": [
+      "arcane-boots",
+      "enchanted-talisman",
+      "fleeting-time",
+      "genius-wand",
+      "divine-glaive",
+      "blood-wings"
+     ],
+     "core": [],
+     "emblem": "mage",
+     "talents": [
+      "inspire",
+      "weapon-master",
+      "lethal-ignition"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-28"
+    },
+    {
      "id": "d5ac6f0e-4e94-4418-b0b8-b29fdd8286af",
      "title": "Mid Freeze Burst",
      "lane": "Mid",
@@ -3096,6 +3206,33 @@
   },
   "bane": {
    "builds": [
+    {
+     "id": "b10c350d-7d68-4ae3-8d59-b4d8fd3499b9",
+     "title": "Spitting Bane",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11440,
+     "items": [
+      "arcane-boots",
+      "genius-wand",
+      "sky-piercer",
+      "lightning-truncheon",
+      "holy-crystal",
+      "divine-glaive"
+     ],
+     "core": [],
+     "emblem": "mage",
+     "talents": [
+      "rupture",
+      "weapon-master",
+      "impure-rage"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-29"
+    },
     {
      "id": "76b959f9-da27-46de-8110-02ad0cff3f39",
      "title": "Jungle Objective Tempo",
@@ -6383,6 +6520,36 @@
   "estes": {
    "builds": [
     {
+     "id": "62da1846-1607-46bd-bc3c-a52354a72f91",
+     "title": "Healing Fountain",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 11810,
+     "items": [
+      "magic-boots",
+      "flask-of-the-oasis",
+      "fleeting-time",
+      "holy-crystal",
+      "enchanted-talisman",
+      "immortality"
+     ],
+     "core": [
+      "flask-of-the-oasis",
+      "magic-boots"
+     ],
+     "emblem": "support",
+     "talents": [
+      "inspire",
+      "pull-yourself-together",
+      "temporal-reign"
+     ],
+     "spell": "revitalize",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-29"
+    },
+    {
      "id": "315cc426-e1db-4a65-aee0-8ff6704c971d",
      "title": "Durability in Late Game",
      "lane": "Roam",
@@ -7719,6 +7886,33 @@
   "gatotkaca": {
    "builds": [
     {
+     "id": "ac6db3e1-5286-42db-9f00-70915e934d3e",
+     "title": "Damage",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 10320,
+     "items": [
+      "arcane-boots",
+      "concentrated-energy",
+      "queens-wings",
+      "sky-piercer",
+      "divine-glaive",
+      "oracle"
+     ],
+     "core": [],
+     "emblem": "mage",
+     "talents": [
+      "thrill",
+      "bargain-hunter",
+      "impure-rage"
+     ],
+     "spell": "vengeance",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-29"
+    },
+    {
      "id": "164840fb-bdec-46c7-bbdc-8699160fbc68",
      "title": "EXP Thunder Frontline",
      "lane": "EXP",
@@ -8622,6 +8816,39 @@
   "gusion": {
    "builds": [
     {
+     "id": "40dc58ae-d035-4ea3-a688-447c523685c0",
+     "title": "Melt tank build",
+     "lane": "Jungle",
+     "source": "community",
+     "official": false,
+     "cost": 12190,
+     "items": [
+      "arcane-boots",
+      "genius-wand",
+      "holy-crystal",
+      "divine-glaive",
+      "wishing-lantern",
+      "lightning-truncheon"
+     ],
+     "core": [
+      "arcane-boots",
+      "genius-wand",
+      "holy-crystal",
+      "divine-glaive",
+      "wishing-lantern"
+     ],
+     "emblem": "assassin",
+     "talents": [
+      "rupture",
+      "weapon-master",
+      "lethal-ignition"
+     ],
+     "spell": "retribution",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-27"
+    },
+    {
      "id": "41b7f86f-c07e-4a2f-afbb-82941e7180ab",
      "title": "One shot gusion",
      "lane": "Jungle",
@@ -8808,6 +9035,39 @@
   },
   "hanabi": {
    "builds": [
+    {
+     "id": "f5410ac3-48f2-4459-81af-05bd36340079",
+     "title": "Late Game Beast",
+     "lane": "Gold Lane",
+     "source": "community",
+     "official": false,
+     "cost": 10570,
+     "items": [
+      "swift-boots",
+      "corrosion-scythe",
+      "demon-hunter-sword",
+      "golden-staff",
+      "sky-piercer",
+      "malefic-gun"
+     ],
+     "core": [
+      "swift-boots",
+      "corrosion-scythe",
+      "demon-hunter-sword",
+      "golden-staff",
+      "malefic-gun"
+     ],
+     "emblem": "marksman",
+     "talents": [
+      "swift",
+      "bargain-hunter",
+      "weakness-finder"
+     ],
+     "spell": "aegis",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-28"
+    },
     {
      "id": "64896fa4-6819-4235-9cd6-a62b8884a805",
      "title": "Gold Lane Shield DPS",
@@ -10340,6 +10600,38 @@
   "ixia": {
    "builds": [
     {
+     "id": "22e1c54d-ed24-4cd9-a0aa-f35aaffc95a1",
+     "title": "Late game damage",
+     "lane": "Gold Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11930,
+     "items": [
+      "rose-gold-meteor",
+      "corrosion-scythe",
+      "sea-halberd",
+      "malefic-gun",
+      "sky-piercer",
+      "demon-hunter-sword"
+     ],
+     "core": [
+      "corrosion-scythe",
+      "demon-hunter-sword",
+      "malefic-gun",
+      "sea-halberd"
+     ],
+     "emblem": "marksman",
+     "talents": [
+      "fatal",
+      "weapon-master",
+      "weakness-finder"
+     ],
+     "spell": "sprint",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-30"
+    },
+    {
      "id": "540e582d-83f2-45ee-b7c9-b58e08ad69dd",
      "title": "Gold Lane Default",
      "lane": "Gold",
@@ -11436,6 +11728,38 @@
   "kalea": {
    "builds": [
     {
+     "id": "b394ae68-04ba-48f3-9e5a-451c4db00273",
+     "title": "Team Heal",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 10690,
+     "items": [
+      "rapid-boots",
+      "oracle",
+      "dominance-ice",
+      "flask-of-the-oasis",
+      "chastise-pauldron",
+      "athenas-shield"
+     ],
+     "core": [
+      "oracle",
+      "flask-of-the-oasis",
+      "chastise-pauldron",
+      "rapid-boots"
+     ],
+     "emblem": "tank",
+     "talents": [
+      "vitality",
+      "pull-yourself-together",
+      "concussive-blast"
+     ],
+     "spell": "revitalize",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-22"
+    },
+    {
      "id": "6a170b3d-fb09-4e30-82b9-125bbbf467ca",
      "title": "Roam Encourage Sustain",
      "lane": "Roam",
@@ -11558,38 +11882,6 @@
      "patch": "2.2.38",
      "stale": true,
      "published": "2026-06-22"
-    },
-    {
-     "id": "b394ae68-04ba-48f3-9e5a-451c4db00273",
-     "title": "Team Heal",
-     "lane": "Roam",
-     "source": "community",
-     "official": false,
-     "cost": 10690,
-     "items": [
-      "rapid-boots",
-      "oracle",
-      "dominance-ice",
-      "flask-of-the-oasis",
-      "chastise-pauldron",
-      "athenas-shield"
-     ],
-     "core": [
-      "oracle",
-      "flask-of-the-oasis",
-      "chastise-pauldron",
-      "rapid-boots"
-     ],
-     "emblem": "tank",
-     "talents": [
-      "vitality",
-      "pull-yourself-together",
-      "concussive-blast"
-     ],
-     "spell": "revitalize",
-     "patch": "2.2.38",
-     "stale": true,
-     "published": "2026-12-22"
     },
     {
      "id": "ee1f113d-92a6-4312-961a-957203c35df3",
@@ -14524,6 +14816,37 @@
   "melissa": {
    "builds": [
     {
+     "id": "322e1934-f1ef-4274-a7de-38d827d95c3a",
+     "title": "Mid-late pressure and kill confirm",
+     "lane": "Gold Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11760,
+     "items": [
+      "windtalker",
+      "sky-piercer",
+      "corrosion-scythe",
+      "demon-hunter-sword",
+      "malefic-gun",
+      "rose-gold-meteor"
+     ],
+     "core": [
+      "windtalker",
+      "sky-piercer",
+      "demon-hunter-sword"
+     ],
+     "emblem": "marksman",
+     "talents": [
+      "swift",
+      "bargain-hunter",
+      "weakness-finder"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-30"
+    },
+    {
      "id": "6878d08b-ca0d-4a53-8fe7-f5636e426d0c",
      "title": "Gold Lane Crit Range",
      "lane": "Gold",
@@ -15200,6 +15523,33 @@
   "moskov": {
    "builds": [
     {
+     "id": "e53255f0-fb38-4b5a-bf0e-5d207018eecc",
+     "title": "Sustain Builds",
+     "lane": "Gold Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11190,
+     "items": [
+      "swift-boots",
+      "corrosion-scythe",
+      "golden-staff",
+      "demon-hunter-sword",
+      "malefic-gun",
+      "immortality"
+     ],
+     "core": [],
+     "emblem": "fighter",
+     "talents": [
+      "swift",
+      "bargain-hunter",
+      "quantum-charge"
+     ],
+     "spell": "purify",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-08-17"
+    },
+    {
      "id": "70770795-cd61-40fe-9f13-693c38d3df97",
      "title": "Gold Lane Default",
      "lane": "Gold",
@@ -15322,33 +15672,6 @@
      "patch": "2.2.16",
      "stale": true,
      "published": "2026-10-05"
-    },
-    {
-     "id": "e53255f0-fb38-4b5a-bf0e-5d207018eecc",
-     "title": "Sustain Builds",
-     "lane": "Gold Lane",
-     "source": "community",
-     "official": false,
-     "cost": 11190,
-     "items": [
-      "swift-boots",
-      "corrosion-scythe",
-      "golden-staff",
-      "demon-hunter-sword",
-      "malefic-gun",
-      "immortality"
-     ],
-     "core": [],
-     "emblem": "fighter",
-     "talents": [
-      "swift",
-      "bargain-hunter",
-      "quantum-charge"
-     ],
-     "spell": "purify",
-     "patch": "2.1.95",
-     "stale": true,
-     "published": "2026-08-17"
     }
    ],
    "pros": []
@@ -16270,6 +16593,33 @@
   },
   "paquito": {
    "builds": [
+    {
+     "id": "6948b3ab-692f-4a12-898d-2b77329634af",
+     "title": "Exp Lane Win chance build",
+     "lane": "EXP Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11880,
+     "items": [
+      "hunter-strike",
+      "rapid-boots",
+      "malefic-roar",
+      "sea-halberd",
+      "rose-gold-meteor",
+      "blade-of-despair"
+     ],
+     "core": [],
+     "emblem": "assassin",
+     "talents": [
+      "rupture",
+      "master-assassin",
+      "lethal-ignition"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-27"
+    },
     {
      "id": "dc14c76d-349f-4c23-9221-72799f30c836",
      "title": "Paquito Sustain",
@@ -17456,6 +17806,36 @@
   "selena": {
    "builds": [
     {
+     "id": "76ad6b07-22b1-48bc-9fe9-8d86b7bc3328",
+     "title": "Hybrid Burst & Tank-Shredder Selena (Mid-to-Late Game)",
+     "lane": "Mid Lane",
+     "source": "community",
+     "official": false,
+     "cost": 12160,
+     "items": [
+      "magic-boots",
+      "starlium-scythe",
+      "divine-glaive",
+      "blood-wings",
+      "wishing-lantern",
+      "holy-crystal"
+     ],
+     "core": [
+      "starlium-scythe",
+      "divine-glaive"
+     ],
+     "emblem": "mage",
+     "talents": [
+      "rupture",
+      "weapon-master",
+      "lethal-ignition"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-30"
+    },
+    {
      "id": "6a29a76c-100e-463b-a35e-5a17e3537091",
      "title": "Mid Pickoff Burst",
      "lane": "Mid",
@@ -17943,6 +18323,33 @@
      "published": "2026-06-22"
     },
     {
+     "id": "4b7e7aa0-3ca4-4f60-89df-bdf74e2c2bb2",
+     "title": "Roam SUN (Tank build)",
+     "lane": "Roam",
+     "source": "community",
+     "official": false,
+     "cost": 10390,
+     "items": [
+      "rapid-boots",
+      "thunder-belt",
+      "dominance-ice",
+      "oracle",
+      "chastise-pauldron",
+      "radiant-armor"
+     ],
+     "core": [],
+     "emblem": "support",
+     "talents": [
+      "agility",
+      "wilderness-blessing",
+      "quantum-charge"
+     ],
+     "spell": "revitalize",
+     "patch": "2.2.23",
+     "stale": true,
+     "published": "2026-12-08"
+    },
+    {
      "id": "83de83d4-bb66-4404-8ce7-9f1217d50b4d",
      "title": "Sun brust and heal",
      "lane": null,
@@ -18030,33 +18437,6 @@
      "patch": "2.2.38",
      "stale": true,
      "published": "2026-06-22"
-    },
-    {
-     "id": "4b7e7aa0-3ca4-4f60-89df-bdf74e2c2bb2",
-     "title": "Roam SUN (Tank build)",
-     "lane": "Roam",
-     "source": "community",
-     "official": false,
-     "cost": 10390,
-     "items": [
-      "rapid-boots",
-      "thunder-belt",
-      "dominance-ice",
-      "oracle",
-      "chastise-pauldron",
-      "radiant-armor"
-     ],
-     "core": [],
-     "emblem": "support",
-     "talents": [
-      "agility",
-      "wilderness-blessing",
-      "quantum-charge"
-     ],
-     "spell": "revitalize",
-     "patch": "2.2.23",
-     "stale": true,
-     "published": "2026-12-08"
     },
     {
      "id": "9e6e5d1f-cd59-4b00-a3d2-5f8fb5f3f309",
@@ -19737,6 +20117,38 @@
   },
   "xavier": {
    "builds": [
+    {
+     "id": "d2ded3f6-4da0-4c56-b09b-f673269f7847",
+     "title": "One shot sustain",
+     "lane": "Mid Lane",
+     "source": "community",
+     "official": false,
+     "cost": 11900,
+     "items": [
+      "arcane-boots",
+      "lightning-truncheon",
+      "divine-glaive",
+      "glowing-wand",
+      "holy-crystal",
+      "winter-crown"
+     ],
+     "core": [
+      "arcane-boots",
+      "divine-glaive",
+      "lightning-truncheon",
+      "glowing-wand"
+     ],
+     "emblem": "mage",
+     "talents": [
+      "rupture",
+      "weapon-master",
+      "lethal-ignition"
+     ],
+     "spell": "flicker",
+     "patch": "2.2.38a",
+     "stale": false,
+     "published": "2026-12-27"
+    },
     {
      "id": "719374b7-e937-407a-9d14-91c89aafd8af",
      "title": "Mid CDR Poke",

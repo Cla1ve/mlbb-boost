@@ -55,8 +55,8 @@ Endless Battle
 -   [![](/images/heroes/clint.webp)Клинт52,2%](https://boostmlbb.ru/heroes/clint.html#build)
 -   [![](/images/heroes/saber.webp)Сабер59,7%](https://boostmlbb.ru/heroes/saber.html#build)
 -   [![](/images/heroes/chou.webp)Чу50,6%](https://boostmlbb.ru/heroes/chou.html#build)
--   [![](/images/heroes/lancelot.webp)Ланселот51,0%](https://boostmlbb.ru/heroes/lancelot.html#build)
 -   [![](/images/heroes/yi-sun-shin.webp)Ли Сун-Син56,5%](https://boostmlbb.ru/heroes/yi-sun-shin.html#build)
+-   [![](/images/heroes/lancelot.webp)Ланселот51,0%](https://boostmlbb.ru/heroes/lancelot.html#build)
 -   [![](/images/heroes/ruby.webp)Руби61,1%](https://boostmlbb.ru/heroes/ruby.html#build)
 -   [![](/images/heroes/ling.webp)Линг58,9%](https://boostmlbb.ru/heroes/ling.html#build)
 -   [![](/images/heroes/leomord.webp)Леоморд56,0%](https://boostmlbb.ru/heroes/leomord.html#build)
@@ -89,4 +89,4 @@ Endless Battle
 
 Каким героям собирать предмет «Бесконечная битва»?
 
-Предмет есть в популярных сборках 13 героев в рейтинге, среди них Фрейя, Клинт, Сабер, Чу, Ланселот и Ли Сун-Син.
+Предмет есть в популярных сборках 13 героев в рейтинге, среди них Фрейя, Клинт, Сабер, Чу, Ли Сун-Син и Ланселот.

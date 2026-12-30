@@ -57,15 +57,15 @@ Demon Hunter Sword
 -   [![](/images/heroes/badang.webp)Баданг56,2%](https://boostmlbb.ru/heroes/badang.html#build)
 -   [![](/images/heroes/argus.webp)Аргус63,7%](https://boostmlbb.ru/heroes/argus.html#build)
 -   [![](/images/heroes/moskov.webp)Москов56,9%](https://boostmlbb.ru/heroes/moskov.html#build)
+-   [![](/images/heroes/obsidia.webp)Обсидия54,1%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/popol-and-kupa.webp)Пополь и Купа54,5%](https://boostmlbb.ru/heroes/popol-and-kupa.html#build)
 -   [![](/images/heroes/minsitthar.webp)Минситтар60,0%](https://boostmlbb.ru/heroes/minsitthar.html#build)
--   [![](/images/heroes/obsidia.webp)Обсидия54,1%](https://boostmlbb.ru/heroes/obsidia.html#build)
 -   [![](/images/heroes/miya.webp)Мия55,3%](https://boostmlbb.ru/heroes/miya.html#build)
--   [![](/images/heroes/hanabi.webp)Ханаби57,9%](https://boostmlbb.ru/heroes/hanabi.html#build)
 -   [![](/images/heroes/helcurt.webp)Хелкарт53,5%](https://boostmlbb.ru/heroes/helcurt.html#build)
--   [![](/images/heroes/karrie.webp)Кэрри55,8%](https://boostmlbb.ru/heroes/karrie.html#build)
+-   [![](/images/heroes/hanabi.webp)Ханаби57,9%](https://boostmlbb.ru/heroes/hanabi.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван54,5%](https://boostmlbb.ru/heroes/wanwan.html#build)
 -   [![](/images/heroes/sun.webp)Сан55,3%](https://boostmlbb.ru/heroes/sun.html#build)
+-   [![](/images/heroes/karrie.webp)Кэрри55,8%](https://boostmlbb.ru/heroes/karrie.html#build)
 -   [![](/images/heroes/hanzo.webp)Ханзо57,6%](https://boostmlbb.ru/heroes/hanzo.html#build)
 
 ## Изменения в патчах
@@ -112,4 +112,4 @@ Demon Hunter Sword
 
 Каким героям собирать предмет «Меч охотника на демонов»?
 
-Предмет есть в популярных сборках 15 героев в рейтинге, среди них Мелисса, Клауд, Баданг, Аргус, Москов и Пополь и Купа.
+Предмет есть в популярных сборках 15 героев в рейтинге, среди них Мелисса, Клауд, Баданг, Аргус, Москов и Обсидия.

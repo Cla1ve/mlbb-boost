@@ -54,8 +54,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/lukas.webp)Lukas62.1%](https://boostmlbb.ru/en/heroes/lukas.html#build)
 -   [![](/images/heroes/dyrroth.webp)Dyrroth57.3%](https://boostmlbb.ru/en/heroes/dyrroth.html#build)
 -   [![](/images/heroes/bane.webp)Bane58.0%](https://boostmlbb.ru/en/heroes/bane.html#build)
--   [![](/images/heroes/roger.webp)Roger55.7%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/wanwan.webp)Wanwan60.8%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
+-   [![](/images/heroes/roger.webp)Roger55.7%](https://boostmlbb.ru/en/heroes/roger.html#build)
 -   [![](/images/heroes/zilong.webp)Zilong50.5%](https://boostmlbb.ru/en/heroes/zilong.html#build)
 
 ## Patch changes
@@ -100,4 +100,4 @@ What does Rose Gold Meteor give?
 
 Which heroes build Rose Gold Meteor?
 
-It is in the popular ranked builds of 7 heroes, among them Aulus, Lukas, Dyrroth, Bane, Roger and Wanwan.
+It is in the popular ranked builds of 7 heroes, among them Aulus, Lukas, Dyrroth, Bane, Wanwan and Roger.

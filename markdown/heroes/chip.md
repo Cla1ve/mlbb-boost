@@ -1,6 +1,6 @@
 ---
 title: "Чип MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 58,24% побед, тир C."
+description: "Чип, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Чипа. Танк и поддержка, 57,61% побед, тир C."
 canonical: https://boostmlbb.ru/heroes/chip.html
 language: ru
 ---
@@ -17,21 +17,21 @@ C
 
 Победы
 
-58,2%
+57,6%
 
 Выбор
 
-0,2%
+0,1%
 
 Баны
 
-2,5%
+2,1%
 
 Мифическая слава, 7 дней
 
--   [**№67**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№69**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№14**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№20**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№21**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -61,15 +61,15 @@ C
 ### Победы по рангам, 30 дней
 
 1.  **46,8%**![](/images/ranks/Epic.webp)Эпик
-2.  **47,6%**![](/images/ranks/Legend.webp)Легенда
+2.  **47,5%**![](/images/ranks/Legend.webp)Легенда
 3.  **48,0%**![](/images/ranks/Mythic.webp)Мифик
 4.  **48,4%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **48,6%**![](/images/ranks/Mythical_Glory.webp)Слава
+5.  **48,7%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Чипа[Все контрпики](https://boostmlbb.ru/#draft)
 
--   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 -   [![](/images/heroes/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)
+-   [![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
 -   [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 -   [![](/images/heroes/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)
 -   [![](/images/heroes/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
@@ -299,7 +299,7 @@ C
 
 ### Кто контрит Чипа
 
-[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
+[![](/images/heroes/art/lolita.webp)Лолита](https://boostmlbb.ru/heroes/lolita.html)[![](/images/heroes/art/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)[![](/images/heroes/art/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)[![](/images/heroes/art/valentina.webp)Валентина](https://boostmlbb.ru/heroes/valentina.html)[![](/images/heroes/art/floryn.webp)Флорин](https://boostmlbb.ru/heroes/floryn.html)
 
 ### Кого контрит Чип
 
@@ -374,7 +374,7 @@ C
 
 Кто контрит Чипа в MLBB?
 
-За последние 30 дней Чипа чаще всего обыгрывают Селена, Лолита, Хелкарт, Валентина и Флорин.
+За последние 30 дней Чипа чаще всего обыгрывают Лолита, Селена, Хелкарт, Валентина и Флорин.
 
 Как играть за Чипа?
 
@@ -382,7 +382,7 @@ C
 
 Какой процент побед у Чипа сейчас?
 
-58,24% в Мифической славе за последние 7 дней и 47,98% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+57,61% в Мифической славе за последние 7 дней и 47,97% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Чипа?
 
@@ -390,7 +390,7 @@ C
 
 Стоит ли брать Чипа в текущей мете?
 
-Тир C, 67-е место из 134 героев и 14-е среди танков. По взвешенной статистике турниров Чипа берут или банят в 3,1% игр; в Мифической славе за 7 дней герой попадает в драфт 4,2% матчей (бан 2,5%) и выигрывает 58,2%.
+Тир C, 69-е место из 134 героев и 14-е среди танков. По взвешенной статистике турниров Чипа берут или банят в 2,9% игр; в Мифической славе за 7 дней герой попадает в драфт 3,7% матчей (бан 2,1%) и выигрывает 57,6%.
 
 Какая сборка на Чипа лучшая?
 

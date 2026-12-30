@@ -1,6 +1,6 @@
 ---
 title: "Дигги MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 60,03% побед, тир B."
+description: "Дигги, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Дигги. Поддержка, 60,40% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/diggie.html
 language: ru
 ---
@@ -17,7 +17,7 @@ B
 
 Победы
 
-60,0%
+60,4%
 
 Выбор
 
@@ -25,11 +25,11 @@ B
 
 Баны
 
-56,2%
+55,1%
 
 Мифическая слава, 7 дней
 
--   [**№31**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№30**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№8**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -60,10 +60,10 @@ B
 ### Победы по рангам, 30 дней
 
 1.  **53,2%**![](/images/ranks/Epic.webp)Эпик
-2.  **56,4%**![](/images/ranks/Legend.webp)Легенда
-3.  **55,1%**![](/images/ranks/Mythic.webp)Мифик
-4.  **55,6%**![](/images/ranks/Mythical_Honor.webp)Честь
-5.  **56,0%**![](/images/ranks/Mythical_Glory.webp)Слава
+2.  **56,3%**![](/images/ranks/Legend.webp)Легенда
+3.  **55,3%**![](/images/ranks/Mythic.webp)Мифик
+4.  **55,9%**![](/images/ranks/Mythical_Honor.webp)Честь
+5.  **56,1%**![](/images/ranks/Mythical_Glory.webp)Слава
 
 ### Кто контрит Дигги[Все контрпики](https://boostmlbb.ru/#draft)
 
@@ -300,7 +300,7 @@ B
 
 ### Кого контрит Дигги
 
-[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)[![](/images/heroes/art/hanzo.webp)Ханзо](https://boostmlbb.ru/heroes/hanzo.html)
+[![](/images/heroes/art/granger.webp)Грейнджер](https://boostmlbb.ru/heroes/granger.html)[![](/images/heroes/art/layla.webp)Лейла](https://boostmlbb.ru/heroes/layla.html)[![](/images/heroes/art/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)[![](/images/heroes/art/zilong.webp)Зилонг](https://boostmlbb.ru/heroes/zilong.html)[![](/images/heroes/art/franco.webp)Франко](https://boostmlbb.ru/heroes/franco.html)[![](/images/heroes/art/thamuz.webp)Тамуз](https://boostmlbb.ru/heroes/thamuz.html)[![](/images/heroes/art/julian.webp)Джулиан](https://boostmlbb.ru/heroes/julian.html)[![](/images/heroes/art/yin.webp)Инь](https://boostmlbb.ru/heroes/yin.html)[![](/images/heroes/art/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)[![](/images/heroes/art/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 
 ### С кем Дигги выигрывает чаще
 
@@ -341,7 +341,7 @@ B
 
 Какой процент побед у Дигги сейчас?
 
-60,03% в Мифической славе за последние 7 дней и 55,59% на всех рангах за 30 дней, данные на 28 декабря 2026 года.
+60,40% в Мифической славе за последние 7 дней и 55,61% на всех рангах за 30 дней, данные на 30 декабря 2026 года.
 
 Какая роль и линия у Дигги?
 
@@ -349,7 +349,7 @@ B
 
 Стоит ли брать Дигги в текущей мете?
 
-Тир B, 31-е место из 134 героев и 6-е среди героев поддержки. По взвешенной статистике турниров Дигги берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 60,9% матчей (бан 56,2%) и выигрывает 60,0%.
+Тир B, 30-е место из 134 героев и 6-е среди героев поддержки. По взвешенной статистике турниров Дигги берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 59,9% матчей (бан 55,1%) и выигрывает 60,4%.
 
 Какая сборка на Дигги лучшая?
 
