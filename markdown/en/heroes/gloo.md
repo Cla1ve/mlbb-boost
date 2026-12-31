@@ -80,7 +80,7 @@ Mythical Glory, 7 days
 
 ### More tanks on this lane
 
-[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
+[![](/images/heroes/art/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)[![](/images/heroes/art/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)[![](/images/heroes/art/carmilla.webp)Carmilla](https://boostmlbb.ru/en/heroes/carmilla.html)[![](/images/heroes/art/atlas.webp)Atlas](https://boostmlbb.ru/en/heroes/atlas.html)[![](/images/heroes/art/esmeralda.webp)Esmeralda](https://boostmlbb.ru/en/heroes/esmeralda.html)[![](/images/heroes/art/barats.webp)Barats](https://boostmlbb.ru/en/heroes/barats.html)[![](/images/heroes/art/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)[![](/images/heroes/art/minotaur.webp)Minotaur](https://boostmlbb.ru/en/heroes/minotaur.html)
 
 ## Gloo build
 
@@ -423,7 +423,7 @@ Tank, played in the EXP Lane or on roam.
 
 Is Gloo strong in the current meta?
 
-Tier C, #66 of 134 heroes and #13 among tanks. In weighted tournament drafts Gloo is picked or banned in 9.9% of them; at Mythical Glory over 7 days the hero is in the draft of 11.8% of matches (banned in 5.7%) and wins 49.0%.
+Tier C, #66 of 134 heroes and #13 among tanks. In weighted tournament drafts Gloo is picked or banned in 9.6% of them; at Mythical Glory over 7 days the hero is in the draft of 11.8% of matches (banned in 5.7%) and wins 49.0%.
 
 What is the best build for Gloo?
 

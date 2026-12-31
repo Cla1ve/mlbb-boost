@@ -52,8 +52,8 @@ Parts cost 1,650, assembly adds 600 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/lukas.webp)Lukas55.3%](https://boostmlbb.ru/en/heroes/lukas.html#build)
--   [![](/images/heroes/barats.webp)Barats57.5%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/sora.webp)Sora54.3%](https://boostmlbb.ru/en/heroes/sora.html#build)
+-   [![](/images/heroes/barats.webp)Barats57.5%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/suyou.webp)Suyou54.6%](https://boostmlbb.ru/en/heroes/suyou.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus57.9%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
 -   [![](/images/heroes/rafaela.webp)Rafaela60.4%](https://boostmlbb.ru/en/heroes/rafaela.html#build)
@@ -101,4 +101,4 @@ What does Queen's Wings give?
 
 Which heroes build Queen's Wings?
 
-It is in the popular ranked builds of 19 heroes, among them Lukas, Barats, Sora, Suyou, Phoveus and Rafaela.
+It is in the popular ranked builds of 19 heroes, among them Lukas, Sora, Barats, Suyou, Phoveus and Rafaela.

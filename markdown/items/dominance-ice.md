@@ -1,6 +1,6 @@
 ---
 title: "Господство льда в MLBB: цена 2010, сборка и эффект | MLBB Boost"
-description: "Господство льда (Dominance Ice) в Mobile Legends: 2 010 золота, +40 физическая защита, +40 магическая защита, +5% скорость передвижения."
+description: "Господство льда (Dominance Ice) в Mobile Legends: 2 010 золота, +40 физическая защита, +40 магическая защита, +5% скорость передвижения. Собирают Марсель, Калеа и Уранус."
 canonical: https://boostmlbb.ru/items/dominance-ice.html
 language: ru
 ---
@@ -55,8 +55,8 @@ Dominance Ice
 
 -   [![](/images/heroes/marcel.webp)Марсель62,8%](https://boostmlbb.ru/heroes/marcel.html#build)
 -   [![](/images/heroes/kalea.webp)Калеа53,1%](https://boostmlbb.ru/heroes/kalea.html#build)
--   [![](/images/heroes/belerick.webp)Белерик59,5%](https://boostmlbb.ru/heroes/belerick.html#build)
 -   [![](/images/heroes/uranus.webp)Уранус57,7%](https://boostmlbb.ru/heroes/uranus.html#build)
+-   [![](/images/heroes/belerick.webp)Белерик59,5%](https://boostmlbb.ru/heroes/belerick.html#build)
 -   [![](/images/heroes/carmilla.webp)Кармилла56,6%](https://boostmlbb.ru/heroes/carmilla.html#build)
 -   [![](/images/heroes/atlas.webp)Атлас55,2%](https://boostmlbb.ru/heroes/atlas.html#build)
 -   [![](/images/heroes/esmeralda.webp)Эсмеральда55,2%](https://boostmlbb.ru/heroes/esmeralda.html#build)
@@ -64,15 +64,15 @@ Dominance Ice
 -   [![](/images/heroes/minotaur.webp)Минотавр60,1%](https://boostmlbb.ru/heroes/minotaur.html#build)
 -   [![](/images/heroes/diggie.webp)Дигги61,1%](https://boostmlbb.ru/heroes/diggie.html#build)
 -   [![](/images/heroes/phoveus.webp)Фовиус56,3%](https://boostmlbb.ru/heroes/phoveus.html#build)
--   [![](/images/heroes/khufra.webp)Хуфра61,3%](https://boostmlbb.ru/heroes/khufra.html#build)
 -   [![](/images/heroes/badang.webp)Баданг55,4%](https://boostmlbb.ru/heroes/badang.html#build)
+-   [![](/images/heroes/khufra.webp)Хуфра61,3%](https://boostmlbb.ru/heroes/khufra.html#build)
 -   [![](/images/heroes/gatotkaca.webp)Гатоткача56,4%](https://boostmlbb.ru/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/kaja.webp)Кайя56,7%](https://boostmlbb.ru/heroes/kaja.html#build)
 -   [![](/images/heroes/chip.webp)Чип51,1%](https://boostmlbb.ru/heroes/chip.html#build)
 -   [![](/images/heroes/edith.webp)Эдит59,4%](https://boostmlbb.ru/heroes/edith.html#build)
 -   [![](/images/heroes/hilda.webp)Хильда56,8%](https://boostmlbb.ru/heroes/hilda.html#build)
--   [![](/images/heroes/grock.webp)Грок53,2%](https://boostmlbb.ru/heroes/grock.html#build)
 -   [![](/images/heroes/johnson.webp)Джонсон55,0%](https://boostmlbb.ru/heroes/johnson.html#build)
+-   [![](/images/heroes/grock.webp)Грок53,2%](https://boostmlbb.ru/heroes/grock.html#build)
 -   [![](/images/heroes/hylos.webp)Хилос54,2%](https://boostmlbb.ru/heroes/hylos.html#build)
 -   [![](/images/heroes/khaleed.webp)Халид55,4%](https://boostmlbb.ru/heroes/khaleed.html#build)
 -   [![](/images/heroes/terizla.webp)Тэризла58,5%](https://boostmlbb.ru/heroes/terizla.html#build)
@@ -135,4 +135,4 @@ Dominance Ice
 
 Каким героям собирать предмет «Господство льда»?
 
-Предмет есть в популярных сборках 29 героев в рейтинге, среди них Марсель, Калеа, Белерик, Уранус, Кармилла и Атлас.
+Предмет есть в популярных сборках 29 героев в рейтинге, среди них Марсель, Калеа, Уранус, Белерик, Кармилла и Атлас.

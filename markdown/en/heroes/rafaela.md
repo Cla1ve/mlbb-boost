@@ -13,7 +13,7 @@ language: en
 
 B
 
-![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam![](/images/mlbb/filters/mid.webp)Mid Lanepro
+![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
 
 Win rate
 
@@ -31,7 +31,6 @@ Mythical Glory, 7 days
 
 -   [**#37**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
--   [**#9**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -418,11 +417,11 @@ What is Rafaela’s win rate right now?
 
 What role and lane does Rafaela play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (37%) of the hero's picks over 60 days.
+Support, played on roam.
 
 Is Rafaela strong in the current meta?
 
-Tier B, #37 of 134 heroes and #8 among supports. In weighted tournament drafts Rafaela is picked or banned in 14.6% of them; at Mythical Glory over 7 days the hero is in the draft of 22.2% of matches (banned in 8.8%) and wins 54.0%.
+Tier B, #37 of 134 heroes and #8 among supports. In weighted tournament drafts Rafaela is picked or banned in 14.1% of them; at Mythical Glory over 7 days the hero is in the draft of 22.2% of matches (banned in 8.8%) and wins 54.0%.
 
 What is the best build for Rafaela?
 

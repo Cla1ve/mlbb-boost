@@ -396,7 +396,7 @@ Marksman, played in the Gold Lane.
 
 Is Melissa strong in the current meta?
 
-Tier A, #15 of 134 heroes and #2 among marksmen. In weighted tournament drafts Melissa is picked or banned in 49.8% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 0.5%) and wins 56.3%.
+Tier A, #15 of 134 heroes and #2 among marksmen. In weighted tournament drafts Melissa is picked or banned in 50.8% of them; at Mythical Glory over 7 days the hero is in the draft of 6.9% of matches (banned in 0.5%) and wins 56.3%.
 
 What is the best build for Melissa?
 

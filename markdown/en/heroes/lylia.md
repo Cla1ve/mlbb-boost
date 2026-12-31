@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#22**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#6**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#5**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#5**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -381,7 +381,7 @@ Mage, played in the Mid Lane.
 
 Is Lylia strong in the current meta?
 
-Tier A, #22 of 134 heroes and #6 among mages. In weighted tournament drafts Lylia is picked or banned in 43.8% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 0.1%) and wins 45.3%.
+Tier A, #22 of 134 heroes and #6 among mages. In weighted tournament drafts Lylia is picked or banned in 44.3% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 0.1%) and wins 45.3%.
 
 What is the best build for Lylia?
 

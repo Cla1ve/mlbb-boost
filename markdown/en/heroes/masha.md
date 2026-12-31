@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#40**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#10**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#41**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#9**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#12**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#13**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -428,11 +428,11 @@ What is Masha’s win rate right now?
 
 What role and lane does Masha play?
 
-Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (83%) of the hero's picks over 60 days.
+Tank and fighter, played in the EXP Lane. In professional games the hero also goes on roam (84%) of the hero's picks over 60 days.
 
 Is Masha strong in the current meta?
 
-Tier B, #40 of 134 heroes and #9 among tanks. In weighted tournament drafts Masha is picked or banned in 12.7% of them; at Mythical Glory over 7 days the hero is in the draft of 13.1% of matches (banned in 9.2%) and wins 50.1%.
+Tier B, #41 of 134 heroes and #9 among tanks. In weighted tournament drafts Masha is picked or banned in 12.3% of them; at Mythical Glory over 7 days the hero is in the draft of 13.1% of matches (banned in 9.2%) and wins 50.1%.
 
 What is the best build for Masha?
 

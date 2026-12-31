@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№116**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№117**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№28**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№32**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
--   [**№26**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№25**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -445,7 +445,7 @@ D
 
 Стоит ли брать Фарамиса в текущей мете?
 
-Тир D, 116-е место из 134 героев и 28-е среди магов. По взвешенной статистике турниров Фарамиса берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 48,1%.
+Тир D, 117-е место из 134 героев и 28-е среди магов. По взвешенной статистике турниров Фарамиса берут или банят в 0,1% игр; в Мифической славе за 7 дней герой попадает в драфт 1,3% матчей (бан 0,1%) и выигрывает 48,1%.
 
 Какая сборка на Фарамиса лучшая?
 

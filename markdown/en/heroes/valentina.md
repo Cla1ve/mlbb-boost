@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#26**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#7**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#7**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -440,7 +440,7 @@ Mage, played in the Mid Lane.
 
 Is Valentina strong in the current meta?
 
-Tier A, #27 of 134 heroes and #9 among mages. In weighted tournament drafts Valentina is picked or banned in 34.2% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 47.7%.
+Tier A, #26 of 134 heroes and #9 among mages. In weighted tournament drafts Valentina is picked or banned in 33.7% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.2%) and wins 47.7%.
 
 What is the best build for Valentina?
 

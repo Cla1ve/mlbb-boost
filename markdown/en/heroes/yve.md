@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#56**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#17**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#15**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#54**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#16**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#14**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -390,7 +390,7 @@ Mage, played in the Mid Lane.
 
 Is Yve strong in the current meta?
 
-Tier C, #56 of 134 heroes and #17 among mages. In weighted tournament drafts Yve is picked or banned in 12.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.0%) and wins 52.5%.
+Tier C, #54 of 134 heroes and #16 among mages. In weighted tournament drafts Yve is picked or banned in 12.3% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.0%) and wins 52.5%.
 
 What is the best build for Yve?
 

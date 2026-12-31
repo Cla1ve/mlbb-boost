@@ -51,8 +51,8 @@ Chastise Pauldron
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/belerick.webp)Белерик56,8%](https://boostmlbb.ru/heroes/belerick.html#build)
 -   [![](/images/heroes/uranus.webp)Уранус57,7%](https://boostmlbb.ru/heroes/uranus.html#build)
+-   [![](/images/heroes/belerick.webp)Белерик56,8%](https://boostmlbb.ru/heroes/belerick.html#build)
 -   [![](/images/heroes/carmilla.webp)Кармилла58,4%](https://boostmlbb.ru/heroes/carmilla.html#build)
 -   [![](/images/heroes/atlas.webp)Атлас55,2%](https://boostmlbb.ru/heroes/atlas.html#build)
 -   [![](/images/heroes/minotaur.webp)Минотавр63,2%](https://boostmlbb.ru/heroes/minotaur.html#build)
@@ -102,4 +102,4 @@ Chastise Pauldron
 
 Каким героям собирать предмет «Наплечник наказания»?
 
-Предмет есть в популярных сборках 16 героев в рейтинге, среди них Белерик, Уранус, Кармилла, Атлас, Минотавр и Хуфра.
+Предмет есть в популярных сборках 16 героев в рейтинге, среди них Уранус, Белерик, Кармилла, Атлас, Минотавр и Хуфра.

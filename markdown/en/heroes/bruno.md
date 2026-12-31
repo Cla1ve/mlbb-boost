@@ -415,7 +415,7 @@ Marksman, played in the Gold Lane.
 
 Is Bruno strong in the current meta?
 
-Tier S, #5 of 134 heroes and #1 among marksmen. In weighted tournament drafts Bruno is picked or banned in 82.4% of them; at Mythical Glory over 7 days the hero is in the draft of 47.7% of matches (banned in 19.6%) and wins 57.0%.
+Tier S, #5 of 134 heroes and #1 among marksmen. In weighted tournament drafts Bruno is picked or banned in 82.9% of them; at Mythical Glory over 7 days the hero is in the draft of 47.7% of matches (banned in 19.6%) and wins 57.0%.
 
 What is the best build for Bruno?
 

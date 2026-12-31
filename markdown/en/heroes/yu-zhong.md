@@ -426,7 +426,7 @@ Fighter, played in the EXP Lane.
 
 Is Yu Zhong strong in the current meta?
 
-Tier C, #46 of 134 heroes and #12 among fighters. In weighted tournament drafts Yu Zhong is picked or banned in 13.1% of them; at Mythical Glory over 7 days the hero is in the draft of 10.5% of matches (banned in 0.7%) and wins 48.7%.
+Tier C, #46 of 134 heroes and #12 among fighters. In weighted tournament drafts Yu Zhong is picked or banned in 14.0% of them; at Mythical Glory over 7 days the hero is in the draft of 10.5% of matches (banned in 0.7%) and wins 48.7%.
 
 What is the best build for Yu Zhong?
 

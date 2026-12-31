@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#107**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#106**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#19**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -334,7 +334,7 @@ Marksman, played in the Gold Lane.
 
 Is Hanabi strong in the current meta?
 
-Tier D, #107 of 134 heroes and #19 among marksmen. In weighted tournament drafts Hanabi is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 0.2%) and wins 44.8%.
+Tier D, #106 of 134 heroes and #19 among marksmen. In weighted tournament drafts Hanabi is picked or banned in 2.0% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 0.2%) and wins 44.8%.
 
 What is the best build for Hanabi?
 

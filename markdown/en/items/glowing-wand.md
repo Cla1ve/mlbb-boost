@@ -52,8 +52,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/xavier.webp)Xavier55.1%](https://boostmlbb.ru/en/heroes/xavier.html#build)
 -   [![](/images/heroes/valir.webp)Valir58.7%](https://boostmlbb.ru/en/heroes/valir.html#build)
--   [![](/images/heroes/selena.webp)Selena54.3%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/lunox.webp)Lunox55.5%](https://boostmlbb.ru/en/heroes/lunox.html#build)
+-   [![](/images/heroes/selena.webp)Selena54.3%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/lylia.webp)Lylia51.8%](https://boostmlbb.ru/en/heroes/lylia.html#build)
 -   [![](/images/heroes/zhuxin.webp)Zhuxin57.2%](https://boostmlbb.ru/en/heroes/zhuxin.html#build)
 -   [![](/images/heroes/valentina.webp)Valentina49.9%](https://boostmlbb.ru/en/heroes/valentina.html#build)
@@ -121,4 +121,4 @@ What does Glowing Wand give?
 
 Which heroes build Glowing Wand?
 
-It is in the popular ranked builds of 31 heroes, among them Xavier, Valir, Selena, Lunox, Lylia and Zhuxin.
+It is in the popular ranked builds of 31 heroes, among them Xavier, Valir, Lunox, Selena, Lylia and Zhuxin.

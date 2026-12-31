@@ -76,7 +76,7 @@ Party
 
 210 ₽
 
-365 ₽
+360 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=standard)
 
@@ -94,11 +94,11 @@ From Legend V it is 25 stars to Mythic. Prices for them and for stars after plac
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
-L
+V
 
 Booster
 
-Loid
+VenomSkie.
 
 Verified booster
 
@@ -108,23 +108,49 @@ Client rating
 
 Standard
 
-Start![](/images/ranks/Mythic.webp)Мифик, 19⭐
+Start![](/images/ranks/Legend.webp)Легенда II, 1⭐
 
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
 
-бог и начальник
+Спасибо огромное бустеру он выполнил оплаченные звёзды плюс сделал подарок в виде дополнительных бесплатных звёзд это было неожиданно!!! Заказывайте не пожалеете огромное человеческое спасибо всё быстро чётко по делу.
 
-Time2ч 55м после оплаты
+Time7ч 40м после оплаты
 
-29 December 2026
+31 December 2026
 
-[Open review](https://t.me/Cla1ve_boost/2530)
+[Open review](https://t.me/Cla1ve_boost/2545)
 
-H
+V
 
 Booster
 
-hatestreakk.
+VenomSkie.
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythic.webp)Мифик, 7⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Хорошо выполнил заказ и команда хорошая
+
+Time12ч 33м после оплаты
+
+31 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2544)
+
+Р
+
+Booster
+
+Ракунчик
 
 Verified booster
 
@@ -134,47 +160,21 @@ Client rating
 
 On a hero
 
-Start![](/images/ranks/Legend.webp)Легенда V, 1⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 10⭐
-
-Лапуля😘 Быстро и качественно,в восторге!
-
-HeroБроуди
-
-Time19ч 7м после оплаты
-
-[Calculate · Brody](https://boostmlbb.ru/en/order.html?type=hero&hero=brody&hn=Brody)
-
-26 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2510)
-
-A
-
-Booster
-
-AiMinG
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Legend.webp)Легенда I, 1⭐
+Start![](/images/ranks/Legend.webp)Легенда III, 5⭐
 
 Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
 
-Спасибо, лучший
+Идеально, просто сильнейший затащил соло на 100 вр
 
-Time2ч 3м после оплаты
+HeroСу е
 
-23 December 2026
+Time2ч 30м после оплаты
 
-[Open review](https://t.me/Cla1ve_boost/2466)
+[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
+
+30 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2537)
 
 ## Price your placement
 
@@ -194,7 +194,7 @@ Up to 10 Mythic stars — five wins.
 
 How much is a placement boost?
 
-It is priced per win: 165 ₽ for an account boost and 365 ₽ in a party. The calculator shows the total for the matches you have played.
+It is priced per win: 165 ₽ for an account boost and 360 ₽ in a party. The calculator shows the total for the matches you have played.
 
 Related
 

@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#53**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#16**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -376,7 +376,7 @@ Mage, played in the Gold Lane.
 
 Is Harith strong in the current meta?
 
-Tier C, #53 of 134 heroes and #16 among mages. In weighted tournament drafts Harith is picked or banned in 11.7% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 52.2%.
+Tier C, #55 of 134 heroes and #17 among mages. In weighted tournament drafts Harith is picked or banned in 11.4% of them; at Mythical Glory over 7 days the hero is in the draft of 4.2% of matches (banned in 0.1%) and wins 52.2%.
 
 What is the best build for Harith?
 

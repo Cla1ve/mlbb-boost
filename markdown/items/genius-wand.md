@@ -47,8 +47,8 @@ Genius Wand
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/lunox.webp)Люнокс54,3%](https://boostmlbb.ru/heroes/lunox.html#build)
--   [![](/images/heroes/mathilda.webp)Матильда53,7%](https://boostmlbb.ru/heroes/mathilda.html#build)
 -   [![](/images/heroes/eudora.webp)Эйдора55,8%](https://boostmlbb.ru/heroes/eudora.html#build)
+-   [![](/images/heroes/mathilda.webp)Матильда53,7%](https://boostmlbb.ru/heroes/mathilda.html#build)
 -   [![](/images/heroes/harley.webp)Харли48,0%](https://boostmlbb.ru/heroes/harley.html#build)
 -   [![](/images/heroes/dori.webp)Дори51,3%](https://boostmlbb.ru/heroes/dori.html#build)
 -   [![](/images/heroes/pharsa.webp)Фаша49,9%](https://boostmlbb.ru/heroes/pharsa.html#build)
@@ -87,4 +87,4 @@ Genius Wand
 
 Каким героям собирать предмет «Палочка гения»?
 
-Предмет есть в популярных сборках 16 героев в рейтинге, среди них Люнокс, Матильда, Эйдора, Харли, Дори и Фаша.
+Предмет есть в популярных сборках 16 героев в рейтинге, среди них Люнокс, Эйдора, Матильда, Харли, Дори и Фаша.

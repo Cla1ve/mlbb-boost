@@ -61,9 +61,9 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/miya.webp)Miya55.3%](https://boostmlbb.ru/en/heroes/miya.html#build)
 -   [![](/images/heroes/helcurt.webp)Helcurt53.5%](https://boostmlbb.ru/en/heroes/helcurt.html#build)
 -   [![](/images/heroes/hanabi.webp)Hanabi57.9%](https://boostmlbb.ru/en/heroes/hanabi.html#build)
+-   [![](/images/heroes/karrie.webp)Karrie55.8%](https://boostmlbb.ru/en/heroes/karrie.html#build)
 -   [![](/images/heroes/wanwan.webp)Wanwan54.5%](https://boostmlbb.ru/en/heroes/wanwan.html#build)
 -   [![](/images/heroes/sun.webp)Sun55.3%](https://boostmlbb.ru/en/heroes/sun.html#build)
--   [![](/images/heroes/karrie.webp)Karrie55.8%](https://boostmlbb.ru/en/heroes/karrie.html#build)
 -   [![](/images/heroes/hanzo.webp)Hanzo57.6%](https://boostmlbb.ru/en/heroes/hanzo.html#build)
 
 ## Patch changes

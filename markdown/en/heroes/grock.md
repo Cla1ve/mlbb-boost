@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#89**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#26**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#18**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#24**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#91**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#27**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#19**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#25**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -407,7 +407,7 @@ Tank and fighter, played on roam.
 
 Is Grock strong in the current meta?
 
-Tier D, #89 of 134 heroes and #18 among tanks. In weighted tournament drafts Grock is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.5% of matches (banned in 0.2%) and wins 46.2%.
+Tier D, #91 of 134 heroes and #19 among tanks. In weighted tournament drafts Grock is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.5% of matches (banned in 0.2%) and wins 46.2%.
 
 What is the best build for Grock?
 

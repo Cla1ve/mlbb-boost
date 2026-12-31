@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#55**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#57**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#8**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -432,7 +432,7 @@ Marksman, played in the Gold Lane.
 
 Is Granger strong in the current meta?
 
-Tier C, #55 of 134 heroes and #8 among marksmen. In weighted tournament drafts Granger is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 34.8% of matches (banned in 11.1%) and wins 50.3%.
+Tier C, #57 of 134 heroes and #8 among marksmen. In weighted tournament drafts Granger is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 34.8% of matches (banned in 11.1%) and wins 50.3%.
 
 What is the best build for Granger?
 

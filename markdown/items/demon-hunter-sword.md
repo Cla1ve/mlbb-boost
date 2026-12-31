@@ -63,9 +63,9 @@ Demon Hunter Sword
 -   [![](/images/heroes/miya.webp)Мия55,3%](https://boostmlbb.ru/heroes/miya.html#build)
 -   [![](/images/heroes/helcurt.webp)Хелкарт53,5%](https://boostmlbb.ru/heroes/helcurt.html#build)
 -   [![](/images/heroes/hanabi.webp)Ханаби57,9%](https://boostmlbb.ru/heroes/hanabi.html#build)
+-   [![](/images/heroes/karrie.webp)Кэрри55,8%](https://boostmlbb.ru/heroes/karrie.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван54,5%](https://boostmlbb.ru/heroes/wanwan.html#build)
 -   [![](/images/heroes/sun.webp)Сан55,3%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/karrie.webp)Кэрри55,8%](https://boostmlbb.ru/heroes/karrie.html#build)
 -   [![](/images/heroes/hanzo.webp)Ханзо57,6%](https://boostmlbb.ru/heroes/hanzo.html#build)
 
 ## Изменения в патчах

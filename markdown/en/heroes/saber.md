@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#48**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#10**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
+-   [**#49**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#11**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#10**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#15**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -425,7 +425,7 @@ Assassin, played in the jungle or on roam.
 
 Is Saber strong in the current meta?
 
-Tier C, #48 of 134 heroes and #10 among assassins. In weighted tournament drafts Saber is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 28.7% of matches (banned in 18.6%) and wins 57.2%.
+Tier C, #49 of 134 heroes and #10 among assassins. In weighted tournament drafts Saber is picked or banned in 0.3% of them; at Mythical Glory over 7 days the hero is in the draft of 28.7% of matches (banned in 18.6%) and wins 57.2%.
 
 What is the best build for Saber?
 

@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#8**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#2**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#7**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#1**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -347,7 +347,7 @@ Tank, played in the EXP Lane.
 
 Is Uranus strong in the current meta?
 
-Tier S, #8 of 134 heroes and #2 among tanks. In weighted tournament drafts Uranus is picked or banned in 79.9% of them; at Mythical Glory over 7 days the hero is in the draft of 6.4% of matches (banned in 0.6%) and wins 51.9%.
+Tier S, #7 of 134 heroes and #1 among tanks. In weighted tournament drafts Uranus is picked or banned in 80.5% of them; at Mythical Glory over 7 days the hero is in the draft of 6.4% of matches (banned in 0.6%) and wins 51.9%.
 
 What is the best build for Uranus?
 

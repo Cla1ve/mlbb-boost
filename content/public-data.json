@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T09:30:57.982Z",
+  "checkedAt": "2026-12-31T09:34:53.780Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -139,7 +139,7 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 365,
+          "price": 360,
           "unit": "win"
         },
         {
@@ -170,7 +170,7 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 260,
+          "price": 255,
           "unit": "star"
         },
         {
@@ -226,7 +226,7 @@
         {
           "type": "hero",
           "type_name": "На герое",
-          "price": 195,
+          "price": 190,
           "unit": "star"
         },
         {
@@ -263,7 +263,7 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 395,
+          "price": 390,
           "unit": "star"
         },
         {
@@ -315,11 +315,115 @@
     }
   ],
   "reviewStats": {
-    "count": 1478,
+    "count": 1490,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2590,
+      "rating": 5,
+      "text": "Сделал все прекрасно, советую его",
+      "messageLink": "https://t.me/Cla1ve_boost/2546",
+      "boostType": "standard",
+      "rankFrom": "Мифическая слава, 50⭐",
+      "rankTo": "Мифическая слава, 60⭐",
+      "hero": null,
+      "duration": "4ч 2м после оплаты",
+      "booster": "миоку",
+      "published": "2026-12-31"
+    },
+    {
+      "id": 2589,
+      "rating": 5,
+      "text": "Спасибо огромное бустеру он выполнил оплаченные звёзды плюс сделал подарок в виде дополнительных бесплатных звёзд это было неожиданно!!! Заказывайте не пожалеете огромное человеческое спасибо всё быстро чётко по делу.",
+      "messageLink": "https://t.me/Cla1ve_boost/2545",
+      "boostType": "standard",
+      "rankFrom": "Легенда II, 1⭐",
+      "rankTo": "Мифик, 0⭐",
+      "hero": null,
+      "duration": "7ч 40м после оплаты",
+      "booster": "VenomSkie.",
+      "published": "2026-12-31"
+    },
+    {
+      "id": 2588,
+      "rating": 5,
+      "text": "Хорошо выполнил заказ и команда хорошая",
+      "messageLink": "https://t.me/Cla1ve_boost/2544",
+      "boostType": "party",
+      "rankFrom": "Мифик, 7⭐",
+      "rankTo": "Мифическая честь, 25⭐",
+      "hero": null,
+      "duration": "12ч 33м после оплаты",
+      "booster": "VenomSkie.",
+      "published": "2026-12-31"
+    },
+    {
+      "id": 2587,
+      "rating": 5,
+      "text": "100 вр на все мвп, один из лучших, красавчик",
+      "messageLink": "https://t.me/Cla1ve_boost/2541",
+      "boostType": "hero",
+      "rankFrom": "Мифик, 15⭐",
+      "rankTo": "Мифик, 23⭐",
+      "hero": "Лапу",
+      "duration": "2ч 31м после оплаты",
+      "booster": "Whoopty",
+      "published": "2026-12-30"
+    },
+    {
+      "id": 2586,
+      "rating": 5,
+      "text": "Все как обычно на высшем уровне, доволен",
+      "messageLink": "https://t.me/Cla1ve_boost/2540",
+      "boostType": "hero",
+      "rankFrom": "Мифик, 0⭐",
+      "rankTo": "Мифик, 15⭐",
+      "hero": "Лсс Харли аулус",
+      "duration": "3ч 5м после оплаты",
+      "booster": "tomioka",
+      "published": "2026-12-30"
+    },
+    {
+      "id": 2585,
+      "rating": 5,
+      "text": "Напихали всем за щеку,я доволен😁🙂",
+      "messageLink": "https://t.me/Cla1ve_boost/2539",
+      "boostType": "party",
+      "rankFrom": "Легенда V, 3⭐",
+      "rankTo": "Легенда III, 3⭐",
+      "hero": null,
+      "duration": "2ч 14м после оплаты",
+      "booster": "Noli me tangere",
+      "published": "2026-12-30"
+    },
+    {
+      "id": 2584,
+      "rating": 5,
+      "text": "Идеально, просто сильнейший затащил соло на 100 вр",
+      "messageLink": "https://t.me/Cla1ve_boost/2537",
+      "boostType": "hero",
+      "rankFrom": "Легенда III, 5⭐",
+      "rankTo": "Мифик, 0⭐",
+      "hero": "Су е",
+      "duration": "2ч 30м после оплаты",
+      "booster": "Ракунчик",
+      "published": "2026-12-30"
+    },
+    {
+      "id": 2581,
+      "rating": 5,
+      "text": "Очень быстро сделано",
+      "messageLink": "https://t.me/Cla1ve_boost/2535",
+      "boostType": "standard",
+      "rankFrom": "Легенда V, 5⭐",
+      "rankTo": "Легенда III, 1⭐",
+      "hero": null,
+      "duration": "2ч 9м после оплаты",
+      "booster": "VenomSkie.",
+      "published": "2026-12-30"
+    },
     {
       "id": 2577,
       "rating": 5,
@@ -995,110 +1099,6 @@
       "duration": "6ч 25м после оплаты",
       "booster": "VenomSkie.",
       "published": "2026-12-21"
-    },
-    {
-      "id": 2488,
-      "rating": 5,
-      "text": "Все супер\nБыстро и надежно",
-      "messageLink": "https://t.me/Cla1ve_boost/2448",
-      "boostType": "hero",
-      "rankFrom": "Легенда V, 0⭐",
-      "rankTo": "Легенда III, 1⭐",
-      "hero": "Клинт",
-      "duration": "3ч 52м после оплаты",
-      "booster": "VlapTzy",
-      "published": "2026-12-21"
-    },
-    {
-      "id": 2487,
-      "rating": 5,
-      "text": "все прекрасно, он просто лучший, все прошло очень хорошо",
-      "messageLink": "https://t.me/Cla1ve_boost/2447",
-      "boostType": "role",
-      "rankFrom": "Мифик, 6⭐",
-      "rankTo": "Мифическая честь, 25⭐",
-      "hero": null,
-      "duration": "9ч 31м после оплаты",
-      "booster": "lavkkyu",
-      "published": "2026-12-21"
-    },
-    {
-      "id": 2486,
-      "rating": 5,
-      "text": "Отлично.очень довольна👍🏻🥰",
-      "messageLink": "https://t.me/Cla1ve_boost/2446",
-      "boostType": "hero",
-      "rankFrom": "Легенда V, 1⭐",
-      "rankTo": "Легенда II, 0⭐",
-      "hero": "Калеа",
-      "duration": "12ч 4м после оплаты",
-      "booster": "Izy",
-      "published": "2026-12-21"
-    },
-    {
-      "id": 2484,
-      "rating": 5,
-      "text": "как всегда быстро и качественно",
-      "messageLink": "https://t.me/Cla1ve_boost/2444",
-      "boostType": "party",
-      "rankFrom": "Легенда V, 1⭐",
-      "rankTo": "Легенда III, 2⭐",
-      "hero": null,
-      "duration": "1ч 11м после оплаты",
-      "booster": "VenomSkie.",
-      "published": "2026-12-20"
-    },
-    {
-      "id": 2481,
-      "rating": 5,
-      "text": "Быстро и четко",
-      "messageLink": "https://t.me/Cla1ve_boost/2437",
-      "boostType": "hero",
-      "rankFrom": "Эпик I, 1⭐",
-      "rankTo": "Мифик, 0⭐",
-      "hero": "Харли",
-      "duration": "2д 2ч 8м после оплаты",
-      "booster": "tomioka",
-      "published": "2026-12-20"
-    },
-    {
-      "id": 2480,
-      "rating": 5,
-      "text": "Все быстро и четко! Лучший бустер ❤️",
-      "messageLink": "https://t.me/Cla1ve_boost/2436",
-      "boostType": "party",
-      "rankFrom": "Легенда V, 1⭐",
-      "rankTo": "Мифик, 0⭐",
-      "hero": null,
-      "duration": "6ч 18м после оплаты",
-      "booster": "VenomSkie.",
-      "published": "2026-12-20"
-    },
-    {
-      "id": 2478,
-      "rating": 5,
-      "text": "Да ладно, нормально все, благодарен, мне все равно приятно иметь с тобой дело",
-      "messageLink": "https://t.me/Cla1ve_boost/2435",
-      "boostType": "hero",
-      "rankFrom": "Мифик, 21⭐",
-      "rankTo": "Мифическая честь, 40⭐",
-      "hero": "Сан",
-      "duration": "14ч 21м после оплаты",
-      "booster": "Whoopty",
-      "published": "2026-12-19"
-    },
-    {
-      "id": 2475,
-      "rating": 5,
-      "text": "Все четко быстро очень",
-      "messageLink": "https://t.me/Cla1ve_boost/2431",
-      "boostType": "standard",
-      "rankFrom": "Мифик, 10⭐",
-      "rankTo": "Мифическая честь, 25⭐",
-      "hero": null,
-      "duration": "18ч 22м после оплаты",
-      "booster": "RRebySSSA",
-      "published": "2026-12-19"
     }
   ]
 }

@@ -435,7 +435,7 @@ Tank and support, played on roam.
 
 Is Minotaur strong in the current meta?
 
-Tier B, #28 of 134 heroes and #8 among tanks. In weighted tournament drafts Minotaur is picked or banned in 21.3% of them; at Mythical Glory over 7 days the hero is in the draft of 40.4% of matches (banned in 24.5%) and wins 54.7%.
+Tier B, #28 of 134 heroes and #8 among tanks. In weighted tournament drafts Minotaur is picked or banned in 21.9% of them; at Mythical Glory over 7 days the hero is in the draft of 40.4% of matches (banned in 24.5%) and wins 54.7%.
 
 What is the best build for Minotaur?
 

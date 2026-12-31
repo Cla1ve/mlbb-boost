@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#7**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#1**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#8**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#2**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#3**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -401,11 +401,11 @@ What is Belerick’s win rate right now?
 
 What role and lane does Belerick play?
 
-Tank, played on roam. In professional games the hero also goes in the EXP Lane (27%) of the hero's picks over 60 days.
+Tank, played on roam. In professional games the hero also goes in the EXP Lane (28%) of the hero's picks over 60 days.
 
 Is Belerick strong in the current meta?
 
-Tier S, #7 of 134 heroes and #1 among tanks. In weighted tournament drafts Belerick is picked or banned in 65.8% of them; at Mythical Glory over 7 days the hero is in the draft of 48.7% of matches (banned in 34.1%) and wins 46.2%.
+Tier S, #8 of 134 heroes and #2 among tanks. In weighted tournament drafts Belerick is picked or banned in 63.8% of them; at Mythical Glory over 7 days the hero is in the draft of 48.7% of matches (banned in 34.1%) and wins 46.2%.
 
 What is the best build for Belerick?
 

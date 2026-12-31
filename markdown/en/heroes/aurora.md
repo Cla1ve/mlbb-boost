@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#105**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#104**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#27**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#25**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#24**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -417,7 +417,7 @@ Mage, played in the Mid Lane.
 
 Is Aurora strong in the current meta?
 
-Tier D, #105 of 134 heroes and #27 among mages. In weighted tournament drafts Aurora is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.0%) and wins 46.1%.
+Tier D, #104 of 134 heroes and #27 among mages. In weighted tournament drafts Aurora is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.3% of matches (banned in 0.0%) and wins 46.1%.
 
 What is the best build for Aurora?
 

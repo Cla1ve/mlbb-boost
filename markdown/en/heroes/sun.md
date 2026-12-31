@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#115**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#31**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#37**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
@@ -508,7 +508,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Sun strong in the current meta?
 
-Tier D, #114 of 134 heroes and #37 among fighters. In weighted tournament drafts Sun is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 29.4% of matches (banned in 21.7%) and wins 42.5%.
+Tier D, #115 of 134 heroes and #37 among fighters. In weighted tournament drafts Sun is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 29.4% of matches (banned in 21.7%) and wins 42.5%.
 
 What is the best build for Sun?
 

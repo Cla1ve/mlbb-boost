@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#90**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#89**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#21**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#27**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#26**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -482,7 +482,7 @@ Fighter, played in the jungle.
 
 Is Leomord strong in the current meta?
 
-Tier D, #90 of 134 heroes and #27 among fighters. In weighted tournament drafts Leomord is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 0.1%) and wins 48.0%.
+Tier D, #89 of 134 heroes and #26 among fighters. In weighted tournament drafts Leomord is picked or banned in 0.9% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 0.1%) and wins 48.0%.
 
 What is the best build for Leomord?
 

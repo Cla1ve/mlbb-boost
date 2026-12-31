@@ -386,7 +386,7 @@ Assassin and marksman, played in the Gold Lane.
 
 Is Lesley strong in the current meta?
 
-Tier B, #36 of 134 heroes and #8 among assassins. In weighted tournament drafts Lesley is picked or banned in 16.9% of them; at Mythical Glory over 7 days the hero is in the draft of 18.1% of matches (banned in 4.4%) and wins 48.0%.
+Tier B, #36 of 134 heroes and #8 among assassins. In weighted tournament drafts Lesley is picked or banned in 16.4% of them; at Mythical Glory over 7 days the hero is in the draft of 18.1% of matches (banned in 4.4%) and wins 48.0%.
 
 What is the best build for Lesley?
 

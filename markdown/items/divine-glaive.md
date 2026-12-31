@@ -43,8 +43,8 @@ Divine Glaive
 
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
--   [![](/images/heroes/selena.webp)Селена56,6%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/lunox.webp)Люнокс55,5%](https://boostmlbb.ru/heroes/lunox.html#build)
+-   [![](/images/heroes/selena.webp)Селена56,6%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина49,9%](https://boostmlbb.ru/heroes/valentina.html#build)
 -   [![](/images/heroes/dori.webp)Дори51,0%](https://boostmlbb.ru/heroes/dori.html#build)
 -   [![](/images/heroes/zetian.webp)Цзэтянь57,5%](https://boostmlbb.ru/heroes/zetian.html#build)
@@ -86,4 +86,4 @@ Divine Glaive
 
 Каким героям собирать предмет «Божественный меч»?
 
-Предмет есть в популярных сборках 18 героев в рейтинге, среди них Селена, Люнокс, Валентина, Дори, Цзэтянь и Новария.
+Предмет есть в популярных сборках 18 героев в рейтинге, среди них Люнокс, Селена, Валентина, Дори, Цзэтянь и Новария.

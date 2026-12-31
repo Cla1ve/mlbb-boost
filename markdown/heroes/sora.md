@@ -29,9 +29,9 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№19**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№6**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№4**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№18**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№5**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№3**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -488,7 +488,7 @@ A
 
 Стоит ли брать Сору в текущей мете?
 
-Тир A, 19-е место из 134 героев и 6-е среди бойцов. По взвешенной статистике турниров Сору берут или банят в 42,5% игр; в Мифической славе за 7 дней герой попадает в драфт 14,9% матчей (бан 2,1%) и выигрывает 49,1%.
+Тир A, 18-е место из 134 героев и 5-е среди бойцов. По взвешенной статистике турниров Сору берут или банят в 42,4% игр; в Мифической славе за 7 дней герой попадает в драфт 14,9% матчей (бан 2,1%) и выигрывает 49,1%.
 
 Какая сборка на Сору лучшая?
 

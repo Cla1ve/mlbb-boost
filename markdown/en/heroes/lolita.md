@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#119**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#120**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#23**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#33**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -429,7 +429,7 @@ Tank and support, played on roam.
 
 Is Lolita strong in the current meta?
 
-Tier D, #119 of 134 heroes and #23 among tanks. In weighted tournament drafts Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.2% of matches (banned in 0.3%) and wins 53.5%.
+Tier D, #120 of 134 heroes and #23 among tanks. In weighted tournament drafts Lolita is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.2% of matches (banned in 0.3%) and wins 53.5%.
 
 What is the best build for Lolita?
 

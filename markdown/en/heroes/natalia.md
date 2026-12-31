@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#104**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#103**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#27**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#24**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#28**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#27**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -392,7 +392,7 @@ Assassin, played in the jungle or on roam.
 
 Is Natalia strong in the current meta?
 
-Tier D, #104 of 134 heroes and #24 among assassins. In weighted tournament drafts Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 1.1%) and wins 54.2%.
+Tier D, #103 of 134 heroes and #24 among assassins. In weighted tournament drafts Natalia is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.4% of matches (banned in 1.1%) and wins 54.2%.
 
 What is the best build for Natalia?
 

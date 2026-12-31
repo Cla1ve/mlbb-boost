@@ -1,6 +1,6 @@
 ---
 title: "Paquito MLBB guide: build, combos and counters | MLBB Boost"
-description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 49.41% win rate, tier A."
+description: "Paquito in Mobile Legends: ranked build, skill combos, how to play and who counters Paquito. Fighter and assassin, 49.41% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/paquito.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Paquito
 
-A
+B
 
 ![](/images/mlbb/filters/fighter.webp)Fighter![](/images/mlbb/filters/assassin.webp)Assassin![](/images/mlbb/filters/exp.webp)EXP Lane![](/images/mlbb/filters/jungle.webp)Jungle![](/images/mlbb/filters/gold.webp)Gold Lanepro
 
@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#26**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#27**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#6**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#8**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#6**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
@@ -355,7 +355,7 @@ Fighter and assassin, played in the EXP Lane or in the jungle. In professional g
 
 Is Paquito strong in the current meta?
 
-Tier A, #26 of 134 heroes and #8 among fighters. In weighted tournament drafts Paquito is picked or banned in 31.8% of them; at Mythical Glory over 7 days the hero is in the draft of 15.5% of matches (banned in 2.4%) and wins 49.4%.
+Tier B, #27 of 134 heroes and #8 among fighters. In weighted tournament drafts Paquito is picked or banned in 32.0% of them; at Mythical Glory over 7 days the hero is in the draft of 15.5% of matches (banned in 2.4%) and wins 49.4%.
 
 What is the best build for Paquito?
 

@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#112**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#113**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#30**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#26**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -463,7 +463,7 @@ Assassin, played in the jungle.
 
 Is Hayabusa strong in the current meta?
 
-Tier D, #112 of 134 heroes and #26 among assassins. In weighted tournament drafts Hayabusa is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.1%) and wins 45.4%.
+Tier D, #113 of 134 heroes and #26 among assassins. In weighted tournament drafts Hayabusa is picked or banned in 1.1% of them; at Mythical Glory over 7 days the hero is in the draft of 4.5% of matches (banned in 0.1%) and wins 45.4%.
 
 What is the best build for Hayabusa?
 

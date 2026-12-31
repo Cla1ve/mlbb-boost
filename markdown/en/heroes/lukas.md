@@ -493,7 +493,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Lukas strong in the current meta?
 
-Tier A, #12 of 134 heroes and #4 among fighters. In weighted tournament drafts Lukas is picked or banned in 48.1% of them; at Mythical Glory over 7 days the hero is in the draft of 38.8% of matches (banned in 25.0%) and wins 51.7%.
+Tier A, #12 of 134 heroes and #4 among fighters. In weighted tournament drafts Lukas is picked or banned in 49.8% of them; at Mythical Glory over 7 days the hero is in the draft of 38.8% of matches (banned in 25.0%) and wins 51.7%.
 
 What is the best build for Lukas?
 

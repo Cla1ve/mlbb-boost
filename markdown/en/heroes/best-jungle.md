@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Hirara, Aulus and Fanny lead the junglers right now. Hirara wins 47.1% of Mythical Glory games over 7 days and is banned in 73.5% of them. The list has 37 heroes, 7 of them in tier S or A.
+Hirara, Aulus and Fanny lead the junglers right now. Hirara wins 47.1% of Mythical Glory games over 7 days and is banned in 73.5% of them. The list has 37 heroes, 5 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -209,7 +209,7 @@ S
 
 73.5%
 
-85.8%
+86.2%
 
 2
 
@@ -223,7 +223,7 @@ S
 
 4.5%
 
-86.1%
+86.5%
 
 3
 
@@ -237,7 +237,7 @@ A
 
 5.5%
 
-53.4%
+51.8%
 
 4
 
@@ -251,7 +251,7 @@ A
 
 3.4%
 
-37.1%
+39.0%
 
 5
 
@@ -265,13 +265,13 @@ A
 
 4.2%
 
-27.5%
+28.5%
 
 6
 
 [![](/images/heroes/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
 
-A
+B
 
 49.4%
 
@@ -279,13 +279,13 @@ A
 
 2.4%
 
-31.8%
+32.0%
 
 7
 
 [![](/images/heroes/alice.webp)Alice](https://boostmlbb.ru/en/heroes/alice.html)
 
-A
+B
 
 49.8%
 
@@ -293,7 +293,7 @@ A
 
 3.6%
 
-33.1%
+33.3%
 
 8
 
@@ -307,7 +307,7 @@ B
 
 25.0%
 
-48.1%
+49.8%
 
 9
 
@@ -321,9 +321,23 @@ B
 
 0.1%
 
-21.6%
+21.5%
 
 10
+
+[![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
+
+C
+
+54.5%
+
+1.1%
+
+3.3%
+
+8.0%
+
+11
 
 [![](/images/heroes/saber.webp)Saber](https://boostmlbb.ru/en/heroes/saber.html)
 
@@ -337,20 +351,6 @@ C
 
 0.3%
 
-11
-
-[![](/images/heroes/fredrinn.webp)Fredrinn](https://boostmlbb.ru/en/heroes/fredrinn.html)
-
-C
-
-54.5%
-
-1.1%
-
-3.3%
-
-7.6%
-
 12
 
 [![](/images/heroes/nolan.webp)Nolan](https://boostmlbb.ru/en/heroes/nolan.html)
@@ -363,7 +363,7 @@ C
 
 12.3%
 
-7.9%
+7.6%
 
 13
 
@@ -377,7 +377,7 @@ C
 
 2.0%
 
-2.6%
+2.5%
 
 14
 
@@ -391,7 +391,7 @@ C
 
 1.3%
 
-9.5%
+9.2%
 
 15
 
@@ -405,7 +405,7 @@ D
 
 0.1%
 
-5.0%
+4.9%
 
 16
 

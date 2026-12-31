@@ -501,7 +501,7 @@ Marksman, played in the Gold Lane.
 
 Is Obsidia strong in the current meta?
 
-Tier D, #78 of 134 heroes and #14 among marksmen. In weighted tournament drafts Obsidia is picked or banned in 2.4% of them; at Mythical Glory over 7 days the hero is in the draft of 30.5% of matches (banned in 15.2%) and wins 43.4%.
+Tier D, #78 of 134 heroes and #14 among marksmen. In weighted tournament drafts Obsidia is picked or banned in 2.3% of them; at Mythical Glory over 7 days the hero is in the draft of 30.5% of matches (banned in 15.2%) and wins 43.4%.
 
 What is the best build for Obsidia?
 

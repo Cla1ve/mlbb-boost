@@ -46,12 +46,12 @@ Parts cost 1,140, assembly adds 680 gold.
 Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/marcel.webp)Marcel62.8%](https://boostmlbb.ru/en/heroes/marcel.html#build)
--   [![](/images/heroes/belerick.webp)Belerick56.8%](https://boostmlbb.ru/en/heroes/belerick.html#build)
 -   [![](/images/heroes/uranus.webp)Uranus59.7%](https://boostmlbb.ru/en/heroes/uranus.html#build)
+-   [![](/images/heroes/belerick.webp)Belerick56.8%](https://boostmlbb.ru/en/heroes/belerick.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus56.3%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
+-   [![](/images/heroes/badang.webp)Badang55.4%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/masha.webp)Masha58.8%](https://boostmlbb.ru/en/heroes/masha.html#build)
 -   [![](/images/heroes/khufra.webp)Khufra61.3%](https://boostmlbb.ru/en/heroes/khufra.html#build)
--   [![](/images/heroes/badang.webp)Badang55.4%](https://boostmlbb.ru/en/heroes/badang.html#build)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca56.4%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/kaja.webp)Kaja54.2%](https://boostmlbb.ru/en/heroes/kaja.html#build)
 -   [![](/images/heroes/hilda.webp)Hilda56.8%](https://boostmlbb.ru/en/heroes/hilda.html#build)
@@ -85,4 +85,4 @@ What does Thunder Belt give?
 
 Which heroes build Thunder Belt?
 
-It is in the popular ranked builds of 15 heroes, among them Marcel, Belerick, Uranus, Phoveus, Masha and Khufra.
+It is in the popular ranked builds of 15 heroes, among them Marcel, Uranus, Belerick, Phoveus, Badang and Masha.

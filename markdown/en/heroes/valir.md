@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#14**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#2**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#2**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -412,7 +412,7 @@ Mage, played in the Mid Lane.
 
 Is Valir strong in the current meta?
 
-Tier A, #14 of 134 heroes and #3 among mages. In weighted tournament drafts Valir is picked or banned in 54.9% of them; at Mythical Glory over 7 days the hero is in the draft of 13.5% of matches (banned in 4.3%) and wins 50.5%.
+Tier A, #14 of 134 heroes and #3 among mages. In weighted tournament drafts Valir is picked or banned in 53.2% of them; at Mythical Glory over 7 days the hero is in the draft of 13.5% of matches (banned in 4.3%) and wins 50.5%.
 
 What is the best build for Valir?
 

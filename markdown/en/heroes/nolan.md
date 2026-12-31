@@ -468,7 +468,7 @@ Assassin, played in the jungle.
 
 Is Nolan strong in the current meta?
 
-Tier C, #50 of 134 heroes and #11 among assassins. In weighted tournament drafts Nolan is picked or banned in 7.9% of them; at Mythical Glory over 7 days the hero is in the draft of 24.4% of matches (banned in 12.3%) and wins 46.7%.
+Tier C, #50 of 134 heroes and #11 among assassins. In weighted tournament drafts Nolan is picked or banned in 7.6% of them; at Mythical Glory over 7 days the hero is in the draft of 24.4% of matches (banned in 12.3%) and wins 46.7%.
 
 What is the best build for Nolan?
 

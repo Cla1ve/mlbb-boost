@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#115**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#116**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#31**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -490,7 +490,7 @@ Tank, played on roam.
 
 Is Akai strong in the current meta?
 
-Tier D, #115 of 134 heroes and #22 among tanks. In weighted tournament drafts Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.1% of matches (banned in 0.2%) and wins 46.9%.
+Tier D, #116 of 134 heroes and #22 among tanks. In weighted tournament drafts Akai is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.1% of matches (banned in 0.2%) and wins 46.9%.
 
 What is the best build for Akai?
 

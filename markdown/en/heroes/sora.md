@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#19**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#6**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#4**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
+-   [**#18**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#5**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#3**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -488,7 +488,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Sora strong in the current meta?
 
-Tier A, #19 of 134 heroes and #6 among fighters. In weighted tournament drafts Sora is picked or banned in 42.5% of them; at Mythical Glory over 7 days the hero is in the draft of 14.9% of matches (banned in 2.1%) and wins 49.1%.
+Tier A, #18 of 134 heroes and #5 among fighters. In weighted tournament drafts Sora is picked or banned in 42.4% of them; at Mythical Glory over 7 days the hero is in the draft of 14.9% of matches (banned in 2.1%) and wins 49.1%.
 
 What is the best build for Sora?
 

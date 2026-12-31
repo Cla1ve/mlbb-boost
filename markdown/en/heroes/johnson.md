@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#91**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#19**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#25**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#90**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#18**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
+-   [**#24**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -438,7 +438,7 @@ Tank and support, played on roam.
 
 Is Johnson strong in the current meta?
 
-Tier D, #91 of 134 heroes and #19 among tanks. In weighted tournament drafts Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.0% of matches (banned in 2.3%) and wins 50.7%.
+Tier D, #90 of 134 heroes and #18 among tanks. In weighted tournament drafts Johnson is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.0% of matches (banned in 2.3%) and wins 50.7%.
 
 What is the best build for Johnson?
 

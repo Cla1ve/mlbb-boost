@@ -435,7 +435,7 @@ Assassin and mage, played in the Mid Lane or in the jungle.
 
 Is Harley strong in the current meta?
 
-Tier B, #38 of 134 heroes and #9 among assassins. In weighted tournament drafts Harley is picked or banned in 21.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.1%) and wins 48.4%.
+Tier B, #38 of 134 heroes and #9 among assassins. In weighted tournament drafts Harley is picked or banned in 21.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.1%) and wins 48.4%.
 
 What is the best build for Harley?
 

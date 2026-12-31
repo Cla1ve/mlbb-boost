@@ -1,6 +1,6 @@
 ---
 title: "Пылающий жезл в MLBB: цена 2050, сборка и эффект | MLBB Boost"
-description: "Пылающий жезл (Glowing Wand) в Mobile Legends: 2 050 золота, +60 магическая сила, +300 ОЗ, +5% скорость передвижения. Собирают Ксавьер, Валир и Селена."
+description: "Пылающий жезл (Glowing Wand) в Mobile Legends: 2 050 золота, +60 магическая сила, +300 ОЗ, +5% скорость передвижения. Собирают Ксавьер, Валир и Люнокс."
 canonical: https://boostmlbb.ru/items/glowing-wand.html
 language: ru
 ---
@@ -54,8 +54,8 @@ Glowing Wand
 
 -   [![](/images/heroes/xavier.webp)Ксавьер55,1%](https://boostmlbb.ru/heroes/xavier.html#build)
 -   [![](/images/heroes/valir.webp)Валир58,7%](https://boostmlbb.ru/heroes/valir.html#build)
--   [![](/images/heroes/selena.webp)Селена54,3%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/lunox.webp)Люнокс55,5%](https://boostmlbb.ru/heroes/lunox.html#build)
+-   [![](/images/heroes/selena.webp)Селена54,3%](https://boostmlbb.ru/heroes/selena.html#build)
 -   [![](/images/heroes/lylia.webp)Лилия51,8%](https://boostmlbb.ru/heroes/lylia.html#build)
 -   [![](/images/heroes/zhuxin.webp)Чжусинь57,2%](https://boostmlbb.ru/heroes/zhuxin.html#build)
 -   [![](/images/heroes/valentina.webp)Валентина49,9%](https://boostmlbb.ru/heroes/valentina.html#build)
@@ -123,4 +123,4 @@ Glowing Wand
 
 Каким героям собирать предмет «Пылающий жезл»?
 
-Предмет есть в популярных сборках 31 героя в рейтинге, среди них Ксавьер, Валир, Селена, Люнокс, Лилия и Чжусинь.
+Предмет есть в популярных сборках 31 героя в рейтинге, среди них Ксавьер, Валир, Люнокс, Селена, Лилия и Чжусинь.

@@ -1,6 +1,6 @@
 ---
 title: "Крылья королевы в MLBB: цена 2250, сборка и эффект | MLBB Boost"
-description: "Крылья королевы (Queen's Wings) в Mobile Legends: 2 250 золота, +750 ОЗ, +30 адаптивная атака, +10% сокращение перезарядки. Собирают Лукас, Бартс и Сора."
+description: "Крылья королевы (Queen's Wings) в Mobile Legends: 2 250 золота, +750 ОЗ, +30 адаптивная атака, +10% сокращение перезарядки. Собирают Лукас, Сора и Бартс."
 canonical: https://boostmlbb.ru/items/queens-wings.html
 language: ru
 ---
@@ -54,8 +54,8 @@ Queen's Wings
 Герои, у которых предмет есть в популярной сборке в рейтинге, и процент побед с ней
 
 -   [![](/images/heroes/lukas.webp)Лукас55,3%](https://boostmlbb.ru/heroes/lukas.html#build)
--   [![](/images/heroes/barats.webp)Бартс57,5%](https://boostmlbb.ru/heroes/barats.html#build)
 -   [![](/images/heroes/sora.webp)Сора54,3%](https://boostmlbb.ru/heroes/sora.html#build)
+-   [![](/images/heroes/barats.webp)Бартс57,5%](https://boostmlbb.ru/heroes/barats.html#build)
 -   [![](/images/heroes/suyou.webp)Су Ё54,6%](https://boostmlbb.ru/heroes/suyou.html#build)
 -   [![](/images/heroes/phoveus.webp)Фовиус57,9%](https://boostmlbb.ru/heroes/phoveus.html#build)
 -   [![](/images/heroes/rafaela.webp)Рафаэль60,4%](https://boostmlbb.ru/heroes/rafaela.html#build)
@@ -103,4 +103,4 @@ Queen's Wings
 
 Каким героям собирать предмет «Крылья королевы»?
 
-Предмет есть в популярных сборках 19 героев в рейтинге, среди них Лукас, Бартс, Сора, Су Ё, Фовиус и Рафаэль.
+Предмет есть в популярных сборках 19 героев в рейтинге, среди них Лукас, Сора, Бартс, Су Ё, Фовиус и Рафаэль.

@@ -432,7 +432,7 @@ Fighter, played in the EXP Lane.
 
 Is X.Borg strong in the current meta?
 
-Tier D, #124 of 134 heroes and #39 among fighters. In weighted tournament drafts X.Borg is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.1%) and wins 43.9%.
+Tier D, #124 of 134 heroes and #39 among fighters. In weighted tournament drafts X.Borg is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.7% of matches (banned in 0.1%) and wins 43.9%.
 
 What is the best build for X.Borg?
 

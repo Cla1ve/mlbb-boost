@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#83**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#22**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#21**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#20**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 

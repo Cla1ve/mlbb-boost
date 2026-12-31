@@ -476,7 +476,7 @@ What is Freya’s win rate right now?
 
 What role and lane does Freya play?
 
-Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (38%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (32%) of the hero's picks over 60 days.
 
 Is Freya strong in the current meta?
 

@@ -433,7 +433,7 @@ Assassin and marksman, played in the jungle.
 
 Is Yi Sun-shin strong in the current meta?
 
-Tier C, #61 of 134 heroes and #13 among assassins. In weighted tournament drafts Yi Sun-shin is picked or banned in 2.6% of them; at Mythical Glory over 7 days the hero is in the draft of 18.8% of matches (banned in 2.0%) and wins 50.6%.
+Tier C, #61 of 134 heroes and #13 among assassins. In weighted tournament drafts Yi Sun-shin is picked or banned in 2.5% of them; at Mythical Glory over 7 days the hero is in the draft of 18.8% of matches (banned in 2.0%) and wins 50.6%.
 
 What is the best build for Yi Sun-shin?
 

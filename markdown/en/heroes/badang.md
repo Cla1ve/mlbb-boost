@@ -1,6 +1,6 @@
 ---
 title: "Badang MLBB guide: build, combos and counters | MLBB Boost"
-description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 46.47% win rate, tier C."
+description: "Badang in Mobile Legends: ranked build, skill combos, how to play and who counters Badang. Fighter, 46.47% win rate, tier B."
 canonical: https://boostmlbb.ru/en/heroes/badang.html
 language: en
 ---
@@ -11,7 +11,7 @@ language: en
 
 # Badang
 
-C
+B
 
 ![](/images/mlbb/filters/fighter.webp)Fighter![](/images/mlbb/filters/exp.webp)EXP Lane![](/images/mlbb/filters/roam.webp)Roam
 
@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#45**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#11**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
--   [**#14**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#39**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#10**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#11**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -406,7 +406,7 @@ Fighter, played in the EXP Lane or on roam.
 
 Is Badang strong in the current meta?
 
-Tier C, #45 of 134 heroes and #11 among fighters. In weighted tournament drafts Badang is picked or banned in 11.3% of them; at Mythical Glory over 7 days the hero is in the draft of 18.2% of matches (banned in 6.8%) and wins 46.5%.
+Tier B, #39 of 134 heroes and #10 among fighters. In weighted tournament drafts Badang is picked or banned in 12.8% of them; at Mythical Glory over 7 days the hero is in the draft of 18.2% of matches (banned in 6.8%) and wins 46.5%.
 
 What is the best build for Badang?
 

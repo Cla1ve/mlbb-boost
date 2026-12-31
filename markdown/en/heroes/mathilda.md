@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#33**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#34**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 -   [**#9**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -421,7 +421,7 @@ Assassin and support, played on roam.
 
 Is Mathilda strong in the current meta?
 
-Tier B, #33 of 134 heroes and #7 among assassins. In weighted tournament drafts Mathilda is picked or banned in 23.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 2.2%) and wins 47.9%.
+Tier B, #34 of 134 heroes and #7 among assassins. In weighted tournament drafts Mathilda is picked or banned in 23.2% of them; at Mythical Glory over 7 days the hero is in the draft of 7.3% of matches (banned in 2.2%) and wins 47.9%.
 
 What is the best build for Mathilda?
 

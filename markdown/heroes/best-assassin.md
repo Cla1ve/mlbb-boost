@@ -1,6 +1,6 @@
 ---
 title: "Лучшие убийцы MLBB: рейтинг на декабрь 2026 | MLBB Boost"
-description: "Рейтинг убийц Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Хирара, Фанни и Селена."
+description: "Рейтинг убийц Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Хирара, Фанни и Сора."
 canonical: https://boostmlbb.ru/heroes/best-assassin.html
 language: ru
 ---
@@ -13,7 +13,7 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди убийц сейчас лидируют Хирара, Фанни и Селена. Хирара: 47,1% побед и бан в 73,5% матчей Мифической славы за 7 дней. В списке 29 героев, из них 6 в тире S или A.
+Среди убийц сейчас лидируют Хирара, Фанни и Сора. Хирара: 47,1% побед и бан в 73,5% матчей Мифической славы за 7 дней. В списке 29 героев, из них 5 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -125,55 +125,55 @@ A
 
 Возмездие
 
-[![](/images/heroes/art/selena.webp)](https://boostmlbb.ru/heroes/selena.html)
+[![](/images/heroes/art/sora.webp)](https://boostmlbb.ru/heroes/sora.html)
 
 3
 
-### [Селена](https://boostmlbb.ru/heroes/selena.html)
+### [Сора](https://boostmlbb.ru/heroes/sora.html)
 
 A
 
 Победы
 
-52,0%
+49,1%
 
 Выбор
 
-1,4%
+1,3%
 
 Баны
 
-1,9%
+2,1%
 
 [
 
-![](/images/mlbb/items/3106.webp)
+![](/images/mlbb/items/2208.webp)
 
-Старлиумовая коса
-
-
-
-](https://boostmlbb.ru/items/starlium-scythe.html)[
-
-![](/images/mlbb/items/3110.webp)
-
-Жезл молний
+Крылья королевы
 
 
 
-](https://boostmlbb.ru/items/lightning-truncheon.html)[
+](https://boostmlbb.ru/items/queens-wings.html)[
 
-![](/images/mlbb/items/3101.webp)
+![](/images/mlbb/items/3204.webp)
 
-Божественный меч
+Оракул
 
 
 
-](https://boostmlbb.ru/items/divine-glaive.html)
+](https://boostmlbb.ru/items/oracle.html)[
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/items/3206.webp)
 
-Эмблема мага
+Господство льда
+
+
+
+](https://boostmlbb.ru/items/dominance-ice.html)
+
+![](/images/mlbb/emblems/20007.webp)
+
+Эмблема бойца
 
 ![](/images/mlbb/spells/20100.webp)
 
@@ -209,7 +209,7 @@ S
 
 73,5%
 
-85,8%
+86,2%
 
 2
 
@@ -223,23 +223,9 @@ A
 
 5,5%
 
-53,4%
+51,8%
 
 3
-
-[![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
-
-A
-
-52,0%
-
-1,4%
-
-1,9%
-
-44,0%
-
-4
 
 [![](/images/heroes/sora.webp)Сора](https://boostmlbb.ru/heroes/sora.html)
 
@@ -251,7 +237,21 @@ A
 
 2,1%
 
-42,5%
+42,4%
+
+4
+
+[![](/images/heroes/selena.webp)Селена](https://boostmlbb.ru/heroes/selena.html)
+
+A
+
+52,0%
+
+1,4%
+
+1,9%
+
+42,7%
 
 5
 
@@ -265,13 +265,13 @@ A
 
 4,2%
 
-27,5%
+28,5%
 
 6
 
 [![](/images/heroes/paquito.webp)Пакито](https://boostmlbb.ru/heroes/paquito.html)
 
-A
+B
 
 49,4%
 
@@ -279,7 +279,7 @@ A
 
 2,4%
 
-31,8%
+32,0%
 
 7
 
@@ -293,7 +293,7 @@ B
 
 2,2%
 
-23,3%
+23,2%
 
 8
 
@@ -307,7 +307,7 @@ B
 
 4,4%
 
-16,9%
+16,4%
 
 9
 
@@ -321,7 +321,7 @@ B
 
 0,1%
 
-21,6%
+21,5%
 
 10
 
@@ -349,7 +349,7 @@ C
 
 12,3%
 
-7,9%
+7,6%
 
 12
 
@@ -363,7 +363,7 @@ C
 
 1,2%
 
-7,8%
+7,5%
 
 13
 
@@ -377,7 +377,7 @@ C
 
 2,0%
 
-2,6%
+2,5%
 
 14
 
@@ -391,7 +391,7 @@ C
 
 1,3%
 
-9,5%
+9,2%
 
 15
 
@@ -405,7 +405,7 @@ D
 
 0,6%
 
-3,3%
+3,2%
 
 16
 
@@ -640,7 +640,7 @@ D
 
 Кто лучший убийца в MLBB сейчас?
 
-Хирара: тир S, 47,1% побед, бан в 73,5% матчей Мифической славы за 7 дней. Следом идут Фанни и Селена. Данные на 30 декабря 2026 года.
+Хирара: тир S, 47,1% побед, бан в 73,5% матчей Мифической славы за 7 дней. Следом идут Фанни и Сора. Данные на 30 декабря 2026 года.
 
 Что выбрать новичку среди убийц?
 

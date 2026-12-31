@@ -397,11 +397,11 @@ What is Chou’s win rate right now?
 
 What role and lane does Chou play?
 
-Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (57%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane or on roam. In professional games the hero also goes in the Gold Lane (63%) of the hero's picks over 60 days.
 
 Is Chou strong in the current meta?
 
-Tier C, #60 of 134 heroes and #18 among fighters. In weighted tournament drafts Chou is picked or banned in 10.7% of them; at Mythical Glory over 7 days the hero is in the draft of 7.7% of matches (banned in 0.6%) and wins 45.0%.
+Tier C, #60 of 134 heroes and #18 among fighters. In weighted tournament drafts Chou is picked or banned in 10.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.7% of matches (banned in 0.6%) and wins 45.0%.
 
 What is the best build for Chou?
 

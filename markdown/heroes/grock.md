@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№89**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№26**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№91**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№27**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№19**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -407,7 +407,7 @@ D
 
 Стоит ли брать Грока в текущей мете?
 
-Тир D, 89-е место из 134 героев и 18-е среди танков. По взвешенной статистике турниров Грока берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,2%) и выигрывает 46,2%.
+Тир D, 91-е место из 134 героев и 19-е среди танков. По взвешенной статистике турниров Грока берут или банят в 1,1% игр; в Мифической славе за 7 дней герой попадает в драфт 2,5% матчей (бан 0,2%) и выигрывает 46,2%.
 
 Какая сборка на Грока лучшая?
 

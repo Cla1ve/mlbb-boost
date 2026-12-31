@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№106**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№105**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№28**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№25**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№29**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№28**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -433,7 +433,7 @@ D
 
 Стоит ли брать Хелкарта в текущей мете?
 
-Тир D, 106-е место из 134 героев и 25-е среди убийц. По взвешенной статистике турниров Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,6%) и выигрывает 47,7%.
+Тир D, 105-е место из 134 героев и 25-е среди убийц. По взвешенной статистике турниров Хелкарта берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,2% матчей (бан 0,6%) и выигрывает 47,7%.
 
 Какая сборка на Хелкарта лучшая?
 

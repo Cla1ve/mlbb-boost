@@ -412,7 +412,7 @@ Fighter, played in the EXP Lane.
 
 Is Ruby strong in the current meta?
 
-Tier C, #67 of 134 heroes and #19 among fighters. In weighted tournament drafts Ruby is picked or banned in 4.1% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 0.2%) and wins 50.0%.
+Tier C, #67 of 134 heroes and #19 among fighters. In weighted tournament drafts Ruby is picked or banned in 4.0% of them; at Mythical Glory over 7 days the hero is in the draft of 6.3% of matches (banned in 0.2%) and wins 50.0%.
 
 What is the best build for Ruby?
 

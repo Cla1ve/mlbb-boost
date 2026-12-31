@@ -504,11 +504,11 @@ What is Cici’s win rate right now?
 
 What role and lane does Cici play?
 
-Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (56%) of the hero's picks over 60 days.
+Fighter, played in the EXP Lane. In professional games the hero also goes in the Gold Lane (64%) of the hero's picks over 60 days.
 
 Is Cici strong in the current meta?
 
-Tier D, #77 of 134 heroes and #22 among fighters. In weighted tournament drafts Cici is picked or banned in 3.6% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.1%) and wins 46.6%.
+Tier D, #77 of 134 heroes and #22 among fighters. In weighted tournament drafts Cici is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 3.1% of matches (banned in 0.1%) and wins 46.6%.
 
 What is the best build for Cici?
 

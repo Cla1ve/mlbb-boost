@@ -1,6 +1,6 @@
 ---
 title: "Баданг MLBB: гайд, сборка, комбо и контрпики | MLBB Boost"
-description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 46,47% побед, тир C."
+description: "Баданг, персонаж Mobile Legends: комбо, как играть, сборка и кто контрит Баданга. Боец, 46,47% побед, тир B."
 canonical: https://boostmlbb.ru/heroes/badang.html
 language: ru
 ---
@@ -11,7 +11,7 @@ language: ru
 
 # Баданг
 
-C
+B
 
 ![](/images/mlbb/filters/fighter.webp)Боец![](/images/mlbb/filters/exp.webp)Линия опыта![](/images/mlbb/filters/roam.webp)Роум
 
@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№45**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№11**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
--   [**№14**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№39**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№11**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -406,7 +406,7 @@ C
 
 Стоит ли брать Баданга в текущей мете?
 
-Тир C, 45-е место из 134 героев и 11-е среди бойцов. По взвешенной статистике турниров Баданга берут или банят в 11,3% игр; в Мифической славе за 7 дней герой попадает в драфт 18,2% матчей (бан 6,8%) и выигрывает 46,5%.
+Тир B, 39-е место из 134 героев и 10-е среди бойцов. По взвешенной статистике турниров Баданга берут или банят в 12,8% игр; в Мифической славе за 7 дней герой попадает в драфт 18,2% матчей (бан 6,8%) и выигрывает 46,5%.
 
 Какая сборка на Баданга лучшая?
 

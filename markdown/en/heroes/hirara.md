@@ -406,7 +406,7 @@ Assassin, played in the jungle.
 
 Is Hirara strong in the current meta?
 
-Tier S, #4 of 134 heroes and #1 among assassins. In weighted tournament drafts Hirara is picked or banned in 85.8% of them; at Mythical Glory over 7 days the hero is in the draft of 87.3% of matches (banned in 73.5%) and wins 47.1%.
+Tier S, #4 of 134 heroes and #1 among assassins. In weighted tournament drafts Hirara is picked or banned in 86.2% of them; at Mythical Glory over 7 days the hero is in the draft of 87.3% of matches (banned in 73.5%) and wins 47.1%.
 
 What is the best build for Hirara?
 

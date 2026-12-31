@@ -424,7 +424,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Benedetta strong in the current meta?
 
-Tier D, #70 of 134 heroes and #20 among fighters. In weighted tournament drafts Benedetta is picked or banned in 3.3% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 0.6%) and wins 51.6%.
+Tier D, #70 of 134 heroes and #20 among fighters. In weighted tournament drafts Benedetta is picked or banned in 3.2% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 0.6%) and wins 51.6%.
 
 What is the best build for Benedetta?
 

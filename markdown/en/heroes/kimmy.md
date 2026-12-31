@@ -32,7 +32,7 @@ Mythical Glory, 7 days
 -   [**#52**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#7**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#15**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#14**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#13**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -375,7 +375,7 @@ Mage and marksman, played in the Gold Lane or in the Mid Lane.
 
 Is Kimmy strong in the current meta?
 
-Tier C, #52 of 134 heroes and #15 among mages. In weighted tournament drafts Kimmy is picked or banned in 11.8% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.2%) and wins 48.1%.
+Tier C, #52 of 134 heroes and #15 among mages. In weighted tournament drafts Kimmy is picked or banned in 11.4% of them; at Mythical Glory over 7 days the hero is in the draft of 6.2% of matches (banned in 0.2%) and wins 48.1%.
 
 What is the best build for Kimmy?
 

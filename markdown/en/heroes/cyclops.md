@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#103**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#102**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#26**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#24**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#23**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -383,7 +383,7 @@ Mage, played in the Mid Lane.
 
 Is Cyclops strong in the current meta?
 
-Tier D, #103 of 134 heroes and #26 among mages. In weighted tournament drafts Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.1%) and wins 47.1%.
+Tier D, #102 of 134 heroes and #26 among mages. In weighted tournament drafts Cyclops is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.1%) and wins 47.1%.
 
 What is the best build for Cyclops?
 

@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#58**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#59**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#17**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#12**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -459,7 +459,7 @@ Fighter and assassin, played in the EXP Lane.
 
 Is Arlott strong in the current meta?
 
-Tier C, #58 of 134 heroes and #17 among fighters. In weighted tournament drafts Arlott is picked or banned in 7.8% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 1.2%) and wins 50.9%.
+Tier C, #59 of 134 heroes and #17 among fighters. In weighted tournament drafts Arlott is picked or banned in 7.5% of them; at Mythical Glory over 7 days the hero is in the draft of 10.2% of matches (banned in 1.2%) and wins 50.9%.
 
 What is the best build for Arlott?
 

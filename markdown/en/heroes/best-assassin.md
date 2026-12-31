@@ -1,6 +1,6 @@
 ---
 title: "Best MLBB assassins: ranking for December 2026 | MLBB Boost"
-description: "Ranking of assassins in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Hirara, Fanny and Selena lead."
+description: "Ranking of assassins in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Hirara, Fanny and Sora lead."
 canonical: https://boostmlbb.ru/en/heroes/best-assassin.html
 language: en
 ---
@@ -13,7 +13,7 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Hirara, Fanny and Selena lead the assassins right now. Hirara wins 47.1% of Mythical Glory games over 7 days and is banned in 73.5% of them. The list has 29 heroes, 6 of them in tier S or A.
+Hirara, Fanny and Sora lead the assassins right now. Hirara wins 47.1% of Mythical Glory games over 7 days and is banned in 73.5% of them. The list has 29 heroes, 5 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -125,55 +125,55 @@ Assassin
 
 Retribution
 
-[![](/images/heroes/art/selena.webp)](https://boostmlbb.ru/en/heroes/selena.html)
+[![](/images/heroes/art/sora.webp)](https://boostmlbb.ru/en/heroes/sora.html)
 
 3
 
-### [Selena](https://boostmlbb.ru/en/heroes/selena.html)
+### [Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
 A
 
 Win rate
 
-52.0%
+49.1%
 
 Pick rate
 
-1.4%
+1.3%
 
 Ban rate
 
-1.9%
+2.1%
 
 [
 
-![](/images/mlbb/items/3106.webp)
+![](/images/mlbb/items/2208.webp)
 
-Starlium Scythe
-
-
-
-](https://boostmlbb.ru/en/items/starlium-scythe.html)[
-
-![](/images/mlbb/items/3110.webp)
-
-Lightning Truncheon
+Queen's Wings
 
 
 
-](https://boostmlbb.ru/en/items/lightning-truncheon.html)[
+](https://boostmlbb.ru/en/items/queens-wings.html)[
 
-![](/images/mlbb/items/3101.webp)
+![](/images/mlbb/items/3204.webp)
 
-Divine Glaive
+Oracle
 
 
 
-](https://boostmlbb.ru/en/items/divine-glaive.html)
+](https://boostmlbb.ru/en/items/oracle.html)[
 
-![](/images/mlbb/emblems/20006.webp)
+![](/images/mlbb/items/3206.webp)
 
-Mage
+Dominance Ice
+
+
+
+](https://boostmlbb.ru/en/items/dominance-ice.html)
+
+![](/images/mlbb/emblems/20007.webp)
+
+Fighter
 
 ![](/images/mlbb/spells/20100.webp)
 
@@ -209,7 +209,7 @@ S
 
 73.5%
 
-85.8%
+86.2%
 
 2
 
@@ -223,23 +223,9 @@ A
 
 5.5%
 
-53.4%
+51.8%
 
 3
-
-[![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
-
-A
-
-52.0%
-
-1.4%
-
-1.9%
-
-44.0%
-
-4
 
 [![](/images/heroes/sora.webp)Sora](https://boostmlbb.ru/en/heroes/sora.html)
 
@@ -251,7 +237,21 @@ A
 
 2.1%
 
-42.5%
+42.4%
+
+4
+
+[![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
+
+A
+
+52.0%
+
+1.4%
+
+1.9%
+
+42.7%
 
 5
 
@@ -265,13 +265,13 @@ A
 
 4.2%
 
-27.5%
+28.5%
 
 6
 
 [![](/images/heroes/paquito.webp)Paquito](https://boostmlbb.ru/en/heroes/paquito.html)
 
-A
+B
 
 49.4%
 
@@ -279,7 +279,7 @@ A
 
 2.4%
 
-31.8%
+32.0%
 
 7
 
@@ -293,7 +293,7 @@ B
 
 2.2%
 
-23.3%
+23.2%
 
 8
 
@@ -307,7 +307,7 @@ B
 
 4.4%
 
-16.9%
+16.4%
 
 9
 
@@ -321,7 +321,7 @@ B
 
 0.1%
 
-21.6%
+21.5%
 
 10
 
@@ -349,7 +349,7 @@ C
 
 12.3%
 
-7.9%
+7.6%
 
 12
 
@@ -363,7 +363,7 @@ C
 
 1.2%
 
-7.8%
+7.5%
 
 13
 
@@ -377,7 +377,7 @@ C
 
 2.0%
 
-2.6%
+2.5%
 
 14
 
@@ -391,7 +391,7 @@ C
 
 1.3%
 
-9.5%
+9.2%
 
 15
 
@@ -405,7 +405,7 @@ D
 
 0.6%
 
-3.3%
+3.2%
 
 16
 
@@ -640,7 +640,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best assassin in MLBB right now?
 
-Hirara: tier S, 47.1% win rate, banned in 73.5% of Mythical Glory games over 7 days. Fanny and Selena follow. Data as of 30 December 2026.
+Hirara: tier S, 47.1% win rate, banned in 73.5% of Mythical Glory games over 7 days. Fanny and Sora follow. Data as of 30 December 2026.
 
 Which of the assassins should a beginner pick?
 

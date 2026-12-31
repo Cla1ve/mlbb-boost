@@ -68,9 +68,9 @@ Corrosion Scythe
 -   [![](/images/heroes/helcurt.webp)Хелкарт53,5%](https://boostmlbb.ru/heroes/helcurt.html#build)
 -   [![](/images/heroes/hanabi.webp)Ханаби57,9%](https://boostmlbb.ru/heroes/hanabi.html#build)
 -   [![](/images/heroes/thamuz.webp)Тамуз55,3%](https://boostmlbb.ru/heroes/thamuz.html#build)
+-   [![](/images/heroes/karrie.webp)Кэрри55,8%](https://boostmlbb.ru/heroes/karrie.html#build)
 -   [![](/images/heroes/wanwan.webp)Ванван54,5%](https://boostmlbb.ru/heroes/wanwan.html#build)
 -   [![](/images/heroes/sun.webp)Сан55,7%](https://boostmlbb.ru/heroes/sun.html#build)
--   [![](/images/heroes/karrie.webp)Кэрри55,8%](https://boostmlbb.ru/heroes/karrie.html#build)
 -   [![](/images/heroes/hanzo.webp)Ханзо57,6%](https://boostmlbb.ru/heroes/hanzo.html#build)
 -   [![](/images/heroes/zilong.webp)Зилонг52,0%](https://boostmlbb.ru/heroes/zilong.html#build)
 

@@ -1,6 +1,6 @@
 ---
 title: "Best MLBB tanks: ranking for December 2026 | MLBB Boost"
-description: "Ranking of tanks in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Belerick, Uranus and Carmilla lead."
+description: "Ranking of tanks in Mobile Legends for December 2026: win, pick and ban rates, pro drafts, common builds and counters. Uranus, Belerick and Carmilla lead."
 canonical: https://boostmlbb.ru/en/heroes/best-tank.html
 language: en
 ---
@@ -13,67 +13,13 @@ language: en
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Belerick, Uranus and Carmilla lead the tanks right now. Belerick wins 46.2% of Mythical Glory games over 7 days and is banned in 34.1% of them. The list has 25 heroes, 7 of them in tier S or A.
+Uranus, Belerick and Carmilla lead the tanks right now. Uranus wins 51.9% of Mythical Glory games over 7 days and is banned in 0.6% of them. The list has 25 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
-[![](/images/heroes/art/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html)
-
-1
-
-### [Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
-
-S
-
-Win rate
-
-46.2%
-
-Pick rate
-
-1.5%
-
-Ban rate
-
-34.1%
-
-[
-
-![](/images/mlbb/items/2212.webp)
-
-Thunder Belt
-
-
-
-](https://boostmlbb.ru/en/items/thunder-belt.html)[
-
-![](/images/mlbb/items/3204.webp)
-
-Oracle
-
-
-
-](https://boostmlbb.ru/en/items/oracle.html)[
-
-![](/images/mlbb/items/3212.webp)
-
-Chastise Pauldron
-
-
-
-](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-
-![](/images/mlbb/emblems/20008.webp)
-
-Support
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
 [![](/images/heroes/art/uranus.webp)](https://boostmlbb.ru/en/heroes/uranus.html)
 
-2
+1
 
 ### [Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
@@ -124,6 +70,60 @@ Common
 ![](/images/mlbb/spells/20050.webp)
 
 Revitalize
+
+[![](/images/heroes/art/belerick.webp)](https://boostmlbb.ru/en/heroes/belerick.html)
+
+2
+
+### [Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+
+S
+
+Win rate
+
+46.2%
+
+Pick rate
+
+1.5%
+
+Ban rate
+
+34.1%
+
+[
+
+![](/images/mlbb/items/2212.webp)
+
+Thunder Belt
+
+
+
+](https://boostmlbb.ru/en/items/thunder-belt.html)[
+
+![](/images/mlbb/items/3204.webp)
+
+Oracle
+
+
+
+](https://boostmlbb.ru/en/items/oracle.html)[
+
+![](/images/mlbb/items/3212.webp)
+
+Chastise Pauldron
+
+
+
+](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+
+![](/images/mlbb/emblems/20008.webp)
+
+Support
+
+![](/images/mlbb/spells/20100.webp)
+
+Flicker
 
 [![](/images/heroes/art/carmilla.webp)](https://boostmlbb.ru/en/heroes/carmilla.html)
 
@@ -199,20 +199,6 @@ Pro
 
 1
 
-[![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
-
-S
-
-46.2%
-
-1.5%
-
-34.1%
-
-65.8%
-
-2
-
 [![](/images/heroes/uranus.webp)Uranus](https://boostmlbb.ru/en/heroes/uranus.html)
 
 S
@@ -223,7 +209,21 @@ S
 
 0.6%
 
-79.9%
+80.5%
+
+2
+
+[![](/images/heroes/belerick.webp)Belerick](https://boostmlbb.ru/en/heroes/belerick.html)
+
+S
+
+46.2%
+
+1.5%
+
+34.1%
+
+63.8%
 
 3
 
@@ -237,7 +237,7 @@ S
 
 41.5%
 
-60.1%
+58.3%
 
 4
 
@@ -251,7 +251,7 @@ S
 
 5.4%
 
-70.3%
+69.4%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 2.0%
 
-56.6%
+56.8%
 
 6
 
@@ -279,7 +279,7 @@ A
 
 0.5%
 
-46.1%
+45.3%
 
 7
 
@@ -293,7 +293,7 @@ A
 
 3.6%
 
-33.1%
+33.3%
 
 8
 
@@ -307,7 +307,7 @@ B
 
 24.5%
 
-21.3%
+21.9%
 
 9
 
@@ -321,7 +321,7 @@ B
 
 9.2%
 
-12.7%
+12.3%
 
 10
 
@@ -335,7 +335,7 @@ C
 
 18.5%
 
-3.6%
+3.5%
 
 11
 
@@ -349,7 +349,7 @@ C
 
 3.3%
 
-7.6%
+8.0%
 
 12
 
@@ -363,7 +363,7 @@ C
 
 0.0%
 
-14.2%
+13.8%
 
 13
 
@@ -377,7 +377,7 @@ C
 
 5.7%
 
-9.9%
+9.6%
 
 14
 
@@ -405,7 +405,7 @@ D
 
 0.1%
 
-5.0%
+4.9%
 
 16
 
@@ -419,7 +419,7 @@ D
 
 0.1%
 
-4.8%
+4.6%
 
 17
 
@@ -433,23 +433,9 @@ D
 
 0.2%
 
-2.8%
+2.7%
 
 18
-
-[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
-
-D
-
-46.2%
-
-0.2%
-
-0.2%
-
-1.1%
-
-19
 
 [![](/images/heroes/johnson.webp)Johnson](https://boostmlbb.ru/en/heroes/johnson.html)
 
@@ -463,6 +449,20 @@ D
 
 —
 
+19
+
+[![](/images/heroes/grock.webp)Grock](https://boostmlbb.ru/en/heroes/grock.html)
+
+D
+
+46.2%
+
+0.2%
+
+0.2%
+
+1.1%
+
 20
 
 [![](/images/heroes/hylos.webp)Hylos](https://boostmlbb.ru/en/heroes/hylos.html)
@@ -475,7 +475,7 @@ D
 
 0.0%
 
-1.3%
+1.2%
 
 21
 
@@ -531,7 +531,7 @@ D
 
 0.9%
 
-3.3%
+3.2%
 
 25
 
@@ -584,7 +584,7 @@ How many heroes of this list it beats, by official counters.
 
 Who is the best tank in MLBB right now?
 
-Belerick: tier S, 46.2% win rate, banned in 34.1% of Mythical Glory games over 7 days. Uranus and Carmilla follow. Data as of 30 December 2026.
+Uranus: tier S, 51.9% win rate, banned in 0.6% of Mythical Glory games over 7 days. Belerick and Carmilla follow. Data as of 30 December 2026.
 
 Which of the tanks should a beginner pick?
 

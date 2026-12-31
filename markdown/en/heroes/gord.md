@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#102**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#101**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#23**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#22**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -403,7 +403,7 @@ Mage, played in the Mid Lane.
 
 Is Gord strong in the current meta?
 
-Tier D, #102 of 134 heroes and #25 among mages. In weighted tournament drafts Gord is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.0%) and wins 51.0%.
+Tier D, #101 of 134 heroes and #25 among mages. In weighted tournament drafts Gord is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 3.0% of matches (banned in 0.0%) and wins 51.0%.
 
 What is the best build for Gord?
 

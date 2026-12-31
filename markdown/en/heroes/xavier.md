@@ -31,7 +31,7 @@ Mythical Glory, 7 days
 
 -   [**#10**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#1**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#1**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#1**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -365,7 +365,7 @@ Mage, played in the Mid Lane.
 
 Is Xavier strong in the current meta?
 
-Tier S, #10 of 134 heroes and #1 among mages. In weighted tournament drafts Xavier is picked or banned in 57.3% of them; at Mythical Glory over 7 days the hero is in the draft of 47.2% of matches (banned in 9.8%) and wins 51.6%.
+Tier S, #10 of 134 heroes and #1 among mages. In weighted tournament drafts Xavier is picked or banned in 56.8% of them; at Mythical Glory over 7 days the hero is in the draft of 47.2% of matches (banned in 9.8%) and wins 51.6%.
 
 What is the best build for Xavier?
 

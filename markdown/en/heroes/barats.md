@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#17**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#5**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#21**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#6**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 -   [**#6**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -427,7 +427,7 @@ Tank and fighter, played in the EXP Lane.
 
 Is Barats strong in the current meta?
 
-Tier A, #17 of 134 heroes and #6 among tanks. In weighted tournament drafts Barats is picked or banned in 46.1% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.5%) and wins 50.3%.
+Tier A, #21 of 134 heroes and #6 among tanks. In weighted tournament drafts Barats is picked or banned in 45.3% of them; at Mythical Glory over 7 days the hero is in the draft of 5.3% of matches (banned in 0.5%) and wins 50.3%.
 
 What is the best build for Barats?
 

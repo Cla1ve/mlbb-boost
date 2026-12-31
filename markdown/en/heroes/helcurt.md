@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#106**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#105**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#28**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#25**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
--   [**#29**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#28**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -433,7 +433,7 @@ Assassin, played in the jungle or on roam.
 
 Is Helcurt strong in the current meta?
 
-Tier D, #106 of 134 heroes and #25 among assassins. In weighted tournament drafts Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.6%) and wins 47.7%.
+Tier D, #105 of 134 heroes and #25 among assassins. In weighted tournament drafts Helcurt is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 3.2% of matches (banned in 0.6%) and wins 47.7%.
 
 What is the best build for Helcurt?
 

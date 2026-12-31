@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#35**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#32**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#8**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#8**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -471,7 +471,7 @@ Mage, played in the Mid Lane.
 
 Is Eudora strong in the current meta?
 
-Tier B, #35 of 134 heroes and #10 among mages. In weighted tournament drafts Eudora is picked or banned in 18.9% of them; at Mythical Glory over 7 days the hero is in the draft of 13.1% of matches (banned in 4.7%) and wins 49.3%.
+Tier B, #32 of 134 heroes and #10 among mages. In weighted tournament drafts Eudora is picked or banned in 20.8% of them; at Mythical Glory over 7 days the hero is in the draft of 13.1% of matches (banned in 4.7%) and wins 49.3%.
 
 What is the best build for Eudora?
 

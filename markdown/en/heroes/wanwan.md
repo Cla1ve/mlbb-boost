@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#113**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#20**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#114**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#21**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -358,7 +358,7 @@ Marksman, played in the Gold Lane.
 
 Is Wanwan strong in the current meta?
 
-Tier D, #113 of 134 heroes and #20 among marksmen. In weighted tournament drafts Wanwan is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.1%) and wins 44.8%.
+Tier D, #114 of 134 heroes and #21 among marksmen. In weighted tournament drafts Wanwan is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 2.0% of matches (banned in 0.1%) and wins 44.8%.
 
 What is the best build for Wanwan?
 

@@ -29,8 +29,8 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#47**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
--   [**#13**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
+-   [**#48**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#14**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -481,7 +481,7 @@ Fighter, played in the EXP Lane.
 
 Is Argus strong in the current meta?
 
-Tier C, #47 of 134 heroes and #13 among fighters. In weighted tournament drafts Argus is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 31.8% of matches (banned in 19.6%) and wins 56.3%.
+Tier C, #48 of 134 heroes and #14 among fighters. In weighted tournament drafts Argus is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 31.8% of matches (banned in 19.6%) and wins 56.3%.
 
 What is the best build for Argus?
 

@@ -209,7 +209,7 @@ S
 
 9.8%
 
-57.3%
+56.8%
 
 2
 
@@ -223,7 +223,7 @@ A
 
 2.0%
 
-56.6%
+56.8%
 
 3
 
@@ -237,23 +237,9 @@ A
 
 4.3%
 
-54.9%
+53.2%
 
 4
-
-[![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
-
-A
-
-52.0%
-
-1.4%
-
-1.9%
-
-44.0%
-
-5
 
 [![](/images/heroes/lunox.webp)Lunox](https://boostmlbb.ru/en/heroes/lunox.html)
 
@@ -265,7 +251,21 @@ A
 
 3.4%
 
-37.1%
+39.0%
+
+5
+
+[![](/images/heroes/selena.webp)Selena](https://boostmlbb.ru/en/heroes/selena.html)
+
+A
+
+52.0%
+
+1.4%
+
+1.9%
+
+42.7%
 
 6
 
@@ -279,7 +279,7 @@ A
 
 0.1%
 
-43.8%
+44.3%
 
 7
 
@@ -293,7 +293,7 @@ A
 
 1.1%
 
-35.0%
+34.5%
 
 8
 
@@ -307,7 +307,7 @@ A
 
 3.6%
 
-33.1%
+33.3%
 
 9
 
@@ -321,7 +321,7 @@ A
 
 0.2%
 
-34.2%
+33.7%
 
 10
 
@@ -335,7 +335,7 @@ B
 
 4.7%
 
-18.9%
+20.8%
 
 11
 
@@ -349,7 +349,7 @@ B
 
 0.1%
 
-21.6%
+21.5%
 
 12
 
@@ -377,7 +377,7 @@ C
 
 0.4%
 
-13.6%
+15.7%
 
 14
 
@@ -391,7 +391,7 @@ C
 
 0.3%
 
-12.9%
+13.8%
 
 15
 
@@ -405,23 +405,9 @@ C
 
 0.2%
 
-11.8%
+11.4%
 
 16
-
-[![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
-
-C
-
-52.2%
-
-0.4%
-
-0.1%
-
-11.7%
-
-17
 
 [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
@@ -433,7 +419,21 @@ C
 
 0.0%
 
-12.0%
+12.3%
+
+17
+
+[![](/images/heroes/harith.webp)Harith](https://boostmlbb.ru/en/heroes/harith.html)
+
+C
+
+52.2%
+
+0.4%
+
+0.1%
+
+11.4%
 
 18
 
@@ -447,7 +447,7 @@ C
 
 0.0%
 
-7.8%
+7.5%
 
 19
 
@@ -489,7 +489,7 @@ D
 
 0.1%
 
-1.1%
+1.0%
 
 22
 

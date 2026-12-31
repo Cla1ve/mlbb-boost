@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№49**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№11**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№14**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
+-   [**№47**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№10**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
+-   [**№13**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 -   [**№11**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -494,7 +494,7 @@ C
 
 Стоит ли брать Фредрина в текущей мете?
 
-Тир C, 49-е место из 134 героев и 11-е среди танков. По взвешенной статистике турниров Фредрина берут или банят в 7,6% игр; в Мифической славе за 7 дней герой попадает в драфт 14,7% матчей (бан 3,3%) и выигрывает 54,5%.
+Тир C, 47-е место из 134 героев и 11-е среди танков. По взвешенной статистике турниров Фредрина берут или банят в 8,0% игр; в Мифической славе за 7 дней герой попадает в драфт 14,7% матчей (бан 3,3%) и выигрывает 54,5%.
 
 Какая сборка на Фредрина лучшая?
 

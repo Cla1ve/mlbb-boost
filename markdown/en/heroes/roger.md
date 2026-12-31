@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#120**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#121**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#32**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#21**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
+-   [**#22**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 -   [**#38**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -401,7 +401,7 @@ Fighter and marksman, played in the jungle.
 
 Is Roger strong in the current meta?
 
-Tier D, #120 of 134 heroes and #38 among fighters. In weighted tournament drafts Roger is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.9% of matches (banned in 0.0%) and wins 41.6%.
+Tier D, #121 of 134 heroes and #38 among fighters. In weighted tournament drafts Roger is picked or banned in 0.0% of them; at Mythical Glory over 7 days the hero is in the draft of 0.9% of matches (banned in 0.0%) and wins 41.6%.
 
 What is the best build for Roger?
 

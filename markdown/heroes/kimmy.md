@@ -32,7 +32,7 @@ C
 -   [**№52**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№7**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№15**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№14**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№13**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -375,7 +375,7 @@ C
 
 Стоит ли брать Кимми в текущей мете?
 
-Тир C, 52-е место из 134 героев и 15-е среди магов. По взвешенной статистике турниров Кимми берут или банят в 11,8% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,2%) и выигрывает 48,1%.
+Тир C, 52-е место из 134 героев и 15-е среди магов. По взвешенной статистике турниров Кимми берут или банят в 11,4% игр; в Мифической славе за 7 дней герой попадает в драфт 6,2% матчей (бан 0,2%) и выигрывает 48,1%.
 
 Какая сборка на Кимми лучшая?
 

@@ -1,6 +1,6 @@
 ---
 title: "Dominance Ice MLBB: 2,010 gold, recipe and effect | MLBB Boost"
-description: "Dominance Ice in Mobile Legends: 2,010 gold, +40 Physical Defense, +40 Magic Defense, +5% Movement Speed. Built by Marcel, Kalea and Belerick."
+description: "Dominance Ice in Mobile Legends: 2,010 gold, +40 Physical Defense, +40 Magic Defense, +5% Movement Speed. Built by Marcel, Kalea and Uranus."
 canonical: https://boostmlbb.ru/en/items/dominance-ice.html
 language: en
 ---
@@ -53,8 +53,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 
 -   [![](/images/heroes/marcel.webp)Marcel62.8%](https://boostmlbb.ru/en/heroes/marcel.html#build)
 -   [![](/images/heroes/kalea.webp)Kalea53.1%](https://boostmlbb.ru/en/heroes/kalea.html#build)
--   [![](/images/heroes/belerick.webp)Belerick59.5%](https://boostmlbb.ru/en/heroes/belerick.html#build)
 -   [![](/images/heroes/uranus.webp)Uranus57.7%](https://boostmlbb.ru/en/heroes/uranus.html#build)
+-   [![](/images/heroes/belerick.webp)Belerick59.5%](https://boostmlbb.ru/en/heroes/belerick.html#build)
 -   [![](/images/heroes/carmilla.webp)Carmilla56.6%](https://boostmlbb.ru/en/heroes/carmilla.html#build)
 -   [![](/images/heroes/atlas.webp)Atlas55.2%](https://boostmlbb.ru/en/heroes/atlas.html#build)
 -   [![](/images/heroes/esmeralda.webp)Esmeralda55.2%](https://boostmlbb.ru/en/heroes/esmeralda.html#build)
@@ -62,15 +62,15 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/minotaur.webp)Minotaur60.1%](https://boostmlbb.ru/en/heroes/minotaur.html#build)
 -   [![](/images/heroes/diggie.webp)Diggie61.1%](https://boostmlbb.ru/en/heroes/diggie.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus56.3%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
--   [![](/images/heroes/khufra.webp)Khufra61.3%](https://boostmlbb.ru/en/heroes/khufra.html#build)
 -   [![](/images/heroes/badang.webp)Badang55.4%](https://boostmlbb.ru/en/heroes/badang.html#build)
+-   [![](/images/heroes/khufra.webp)Khufra61.3%](https://boostmlbb.ru/en/heroes/khufra.html#build)
 -   [![](/images/heroes/gatotkaca.webp)Gatotkaca56.4%](https://boostmlbb.ru/en/heroes/gatotkaca.html#build)
 -   [![](/images/heroes/kaja.webp)Kaja56.7%](https://boostmlbb.ru/en/heroes/kaja.html#build)
 -   [![](/images/heroes/chip.webp)Chip51.1%](https://boostmlbb.ru/en/heroes/chip.html#build)
 -   [![](/images/heroes/edith.webp)Edith59.4%](https://boostmlbb.ru/en/heroes/edith.html#build)
 -   [![](/images/heroes/hilda.webp)Hilda56.8%](https://boostmlbb.ru/en/heroes/hilda.html#build)
--   [![](/images/heroes/grock.webp)Grock53.2%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/johnson.webp)Johnson55.0%](https://boostmlbb.ru/en/heroes/johnson.html#build)
+-   [![](/images/heroes/grock.webp)Grock53.2%](https://boostmlbb.ru/en/heroes/grock.html#build)
 -   [![](/images/heroes/hylos.webp)Hylos54.2%](https://boostmlbb.ru/en/heroes/hylos.html#build)
 -   [![](/images/heroes/khaleed.webp)Khaleed55.4%](https://boostmlbb.ru/en/heroes/khaleed.html#build)
 -   [![](/images/heroes/terizla.webp)Terizla58.5%](https://boostmlbb.ru/en/heroes/terizla.html#build)
@@ -133,4 +133,4 @@ What does Dominance Ice give?
 
 Which heroes build Dominance Ice?
 
-It is in the popular ranked builds of 29 heroes, among them Marcel, Kalea, Belerick, Uranus, Carmilla and Atlas.
+It is in the popular ranked builds of 29 heroes, among them Marcel, Kalea, Uranus, Belerick, Carmilla and Atlas.

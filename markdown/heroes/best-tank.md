@@ -1,6 +1,6 @@
 ---
 title: "Лучшие танки MLBB: рейтинг на декабрь 2026 | MLBB Boost"
-description: "Рейтинг танков Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Белерик, Уранус и Кармилла."
+description: "Рейтинг танков Mobile Legends на декабрь 2026: победы, выбор и баны, профессиональные драфты, частые сборки и контрпики. Лидируют Уранус, Белерик и Кармилла."
 canonical: https://boostmlbb.ru/heroes/best-tank.html
 language: ru
 ---
@@ -13,67 +13,13 @@ language: ru
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди танков сейчас лидируют Белерик, Уранус и Кармилла. Белерик: 46,2% побед и бан в 34,1% матчей Мифической славы за 7 дней. В списке 25 героев, из них 7 в тире S или A.
+Среди танков сейчас лидируют Уранус, Белерик и Кармилла. Уранус: 51,9% побед и бан в 0,6% матчей Мифической славы за 7 дней. В списке 25 героев, из них 7 в тире S или A.
 
 ## Топ-3 и их сборки
 
-[![](/images/heroes/art/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html)
-
-1
-
-### [Белерик](https://boostmlbb.ru/heroes/belerick.html)
-
-S
-
-Победы
-
-46,2%
-
-Выбор
-
-1,5%
-
-Баны
-
-34,1%
-
-[
-
-![](/images/mlbb/items/2212.webp)
-
-Штормовой пояс
-
-
-
-](https://boostmlbb.ru/items/thunder-belt.html)[
-
-![](/images/mlbb/items/3204.webp)
-
-Оракул
-
-
-
-](https://boostmlbb.ru/items/oracle.html)[
-
-![](/images/mlbb/items/3212.webp)
-
-Наплечник наказания
-
-
-
-](https://boostmlbb.ru/items/chastise-pauldron.html)
-
-![](/images/mlbb/emblems/20008.webp)
-
-Эмблема поддержки
-
-![](/images/mlbb/spells/20100.webp)
-
-Вспышка
-
 [![](/images/heroes/art/uranus.webp)](https://boostmlbb.ru/heroes/uranus.html)
 
-2
+1
 
 ### [Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
@@ -124,6 +70,60 @@ S
 ![](/images/mlbb/spells/20050.webp)
 
 Исцеление
+
+[![](/images/heroes/art/belerick.webp)](https://boostmlbb.ru/heroes/belerick.html)
+
+2
+
+### [Белерик](https://boostmlbb.ru/heroes/belerick.html)
+
+S
+
+Победы
+
+46,2%
+
+Выбор
+
+1,5%
+
+Баны
+
+34,1%
+
+[
+
+![](/images/mlbb/items/2212.webp)
+
+Штормовой пояс
+
+
+
+](https://boostmlbb.ru/items/thunder-belt.html)[
+
+![](/images/mlbb/items/3204.webp)
+
+Оракул
+
+
+
+](https://boostmlbb.ru/items/oracle.html)[
+
+![](/images/mlbb/items/3212.webp)
+
+Наплечник наказания
+
+
+
+](https://boostmlbb.ru/items/chastise-pauldron.html)
+
+![](/images/mlbb/emblems/20008.webp)
+
+Эмблема поддержки
+
+![](/images/mlbb/spells/20100.webp)
+
+Вспышка
 
 [![](/images/heroes/art/carmilla.webp)](https://boostmlbb.ru/heroes/carmilla.html)
 
@@ -199,20 +199,6 @@ S
 
 1
 
-[![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
-
-S
-
-46,2%
-
-1,5%
-
-34,1%
-
-65,8%
-
-2
-
 [![](/images/heroes/uranus.webp)Уранус](https://boostmlbb.ru/heroes/uranus.html)
 
 S
@@ -223,7 +209,21 @@ S
 
 0,6%
 
-79,9%
+80,5%
+
+2
+
+[![](/images/heroes/belerick.webp)Белерик](https://boostmlbb.ru/heroes/belerick.html)
+
+S
+
+46,2%
+
+1,5%
+
+34,1%
+
+63,8%
 
 3
 
@@ -237,7 +237,7 @@ S
 
 41,5%
 
-60,1%
+58,3%
 
 4
 
@@ -251,7 +251,7 @@ S
 
 5,4%
 
-70,3%
+69,4%
 
 5
 
@@ -265,7 +265,7 @@ A
 
 2,0%
 
-56,6%
+56,8%
 
 6
 
@@ -279,7 +279,7 @@ A
 
 0,5%
 
-46,1%
+45,3%
 
 7
 
@@ -293,7 +293,7 @@ A
 
 3,6%
 
-33,1%
+33,3%
 
 8
 
@@ -307,7 +307,7 @@ B
 
 24,5%
 
-21,3%
+21,9%
 
 9
 
@@ -321,7 +321,7 @@ B
 
 9,2%
 
-12,7%
+12,3%
 
 10
 
@@ -335,7 +335,7 @@ C
 
 18,5%
 
-3,6%
+3,5%
 
 11
 
@@ -349,7 +349,7 @@ C
 
 3,3%
 
-7,6%
+8,0%
 
 12
 
@@ -363,7 +363,7 @@ C
 
 0,0%
 
-14,2%
+13,8%
 
 13
 
@@ -377,7 +377,7 @@ C
 
 5,7%
 
-9,9%
+9,6%
 
 14
 
@@ -405,7 +405,7 @@ D
 
 0,1%
 
-5,0%
+4,9%
 
 16
 
@@ -419,7 +419,7 @@ D
 
 0,1%
 
-4,8%
+4,6%
 
 17
 
@@ -433,23 +433,9 @@ D
 
 0,2%
 
-2,8%
+2,7%
 
 18
-
-[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
-
-D
-
-46,2%
-
-0,2%
-
-0,2%
-
-1,1%
-
-19
 
 [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
@@ -463,6 +449,20 @@ D
 
 —
 
+19
+
+[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+
+D
+
+46,2%
+
+0,2%
+
+0,2%
+
+1,1%
+
 20
 
 [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
@@ -475,7 +475,7 @@ D
 
 0,0%
 
-1,3%
+1,2%
 
 21
 
@@ -531,7 +531,7 @@ D
 
 0,9%
 
-3,3%
+3,2%
 
 25
 
@@ -584,7 +584,7 @@ D
 
 Кто лучший танк в MLBB сейчас?
 
-Белерик: тир S, 46,2% побед, бан в 34,1% матчей Мифической славы за 7 дней. Следом идут Уранус и Кармилла. Данные на 30 декабря 2026 года.
+Уранус: тир S, 51,9% побед, бан в 0,6% матчей Мифической славы за 7 дней. Следом идут Белерик и Кармилла. Данные на 30 декабря 2026 года.
 
 Что выбрать новичку среди танков?
 

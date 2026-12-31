@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#59**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#58**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -326,7 +326,7 @@ Marksman, played in the Gold Lane.
 
 Is Moskov strong in the current meta?
 
-Tier C, #59 of 134 heroes and #9 among marksmen. In weighted tournament drafts Moskov is picked or banned in 7.3% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 0.1%) and wins 49.5%.
+Tier C, #58 of 134 heroes and #9 among marksmen. In weighted tournament drafts Moskov is picked or banned in 7.7% of them; at Mythical Glory over 7 days the hero is in the draft of 10.6% of matches (banned in 0.1%) and wins 49.5%.
 
 What is the best build for Moskov?
 

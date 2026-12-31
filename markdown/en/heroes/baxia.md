@@ -385,7 +385,7 @@ Tank, played in the jungle or on roam.
 
 Is Baxia strong in the current meta?
 
-Tier D, #71 of 134 heroes and #15 among tanks. In weighted tournament drafts Baxia is picked or banned in 5.0% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 51.5%.
+Tier D, #71 of 134 heroes and #15 among tanks. In weighted tournament drafts Baxia is picked or banned in 4.9% of them; at Mythical Glory over 7 days the hero is in the draft of 1.7% of matches (banned in 0.1%) and wins 51.5%.
 
 What is the best build for Baxia?
 

@@ -430,7 +430,7 @@ Tank and mage, played in the EXP Lane or in the jungle.
 
 Is Alice strong in the current meta?
 
-Tier A, #25 of 134 heroes and #7 among tanks. In weighted tournament drafts Alice is picked or banned in 33.1% of them; at Mythical Glory over 7 days the hero is in the draft of 14.1% of matches (banned in 3.6%) and wins 49.8%.
+Tier A, #25 of 134 heroes and #7 among tanks. In weighted tournament drafts Alice is picked or banned in 33.3% of them; at Mythical Glory over 7 days the hero is in the draft of 14.1% of matches (banned in 3.6%) and wins 49.8%.
 
 What is the best build for Alice?
 

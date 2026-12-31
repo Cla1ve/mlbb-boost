@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№91**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№19**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
--   [**№25**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№90**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№18**среди танковиз 25](https://boostmlbb.ru/heroes/best-tank.html)
+-   [**№24**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -438,7 +438,7 @@ D
 
 Стоит ли брать Джонсона в текущей мете?
 
-Тир D, 91-е место из 134 героев и 19-е среди танков. По взвешенной статистике турниров Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,0% матчей (бан 2,3%) и выигрывает 50,7%.
+Тир D, 90-е место из 134 героев и 18-е среди танков. По взвешенной статистике турниров Джонсона берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 6,0% матчей (бан 2,3%) и выигрывает 50,7%.
 
 Какая сборка на Джонсона лучшая?
 

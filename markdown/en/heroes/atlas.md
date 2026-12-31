@@ -452,7 +452,7 @@ Tank, played on roam.
 
 Is Atlas strong in the current meta?
 
-Tier S, #11 of 134 heroes and #4 among tanks. In weighted tournament drafts Atlas is picked or banned in 70.3% of them; at Mythical Glory over 7 days the hero is in the draft of 12.8% of matches (banned in 5.4%) and wins 50.9%.
+Tier S, #11 of 134 heroes and #4 among tanks. In weighted tournament drafts Atlas is picked or banned in 69.4% of them; at Mythical Glory over 7 days the hero is in the draft of 12.8% of matches (banned in 5.4%) and wins 50.9%.
 
 What is the best build for Atlas?
 

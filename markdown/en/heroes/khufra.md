@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#44**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#45**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#10**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
--   [**#13**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
+-   [**#14**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -394,7 +394,7 @@ Tank, played on roam.
 
 Is Khufra strong in the current meta?
 
-Tier C, #44 of 134 heroes and #10 among tanks. In weighted tournament drafts Khufra is picked or banned in 3.6% of them; at Mythical Glory over 7 days the hero is in the draft of 32.2% of matches (banned in 18.5%) and wins 54.8%.
+Tier C, #45 of 134 heroes and #10 among tanks. In weighted tournament drafts Khufra is picked or banned in 3.5% of them; at Mythical Glory over 7 days the hero is in the draft of 32.2% of matches (banned in 18.5%) and wins 54.8%.
 
 What is the best build for Khufra?
 

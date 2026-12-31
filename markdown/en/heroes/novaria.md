@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#43**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#44**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#13**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#12**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -447,7 +447,7 @@ Mage, played in the Mid Lane.
 
 Is Novaria strong in the current meta?
 
-Tier C, #43 of 134 heroes and #14 among mages. In weighted tournament drafts Novaria is picked or banned in 12.9% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.3%) and wins 47.5%.
+Tier C, #44 of 134 heroes and #14 among mages. In weighted tournament drafts Novaria is picked or banned in 13.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.3%) and wins 47.5%.
 
 What is the best build for Novaria?
 

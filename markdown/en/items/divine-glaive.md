@@ -1,6 +1,6 @@
 ---
 title: "Divine Glaive MLBB: 1,970 gold, recipe and effect | MLBB Boost"
-description: "Divine Glaive in Mobile Legends: 1,970 gold, +40% Magic Penetration, +60 Magic Power. Builds from Magic Wand. Built by Selena, Lunox and Valentina."
+description: "Divine Glaive in Mobile Legends: 1,970 gold, +40% Magic Penetration, +60 Magic Power. Builds from Magic Wand. Built by Lunox, Selena and Valentina."
 canonical: https://boostmlbb.ru/en/items/divine-glaive.html
 language: en
 ---
@@ -41,8 +41,8 @@ Parts cost 820, assembly adds 1,150 gold.
 
 Heroes whose popular ranked build has the item, with the build’s win rate
 
--   [![](/images/heroes/selena.webp)Selena56.6%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/lunox.webp)Lunox55.5%](https://boostmlbb.ru/en/heroes/lunox.html#build)
+-   [![](/images/heroes/selena.webp)Selena56.6%](https://boostmlbb.ru/en/heroes/selena.html#build)
 -   [![](/images/heroes/valentina.webp)Valentina49.9%](https://boostmlbb.ru/en/heroes/valentina.html#build)
 -   [![](/images/heroes/dori.webp)Dori51.0%](https://boostmlbb.ru/en/heroes/dori.html#build)
 -   [![](/images/heroes/zetian.webp)Zetian57.5%](https://boostmlbb.ru/en/heroes/zetian.html#build)
@@ -84,4 +84,4 @@ What does Divine Glaive give?
 
 Which heroes build Divine Glaive?
 
-It is in the popular ranked builds of 18 heroes, among them Selena, Lunox, Valentina, Dori, Zetian and Novaria.
+It is in the popular ranked builds of 18 heroes, among them Lunox, Selena, Valentina, Dori, Zetian and Novaria.

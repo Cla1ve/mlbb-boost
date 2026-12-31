@@ -29,9 +29,9 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#42**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#43**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#13**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#12**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#11**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -457,7 +457,7 @@ Mage, played in the Mid Lane.
 
 Is Zetian strong in the current meta?
 
-Tier C, #42 of 134 heroes and #13 among mages. In weighted tournament drafts Zetian is picked or banned in 13.6% of them; at Mythical Glory over 7 days the hero is in the draft of 11.6% of matches (banned in 0.4%) and wins 45.1%.
+Tier C, #43 of 134 heroes and #13 among mages. In weighted tournament drafts Zetian is picked or banned in 15.7% of them; at Mythical Glory over 7 days the hero is in the draft of 11.6% of matches (banned in 0.4%) and wins 45.1%.
 
 What is the best build for Zetian?
 

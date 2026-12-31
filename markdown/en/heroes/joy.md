@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#82**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#81**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#19**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#19**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -441,7 +441,7 @@ Assassin, played in the jungle.
 
 Is Joy strong in the current meta?
 
-Tier D, #82 of 134 heroes and #19 among assassins. In weighted tournament drafts Joy is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 1.2%) and wins 50.9%.
+Tier D, #81 of 134 heroes and #19 among assassins. In weighted tournament drafts Joy is picked or banned in 0.6% of them; at Mythical Glory over 7 days the hero is in the draft of 7.5% of matches (banned in 1.2%) and wins 50.9%.
 
 What is the best build for Joy?
 

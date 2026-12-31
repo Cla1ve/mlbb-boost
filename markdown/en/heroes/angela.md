@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#65**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#19**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -414,7 +414,7 @@ Support, played on roam.
 
 Is Angela strong in the current meta?
 
-Tier C, #65 of 134 heroes and #11 among supports. In weighted tournament drafts Angela is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 43.3% of matches (banned in 20.8%) and wins 45.0%.
+Tier C, #64 of 134 heroes and #11 among supports. In weighted tournament drafts Angela is picked or banned in 0.1% of them; at Mythical Glory over 7 days the hero is in the draft of 43.3% of matches (banned in 20.8%) and wins 45.0%.
 
 What is the best build for Angela?
 

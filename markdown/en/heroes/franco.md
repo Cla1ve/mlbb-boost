@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#122**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#123**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#25**among tanksof 25](https://boostmlbb.ru/en/heroes/best-tank.html)
 -   [**#35**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
 
@@ -381,7 +381,7 @@ Tank, played on roam.
 
 Is Franco strong in the current meta?
 
-Tier D, #122 of 134 heroes and #25 among tanks. In weighted tournament drafts Franco is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 0.8%) and wins 39.1%.
+Tier D, #123 of 134 heroes and #25 among tanks. In weighted tournament drafts Franco is picked or banned in 1.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.3% of matches (banned in 0.8%) and wins 39.1%.
 
 What is the best build for Franco?
 

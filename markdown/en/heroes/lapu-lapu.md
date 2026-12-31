@@ -423,7 +423,7 @@ Fighter, played in the EXP Lane.
 
 Is Lapu-Lapu strong in the current meta?
 
-Tier D, #76 of 134 heroes and #21 among fighters. In weighted tournament drafts Lapu-Lapu is picked or banned in 2.8% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 0.2%) and wins 46.7%.
+Tier D, #76 of 134 heroes and #21 among fighters. In weighted tournament drafts Lapu-Lapu is picked or banned in 2.7% of them; at Mythical Glory over 7 days the hero is in the draft of 8.3% of matches (banned in 0.2%) and wins 46.7%.
 
 What is the best build for Lapu-Lapu?
 

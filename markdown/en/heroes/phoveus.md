@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#31**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#33**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#9**among fightersof 44](https://boostmlbb.ru/en/heroes/best-fighter.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -458,7 +458,7 @@ Fighter, played in the EXP Lane.
 
 Is Phoveus strong in the current meta?
 
-Tier B, #31 of 134 heroes and #9 among fighters. In weighted tournament drafts Phoveus is picked or banned in 23.6% of them; at Mythical Glory over 7 days the hero is in the draft of 4.8% of matches (banned in 0.7%) and wins 49.5%.
+Tier B, #33 of 134 heroes and #9 among fighters. In weighted tournament drafts Phoveus is picked or banned in 22.9% of them; at Mythical Glory over 7 days the hero is in the draft of 4.8% of matches (banned in 0.7%) and wins 49.5%.
 
 What is the best build for Phoveus?
 

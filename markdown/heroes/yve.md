@@ -29,9 +29,9 @@ C
 
 Мифическая слава, 7 дней
 
--   [**№56**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№17**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№15**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№54**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№16**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№14**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -390,7 +390,7 @@ C
 
 Стоит ли брать Ив в текущей мете?
 
-Тир C, 56-е место из 134 героев и 17-е среди магов. По взвешенной статистике турниров Ив берут или банят в 12,0% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,0%) и выигрывает 52,5%.
+Тир C, 54-е место из 134 героев и 16-е среди магов. По взвешенной статистике турниров Ив берут или банят в 12,3% игр; в Мифической славе за 7 дней герой попадает в драфт 1,7% матчей (бан 0,0%) и выигрывает 52,5%.
 
 Какая сборка на Ив лучшая?
 

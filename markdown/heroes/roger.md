@@ -29,9 +29,9 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№120**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№121**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№32**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
--   [**№21**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
+-   [**№22**среди стрелковиз 23](https://boostmlbb.ru/heroes/best-marksman.html)
 -   [**№38**среди бойцовиз 44](https://boostmlbb.ru/heroes/best-fighter.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
@@ -401,7 +401,7 @@ D
 
 Стоит ли брать Роджера в текущей мете?
 
-Тир D, 120-е место из 134 героев и 38-е среди бойцов. По взвешенной статистике турниров Роджера берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,9% матчей (бан 0,0%) и выигрывает 41,6%.
+Тир D, 121-е место из 134 героев и 38-е среди бойцов. По взвешенной статистике турниров Роджера берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 0,9% матчей (бан 0,0%) и выигрывает 41,6%.
 
 Какая сборка на Роджера лучшая?
 

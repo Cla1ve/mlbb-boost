@@ -393,11 +393,11 @@ What is Carmilla’s win rate right now?
 
 What role and lane does Carmilla play?
 
-Tank and support, played on roam. In professional games the hero also goes in the EXP Lane (34%) of the hero's picks over 60 days.
+Tank and support, played on roam. In professional games the hero also goes in the EXP Lane (33%) of the hero's picks over 60 days.
 
 Is Carmilla strong in the current meta?
 
-Tier S, #9 of 134 heroes and #3 among tanks. In weighted tournament drafts Carmilla is picked or banned in 60.1% of them; at Mythical Glory over 7 days the hero is in the draft of 56.8% of matches (banned in 41.5%) and wins 48.0%.
+Tier S, #9 of 134 heroes and #3 among tanks. In weighted tournament drafts Carmilla is picked or banned in 58.3% of them; at Mythical Glory over 7 days the hero is in the draft of 56.8% of matches (banned in 41.5%) and wins 48.0%.
 
 What is the best build for Carmilla?
 

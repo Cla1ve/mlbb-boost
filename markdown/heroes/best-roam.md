@@ -209,7 +209,7 @@ S
 
 83,7%
 
-96,2%
+95,7%
 
 2
 
@@ -237,7 +237,7 @@ S
 
 34,1%
 
-65,8%
+63,8%
 
 4
 
@@ -251,7 +251,7 @@ S
 
 41,5%
 
-60,1%
+58,3%
 
 5
 
@@ -265,7 +265,7 @@ S
 
 5,4%
 
-70,3%
+69,4%
 
 6
 
@@ -279,7 +279,7 @@ B
 
 24,5%
 
-21,3%
+21,9%
 
 7
 
@@ -321,7 +321,7 @@ B
 
 2,2%
 
-23,3%
+23,2%
 
 10
 
@@ -335,9 +335,23 @@ B
 
 8,8%
 
-14,6%
+14,1%
 
 11
+
+[![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
+
+B
+
+46,5%
+
+1,1%
+
+6,8%
+
+12,8%
+
+12
 
 [![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
 
@@ -351,7 +365,7 @@ B
 
 2,4%
 
-12
+13
 
 [![](/images/heroes/masha.webp)Маша](https://boostmlbb.ru/heroes/masha.html)
 
@@ -363,9 +377,9 @@ B
 
 9,2%
 
-12,7%
+12,3%
 
-13
+14
 
 [![](/images/heroes/khufra.webp)Хуфра](https://boostmlbb.ru/heroes/khufra.html)
 
@@ -377,21 +391,7 @@ C
 
 18,5%
 
-3,6%
-
-14
-
-[![](/images/heroes/badang.webp)Баданг](https://boostmlbb.ru/heroes/badang.html)
-
-C
-
-46,5%
-
-1,1%
-
-6,8%
-
-11,3%
+3,5%
 
 15
 
@@ -419,7 +419,7 @@ C
 
 0,0%
 
-14,2%
+13,8%
 
 17
 
@@ -447,7 +447,7 @@ C
 
 0,6%
 
-10,7%
+10,3%
 
 19
 
@@ -475,7 +475,7 @@ C
 
 5,7%
 
-9,9%
+9,6%
 
 21
 
@@ -503,7 +503,7 @@ D
 
 0,1%
 
-5,0%
+4,9%
 
 23
 
@@ -517,23 +517,9 @@ D
 
 0,2%
 
-2,8%
+2,7%
 
 24
-
-[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
-
-D
-
-46,2%
-
-0,2%
-
-0,2%
-
-1,1%
-
-25
 
 [![](/images/heroes/johnson.webp)Джонсон](https://boostmlbb.ru/heroes/johnson.html)
 
@@ -547,6 +533,20 @@ D
 
 —
 
+25
+
+[![](/images/heroes/grock.webp)Грок](https://boostmlbb.ru/heroes/grock.html)
+
+D
+
+46,2%
+
+0,2%
+
+0,2%
+
+1,1%
+
 26
 
 [![](/images/heroes/hylos.webp)Хилос](https://boostmlbb.ru/heroes/hylos.html)
@@ -559,23 +559,9 @@ D
 
 0,0%
 
-1,3%
+1,2%
 
 27
-
-[![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
-
-D
-
-45,9%
-
-0,1%
-
-0,0%
-
-0,7%
-
-28
 
 [![](/images/heroes/natalia.webp)Наталья](https://boostmlbb.ru/heroes/natalia.html)
 
@@ -589,7 +575,7 @@ D
 
 —
 
-29
+28
 
 [![](/images/heroes/helcurt.webp)Хелкарт](https://boostmlbb.ru/heroes/helcurt.html)
 
@@ -602,6 +588,20 @@ D
 0,6%
 
 —
+
+29
+
+[![](/images/heroes/khaleed.webp)Халид](https://boostmlbb.ru/heroes/khaleed.html)
+
+D
+
+45,9%
+
+0,1%
+
+0,0%
+
+0,7%
 
 30
 
@@ -671,7 +671,7 @@ D
 
 0,9%
 
-3,3%
+3,2%
 
 35
 

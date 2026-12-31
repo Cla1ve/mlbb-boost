@@ -29,10 +29,10 @@ D
 
 Мифическая слава, 7 дней
 
--   [**№104**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№103**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№27**среди лесниковиз 37](https://boostmlbb.ru/heroes/best-jungle.html)
 -   [**№24**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№28**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
+-   [**№27**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -392,7 +392,7 @@ D
 
 Стоит ли брать Наталью в текущей мете?
 
-Тир D, 104-е место из 134 героев и 24-е среди убийц. По взвешенной статистике турниров Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,4% матчей (бан 1,1%) и выигрывает 54,2%.
+Тир D, 103-е место из 134 героев и 24-е среди убийц. По взвешенной статистике турниров Наталью берут или банят в 0,0% игр; в Мифической славе за 7 дней герой попадает в драфт 3,4% матчей (бан 1,1%) и выигрывает 54,2%.
 
 Какая сборка на Наталью лучшая?
 

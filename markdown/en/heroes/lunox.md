@@ -29,10 +29,10 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#20**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#17**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#4**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
--   [**#5**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
--   [**#4**among mid lanersof 31](https://boostmlbb.ru/en/heroes/best-mid.html)
+-   [**#4**among magesof 33](https://boostmlbb.ru/en/heroes/best-mage.html)
+-   [**#3**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -417,11 +417,11 @@ What is Lunox’s win rate right now?
 
 What role and lane does Lunox play?
 
-Mage, played in the Mid Lane. In professional games the hero also goes in the jungle (41%) of the hero's picks over 60 days.
+Mage, played in the Mid Lane. In professional games the hero also goes in the jungle (40%) of the hero's picks over 60 days.
 
 Is Lunox strong in the current meta?
 
-Tier A, #20 of 134 heroes and #5 among mages. In weighted tournament drafts Lunox is picked or banned in 37.1% of them; at Mythical Glory over 7 days the hero is in the draft of 19.8% of matches (banned in 3.4%) and wins 52.2%.
+Tier A, #17 of 134 heroes and #4 among mages. In weighted tournament drafts Lunox is picked or banned in 39.0% of them; at Mythical Glory over 7 days the hero is in the draft of 19.8% of matches (banned in 3.4%) and wins 52.2%.
 
 What is the best build for Lunox?
 

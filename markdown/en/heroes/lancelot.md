@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#63**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#65**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#14**among junglersof 37](https://boostmlbb.ru/en/heroes/best-jungle.html)
 -   [**#14**among assassinsof 29](https://boostmlbb.ru/en/heroes/best-assassin.html)
 
@@ -393,7 +393,7 @@ Assassin, played in the jungle.
 
 Is Lancelot strong in the current meta?
 
-Tier C, #63 of 134 heroes and #14 among assassins. In weighted tournament drafts Lancelot is picked or banned in 9.5% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 1.3%) and wins 44.3%.
+Tier C, #65 of 134 heroes and #14 among assassins. In weighted tournament drafts Lancelot is picked or banned in 9.2% of them; at Mythical Glory over 7 days the hero is in the draft of 8.8% of matches (banned in 1.3%) and wins 44.3%.
 
 What is the best build for Lancelot?
 

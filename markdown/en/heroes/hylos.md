@@ -395,7 +395,7 @@ Tank, played on roam.
 
 Is Hylos strong in the current meta?
 
-Tier D, #93 of 134 heroes and #20 among tanks. In weighted tournament drafts Hylos is picked or banned in 1.3% of them; at Mythical Glory over 7 days the hero is in the draft of 1.4% of matches (banned in 0.0%) and wins 45.4%.
+Tier D, #93 of 134 heroes and #20 among tanks. In weighted tournament drafts Hylos is picked or banned in 1.2% of them; at Mythical Glory over 7 days the hero is in the draft of 1.4% of matches (banned in 0.0%) and wins 45.4%.
 
 What is the best build for Hylos?
 

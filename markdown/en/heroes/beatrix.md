@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#64**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#63**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#11**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -433,7 +433,7 @@ Marksman, played in the Gold Lane.
 
 Is Beatrix strong in the current meta?
 
-Tier C, #64 of 134 heroes and #11 among marksmen. In weighted tournament drafts Beatrix is picked or banned in 2.1% of them; at Mythical Glory over 7 days the hero is in the draft of 18.5% of matches (banned in 4.8%) and wins 51.6%.
+Tier C, #63 of 134 heroes and #11 among marksmen. In weighted tournament drafts Beatrix is picked or banned in 2.0% of them; at Mythical Glory over 7 days the hero is in the draft of 18.5% of matches (banned in 4.8%) and wins 51.6%.
 
 What is the best build for Beatrix?
 

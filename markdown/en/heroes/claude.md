@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#32**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#30**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#4**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -402,7 +402,7 @@ Marksman, played in the Gold Lane.
 
 Is Claude strong in the current meta?
 
-Tier B, #32 of 134 heroes and #4 among marksmen. In weighted tournament drafts Claude is picked or banned in 22.9% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.0%) and wins 45.9%.
+Tier B, #30 of 134 heroes and #4 among marksmen. In weighted tournament drafts Claude is picked or banned in 24.0% of them; at Mythical Glory over 7 days the hero is in the draft of 7.0% of matches (banned in 0.0%) and wins 45.9%.
 
 What is the best build for Claude?
 

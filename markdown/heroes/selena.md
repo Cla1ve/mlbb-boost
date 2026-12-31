@@ -29,10 +29,10 @@ A
 
 Мифическая слава, 7 дней
 
--   [**№18**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
--   [**№4**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
--   [**№3**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
--   [**№3**среди мидеровиз 31](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№19**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
+-   [**№5**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
+-   [**№4**среди убийциз 29](https://boostmlbb.ru/heroes/best-assassin.html)
+-   [**№4**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 
@@ -283,7 +283,7 @@ A
 
 Стоит ли брать Селену в текущей мете?
 
-Тир A, 18-е место из 134 героев и 3-е среди убийц. По взвешенной статистике турниров Селену берут или банят в 44,0% игр; в Мифической славе за 7 дней герой попадает в драфт 15,8% матчей (бан 1,9%) и выигрывает 52,0%.
+Тир A, 19-е место из 134 героев и 4-е среди убийц. По взвешенной статистике турниров Селену берут или банят в 42,7% игр; в Мифической славе за 7 дней герой попадает в драфт 15,8% матчей (бан 1,9%) и выигрывает 52,0%.
 
 Какая сборка на Селену лучшая?
 

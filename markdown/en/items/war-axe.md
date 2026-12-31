@@ -51,8 +51,8 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/aulus.webp)Aulus51.1%](https://boostmlbb.ru/en/heroes/aulus.html#build)
 -   [![](/images/heroes/lukas.webp)Lukas55.3%](https://boostmlbb.ru/en/heroes/lukas.html#build)
 -   [![](/images/heroes/fanny.webp)Fanny47.1%](https://boostmlbb.ru/en/heroes/fanny.html#build)
--   [![](/images/heroes/barats.webp)Barats57.5%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/sora.webp)Sora52.7%](https://boostmlbb.ru/en/heroes/sora.html#build)
+-   [![](/images/heroes/barats.webp)Barats57.5%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/suyou.webp)Suyou54.6%](https://boostmlbb.ru/en/heroes/suyou.html#build)
 -   [![](/images/heroes/phoveus.webp)Phoveus57.9%](https://boostmlbb.ru/en/heroes/phoveus.html#build)
 -   [![](/images/heroes/yu-zhong.webp)Yu Zhong61.6%](https://boostmlbb.ru/en/heroes/yu-zhong.html#build)
@@ -104,4 +104,4 @@ What does War Axe give?
 
 Which heroes build War Axe?
 
-It is in the popular ranked builds of 27 heroes, among them Freya, Hirara, Aulus, Lukas, Fanny and Barats.
+It is in the popular ranked builds of 27 heroes, among them Freya, Hirara, Aulus, Lukas, Fanny and Sora.

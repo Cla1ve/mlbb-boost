@@ -516,7 +516,7 @@ Fighter, played in the EXP Lane or in the jungle.
 
 Is Aulus strong in the current meta?
 
-Tier S, #6 of 134 heroes and #3 among fighters. In weighted tournament drafts Aulus is picked or banned in 86.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.8% of matches (banned in 4.5%) and wins 54.7%.
+Tier S, #6 of 134 heroes and #3 among fighters. In weighted tournament drafts Aulus is picked or banned in 86.5% of them; at Mythical Glory over 7 days the hero is in the draft of 12.8% of matches (banned in 4.5%) and wins 54.7%.
 
 What is the best build for Aulus?
 

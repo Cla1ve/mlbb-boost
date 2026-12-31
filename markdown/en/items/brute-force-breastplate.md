@@ -47,12 +47,12 @@ Heroes whose popular ranked build has the item, with the build’s win rate
 -   [![](/images/heroes/hirara.webp)Hirara53.2%](https://boostmlbb.ru/en/heroes/hirara.html#build)
 -   [![](/images/heroes/aulus.webp)Aulus51.1%](https://boostmlbb.ru/en/heroes/aulus.html#build)
 -   [![](/images/heroes/valir.webp)Valir61.0%](https://boostmlbb.ru/en/heroes/valir.html#build)
--   [![](/images/heroes/barats.webp)Barats57.5%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/sora.webp)Sora52.7%](https://boostmlbb.ru/en/heroes/sora.html#build)
+-   [![](/images/heroes/barats.webp)Barats57.5%](https://boostmlbb.ru/en/heroes/barats.html#build)
 -   [![](/images/heroes/alice.webp)Alice53.6%](https://boostmlbb.ru/en/heroes/alice.html#build)
 -   [![](/images/heroes/harley.webp)Harley43.1%](https://boostmlbb.ru/en/heroes/harley.html#build)
--   [![](/images/heroes/saber.webp)Saber56.0%](https://boostmlbb.ru/en/heroes/saber.html#build)
 -   [![](/images/heroes/fredrinn.webp)Fredrinn60.9%](https://boostmlbb.ru/en/heroes/fredrinn.html#build)
+-   [![](/images/heroes/saber.webp)Saber56.0%](https://boostmlbb.ru/en/heroes/saber.html#build)
 -   [![](/images/heroes/kaja.webp)Kaja54.2%](https://boostmlbb.ru/en/heroes/kaja.html#build)
 -   [![](/images/heroes/guinevere.webp)Guinevere58.3%](https://boostmlbb.ru/en/heroes/guinevere.html#build)
 -   [![](/images/heroes/lancelot.webp)Lancelot53.0%](https://boostmlbb.ru/en/heroes/lancelot.html#build)
@@ -85,4 +85,4 @@ What does Brute Force Breastplate give?
 
 Which heroes build Brute Force Breastplate?
 
-It is in the popular ranked builds of 16 heroes, among them Hirara, Aulus, Valir, Barats, Sora and Alice.
+It is in the popular ranked builds of 16 heroes, among them Hirara, Aulus, Valir, Sora, Barats and Alice.

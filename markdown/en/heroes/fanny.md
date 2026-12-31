@@ -385,7 +385,7 @@ Assassin, played in the jungle.
 
 Is Fanny strong in the current meta?
 
-Tier A, #16 of 134 heroes and #2 among assassins. In weighted tournament drafts Fanny is picked or banned in 53.4% of them; at Mythical Glory over 7 days the hero is in the draft of 15.0% of matches (banned in 5.5%) and wins 50.4%.
+Tier A, #16 of 134 heroes and #2 among assassins. In weighted tournament drafts Fanny is picked or banned in 51.8% of them; at Mythical Glory over 7 days the hero is in the draft of 15.0% of matches (banned in 5.5%) and wins 50.4%.
 
 What is the best build for Fanny?
 

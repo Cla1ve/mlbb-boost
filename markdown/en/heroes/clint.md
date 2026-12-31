@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#21**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#20**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#3**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -418,7 +418,7 @@ Marksman, played in the Gold Lane.
 
 Is Clint strong in the current meta?
 
-Tier A, #21 of 134 heroes and #3 among marksmen. In weighted tournament drafts Clint is picked or banned in 41.1% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 0.4%) and wins 49.3%.
+Tier A, #20 of 134 heroes and #3 among marksmen. In weighted tournament drafts Clint is picked or banned in 42.3% of them; at Mythical Glory over 7 days the hero is in the draft of 12.1% of matches (banned in 0.4%) and wins 49.3%.
 
 What is the best build for Clint?
 

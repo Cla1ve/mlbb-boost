@@ -29,7 +29,7 @@ Ban rate
 
 Mythical Glory, 7 days
 
--   [**#34**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
+-   [**#35**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#5**among marksmenof 23](https://boostmlbb.ru/en/heroes/best-marksman.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
@@ -461,7 +461,7 @@ Marksman, played in the Gold Lane.
 
 Is Brody strong in the current meta?
 
-Tier B, #34 of 134 heroes and #5 among marksmen. In weighted tournament drafts Brody is picked or banned in 21.1% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.3%) and wins 48.2%.
+Tier B, #35 of 134 heroes and #5 among marksmen. In weighted tournament drafts Brody is picked or banned in 20.4% of them; at Mythical Glory over 7 days the hero is in the draft of 8.7% of matches (banned in 0.3%) and wins 48.2%.
 
 What is the best build for Brody?
 
