@@ -13,7 +13,7 @@ language: en
 
 B
 
-![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam![](/images/mlbb/filters/mid.webp)Mid Lanepro
+![](/images/mlbb/filters/support.webp)Support![](/images/mlbb/filters/roam.webp)Roam
 
 Win rate
 
@@ -31,7 +31,6 @@ Mythical Glory, 7 days
 
 -   [**#40**in the tier listof 134](https://boostmlbb.ru/en/heroes/)
 -   [**#12**among roamersof 35](https://boostmlbb.ru/en/heroes/best-roam.html)
--   [**#9**among mid lanersof 30](https://boostmlbb.ru/en/heroes/best-mid.html)
 
 [Overview](https://boostmlbb.ru/#overview)[Build](https://boostmlbb.ru/#build)[How to play](https://boostmlbb.ru/#howto)[Skills](https://boostmlbb.ru/#skills)[Patches](https://boostmlbb.ru/#patches)[Counters](https://boostmlbb.ru/#draft)[Skins](https://boostmlbb.ru/#skins)[Story](https://boostmlbb.ru/#lore)
 
@@ -297,7 +296,7 @@ What is Estes’s win rate right now?
 
 What role and lane does Estes play?
 
-Support, played on roam. In professional games the hero also goes in the Mid Lane (91%) of the hero's picks over 60 days.
+Support, played on roam.
 
 Is Estes strong in the current meta?
 

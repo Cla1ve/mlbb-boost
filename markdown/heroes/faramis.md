@@ -32,7 +32,7 @@ D
 -   [**№117**в тир-листеиз 134](https://boostmlbb.ru/heroes/)
 -   [**№28**среди маговиз 33](https://boostmlbb.ru/heroes/best-mage.html)
 -   [**№32**среди роумеровиз 35](https://boostmlbb.ru/heroes/best-roam.html)
--   [**№25**среди мидеровиз 30](https://boostmlbb.ru/heroes/best-mid.html)
+-   [**№24**среди мидеровиз 29](https://boostmlbb.ru/heroes/best-mid.html)
 
 [Обзор](https://boostmlbb.ru/#overview)[Сборка](https://boostmlbb.ru/#build)[Как играть](https://boostmlbb.ru/#howto)[Навыки](https://boostmlbb.ru/#skills)[Патчи](https://boostmlbb.ru/#patches)[Контрпики](https://boostmlbb.ru/#draft)[Скины](https://boostmlbb.ru/#skins)[История](https://boostmlbb.ru/#lore)
 

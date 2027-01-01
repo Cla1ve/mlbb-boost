@@ -9,11 +9,11 @@ language: ru
 
 # Лучшие мидеры MLBB
 
-30 героев · Обновлено 30 декабря
+29 героев · Обновлено 30 декабря
 
 [![](/images/mlbb/filters/jungle.webp)Лесники](https://boostmlbb.ru/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Стрелки](https://boostmlbb.ru/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Маги](https://boostmlbb.ru/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Бойцы](https://boostmlbb.ru/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Танки](https://boostmlbb.ru/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Убийцы](https://boostmlbb.ru/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Роум](https://boostmlbb.ru/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Мид](https://boostmlbb.ru/heroes/best-mid.html)[Для новичков](https://boostmlbb.ru/heroes/for-beginners.html)
 
-Среди мидеров сейчас лидируют Ксавьер, Валир и Люнокс. Ксавьер: 51,6% побед и бан в 9,8% матчей Мифической славы за 7 дней. В списке 30 героев, из них 7 в тире S или A.
+Среди мидеров сейчас лидируют Ксавьер, Валир и Люнокс. Ксавьер: 51,6% побед и бан в 9,8% матчей Мифической славы за 7 дней. В списке 29 героев, из них 7 в тире S или A.
 
 ## Топ-3 и их сборки
 
@@ -311,20 +311,6 @@ B
 
 9
 
-[![](/images/heroes/estes.webp)Эстес](https://boostmlbb.ru/heroes/estes.html)
-
-B
-
-52,9%
-
-0,7%
-
-40,9%
-
-2,4%
-
-10
-
 [![](/images/heroes/dori.webp)Дори](https://boostmlbb.ru/heroes/dori.html)
 
 B
@@ -337,7 +323,7 @@ B
 
 —
 
-11
+10
 
 [![](/images/heroes/zetian.webp)Цзэтянь](https://boostmlbb.ru/heroes/zetian.html)
 
@@ -351,7 +337,7 @@ C
 
 15,7%
 
-12
+11
 
 [![](/images/heroes/novaria.webp)Новария](https://boostmlbb.ru/heroes/novaria.html)
 
@@ -365,7 +351,7 @@ C
 
 13,8%
 
-13
+12
 
 [![](/images/heroes/kimmy.webp)Кимми](https://boostmlbb.ru/heroes/kimmy.html)
 
@@ -379,7 +365,7 @@ C
 
 11,4%
 
-14
+13
 
 [![](/images/heroes/yve.webp)Ив](https://boostmlbb.ru/heroes/yve.html)
 
@@ -393,7 +379,7 @@ C
 
 12,3%
 
-15
+14
 
 [![](/images/heroes/pharsa.webp)Фаша](https://boostmlbb.ru/heroes/pharsa.html)
 
@@ -407,7 +393,7 @@ C
 
 7,5%
 
-16
+15
 
 [![](/images/heroes/kagura.webp)Кагура](https://boostmlbb.ru/heroes/kagura.html)
 
@@ -421,7 +407,7 @@ C
 
 —
 
-17
+16
 
 [![](/images/heroes/kadita.webp)Кадита](https://boostmlbb.ru/heroes/kadita.html)
 
@@ -435,7 +421,7 @@ D
 
 0,1%
 
-18
+17
 
 [![](/images/heroes/gusion.webp)Госсен](https://boostmlbb.ru/heroes/gusion.html)
 
@@ -449,7 +435,7 @@ D
 
 —
 
-19
+18
 
 [![](/images/heroes/cecilion.webp)Сесилион](https://boostmlbb.ru/heroes/cecilion.html)
 
@@ -463,7 +449,7 @@ D
 
 1,0%
 
-20
+19
 
 [![](/images/heroes/odette.webp)Одетта](https://boostmlbb.ru/heroes/odette.html)
 
@@ -477,7 +463,7 @@ D
 
 —
 
-21
+20
 
 [![](/images/heroes/luo-yi.webp)Ло Йи](https://boostmlbb.ru/heroes/luo-yi.html)
 
@@ -491,7 +477,7 @@ D
 
 1,1%
 
-22
+21
 
 [![](/images/heroes/gord.webp)Горд](https://boostmlbb.ru/heroes/gord.html)
 
@@ -505,7 +491,7 @@ D
 
 0,1%
 
-23
+22
 
 [![](/images/heroes/cyclops.webp)Циклоп](https://boostmlbb.ru/heroes/cyclops.html)
 
@@ -519,7 +505,7 @@ D
 
 —
 
-24
+23
 
 [![](/images/heroes/aurora.webp)Аврора](https://boostmlbb.ru/heroes/aurora.html)
 
@@ -533,7 +519,7 @@ D
 
 —
 
-25
+24
 
 [![](/images/heroes/faramis.webp)Фарамис](https://boostmlbb.ru/heroes/faramis.html)
 
@@ -547,7 +533,7 @@ D
 
 0,1%
 
-26
+25
 
 [![](/images/heroes/zhask.webp)Заск](https://boostmlbb.ru/heroes/zhask.html)
 
@@ -561,7 +547,7 @@ D
 
 —
 
-27
+26
 
 [![](/images/heroes/vale.webp)Вэйл](https://boostmlbb.ru/heroes/vale.html)
 
@@ -575,7 +561,7 @@ D
 
 —
 
-28
+27
 
 [![](/images/heroes/vexana.webp)Вексана](https://boostmlbb.ru/heroes/vexana.html)
 
@@ -589,7 +575,7 @@ D
 
 —
 
-29
+28
 
 [![](/images/heroes/change.webp)Чан'Э](https://boostmlbb.ru/heroes/change.html)
 
@@ -603,7 +589,7 @@ D
 
 —
 
-30
+29
 
 [![](/images/heroes/nana.webp)Нана](https://boostmlbb.ru/heroes/nana.html)
 
@@ -619,12 +605,12 @@ D
 
 ## Что собирают чаще всего
 
--   [![](/images/mlbb/items/3105.webp)Пылающий жезлу 23 из 30](https://boostmlbb.ru/items/glowing-wand.html)
--   [![](/images/mlbb/items/3101.webp)Божественный мечу 15 из 30](https://boostmlbb.ru/items/divine-glaive.html)
--   [![](/images/mlbb/items/3110.webp)Жезл молнийу 8 из 30](https://boostmlbb.ru/items/lightning-truncheon.html)
--   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 7 из 30](https://boostmlbb.ru/items/sky-piercer.html)
--   [![](/images/mlbb/items/2106.webp)Зачарованный талисману 7 из 30](https://boostmlbb.ru/items/enchanted-talisman.html)
--   [![](/images/mlbb/items/3111.webp)Палочка генияу 7 из 30](https://boostmlbb.ru/items/genius-wand.html)
+-   [![](/images/mlbb/items/3105.webp)Пылающий жезлу 23 из 29](https://boostmlbb.ru/items/glowing-wand.html)
+-   [![](/images/mlbb/items/3101.webp)Божественный мечу 15 из 29](https://boostmlbb.ru/items/divine-glaive.html)
+-   [![](/images/mlbb/items/3110.webp)Жезл молнийу 8 из 29](https://boostmlbb.ru/items/lightning-truncheon.html)
+-   [![](/images/mlbb/items/2014.webp)Пронзающий небесау 7 из 29](https://boostmlbb.ru/items/sky-piercer.html)
+-   [![](/images/mlbb/items/3111.webp)Палочка генияу 7 из 29](https://boostmlbb.ru/items/genius-wand.html)
+-   [![](/images/mlbb/items/2106.webp)Зачарованный талисману 6 из 29](https://boostmlbb.ru/items/enchanted-talisman.html)
 
 Три ключевых предмета самой частой сборки каждого героя. Заклинание: «Вспышка» у 21 и «Огненный выстрел» у 5. Эмблема мага у 18, эмблема убийцы у 7.
 
@@ -643,12 +629,12 @@ D
 
 Сколько героев списка он обыгрывает по официальным контрпикам.
 
-1.  [![](/images/heroes/lolita.webp)Лолита12 из 30](https://boostmlbb.ru/heroes/lolita.html)
-2.  [![](/images/heroes/alice.webp)Алиса6 из 30](https://boostmlbb.ru/heroes/alice.html)
-3.  [![](/images/heroes/x-borg.webp)Икс.Борг6 из 30](https://boostmlbb.ru/heroes/x-borg.html)
-4.  [![](/images/heroes/chip.webp)Чип5 из 30](https://boostmlbb.ru/heroes/chip.html)
-5.  [![](/images/heroes/natalia.webp)Наталья5 из 30](https://boostmlbb.ru/heroes/natalia.html)
-6.  [![](/images/heroes/odette.webp)Одетта5 из 30](https://boostmlbb.ru/heroes/odette.html)
+1.  [![](/images/heroes/lolita.webp)Лолита12 из 29](https://boostmlbb.ru/heroes/lolita.html)
+2.  [![](/images/heroes/x-borg.webp)Икс.Борг6 из 29](https://boostmlbb.ru/heroes/x-borg.html)
+3.  [![](/images/heroes/alice.webp)Алиса5 из 29](https://boostmlbb.ru/heroes/alice.html)
+4.  [![](/images/heroes/chip.webp)Чип5 из 29](https://boostmlbb.ru/heroes/chip.html)
+5.  [![](/images/heroes/natalia.webp)Наталья5 из 29](https://boostmlbb.ru/heroes/natalia.html)
+6.  [![](/images/heroes/odette.webp)Одетта5 из 29](https://boostmlbb.ru/heroes/odette.html)
 
 ## Частые вопросы
 
@@ -662,12 +648,12 @@ D
 
 Каких мидеров чаще всего банят?
 
-Эстес (40,9%), Дори (36,4%) и Ксавьер (9,8%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
+Дори (36,4%), Ксавьер (9,8%) и Эйдора (4,7%). Это доля матчей Мифической славы за 7 дней, где героя забанили.
 
 Сколько мидеров в Mobile Legends?
 
-30 из 134 героев на 30 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
+29 из 134 героев на 30 декабря 2026 года. В списке все, кто играет на средней линии по данным игры.
 
 Какие предметы чаще всего собирают на мидерах?
 
-В самой частой сборке героя чаще всего встречаются «Пылающий жезл» (у 23 из 30), «Божественный меч» (у 15 из 30) и «Жезл молний» (у 8 из 30). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».
+В самой частой сборке героя чаще всего встречаются «Пылающий жезл» (у 23 из 29), «Божественный меч» (у 15 из 29) и «Жезл молний» (у 8 из 29). Полная сборка каждого героя лежит на его странице, во вкладке «Сборка».

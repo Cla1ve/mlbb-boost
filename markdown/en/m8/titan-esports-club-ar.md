@@ -71,13 +71,7 @@ M8 matches
 
     Joined August 2026
 
--   ![](/images/mlbb/filters/gold.webp)Gold Lane
-
-    Carvi
-
-    Carl Vincent Tinio · Norway
-
-    Joined August 2026
+    [![Harith](/images/heroes/harith.webp)](https://boostmlbb.ru/en/heroes/harith.html "Harith: 3")[![Bruno](/images/heroes/bruno.webp)](https://boostmlbb.ru/en/heroes/bruno.html "Bruno: 2")[![Karrie](/images/heroes/karrie.webp)](https://boostmlbb.ru/en/heroes/karrie.html "Karrie: 1")
 
 -   ![](/images/mlbb/filters/roam.webp)Roam
 
@@ -174,7 +168,7 @@ Sanz, Quanok
 
 ![](/images/mlbb/filters/gold.webp)Gold Lane
 
-Venox, Carvi
+Venox
 
 [![](/images/heroes/harith.webp)Harith3](https://boostmlbb.ru/en/heroes/harith.html "Harith")[![](/images/heroes/bruno.webp)Bruno2](https://boostmlbb.ru/en/heroes/bruno.html "Bruno")[![](/images/heroes/karrie.webp)Karrie1](https://boostmlbb.ru/en/heroes/karrie.html "Karrie")[![](/images/heroes/beatrix.webp)Beatrix1](https://boostmlbb.ru/en/heroes/beatrix.html "Beatrix")
 
@@ -228,7 +222,7 @@ $13,000
 
 Who plays for Titan Esports Club AR in MLBB?
 
-Alpho (exp lane), Throwboy (jungle), Sanz (mid), Quanok (mid), Venox (gold lane), Carvi (gold lane), boro (roam).
+Alpho (exp lane), Throwboy (jungle), Sanz (mid), Quanok (mid), Venox (gold lane), boro (roam).
 
 When does Titan Esports Club AR play at M8?
 

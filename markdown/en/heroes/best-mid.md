@@ -9,11 +9,11 @@ language: en
 
 # Best MLBB mid laners
 
-30 heroes · Updated 30 December
+29 heroes · Updated 30 December
 
 [![](/images/mlbb/filters/jungle.webp)Junglers](https://boostmlbb.ru/en/heroes/best-jungle.html)[![](/images/mlbb/filters/marksman.webp)Marksmen](https://boostmlbb.ru/en/heroes/best-marksman.html)[![](/images/mlbb/filters/mage.webp)Mages](https://boostmlbb.ru/en/heroes/best-mage.html)[![](/images/mlbb/filters/fighter.webp)Fighters](https://boostmlbb.ru/en/heroes/best-fighter.html)[![](/images/mlbb/filters/tank.webp)Tanks](https://boostmlbb.ru/en/heroes/best-tank.html)[![](/images/mlbb/filters/assassin.webp)Assassins](https://boostmlbb.ru/en/heroes/best-assassin.html)[![](/images/mlbb/filters/roam.webp)Roam](https://boostmlbb.ru/en/heroes/best-roam.html)[![](/images/mlbb/filters/mid.webp)Mid](https://boostmlbb.ru/en/heroes/best-mid.html)[For beginners](https://boostmlbb.ru/en/heroes/for-beginners.html)
 
-Xavier, Valir and Lunox lead the mid laners right now. Xavier wins 51.6% of Mythical Glory games over 7 days and is banned in 9.8% of them. The list has 30 heroes, 7 of them in tier S or A.
+Xavier, Valir and Lunox lead the mid laners right now. Xavier wins 51.6% of Mythical Glory games over 7 days and is banned in 9.8% of them. The list has 29 heroes, 7 of them in tier S or A.
 
 ## Top 3 and their builds
 
@@ -311,20 +311,6 @@ B
 
 9
 
-[![](/images/heroes/estes.webp)Estes](https://boostmlbb.ru/en/heroes/estes.html)
-
-B
-
-52.9%
-
-0.7%
-
-40.9%
-
-2.4%
-
-10
-
 [![](/images/heroes/dori.webp)Dori](https://boostmlbb.ru/en/heroes/dori.html)
 
 B
@@ -337,7 +323,7 @@ B
 
 —
 
-11
+10
 
 [![](/images/heroes/zetian.webp)Zetian](https://boostmlbb.ru/en/heroes/zetian.html)
 
@@ -351,7 +337,7 @@ C
 
 15.7%
 
-12
+11
 
 [![](/images/heroes/novaria.webp)Novaria](https://boostmlbb.ru/en/heroes/novaria.html)
 
@@ -365,7 +351,7 @@ C
 
 13.8%
 
-13
+12
 
 [![](/images/heroes/kimmy.webp)Kimmy](https://boostmlbb.ru/en/heroes/kimmy.html)
 
@@ -379,7 +365,7 @@ C
 
 11.4%
 
-14
+13
 
 [![](/images/heroes/yve.webp)Yve](https://boostmlbb.ru/en/heroes/yve.html)
 
@@ -393,7 +379,7 @@ C
 
 12.3%
 
-15
+14
 
 [![](/images/heroes/pharsa.webp)Pharsa](https://boostmlbb.ru/en/heroes/pharsa.html)
 
@@ -407,7 +393,7 @@ C
 
 7.5%
 
-16
+15
 
 [![](/images/heroes/kagura.webp)Kagura](https://boostmlbb.ru/en/heroes/kagura.html)
 
@@ -421,7 +407,7 @@ C
 
 —
 
-17
+16
 
 [![](/images/heroes/kadita.webp)Kadita](https://boostmlbb.ru/en/heroes/kadita.html)
 
@@ -435,7 +421,7 @@ D
 
 0.1%
 
-18
+17
 
 [![](/images/heroes/gusion.webp)Gusion](https://boostmlbb.ru/en/heroes/gusion.html)
 
@@ -449,7 +435,7 @@ D
 
 —
 
-19
+18
 
 [![](/images/heroes/cecilion.webp)Cecilion](https://boostmlbb.ru/en/heroes/cecilion.html)
 
@@ -463,7 +449,7 @@ D
 
 1.0%
 
-20
+19
 
 [![](/images/heroes/odette.webp)Odette](https://boostmlbb.ru/en/heroes/odette.html)
 
@@ -477,7 +463,7 @@ D
 
 —
 
-21
+20
 
 [![](/images/heroes/luo-yi.webp)Luo Yi](https://boostmlbb.ru/en/heroes/luo-yi.html)
 
@@ -491,7 +477,7 @@ D
 
 1.1%
 
-22
+21
 
 [![](/images/heroes/gord.webp)Gord](https://boostmlbb.ru/en/heroes/gord.html)
 
@@ -505,7 +491,7 @@ D
 
 0.1%
 
-23
+22
 
 [![](/images/heroes/cyclops.webp)Cyclops](https://boostmlbb.ru/en/heroes/cyclops.html)
 
@@ -519,7 +505,7 @@ D
 
 —
 
-24
+23
 
 [![](/images/heroes/aurora.webp)Aurora](https://boostmlbb.ru/en/heroes/aurora.html)
 
@@ -533,7 +519,7 @@ D
 
 —
 
-25
+24
 
 [![](/images/heroes/faramis.webp)Faramis](https://boostmlbb.ru/en/heroes/faramis.html)
 
@@ -547,7 +533,7 @@ D
 
 0.1%
 
-26
+25
 
 [![](/images/heroes/zhask.webp)Zhask](https://boostmlbb.ru/en/heroes/zhask.html)
 
@@ -561,7 +547,7 @@ D
 
 —
 
-27
+26
 
 [![](/images/heroes/vale.webp)Vale](https://boostmlbb.ru/en/heroes/vale.html)
 
@@ -575,7 +561,7 @@ D
 
 —
 
-28
+27
 
 [![](/images/heroes/vexana.webp)Vexana](https://boostmlbb.ru/en/heroes/vexana.html)
 
@@ -589,7 +575,7 @@ D
 
 —
 
-29
+28
 
 [![](/images/heroes/change.webp)Chang'e](https://boostmlbb.ru/en/heroes/change.html)
 
@@ -603,7 +589,7 @@ D
 
 —
 
-30
+29
 
 [![](/images/heroes/nana.webp)Nana](https://boostmlbb.ru/en/heroes/nana.html)
 
@@ -619,12 +605,12 @@ D
 
 ## What they build most
 
--   [![](/images/mlbb/items/3105.webp)Glowing Wand23 of 30](https://boostmlbb.ru/en/items/glowing-wand.html)
--   [![](/images/mlbb/items/3101.webp)Divine Glaive15 of 30](https://boostmlbb.ru/en/items/divine-glaive.html)
--   [![](/images/mlbb/items/3110.webp)Lightning Truncheon8 of 30](https://boostmlbb.ru/en/items/lightning-truncheon.html)
--   [![](/images/mlbb/items/2014.webp)Sky Piercer7 of 30](https://boostmlbb.ru/en/items/sky-piercer.html)
--   [![](/images/mlbb/items/2106.webp)Enchanted Talisman7 of 30](https://boostmlbb.ru/en/items/enchanted-talisman.html)
--   [![](/images/mlbb/items/3111.webp)Genius Wand7 of 30](https://boostmlbb.ru/en/items/genius-wand.html)
+-   [![](/images/mlbb/items/3105.webp)Glowing Wand23 of 29](https://boostmlbb.ru/en/items/glowing-wand.html)
+-   [![](/images/mlbb/items/3101.webp)Divine Glaive15 of 29](https://boostmlbb.ru/en/items/divine-glaive.html)
+-   [![](/images/mlbb/items/3110.webp)Lightning Truncheon8 of 29](https://boostmlbb.ru/en/items/lightning-truncheon.html)
+-   [![](/images/mlbb/items/2014.webp)Sky Piercer7 of 29](https://boostmlbb.ru/en/items/sky-piercer.html)
+-   [![](/images/mlbb/items/3111.webp)Genius Wand7 of 29](https://boostmlbb.ru/en/items/genius-wand.html)
+-   [![](/images/mlbb/items/2106.webp)Enchanted Talisman6 of 29](https://boostmlbb.ru/en/items/enchanted-talisman.html)
 
 The three core items of every hero’s most common build. Spell: Flicker on 21 and Flameshot on 5. Mage on 18, Assassin on 7.
 
@@ -643,12 +629,12 @@ Win rate in Legend and Mythic over 30 days. Only heroes banned in fewer than 30%
 
 How many heroes of this list it beats, by official counters.
 
-1.  [![](/images/heroes/lolita.webp)Lolita12 of 30](https://boostmlbb.ru/en/heroes/lolita.html)
-2.  [![](/images/heroes/alice.webp)Alice6 of 30](https://boostmlbb.ru/en/heroes/alice.html)
-3.  [![](/images/heroes/x-borg.webp)X.Borg6 of 30](https://boostmlbb.ru/en/heroes/x-borg.html)
-4.  [![](/images/heroes/chip.webp)Chip5 of 30](https://boostmlbb.ru/en/heroes/chip.html)
-5.  [![](/images/heroes/natalia.webp)Natalia5 of 30](https://boostmlbb.ru/en/heroes/natalia.html)
-6.  [![](/images/heroes/odette.webp)Odette5 of 30](https://boostmlbb.ru/en/heroes/odette.html)
+1.  [![](/images/heroes/lolita.webp)Lolita12 of 29](https://boostmlbb.ru/en/heroes/lolita.html)
+2.  [![](/images/heroes/x-borg.webp)X.Borg6 of 29](https://boostmlbb.ru/en/heroes/x-borg.html)
+3.  [![](/images/heroes/alice.webp)Alice5 of 29](https://boostmlbb.ru/en/heroes/alice.html)
+4.  [![](/images/heroes/chip.webp)Chip5 of 29](https://boostmlbb.ru/en/heroes/chip.html)
+5.  [![](/images/heroes/natalia.webp)Natalia5 of 29](https://boostmlbb.ru/en/heroes/natalia.html)
+6.  [![](/images/heroes/odette.webp)Odette5 of 29](https://boostmlbb.ru/en/heroes/odette.html)
 
 ## Frequently asked questions
 
@@ -662,12 +648,12 @@ Dori, Zetian and Vale are the easiest to play: their difficulty on the in-game h
 
 Which mid laners get banned most?
 
-Estes (40.9%), Dori (36.4%) and Xavier (9.8%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
+Dori (36.4%), Xavier (9.8%) and Eudora (4.7%). That is the share of Mythical Glory games over 7 days in which the hero was banned.
 
 How many mid laners are there in Mobile Legends?
 
-30 of 134 heroes as of 30 December 2026. The list has every hero that plays the mid lane, according to the game.
+29 of 134 heroes as of 30 December 2026. The list has every hero that plays the mid lane, according to the game.
 
 Which items do mid laners build most often?
 
-The most common builds most often include Glowing Wand (23 of 30), Divine Glaive (15 of 30) and Lightning Truncheon (8 of 30). Every hero’s full build is on its page, in the Build tab.
+The most common builds most often include Glowing Wand (23 of 29), Divine Glaive (15 of 29) and Lightning Truncheon (8 of 29). Every hero’s full build is on its page, in the Build tab.

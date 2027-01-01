@@ -71,13 +71,7 @@ MPL MENA S10, 2-е место
 
     В команде с августа 2026
 
--   ![](/images/mlbb/filters/gold.webp)Линия золота
-
-    Carvi
-
-    Carl Vincent Tinio · Норвегия
-
-    В команде с августа 2026
+    [![Харит](/images/heroes/harith.webp)](https://boostmlbb.ru/heroes/harith.html "Харит: 3")[![Бруно](/images/heroes/bruno.webp)](https://boostmlbb.ru/heroes/bruno.html "Бруно: 2")[![Кэрри](/images/heroes/karrie.webp)](https://boostmlbb.ru/heroes/karrie.html "Кэрри: 1")
 
 -   ![](/images/mlbb/filters/roam.webp)Роум
 
@@ -174,7 +168,7 @@ Sanz, Quanok
 
 ![](/images/mlbb/filters/gold.webp)Линия золота
 
-Venox, Carvi
+Venox
 
 [![](/images/heroes/harith.webp)Харит3](https://boostmlbb.ru/heroes/harith.html "Харит")[![](/images/heroes/bruno.webp)Бруно2](https://boostmlbb.ru/heroes/bruno.html "Бруно")[![](/images/heroes/karrie.webp)Кэрри1](https://boostmlbb.ru/heroes/karrie.html "Кэрри")[![](/images/heroes/beatrix.webp)Беатрис1](https://boostmlbb.ru/heroes/beatrix.html "Беатрис")
 
@@ -228,7 +222,7 @@ $13,000
 
 Кто играет в Titan Esports Club AR по MLBB?
 
-Alpho (линия опыта), Throwboy (лес), Sanz (мид), Quanok (мид), Venox (линия золота), Carvi (линия золота), boro (роум).
+Alpho (линия опыта), Throwboy (лес), Sanz (мид), Quanok (мид), Venox (линия золота), boro (роум).
 
 Когда Titan Esports Club AR играет на M8?
 

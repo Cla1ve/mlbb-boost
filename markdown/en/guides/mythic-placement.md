@@ -76,7 +76,7 @@ Party
 
 210 ₽
 
-360 ₽
+355 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=standard)
 
@@ -93,6 +93,58 @@ From Legend V it is 25 stars to Mythic. Prices for them and for stars after plac
 ## Customer reviews in Mythic
 
 Latest reviews from our Telegram channel, unedited and in Russian.
+
+A
+
+Booster
+
+AiMinG
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Legend.webp)Легенда III, 3⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 1⭐
+
+Тихо,ни спеша,ни шиша,четыре карандаша Чиловый лобак собрали,все понравилось,Серёга самокат советует)
+
+Time3ч 10м после оплаты
+
+1 January 2027
+
+[Open review](https://t.me/Cla1ve_boost/2559)
+
+F
+
+Booster
+
+Frrreak
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythic.webp)Мифик, 8⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Машина, просто машина!
+
+Time20ч 47м после оплаты
+
+31 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2554)
 
 V
 
@@ -120,62 +172,6 @@ Time7ч 40м после оплаты
 
 [Open review](https://t.me/Cla1ve_boost/2545)
 
-V
-
-Booster
-
-VenomSkie.
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-Start![](/images/ranks/Mythic.webp)Мифик, 7⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
-
-Хорошо выполнил заказ и команда хорошая
-
-Time12ч 33м после оплаты
-
-31 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2544)
-
-Р
-
-Booster
-
-Ракунчик
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Legend.webp)Легенда III, 5⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 0⭐
-
-Идеально, просто сильнейший затащил соло на 100 вр
-
-HeroСу е
-
-Time2ч 30м после оплаты
-
-[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
-
-30 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2537)
-
 ## Price your placement
 
 Enter the matches played and your goal — the calculator shows the price.
@@ -194,7 +190,7 @@ Up to 10 Mythic stars — five wins.
 
 How much is a placement boost?
 
-It is priced per win: 165 ₽ for an account boost and 360 ₽ in a party. The calculator shows the total for the matches you have played.
+It is priced per win: 165 ₽ for an account boost and 355 ₽ in a party. The calculator shows the total for the matches you have played.
 
 Related
 

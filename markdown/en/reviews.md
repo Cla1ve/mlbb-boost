@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1490 Reviews
+1495 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1490 published reviews with screenshots
+1495 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,111 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1490 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1495 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+A
+
+Booster
+
+AiMinG
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Legend.webp)Легенда III, 3⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 1⭐
+
+Тихо,ни спеша,ни шиша,четыре карандаша Чиловый лобак собрали,все понравилось,Серёга самокат советует)
+
+Time3ч 10м после оплаты
+
+1 January 2027
+
+[Open review](https://t.me/Cla1ve_boost/2559)
+
+F
+
+Booster
+
+Fazeer
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
+
+самый жёсткий лсс который 1 вс 9 сделает любую катку . 100/100
+
+Time1ч 53м после оплаты
+
+31 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2557)
+
+F
+
+Booster
+
+Frrreak
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythic.webp)Мифик, 8⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Машина, просто машина!
+
+Time20ч 47м после оплаты
+
+31 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2554)
+
+М
+
+Booster
+
+миоку
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+Standard
+
+Start![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 60⭐
+
+Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 65⭐
+
+Все шикарно)
+
+Time2ч 38м после оплаты
+
+31 December 2026
+
+[Open review](https://t.me/Cla1ve_boost/2553)
 
 М
 
@@ -1596,115 +1700,3 @@ Time1д 19ч 32м после оплаты
 21 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2455)
-
-Т
-
-Booster
-
-Терпение
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Legend.webp)Легенда IV, 1⭐
-
-Target![](/images/ranks/Legend.webp)Легенда III, 3⭐
-
-быстро и моментально
-
-Heroкалея
-
-Time2ч 9м после оплаты
-
-[Calculate hero boost](https://boostmlbb.ru/en/order.html?type=hero)
-
-21 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2453)
-
-F
-
-Booster
-
-Frilzan
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-On a hero
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 45⭐
-
-все отлично, благодарю
-
-HeroКсавьер
-
-Time12ч 41м после оплаты
-
-[Calculate · Xavier](https://boostmlbb.ru/en/order.html?type=hero&hero=xavier&hn=Xavier)
-
-21 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2452)
-
-A
-
-Booster
-
-Amoral
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-Start![](/images/ranks/Legend.webp)Легенда III, 2⭐
-
-Target![](/images/ranks/Legend.webp)Легенда I, 1⭐
-
-быстро и качественно, рекомендую
-
-Time4ч 3м после оплаты
-
-21 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2451)
-
-V
-
-Booster
-
-VenomSkie.
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 26⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
-
-Быстро👍, стрик вначале сезона 100%
-
-Time6ч 25м после оплаты
-
-21 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2450)

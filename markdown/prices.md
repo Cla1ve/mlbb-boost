@@ -83,7 +83,7 @@ language: ru
 
 На герое210 ₽/победа
 
-В пати360 ₽/победа
+В пати355 ₽/победа
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html)
 
@@ -111,7 +111,7 @@ language: ru
 
 На герое 160 ₽/⭐
 
-В пати 285 ₽/⭐
+В пати 280 ₽/⭐
 
 [Рассчитать заказ](https://boostmlbb.ru/order.html?type=standard&from=honor&fs=25)
 

@@ -351,7 +351,7 @@ What is Paquito’s win rate right now?
 
 What role and lane does Paquito play?
 
-Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (34%) of the hero's picks over 60 days.
+Fighter and assassin, played in the EXP Lane or in the jungle. In professional games the hero also goes in the Gold Lane (32%) of the hero's picks over 60 days.
 
 Is Paquito strong in the current meta?
 

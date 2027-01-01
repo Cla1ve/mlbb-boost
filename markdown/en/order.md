@@ -109,7 +109,7 @@ Regular price from
 
 [
 
-1490 reviews Real clients
+1495 reviews Real clients
 
 5.0★★★★★](https://boostmlbb.ru/en/reviews.html)
 

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T09:34:53.780Z",
+  "checkedAt": "2027-01-01T09:54:40.526Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -139,7 +139,7 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 360,
+          "price": 355,
           "unit": "win"
         },
         {
@@ -201,7 +201,7 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 285,
+          "price": 280,
           "unit": "star"
         },
         {
@@ -315,11 +315,63 @@
     }
   ],
   "reviewStats": {
-    "count": 1490,
+    "count": 1495,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2598,
+      "rating": 5,
+      "text": "Тихо,ни спеша,ни шиша,четыре карандаша\nЧиловый лобак собрали,все понравилось,Серёга самокат советует)",
+      "messageLink": "https://t.me/Cla1ve_boost/2559",
+      "boostType": "party",
+      "rankFrom": "Легенда III, 3⭐",
+      "rankTo": "Мифик, 1⭐",
+      "hero": null,
+      "duration": "3ч 10м после оплаты",
+      "booster": "AiMinG",
+      "published": "2027-01-01"
+    },
+    {
+      "id": 2596,
+      "rating": 5,
+      "text": "самый жёсткий лсс который 1 вс 9 сделает любую катку . 100/100",
+      "messageLink": "https://t.me/Cla1ve_boost/2557",
+      "boostType": "party",
+      "rankFrom": "Мифическая честь, 40⭐",
+      "rankTo": "Мифическая слава, 50⭐",
+      "hero": null,
+      "duration": "1ч 53м после оплаты",
+      "booster": "Fazeer",
+      "published": "2026-12-31"
+    },
+    {
+      "id": 2595,
+      "rating": 5,
+      "text": "Машина, просто машина!",
+      "messageLink": "https://t.me/Cla1ve_boost/2554",
+      "boostType": "party",
+      "rankFrom": "Мифик, 8⭐",
+      "rankTo": "Мифическая честь, 25⭐",
+      "hero": null,
+      "duration": "20ч 47м после оплаты",
+      "booster": "Frrreak",
+      "published": "2026-12-31"
+    },
+    {
+      "id": 2594,
+      "rating": 5,
+      "text": "Все шикарно)",
+      "messageLink": "https://t.me/Cla1ve_boost/2553",
+      "boostType": "standard",
+      "rankFrom": "Мифическая слава, 60⭐",
+      "rankTo": "Мифическая слава, 65⭐",
+      "hero": null,
+      "duration": "2ч 38м после оплаты",
+      "booster": "миоку",
+      "published": "2026-12-31"
+    },
     {
       "id": 2590,
       "rating": 5,
@@ -1046,58 +1098,6 @@
       "hero": null,
       "duration": "1д 19ч 32м после оплаты",
       "booster": "valetace",
-      "published": "2026-12-21"
-    },
-    {
-      "id": 2494,
-      "rating": 5,
-      "text": "быстро и моментально",
-      "messageLink": "https://t.me/Cla1ve_boost/2453",
-      "boostType": "hero",
-      "rankFrom": "Легенда IV, 1⭐",
-      "rankTo": "Легенда III, 3⭐",
-      "hero": "калея",
-      "duration": "2ч 9м после оплаты",
-      "booster": "Терпение",
-      "published": "2026-12-21"
-    },
-    {
-      "id": 2493,
-      "rating": 5,
-      "text": "все отлично, благодарю",
-      "messageLink": "https://t.me/Cla1ve_boost/2452",
-      "boostType": "hero",
-      "rankFrom": "Мифическая честь, 25⭐",
-      "rankTo": "Мифическая честь, 45⭐",
-      "hero": "Ксавьер",
-      "duration": "12ч 41м после оплаты",
-      "booster": "Frilzan",
-      "published": "2026-12-21"
-    },
-    {
-      "id": 2492,
-      "rating": 5,
-      "text": "быстро и качественно, рекомендую",
-      "messageLink": "https://t.me/Cla1ve_boost/2451",
-      "boostType": "party",
-      "rankFrom": "Легенда III, 2⭐",
-      "rankTo": "Легенда I, 1⭐",
-      "hero": null,
-      "duration": "4ч 3м после оплаты",
-      "booster": "Amoral",
-      "published": "2026-12-21"
-    },
-    {
-      "id": 2491,
-      "rating": 5,
-      "text": "Быстро👍, стрик вначале сезона 100%",
-      "messageLink": "https://t.me/Cla1ve_boost/2450",
-      "boostType": "standard",
-      "rankFrom": "Мифическая честь, 26⭐",
-      "rankTo": "Мифическая честь, 40⭐",
-      "hero": null,
-      "duration": "6ч 25м после оплаты",
-      "booster": "VenomSkie.",
       "published": "2026-12-21"
     }
   ]
