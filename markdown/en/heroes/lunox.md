@@ -40,14 +40,14 @@ Mythical Glory, 7 days
 
 ### Lunox build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-3.  [![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-4.  [![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-5.  [![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+4.  [![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+5.  [![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
 
-![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20100.webp)Flicker
+![](/images/mlbb/emblems/20005.webp)Assassin![](/images/mlbb/spells/20030.webp)Inspire
 
 ### Attributes
 
@@ -85,18 +85,16 @@ Mythical Glory, 7 days
 
 ## Lunox build
 
-Build 1penetrationBuild 2durability, sustainBuild 3sustain, cooldownBuild 4early game, late game
+### Gold · late game
 
-### Mid · penetration
+12,200 gold · patch 2.2.38a
 
-11,440 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-4.  [_4_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Hunter Strike](https://boostmlbb.ru/en/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/3007.webp)Blade of the Heptaseas](https://boostmlbb.ru/en/items/blade-of-the-heptaseas.html)
+4.  [_4_![](/images/mlbb/items/3015.webp)Malefic Gun](https://boostmlbb.ru/en/items/malefic-gun.html)
+5.  [_5_![](/images/mlbb/items/3008.webp)Blade of Despair](https://boostmlbb.ru/en/items/blade-of-despair.html)
+6.  [_6_![](/images/mlbb/items/3003.webp)Berserker's Fury](https://boostmlbb.ru/en/items/berserkers-fury.html)
 
 #### Emblem and talents
 
@@ -104,132 +102,24 @@ Build 1penetrationBuild 2durability, sustainBuild 3sustain, cooldownBuild 4early
 
 Assassin
 
--   ![](/images/mlbb/talents/511.webp)
+-   ![](/images/mlbb/talents/1211.webp)
 
-    Rupture
+    Fatal
 
--   ![](/images/mlbb/talents/621.webp)
+-   ![](/images/mlbb/talents/1221.webp)
 
-    Bargain Hunter
+    Weapons Master
 
--   ![](/images/mlbb/talents/131.webp)
+-   ![](/images/mlbb/talents/1231.webp)
 
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### Mid · durability, sustain
-
-10,350 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-3.  [_3_![](/images/mlbb/items/3104.webp)Ice Queen Wand](https://boostmlbb.ru/en/items/ice-queen-wand.html)
-4.  [_4_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-5.  [_5_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-6.  [_6_![](/images/mlbb/items/3108.webp)Blood Wings](https://boostmlbb.ru/en/items/blood-wings.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
+    Weakness Finder
 
 
 #### Battle spell
 
-![](/images/mlbb/spells/20080.webp)
+![](/images/mlbb/spells/20030.webp)
 
-Purify
-
-### Jungle · sustain, cooldown
-
-11,780 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2304.webp)Arcane Boots](https://boostmlbb.ru/en/items/arcane-boots.html)
-2.  [_2_![](/images/mlbb/items/2106.webp)Enchanted Talisman](https://boostmlbb.ru/en/items/enchanted-talisman.html)
-3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-4.  [_4_![](/images/mlbb/items/3103.webp)Concentrated Energy](https://boostmlbb.ru/en/items/concentrated-energy.html)
-5.  [_5_![](/images/mlbb/items/3101.webp)Divine Glaive](https://boostmlbb.ru/en/items/divine-glaive.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20001.webp)
-
-Common
-
--   ![](/images/mlbb/talents/111.webp)
-
-    Thrill
-
--   ![](/images/mlbb/talents/122.webp)
-
-    Seasoned Hunter
-
--   ![](/images/mlbb/talents/131.webp)
-
-    Impure Rage
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20020.webp)
-
-Retribution
-
-### Mid · early game, late game
-
-11,520 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2303.webp)Magic Boots](https://boostmlbb.ru/en/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2014.webp)Sky Piercer](https://boostmlbb.ru/en/items/sky-piercer.html)
-3.  [_3_![](/images/mlbb/items/3111.webp)Genius Wand](https://boostmlbb.ru/en/items/genius-wand.html)
-4.  [_4_![](/images/mlbb/items/3105.webp)Glowing Wand](https://boostmlbb.ru/en/items/glowing-wand.html)
-5.  [_5_![](/images/mlbb/items/2112.webp)Wishing Lantern](https://boostmlbb.ru/en/items/wishing-lantern.html)
-6.  [_6_![](/images/mlbb/items/3102.webp)Holy Crystal](https://boostmlbb.ru/en/items/holy-crystal.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20006.webp)
-
-Mage
-
--   ![](/images/mlbb/talents/511.webp)
-
-    Rupture
-
--   ![](/images/mlbb/talents/621.webp)
-
-    Bargain Hunter
-
--   ![](/images/mlbb/talents/631.webp)
-
-    Lethal Ignition
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
+Inspire
 
 ## How to play Lunox
 
@@ -425,7 +315,7 @@ Tier A, #17 of 134 heroes and #4 among mages. In weighted tournament drafts Luno
 
 What is the best build for Lunox?
 
-A full build: Arcane Boots, Sky Piercer, Genius Wand, Holy Crystal, Divine Glaive and Wishing Lantern, the Assassin emblem with Rupture, Bargain Hunter and Impure Rage and Flicker. Ranked players who build Sky Piercer, Glowing Wand and Divine Glaive first win 55.53% of matches.
+A full build: Tough Boots, Hunter Strike, Blade of the Heptaseas, Malefic Gun, Blade of Despair and Berserker's Fury, the Assassin emblem with Fatal, Weapons Master and Weakness Finder and Inspire. Ranked players who build Sky Piercer, Glowing Wand and Divine Glaive first win 55.53% of matches.
 
 When was Lunox last changed?
 

@@ -84,7 +84,7 @@ S
 
 ## Сборка на Хирару
 
-Сборка 1ранний темпСборка 2вампиризмСборка 3взрывной уронСборка 4стандарт
+Сборка 1ранний темпСборка 2вампиризмСборка 3взрывной уронСборка 4вампиризм
 
 ### Лес · ранний темп
 
@@ -194,16 +194,16 @@ S
 
 Возмездие
 
-### Лес · стандарт
+### Лес · вампиризм
 
-12 120 золота · из прошлого патча
+11 970 золота · из прошлого патча
 
 1.  [_1_![](/images/mlbb/items/2303.webp)Магические ботинки](https://boostmlbb.ru/items/magic-boots.html)
-2.  [_2_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
-3.  [_3_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
-4.  [_4_![](/images/mlbb/items/3012.webp)Золотой метеор](https://boostmlbb.ru/items/rose-gold-meteor.html)
+2.  [_2_![](/images/mlbb/items/3009.webp)Удар охотника](https://boostmlbb.ru/items/hunter-strike.html)
+3.  [_3_![](/images/mlbb/items/2013.webp)Топор войны](https://boostmlbb.ru/items/war-axe.html)
+4.  [_4_![](/images/mlbb/items/3208.webp)Кираса грубой силы](https://boostmlbb.ru/items/brute-force-breastplate.html)
 5.  [_5_![](/images/mlbb/items/3008.webp)Клинок отчаяния](https://boostmlbb.ru/items/blade-of-despair.html)
-6.  [_6_![](/images/mlbb/items/2208.webp)Крылья королевы](https://boostmlbb.ru/items/queens-wings.html)
+6.  [_6_![](/images/mlbb/items/3001.webp)Злобный рык](https://boostmlbb.ru/items/malefic-roar.html)
 
 #### Эмблема и таланты
 
@@ -215,9 +215,9 @@ S
 
     Трепет
 
--   ![](/images/mlbb/talents/721.webp)
+-   ![](/images/mlbb/talents/122.webp)
 
-    Кровавое пиршество
+    Опытный охотник
 
 -   ![](/images/mlbb/talents/531.webp)
 

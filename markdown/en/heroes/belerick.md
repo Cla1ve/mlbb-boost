@@ -39,14 +39,14 @@ Mythical Glory, 7 days
 
 ### Belerick build[All builds](https://boostmlbb.ru/#build)
 
-1.  [![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+1.  [![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-4.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-5.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+3.  [![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+4.  [![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 6.  [![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
-![](/images/mlbb/emblems/20003.webp)Tank![](/images/mlbb/spells/20100.webp)Flicker
+![](/images/mlbb/emblems/20008.webp)Support![](/images/mlbb/spells/20050.webp)Revitalize
 
 ### Attributes
 
@@ -84,32 +84,32 @@ Mythical Glory, 7 days
 
 ## Belerick build
 
-Build 1standardBuild 2anti basic attacksBuild 3ConcealBuild 4standard
+Build 1standardBuild 2durability
 
 ### Roam · standard
 
-11,620 gold · from a previous patch
+11,310 gold · patch 2.2.38a
 
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
+1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/3203.webp)Antique Cuirass](https://boostmlbb.ru/en/items/antique-cuirass.html)
-4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-5.  [_5_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+3.  [_3_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
+4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
+5.  [_5_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
 
 #### Emblem and talents
 
-![](/images/mlbb/emblems/20003.webp)
+![](/images/mlbb/emblems/20008.webp)
 
-Tank
+Support
 
 -   ![](/images/mlbb/talents/311.webp)
 
     Vitality
 
--   ![](/images/mlbb/talents/321.webp)
+-   ![](/images/mlbb/talents/821.webp)
 
-    Tenacity
+    Pull Yourself Together
 
 -   ![](/images/mlbb/talents/731.webp)
 
@@ -118,49 +118,13 @@ Tank
 
 #### Battle spell
 
-![](/images/mlbb/spells/20100.webp)
+![](/images/mlbb/spells/20050.webp)
 
-Flicker
+Revitalize
 
-### Roam · anti basic attacks
+### Roam · durability
 
-11,360 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2306.webp)Rapid Boots](https://boostmlbb.ru/en/items/rapid-boots.html)
-2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
-3.  [_3_![](/images/mlbb/items/2207.webp)Blade Armor](https://boostmlbb.ru/en/items/blade-armor.html)
-4.  [_4_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-5.  [_5_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/331.webp)
-
-    Concussive Blast
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20190.webp)
-
-Vengeance
-
-### Roam · Conceal
-
-11,400 gold · from a previous patch
+11,400 gold · patch 2.2.38a
 
 1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
 2.  [_2_![](/images/mlbb/items/3206.webp)Dominance Ice](https://boostmlbb.ru/en/items/dominance-ice.html)
@@ -168,42 +132,6 @@ Vengeance
 4.  [_4_![](/images/mlbb/items/3210.webp)Radiant Armor](https://boostmlbb.ru/en/items/radiant-armor.html)
 5.  [_5_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
 6.  [_6_![](/images/mlbb/items/3207.webp)Immortality](https://boostmlbb.ru/en/items/immortality.html)
-
-#### Emblem and talents
-
-![](/images/mlbb/emblems/20003.webp)
-
-Tank
-
--   ![](/images/mlbb/talents/311.webp)
-
-    Vitality
-
--   ![](/images/mlbb/talents/321.webp)
-
-    Tenacity
-
--   ![](/images/mlbb/talents/731.webp)
-
-    Brave Smite
-
-
-#### Battle spell
-
-![](/images/mlbb/spells/20100.webp)
-
-Flicker
-
-### Roam · standard
-
-11,340 gold · from a previous patch
-
-1.  [_1_![](/images/mlbb/items/2302.webp)Tough Boots](https://boostmlbb.ru/en/items/tough-boots.html)
-2.  [_2_![](/images/mlbb/items/3212.webp)Chastise Pauldron](https://boostmlbb.ru/en/items/chastise-pauldron.html)
-3.  [_3_![](/images/mlbb/items/3204.webp)Oracle](https://boostmlbb.ru/en/items/oracle.html)
-4.  [_4_![](/images/mlbb/items/3202.webp)Guardian Helmet](https://boostmlbb.ru/en/items/guardian-helmet.html)
-5.  [_5_![](/images/mlbb/items/2208.webp)Queen's Wings](https://boostmlbb.ru/en/items/queens-wings.html)
-6.  [_6_![](/images/mlbb/items/3201.webp)Cursed Helmet](https://boostmlbb.ru/en/items/cursed-helmet.html)
 
 #### Emblem and talents
 
@@ -409,7 +337,7 @@ Tier S, #8 of 134 heroes and #2 among tanks. In weighted tournament drafts Beler
 
 What is the best build for Belerick?
 
-A full build: Rapid Boots, Dominance Ice, Antique Cuirass, Chastise Pauldron, Guardian Helmet and Immortality, the Tank emblem with Vitality, Tenacity and Brave Smite and Flicker. Ranked players who build Thunder Belt, Oracle and Chastise Pauldron first win 56.75% of matches.
+A full build: Tough Boots, Dominance Ice, Chastise Pauldron, Guardian Helmet, Oracle and Immortality, the Support emblem with Vitality, Pull Yourself Together and Brave Smite and Revitalize. Ranked players who build Thunder Belt, Oracle and Chastise Pauldron first win 56.75% of matches.
 
 When was Belerick last changed?
 

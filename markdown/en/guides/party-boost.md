@@ -107,33 +107,33 @@ Party
 
 210 ₽
 
-355 ₽
+350 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
 120 ₽
 
-140 ₽
+135 ₽
 
 150 ₽
 
-255 ₽
+250 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
 130 ₽
 
-145 ₽
+140 ₽
 
-160 ₽
+155 ₽
 
-280 ₽
+275 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
 150 ₽
 
-165 ₽
+160 ₽
 
 190 ₽
 
@@ -143,11 +143,11 @@ Party
 
 170 ₽
 
-185 ₽
+180 ₽
 
 220 ₽
 
-390 ₽
+385 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=party)
 

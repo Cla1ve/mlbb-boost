@@ -33,7 +33,7 @@ Total**7,500 ₽**
 
 **about 6 h**median Mythic order
 
-**1,495**reviews on Telegram
+**1,499**reviews on Telegram
 
 **120 ₽**per Mythic star
 
@@ -61,33 +61,33 @@ Party
 
 210 ₽
 
-355 ₽
+350 ₽
 
 ![](/images/ranks/Mythic.webp)Mythic
 
 120 ₽
 
-140 ₽
+135 ₽
 
 150 ₽
 
-255 ₽
+250 ₽
 
 ![](/images/ranks/Mythical_Honor.webp)Honor
 
 130 ₽
 
-145 ₽
+140 ₽
 
-160 ₽
+155 ₽
 
-280 ₽
+275 ₽
 
 ![](/images/ranks/Mythical_Glory.webp)Glory
 
 150 ₽
 
-165 ₽
+160 ₽
 
 190 ₽
 
@@ -97,11 +97,11 @@ Party
 
 170 ₽
 
-185 ₽
+180 ₽
 
 220 ₽
 
-390 ₽
+385 ₽
 
 [Calculate your order](https://boostmlbb.ru/en/order.html?type=standard)
 
@@ -140,6 +140,58 @@ Account boost prices; time is the median of completed orders on that stretch.
 
 Latest reviews from our Telegram channel, unedited and in Russian.
 
+E
+
+Booster
+
+Entropy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 35⭐
+
+Профессионал своего дела и очень хороший человек!
+
+Time1д 1ч 51м после оплаты
+
+1 January 2027
+
+[Open review](https://t.me/Cla1ve_boost/2567)
+
+A
+
+Booster
+
+AiMinG
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythic.webp)Мифик, 1⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
+
+Когда бустеры и его команда общается с клиентом,это просто божественно,сразу появляется желание идти только к этому человеку,за этими эмоциями(БЕРИТЕ ПРИМЕР, ТОВАРИЩИ!),которые он даёт, 1/7 хирар на мифе, 1/1 нагло украденная эсма, 12/10 общее впечатление
+
+Time3ч 37м после оплаты
+
+1 January 2027
+
+[Open review](https://t.me/Cla1ve_boost/2560)
+
 A
 
 Booster
@@ -165,58 +217,6 @@ Time3ч 10м после оплаты
 1 January 2027
 
 [Open review](https://t.me/Cla1ve_boost/2559)
-
-F
-
-Booster
-
-Fazeer
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 40⭐
-
-Target![](/images/ranks/Mythical_Glory.webp)Мифическая слава, 50⭐
-
-самый жёсткий лсс который 1 вс 9 сделает любую катку . 100/100
-
-Time1ч 53м после оплаты
-
-31 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2557)
-
-F
-
-Booster
-
-Frrreak
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-In a party
-
-Start![](/images/ranks/Mythic.webp)Мифик, 8⭐
-
-Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
-
-Машина, просто машина!
-
-Time20ч 47м после оплаты
-
-31 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2554)
 
 ## Price your route
 

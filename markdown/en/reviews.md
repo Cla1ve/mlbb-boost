@@ -11,13 +11,13 @@ language: en
 
 ●●●●●
 
-1495 Reviews
+1499 Reviews
 
 99% Positive ratings
 
 ### All reviews on Telegram!
 
-1495 published reviews with screenshots
+1499 published reviews with screenshots
 
 [Open the channel](https://t.me/cla1ve_boost)
 
@@ -35,7 +35,59 @@ The calculator shows the price. Ordering, payment and a review after the job hap
 
 ## Latest customer reviews
 
-1495 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+1499 customer reviews, average rating 5.0/5. Read the original reviews on Telegram.
+
+E
+
+Booster
+
+Entropy
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 25⭐
+
+Target![](/images/ranks/Mythical_Honor.webp)Мифическая честь, 35⭐
+
+Профессионал своего дела и очень хороший человек!
+
+Time1д 1ч 51м после оплаты
+
+1 January 2027
+
+[Open review](https://t.me/Cla1ve_boost/2567)
+
+A
+
+Booster
+
+AiMinG
+
+Verified booster
+
+★★★★★
+
+Client rating
+
+In a party
+
+Start![](/images/ranks/Mythic.webp)Мифик, 1⭐
+
+Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
+
+Когда бустеры и его команда общается с клиентом,это просто божественно,сразу появляется желание идти только к этому человеку,за этими эмоциями(БЕРИТЕ ПРИМЕР, ТОВАРИЩИ!),которые он даёт, 1/7 хирар на мифе, 1/1 нагло украденная эсма, 12/10 общее впечатление
+
+Time3ч 37м после оплаты
+
+1 January 2027
+
+[Open review](https://t.me/Cla1ve_boost/2560)
 
 A
 
@@ -1648,55 +1700,3 @@ Time3ч 47м после оплаты
 22 December 2026
 
 [Open review](https://t.me/Cla1ve_boost/2459)
-
-K
-
-Booster
-
-Kris
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Legend.webp)Легенда III, 3⭐
-
-Target![](/images/ranks/Legend.webp)Легенда I, 1⭐
-
-Спасибо, как всегда все шикарно сделала)
-
-Time2ч 14м после оплаты
-
-22 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2458)
-
-V
-
-Booster
-
-valetace
-
-Verified booster
-
-★★★★★
-
-Client rating
-
-Standard
-
-Start![](/images/ranks/Legend.webp)Легенда V, 1⭐
-
-Target![](/images/ranks/Mythic.webp)Мифик, 15⭐
-
-Всё сделано идеально и качественно
-
-Time1д 19ч 32м после оплаты
-
-21 December 2026
-
-[Open review](https://t.me/Cla1ve_boost/2455)

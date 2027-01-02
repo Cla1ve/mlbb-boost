@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T09:54:40.526Z",
+  "checkedAt": "2027-01-02T09:18:21.161Z",
   "source": "https://cla1veisapi.ru",
   "prices": [
     {
@@ -139,7 +139,7 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 355,
+          "price": 350,
           "unit": "win"
         },
         {
@@ -170,13 +170,13 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 255,
+          "price": 250,
           "unit": "star"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 140,
+          "price": 135,
           "unit": "star"
         },
         {
@@ -195,19 +195,19 @@
         {
           "type": "hero",
           "type_name": "На герое",
-          "price": 160,
+          "price": 155,
           "unit": "star"
         },
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 280,
+          "price": 275,
           "unit": "star"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 145,
+          "price": 140,
           "unit": "star"
         },
         {
@@ -238,7 +238,7 @@
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 165,
+          "price": 160,
           "unit": "star"
         },
         {
@@ -263,13 +263,13 @@
         {
           "type": "party",
           "type_name": "В пати",
-          "price": 390,
+          "price": 385,
           "unit": "star"
         },
         {
           "type": "role",
           "type_name": "На роли",
-          "price": 185,
+          "price": 180,
           "unit": "star"
         },
         {
@@ -315,11 +315,37 @@
     }
   ],
   "reviewStats": {
-    "count": 1495,
+    "count": 1499,
     "rating": 5,
     "satisfaction": 99
   },
   "reviews": [
+    {
+      "id": 2604,
+      "rating": 5,
+      "text": "Профессионал своего дела и очень хороший человек!",
+      "messageLink": "https://t.me/Cla1ve_boost/2567",
+      "boostType": "party",
+      "rankFrom": "Мифическая честь, 25⭐",
+      "rankTo": "Мифическая честь, 35⭐",
+      "hero": null,
+      "duration": "1д 1ч 51м после оплаты",
+      "booster": "Entropy",
+      "published": "2027-01-01"
+    },
+    {
+      "id": 2599,
+      "rating": 5,
+      "text": "Когда бустеры и его команда общается с клиентом,это просто божественно,сразу появляется желание идти только к этому человеку,за этими эмоциями(БЕРИТЕ ПРИМЕР, ТОВАРИЩИ!),которые он даёт, 1/7 хирар на мифе, 1/1 нагло украденная эсма, 12/10 общее впечатление",
+      "messageLink": "https://t.me/Cla1ve_boost/2560",
+      "boostType": "party",
+      "rankFrom": "Мифик, 1⭐",
+      "rankTo": "Мифик, 15⭐",
+      "hero": null,
+      "duration": "3ч 37м после оплаты",
+      "booster": "AiMinG",
+      "published": "2027-01-01"
+    },
     {
       "id": 2598,
       "rating": 5,
@@ -1073,32 +1099,6 @@
       "duration": "3ч 47м после оплаты",
       "booster": "VenomSkie.",
       "published": "2026-12-22"
-    },
-    {
-      "id": 2499,
-      "rating": 5,
-      "text": "Спасибо, как всегда все шикарно сделала)",
-      "messageLink": "https://t.me/Cla1ve_boost/2458",
-      "boostType": "standard",
-      "rankFrom": "Легенда III, 3⭐",
-      "rankTo": "Легенда I, 1⭐",
-      "hero": null,
-      "duration": "2ч 14м после оплаты",
-      "booster": "Kris",
-      "published": "2026-12-22"
-    },
-    {
-      "id": 2496,
-      "rating": 5,
-      "text": "Всё сделано идеально и качественно",
-      "messageLink": "https://t.me/Cla1ve_boost/2455",
-      "boostType": "standard",
-      "rankFrom": "Легенда V, 1⭐",
-      "rankTo": "Мифик, 15⭐",
-      "hero": null,
-      "duration": "1д 19ч 32м после оплаты",
-      "booster": "valetace",
-      "published": "2026-12-21"
     }
   ]
 }
